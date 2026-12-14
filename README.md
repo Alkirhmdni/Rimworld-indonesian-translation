@@ -50,9 +50,9 @@ Jalankan sendiri dengan:
 python3 tools/validate.py
 ```
 
-Template workflow CI ada di `tools/validate.workflow.yml.example`. Untuk
-mengaktifkannya, salin file itu ke `.github/workflows/validate.yml` melalui
-GitHub web atau token dengan scope `workflow`.
+Workflow CI ada di `.github/workflows/validate.yml` dan berjalan otomatis
+pada setiap push ke `main` serta pull request. Template yang sama tersedia
+di `tools/validate.workflow.yml.example`.
 
 Laporan **Generate translation report** bawaan game tidak diklaim di sini karena
 hasilnya bergantung pada versi game, DLC yang aktif, dan mod lain. Jalankan di
@@ -107,6 +107,7 @@ hewan. Game akan memakai fallback untuk entri yang tidak ada.
 ├── Odyssey/         # DefInjected/  Keyed/
 ├── About/           # About.xml  Preview.png (metadata mod)
 ├── tools/           # validate.py  build_pack.py  validate.workflow.yml.example
+├── .github/         # workflow validasi
 ├── LanguageInfo.xml
 ├── LangIcon.png
 ├── README-ID.txt
