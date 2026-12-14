@@ -4,12 +4,12 @@
     <li>questDescription-&gt;A transport pod crashes with a ghoul</li>
   -->
   <RefugeePodCrash_Ghoul.questDescriptionRules.rulesStrings>
-    <li>questDescription-&gt;A transport pod crashes with a ghoul</li>
+    <li>questDescription-&gt;Kapsul transport jatuh dengan ghoul</li>
   </RefugeePodCrash_Ghoul.questDescriptionRules.rulesStrings>
   <!-- EN:
     <li>questName-&gt;Transport pod crash</li>
   -->
   <RefugeePodCrash_Ghoul.questNameRules.rulesStrings>
-    <li>questName-&gt;Transport pod crash</li>
+    <li>questName-&gt;Kecelakaan kapsul transport</li>
   </RefugeePodCrash_Ghoul.questNameRules.rulesStrings>
 </LanguageData>
