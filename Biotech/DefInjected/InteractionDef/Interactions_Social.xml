@@ -604,7 +604,7 @@
     <li>subject-&gt;kata-kata nakal</li>
     <li>subject-&gt;bahasa isyarat</li>
   </LessonSocial.logRulesInitiator.rulesStrings>
-  <SanguofagChat.label>obrolan sanguofag</SanguofagChat.label>
+  <SanguophageChat.label>obrolan sanguofag</SanguophageChat.label>
   <!-- EN:
     <li>r_logentry->[INITIATOR_nameDef] dan [RECIPIENT_nameDef] [talkedabout] [subject].</li>
     <li>r_logentry->[INITIATOR_nameDef] [talkedabout] [subject] dengan [RECIPIENT_nameDef].</li>
@@ -677,7 +677,7 @@
     <li>planType->menghancurkan pemburu sanguofag</li>
     <li>planType->menikmati hidup abadi</li>
   -->
-  <SanguofagChat.logRulesInitiator.rulesStrings>
+  <SanguophageChat.logRulesInitiator.rulesStrings>
     <li>r_logentry-&gt;[INITIATOR_nameDef] dan [RECIPIENT_nameDef] [talkedabout] [subject].</li>
     <li>r_logentry-&gt;[INITIATOR_nameDef] [talkedabout] [subject] dengan [RECIPIENT_nameDef].</li>
     <li>talkedabout-&gt;membicarakan</li>
@@ -748,5 +748,5 @@
     <li>planType-&gt;memengaruhi manusia</li>
     <li>planType-&gt;menghancurkan pemburu sanguofag</li>
     <li>planType-&gt;menikmati hidup abadi</li>
-  </SanguofagChat.logRulesInitiator.rulesStrings>
+  </SanguophageChat.logRulesInitiator.rulesStrings>
 </LanguageData>
