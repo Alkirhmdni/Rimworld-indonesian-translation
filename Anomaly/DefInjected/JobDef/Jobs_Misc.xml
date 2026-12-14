@@ -1,57 +1,57 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
   <!-- EN: activating TargetA. -->
-  <ActivateMonolith.reportString>activating TargetA.</ActivateMonolith.reportString>
+  <ActivateMonolith.reportString>mengaktifkan TargetA.</ActivateMonolith.reportString>
   <!-- EN: low activity dormancy -->
-  <ActivityDormant.reportString>low activity dormancy</ActivityDormant.reportString>
+  <ActivityDormant.reportString>dormansi aktivitas rendah</ActivityDormant.reportString>
   <!-- EN: building a {0} sculpture. -->
-  <BuildCubeSculpture.reportString>building a {0} sculpture.</BuildCubeSculpture.reportString>
+  <BuildCubeSculpture.reportString>membangun patung {0}.</BuildCubeSculpture.reportString>
   <!-- EN: carrying TargetB to TargetA. -->
-  <CarryToEntityHolder.reportString>carrying TargetB to TargetA.</CarryToEntityHolder.reportString>
+  <CarryToEntityHolder.reportString>membawa TargetB ke TargetA.</CarryToEntityHolder.reportString>
   <!-- EN: carrying TargetB to TargetA. -->
-  <CarryToEntityHolderAlreadyHolding.reportString>carrying TargetB to TargetA.</CarryToEntityHolderAlreadyHolding.reportString>
+  <CarryToEntityHolderAlreadyHolding.reportString>membawa TargetB ke TargetA.</CarryToEntityHolderAlreadyHolding.reportString>
   <!-- EN: attacking. -->
-  <ChimeraSwitchToAttackMode.reportString>attacking.</ChimeraSwitchToAttackMode.reportString>
+  <ChimeraSwitchToAttackMode.reportString>menyerang.</ChimeraSwitchToAttackMode.reportString>
   <!-- EN: Doing something. -->
-  <DevourerDigest.reportString>Doing something.</DevourerDigest.reportString>
+  <DevourerDigest.reportString>Melakukan sesuatu.</DevourerDigest.reportString>
   <!-- EN: going dormant -->
-  <EntityGoPassive.reportString>going dormant</EntityGoPassive.reportString>
+  <EntityGoPassive.reportString>menjadi dorman</EntityGoPassive.reportString>
   <!-- EN: executing TargetA. -->
-  <ExecuteEntity.reportString>executing TargetA.</ExecuteEntity.reportString>
+  <ExecuteEntity.reportString>mengeksekusi TargetA.</ExecuteEntity.reportString>
   <!-- EN: extracting bioferrite from TargetA. -->
-  <ExtractBioferrite.reportString>extracting bioferrite from TargetA.</ExtractBioferrite.reportString>
+  <ExtractBioferrite.reportString>mengekstrak bioferrit dari TargetA.</ExtractBioferrite.reportString>
   <!-- EN: fleeing. -->
-  <FleeAndCowerShort.reportString>fleeing.</FleeAndCowerShort.reportString>
+  <FleeAndCowerShort.reportString>kabur.</FleeAndCowerShort.reportString>
   <!-- EN: playing with golden cube. -->
-  <GoldenCubePlay.reportString>playing with golden cube.</GoldenCubePlay.reportString>
+  <GoldenCubePlay.reportString>bermain dengan kubus emas.</GoldenCubePlay.reportString>
   <!-- EN: hate chanting. -->
-  <HateChanting.reportString>hate chanting.</HateChanting.reportString>
+  <HateChanting.reportString>menyanyikan nyanyian kebencian.</HateChanting.reportString>
   <!-- EN: investigating TargetA. -->
-  <InvestigateMonolith.reportString>investigating TargetA.</InvestigateMonolith.reportString>
+  <InvestigateMonolith.reportString>menyelidiki TargetA.</InvestigateMonolith.reportString>
   <!-- EN: departing -->
-  <NociosphereDepart.reportString>departing</NociosphereDepart.reportString>
+  <NociosphereDepart.reportString>pergi</NociosphereDepart.reportString>
   <!-- EN: releasing TargetB -->
-  <ReleaseEntity.reportString>releasing TargetB</ReleaseEntity.reportString>
+  <ReleaseEntity.reportString>melepaskan TargetB</ReleaseEntity.reportString>
   <!-- EN: stalking TargetA. -->
-  <RevenantAttack.reportString>stalking TargetA.</RevenantAttack.reportString>
+  <RevenantAttack.reportString>menguntit TargetA.</RevenantAttack.reportString>
   <!-- EN: escaping -->
-  <RevenantEscape.reportString>escaping</RevenantEscape.reportString>
+  <RevenantEscape.reportString>kabur</RevenantEscape.reportString>
   <!-- EN: hibernating -->
-  <RevenantSleep.reportString>hibernating</RevenantSleep.reportString>
+  <RevenantSleep.reportString>berhibernasi</RevenantSleep.reportString>
   <!-- EN: wandering -->
-  <RevenantWander.reportString>wandering</RevenantWander.reportString>
+  <RevenantWander.reportString>mengembara</RevenantWander.reportString>
   <!-- EN: smashing TargetA. -->
-  <SmashThing.reportString>smashing TargetA.</SmashThing.reportString>
+  <SmashThing.reportString>menghancurkan TargetA.</SmashThing.reportString>
   <!-- EN: taking bioferrite out of TargetA. -->
-  <TakeBioferriteOutOfHarvester.reportString>taking bioferrite out of TargetA.</TakeBioferriteOutOfHarvester.reportString>
+  <TakeBioferriteOutOfHarvester.reportString>mengambil bioferrit dari TargetA.</TakeBioferriteOutOfHarvester.reportString>
   <!-- EN: talking to TargetA. -->
-  <TalkCreepJoiner.reportString>talking to TargetA.</TalkCreepJoiner.reportString>
+  <TalkCreepJoiner.reportString>berbicara dengan TargetA.</TalkCreepJoiner.reportString>
   <!-- EN: tending to TargetA. -->
-  <TendEntity.reportString>tending to TargetA.</TendEntity.reportString>
+  <TendEntity.reportString>merawat TargetA.</TendEntity.reportString>
   <!-- EN: transferring TargetC to another holding location. -->
-  <TransferBetweenEntityHolders.reportString>transferring TargetC to another holding location.</TransferBetweenEntityHolders.reportString>
+  <TransferBetweenEntityHolders.reportString>mentransfer TargetC ke lokasi penahanan lain.</TransferBetweenEntityHolders.reportString>
   <!-- EN: chasing TargetA. -->
-  <UnnaturalCorpseAttack.reportString>chasing TargetA.</UnnaturalCorpseAttack.reportString>
+  <UnnaturalCorpseAttack.reportString>mengejar TargetA.</UnnaturalCorpseAttack.reportString>
   <!-- EN: chasing TargetA. -->
-  <UnnaturalCorpseSkip.reportString>chasing TargetA.</UnnaturalCorpseSkip.reportString>
+  <UnnaturalCorpseSkip.reportString>mengejar TargetA.</UnnaturalCorpseSkip.reportString>
 </LanguageData>
