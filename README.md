@@ -1,6 +1,6 @@
 # RimWorld Bahasa Indonesia
 
-![RimWorld](https://img.shields.io/badge/RimWorld-1.6_%2F_1.7_%28RimDroid%29-blue)
+![RimWorld](https://img.shields.io/badge/RimWorld-1.6_%2F_1.7-blue)
 ![Status terjemahan](https://img.shields.io/badge/Terjemahan-Core%20%C2%B7%20Royalty%20%C2%B7%20Biotech%20%C2%B7%20Odyssey-brightgreen)
 ![Translation report](https://img.shields.io/badge/Translation%20Report-0%20error-brightgreen)
 ![Bahasa Indonesia](https://img.shields.io/badge/Bahasa-Indonesia-redwhite)
@@ -34,7 +34,7 @@ Halaman resmi permainan: <https://rimworldgame.com>
 
 ## Status dan verifikasi
 
-Terverifikasi pada **14 Desember 2026** di RimDroid (RimWorld 1.7.4990) dengan DLC
+Terverifikasi pada **14 Desember 2026** di RimWorld 1.6/1.7 dengan DLC
 Royalty, Biotech, dan Odyssey aktif, menggunakan **Generate translation report**
 bawaan game:
 
@@ -111,12 +111,11 @@ atau **manual** per folder DLC. Keduanya menghasilkan terjemahan yang sama persi
    [**Releases**](../../releases) repo ini.
 2. Ekstrak zip tersebut supaya kamu mendapatkan folder `RimWorld-Indonesian-Language-Pack/`.
 3. Salin folder itu ke folder **Mods** RimWorld kamu
-   (di RimDroid/Android: folder `Mods` pada instance RimDroid yang kamu pakai).
 4. Buka game → **Mods** → aktifkan **RimWorld Indonesian Language Pack**, lalu tutup dan restart game.
 5. Pilih **Bahasa Indonesia** di *Options > Language*.
 
 Pack mod ini berisi gabungan Core, Royalty, Biotech, dan Odyssey dalam satu paket,
-dengan `supportedVersions` untuk RimWorld 1.6 dan 1.7 (RimDroid).
+dengan `supportedVersions` untuk RimWorld 1.6 dan 1.7.
 
 ### B. Pasang manual per folder DLC
 
@@ -132,9 +131,8 @@ Salin setiap folder DLC ke folder bahasa Indonesia pada instalasi game kamu, mis
 lalu salin `LanguageInfo.xml` dan `LangIcon.png` ke
 `<folder game>/Data/Core/Languages/Indonesian/`.
 
-Di RimDroid (Android), sesuaikan jalur di atas dengan folder instalasi/instance RimDroid
-di perangkatmu, aktifkan DLC yang kamu miliki, pilih **Bahasa Indonesia** di
-*Options > Language*, lalu restart game.
+Aktifkan DLC yang kamu miliki, pilih **Bahasa Indonesia** di *Options > Language*,
+lalu restart game.
 
 ## Catatan terjemahan
 
@@ -183,5 +181,5 @@ cipta Ludeon Studios.
 | Tanggal | Perubahan |
 |---|---|
 | 14 Desember 2026 | Rilis awal terjemahan Bahasa Indonesia untuk Core, Royalty, Biotech, dan Odyssey |
-| 14 Desember 2026 | Verifikasi TranslationReport bersih total (0 error, 0 missing) dan poles kualitas menyeluruh, termasuk dukungan RimWorld 1.7 (RimDroid) |
+| 14 Desember 2026 | Verifikasi TranslationReport bersih total (0 error, 0 missing) dan poles kualitas menyeluruh, termasuk dukungan RimWorld 1.6/1.7 |
 | 14 Desember 2026 | Konversi ke struktur folder per-DLC dan publikasi di GitHub |
