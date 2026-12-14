@@ -1,0 +1,379 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!-- EN:
+    <li>title-&gt;[maybeThe] [bookEvil] of [nounEvilUncountable]</li>
+    <li>title-&gt;[maybeThe] [bookEvil] of [nounEvilCountable]s</li>
+    <li>title-&gt;[maybeThe] [bookEvil] of the [nounEvilCountable]</li>
+    <li>title-&gt;[maybeThe] [nounEvilCountable]s [inThe] [placeEvil]</li>
+    <li>title-&gt;[maybeThe] [bookEvil] of [ANYPAWN_nameIndef]</li>
+    <li>title-&gt;[maybeThe] [nounEvilAny] [inThe] [placeEvil]</li>
+    <li>title-&gt;[maybeThe] [nounEvilAny] of [ANYPAWN_nameIndef]</li>
+    <li>title-&gt;[maybeThe] [adjectiveEvil] [nounEvilAny]</li>
+    <li>title-&gt;[ANYPAWN_nameIndef]'s [bookEvil]</li>
+    <li>title-&gt;[maybeThe] [bookCompound]</li>
+    <li>title-&gt;[ANYPAWN_nameIndef]'s [bookCompound]</li>
+    <li>title(p=0.5)-&gt;[firstHalfEvil][connector][nounEvilCountable]</li>
+    <li>title(p=0.5)-&gt;[firstHalfEvil][connector][nounEvilUncountable]</li>
+    <li>title(p=0.5)-&gt;[nounEvilCountable] [suffixEvil]</li>
+    <li>title(p=0.5)-&gt;[nounEvilUncountable] [suffixEvil]</li>
+    <li>bookCompound(p=2)-&gt;[firstHalfEvil][suffixEvil]</li>
+    <li>bookCompound-&gt;[firstHalfEvil][connector][suffixEvil]</li>
+    <li>connector-&gt;'</li>
+    <li>connector-&gt;-</li>
+    <li>maybeThe-&gt;</li>
+    <li>maybeThe-&gt;The</li>
+    <li>bookEvil(p=2)-&gt;Book</li>
+    <li>bookEvil(p=2)-&gt;[firstHalfEvil][suffixEvil]</li>
+    <li>bookEvil-&gt;Tome</li>
+    <li>bookEvil-&gt;Codex</li>
+    <li>bookEvil-&gt;Writings</li>
+    <li>bookEvil-&gt;Record</li>
+    <li>bookEvil-&gt;Secrets</li>
+    <li>bookEvil-&gt;Chronicles</li>
+    <li>bookEvil-&gt;Cipher</li>
+    <li>bookEvil-&gt;Whispers</li>
+    <li>bookEvil-&gt;Testimony</li>
+    <li>bookEvil-&gt;Lamentations</li>
+    <li>bookEvil-&gt;Grimoire</li>
+    <li>bookEvil-&gt;Almanac</li>
+    <li>bookEvil-&gt;Manuscript</li>
+    <li>bookEvil-&gt;Annals</li>
+    <li>bookEvil-&gt;Incantations</li>
+    <li>bookEvil-&gt;Revelations</li>
+    <li>bookEvil-&gt;Manifesto</li>
+    <li>bookEvil-&gt;Testament</li>
+    <li>bookEvil-&gt;Fragments</li>
+    <li>bookEvil-&gt;Shards</li>
+    <li>inThe-&gt;in the</li>
+    <li>inThe-&gt;within the</li>
+    <li>inThe-&gt;beneath the</li>
+    <li>inThe-&gt;under the</li>
+    <li>inThe-&gt;by the</li>
+    <li>inThe-&gt;on the</li>
+    <li>inThe-&gt;across the</li>
+    <li>adjectiveEvil(p=3)-&gt;Void</li>
+    <li>adjectiveEvil-&gt;Golden</li>
+    <li>adjectiveEvil-&gt;Unnatural</li>
+    <li>adjectiveEvil-&gt;Dark</li>
+    <li>adjectiveEvil-&gt;Black</li>
+    <li>adjectiveEvil-&gt;Deep</li>
+    <li>adjectiveEvil-&gt;Ancient</li>
+    <li>adjectiveEvil-&gt;Corrupt</li>
+    <li>adjectiveEvil-&gt;Blood</li>
+    <li>adjectiveEvil-&gt;Chaos</li>
+    <li>adjectiveEvil-&gt;Abyssal</li>
+    <li>adjectiveEvil-&gt;Uncanny</li>
+    <li>adjectiveEvil-&gt;Phantom</li>
+    <li>adjectiveEvil-&gt;Cryptic</li>
+    <li>adjectiveEvil-&gt;Whispering</li>
+    <li>adjectiveEvil-&gt;Forgotten</li>
+    <li>adjectiveEvil-&gt;Veiled</li>
+    <li>adjectiveEvil-&gt;Forbidden</li>
+    <li>adjectiveEvil-&gt;Subsurface</li>
+    <li>adjectiveEvil-&gt;Snake</li>
+    <li>nounEvilAny-&gt;[nounEvilCountable]</li>
+    <li>nounEvilAny-&gt;[nounEvilUncountable]</li>
+    <li>nounEvilUncountable-&gt;Fleshmass</li>
+    <li>nounEvilUncountable-&gt;Bioferrite</li>
+    <li>nounEvilUncountable-&gt;Deadlife</li>
+    <li>nounEvilUncountable-&gt;Archotech</li>
+    <li>nounEvilUncountable-&gt;Necrotech</li>
+    <li>nounEvilUncountable-&gt;Horax</li>
+    <li>nounEvilUncountable-&gt;Blood</li>
+    <li>nounEvilUncountable-&gt;Undeath</li>
+    <li>nounEvilUncountable-&gt;Power</li>
+    <li>nounEvilUncountable-&gt;Whispers</li>
+    <li>nounEvilUncountable-&gt;Knowledge</li>
+    <li>nounEvilUncountable-&gt;Horror</li>
+    <li>nounEvilUncountable-&gt;Fungi</li>
+    <li>nounEvilUncountable-&gt;Putrescence</li>
+    <li>nounEvilUncountable-&gt;Rituals</li>
+    <li>nounEvilUncountable-&gt;Murder</li>
+    <li>nounEvilUncountable-&gt;Darkness</li>
+    <li>nounEvilUncountable-&gt;Madness</li>
+    <li>nounEvilUncountable-&gt;Chaos</li>
+    <li>nounEvilUncountable-&gt;Despair</li>
+    <li>nounEvilUncountable-&gt;Suffering</li>
+    <li>nounEvilUncountable-&gt;Nightmares</li>
+    <li>nounEvilUncountable-&gt;Corruption</li>
+    <li>nounEvilUncountable-&gt;Doom</li>
+    <li>nounEvilUncountable-&gt;Terror</li>
+    <li>nounEvilUncountable-&gt;Malevolence</li>
+    <li>nounEvilUncountable-&gt;Shadows</li>
+    <li>nounEvilUncountable-&gt;Void</li>
+    <li>nounEvilUncountable-&gt;Gold</li>
+    <li>nounEvilCountable-&gt;Ghoul</li>
+    <li>nounEvilCountable-&gt;Gorehulk</li>
+    <li>nounEvilCountable-&gt;Noctol</li>
+    <li>nounEvilCountable-&gt;Shambler</li>
+    <li>nounEvilCountable-&gt;Fleshbeast</li>
+    <li>nounEvilCountable-&gt;Nociosphere</li>
+    <li>nounEvilCountable-&gt;Corpse</li>
+    <li>nounEvilCountable-&gt;Cube</li>
+    <li>nounEvilCountable-&gt;Revenant</li>
+    <li>nounEvilCountable-&gt;Metalhorror</li>
+    <li>nounEvilCountable-&gt;Abductor</li>
+    <li>nounEvilCountable-&gt;Duplicator</li>
+    <li>nounEvilCountable-&gt;Mutator</li>
+    <li>nounEvilCountable-&gt;Harbinger</li>
+    <li>nounEvilCountable-&gt;Sightstealer</li>
+    <li>nounEvilCountable-&gt;Chimera</li>
+    <li>nounEvilCountable-&gt;Devourer</li>
+    <li>nounEvilCountable-&gt;Shard</li>
+    <li>nounEvilCountable-&gt;Sculpture</li>
+    <li>nounEvilCountable-&gt;Serum</li>
+    <li>nounEvilCountable-&gt;Cult</li>
+    <li>nounEvilCountable-&gt;Cultist</li>
+    <li>nounEvilCountable-&gt;Goat</li>
+    <li>nounEvilCountable-&gt;Shadow</li>
+    <li>nounEvilCountable-&gt;Lurker</li>
+    <li>nounEvilCountable-&gt;Rites</li>
+    <li>nounEvilCountable-&gt;Hex</li>
+    <li>nounEvilCountable-&gt;Snake</li>
+    <li>nounEvilCountable-&gt;Feaster</li>
+    <li>placeEvil-&gt;Ocean</li>
+    <li>placeEvil-&gt;Void</li>
+    <li>placeEvil-&gt;Abyss</li>
+    <li>placeEvil-&gt;Deep</li>
+    <li>placeEvil-&gt;Shadows</li>
+    <li>placeEvil-&gt;Tombs</li>
+    <li>placeEvil-&gt;Darkness</li>
+    <li>placeEvil-&gt;Mountain</li>
+    <li>placeEvil-&gt;Chamber</li>
+    <li>placeEvil-&gt;Catacombs</li>
+    <li>placeEvil-&gt;Sanctum</li>
+    <li>placeEvil-&gt;Grove</li>
+    <li>placeEvil-&gt;Earth</li>
+    <li>placeEvil-&gt;Stars</li>
+    <li>placeEvil-&gt;Ocean</li>
+    <li>placeEvil-&gt;Depths</li>
+    <li>placeEvil-&gt;Underverse</li>
+    <li>placeEvil-&gt;Caverns</li>
+    <li>firstHalfEvil-&gt;vibro</li>
+    <li>firstHalfEvil-&gt;kelno</li>
+    <li>firstHalfEvil-&gt;nekro</li>
+    <li>firstHalfEvil-&gt;chrono</li>
+    <li>firstHalfEvil-&gt;drago</li>
+    <li>firstHalfEvil-&gt;krimi</li>
+    <li>firstHalfEvil-&gt;vadi</li>
+    <li>firstHalfEvil-&gt;horror</li>
+    <li>firstHalfEvil-&gt;nocio</li>
+    <li>firstHalfEvil-&gt;xeno</li>
+    <li>firstHalfEvil-&gt;psycho</li>
+    <li>firstHalfEvil-&gt;voro</li>
+    <li>firstHalfEvil-&gt;tyrano</li>
+    <li>firstHalfEvil-&gt;inverno</li>
+    <li>firstHalfEvil-&gt;phobo</li>
+    <li>firstHalfEvil-&gt;leva</li>
+    <li>suffixEvil-&gt;nomicon</li>
+    <li>suffixEvil-&gt;doron</li>
+    <li>suffixEvil-&gt;nax</li>
+    <li>suffixEvil-&gt;novicon</li>
+    <li>suffixEvil-&gt;vokon</li>
+    <li>suffixEvil-&gt;mancy</li>
+    <li>suffixEvil-&gt;gorgon</li>
+    <li>suffixEvil-&gt;morth</li>
+    <li>suffixEvil-&gt;cypher</li>
+    <li>suffixEvil-&gt;vex</li>
+    <li>suffixEvil-&gt;vortex</li>
+    <li>suffixEvil-&gt;nox</li>
+    <li>suffixEvil-&gt;cybex</li>
+    <li>suffixEvil-&gt;voron</li>
+    <li>suffixEvil-&gt;karnix</li>
+    <li>suffixEvil-&gt;nemex</li>
+    <li>suffixEvil-&gt;vexor</li>
+    <li>suffixEvil-&gt;tronix</li>
+    <li>suffixEvil-&gt;cryptex</li>
+    <li>suffixEvil-&gt;chaonix</li>
+    <li>suffixEvil-&gt;nix</li>
+    <li>suffixEvil-&gt;vix</li>
+  -->
+  <Namer_Tome.rulePack.rulesStrings>
+    <li>title-&gt;[maybeThe] [bookEvil] of [nounEvilUncountable]</li>
+    <li>title-&gt;[maybeThe] [bookEvil] of [nounEvilCountable]s</li>
+    <li>title-&gt;[maybeThe] [bookEvil] of the [nounEvilCountable]</li>
+    <li>title-&gt;[maybeThe] [nounEvilCountable]s [inThe] [placeEvil]</li>
+    <li>title-&gt;[maybeThe] [bookEvil] of [ANYPAWN_nameIndef]</li>
+    <li>title-&gt;[maybeThe] [nounEvilAny] [inThe] [placeEvil]</li>
+    <li>title-&gt;[maybeThe] [nounEvilAny] of [ANYPAWN_nameIndef]</li>
+    <li>title-&gt;[maybeThe] [adjectiveEvil] [nounEvilAny]</li>
+    <li>title-&gt;[ANYPAWN_nameIndef]'s [bookEvil]</li>
+    <li>title-&gt;[maybeThe] [bookCompound]</li>
+    <li>title-&gt;[ANYPAWN_nameIndef]'s [bookCompound]</li>
+    <li>title(p=0.5)-&gt;[firstHalfEvil][connector][nounEvilCountable]</li>
+    <li>title(p=0.5)-&gt;[firstHalfEvil][connector][nounEvilUncountable]</li>
+    <li>title(p=0.5)-&gt;[nounEvilCountable] [suffixEvil]</li>
+    <li>title(p=0.5)-&gt;[nounEvilUncountable] [suffixEvil]</li>
+    <li>bookCompound(p=2)-&gt;[firstHalfEvil][suffixEvil]</li>
+    <li>bookCompound-&gt;[firstHalfEvil][connector][suffixEvil]</li>
+    <li>connector-&gt;'</li>
+    <li>connector-&gt;-</li>
+    <li>maybeThe-&gt;</li>
+    <li>maybeThe-&gt;The</li>
+    <li>bookEvil(p=2)-&gt;Book</li>
+    <li>bookEvil(p=2)-&gt;[firstHalfEvil][suffixEvil]</li>
+    <li>bookEvil-&gt;Tome</li>
+    <li>bookEvil-&gt;Codex</li>
+    <li>bookEvil-&gt;Writings</li>
+    <li>bookEvil-&gt;Record</li>
+    <li>bookEvil-&gt;Secrets</li>
+    <li>bookEvil-&gt;Chronicles</li>
+    <li>bookEvil-&gt;Cipher</li>
+    <li>bookEvil-&gt;Whispers</li>
+    <li>bookEvil-&gt;Testimony</li>
+    <li>bookEvil-&gt;Lamentations</li>
+    <li>bookEvil-&gt;Grimoire</li>
+    <li>bookEvil-&gt;Almanac</li>
+    <li>bookEvil-&gt;Manuscript</li>
+    <li>bookEvil-&gt;Annals</li>
+    <li>bookEvil-&gt;Incantations</li>
+    <li>bookEvil-&gt;Revelations</li>
+    <li>bookEvil-&gt;Manifesto</li>
+    <li>bookEvil-&gt;Testament</li>
+    <li>bookEvil-&gt;Fragments</li>
+    <li>bookEvil-&gt;Shards</li>
+    <li>inThe-&gt;in the</li>
+    <li>inThe-&gt;within the</li>
+    <li>inThe-&gt;beneath the</li>
+    <li>inThe-&gt;under the</li>
+    <li>inThe-&gt;by the</li>
+    <li>inThe-&gt;on the</li>
+    <li>inThe-&gt;across the</li>
+    <li>adjectiveEvil(p=3)-&gt;Void</li>
+    <li>adjectiveEvil-&gt;Golden</li>
+    <li>adjectiveEvil-&gt;Unnatural</li>
+    <li>adjectiveEvil-&gt;Dark</li>
+    <li>adjectiveEvil-&gt;Black</li>
+    <li>adjectiveEvil-&gt;Deep</li>
+    <li>adjectiveEvil-&gt;Ancient</li>
+    <li>adjectiveEvil-&gt;Corrupt</li>
+    <li>adjectiveEvil-&gt;Blood</li>
+    <li>adjectiveEvil-&gt;Chaos</li>
+    <li>adjectiveEvil-&gt;Abyssal</li>
+    <li>adjectiveEvil-&gt;Uncanny</li>
+    <li>adjectiveEvil-&gt;Phantom</li>
+    <li>adjectiveEvil-&gt;Cryptic</li>
+    <li>adjectiveEvil-&gt;Whispering</li>
+    <li>adjectiveEvil-&gt;Forgotten</li>
+    <li>adjectiveEvil-&gt;Veiled</li>
+    <li>adjectiveEvil-&gt;Forbidden</li>
+    <li>adjectiveEvil-&gt;Subsurface</li>
+    <li>adjectiveEvil-&gt;Snake</li>
+    <li>nounEvilAny-&gt;[nounEvilCountable]</li>
+    <li>nounEvilAny-&gt;[nounEvilUncountable]</li>
+    <li>nounEvilUncountable-&gt;Fleshmass</li>
+    <li>nounEvilUncountable-&gt;Bioferrite</li>
+    <li>nounEvilUncountable-&gt;Deadlife</li>
+    <li>nounEvilUncountable-&gt;Archotech</li>
+    <li>nounEvilUncountable-&gt;Necrotech</li>
+    <li>nounEvilUncountable-&gt;Horax</li>
+    <li>nounEvilUncountable-&gt;Blood</li>
+    <li>nounEvilUncountable-&gt;Undeath</li>
+    <li>nounEvilUncountable-&gt;Power</li>
+    <li>nounEvilUncountable-&gt;Whispers</li>
+    <li>nounEvilUncountable-&gt;Knowledge</li>
+    <li>nounEvilUncountable-&gt;Horror</li>
+    <li>nounEvilUncountable-&gt;Fungi</li>
+    <li>nounEvilUncountable-&gt;Putrescence</li>
+    <li>nounEvilUncountable-&gt;Rituals</li>
+    <li>nounEvilUncountable-&gt;Murder</li>
+    <li>nounEvilUncountable-&gt;Darkness</li>
+    <li>nounEvilUncountable-&gt;Madness</li>
+    <li>nounEvilUncountable-&gt;Chaos</li>
+    <li>nounEvilUncountable-&gt;Despair</li>
+    <li>nounEvilUncountable-&gt;Suffering</li>
+    <li>nounEvilUncountable-&gt;Nightmares</li>
+    <li>nounEvilUncountable-&gt;Corruption</li>
+    <li>nounEvilUncountable-&gt;Doom</li>
+    <li>nounEvilUncountable-&gt;Terror</li>
+    <li>nounEvilUncountable-&gt;Malevolence</li>
+    <li>nounEvilUncountable-&gt;Shadows</li>
+    <li>nounEvilUncountable-&gt;Void</li>
+    <li>nounEvilUncountable-&gt;Gold</li>
+    <li>nounEvilCountable-&gt;Ghoul</li>
+    <li>nounEvilCountable-&gt;Gorehulk</li>
+    <li>nounEvilCountable-&gt;Noctol</li>
+    <li>nounEvilCountable-&gt;Shambler</li>
+    <li>nounEvilCountable-&gt;Fleshbeast</li>
+    <li>nounEvilCountable-&gt;Nociosphere</li>
+    <li>nounEvilCountable-&gt;Corpse</li>
+    <li>nounEvilCountable-&gt;Cube</li>
+    <li>nounEvilCountable-&gt;Revenant</li>
+    <li>nounEvilCountable-&gt;Metalhorror</li>
+    <li>nounEvilCountable-&gt;Abductor</li>
+    <li>nounEvilCountable-&gt;Duplicator</li>
+    <li>nounEvilCountable-&gt;Mutator</li>
+    <li>nounEvilCountable-&gt;Harbinger</li>
+    <li>nounEvilCountable-&gt;Sightstealer</li>
+    <li>nounEvilCountable-&gt;Chimera</li>
+    <li>nounEvilCountable-&gt;Devourer</li>
+    <li>nounEvilCountable-&gt;Shard</li>
+    <li>nounEvilCountable-&gt;Sculpture</li>
+    <li>nounEvilCountable-&gt;Serum</li>
+    <li>nounEvilCountable-&gt;Cult</li>
+    <li>nounEvilCountable-&gt;Cultist</li>
+    <li>nounEvilCountable-&gt;Goat</li>
+    <li>nounEvilCountable-&gt;Shadow</li>
+    <li>nounEvilCountable-&gt;Lurker</li>
+    <li>nounEvilCountable-&gt;Rites</li>
+    <li>nounEvilCountable-&gt;Hex</li>
+    <li>nounEvilCountable-&gt;Snake</li>
+    <li>nounEvilCountable-&gt;Feaster</li>
+    <li>placeEvil-&gt;Ocean</li>
+    <li>placeEvil-&gt;Void</li>
+    <li>placeEvil-&gt;Abyss</li>
+    <li>placeEvil-&gt;Deep</li>
+    <li>placeEvil-&gt;Shadows</li>
+    <li>placeEvil-&gt;Tombs</li>
+    <li>placeEvil-&gt;Darkness</li>
+    <li>placeEvil-&gt;Mountain</li>
+    <li>placeEvil-&gt;Chamber</li>
+    <li>placeEvil-&gt;Catacombs</li>
+    <li>placeEvil-&gt;Sanctum</li>
+    <li>placeEvil-&gt;Grove</li>
+    <li>placeEvil-&gt;Earth</li>
+    <li>placeEvil-&gt;Stars</li>
+    <li>placeEvil-&gt;Ocean</li>
+    <li>placeEvil-&gt;Depths</li>
+    <li>placeEvil-&gt;Underverse</li>
+    <li>placeEvil-&gt;Caverns</li>
+    <li>firstHalfEvil-&gt;vibro</li>
+    <li>firstHalfEvil-&gt;kelno</li>
+    <li>firstHalfEvil-&gt;nekro</li>
+    <li>firstHalfEvil-&gt;chrono</li>
+    <li>firstHalfEvil-&gt;drago</li>
+    <li>firstHalfEvil-&gt;krimi</li>
+    <li>firstHalfEvil-&gt;vadi</li>
+    <li>firstHalfEvil-&gt;horror</li>
+    <li>firstHalfEvil-&gt;nocio</li>
+    <li>firstHalfEvil-&gt;xeno</li>
+    <li>firstHalfEvil-&gt;psycho</li>
+    <li>firstHalfEvil-&gt;voro</li>
+    <li>firstHalfEvil-&gt;tyrano</li>
+    <li>firstHalfEvil-&gt;inverno</li>
+    <li>firstHalfEvil-&gt;phobo</li>
+    <li>firstHalfEvil-&gt;leva</li>
+    <li>suffixEvil-&gt;nomicon</li>
+    <li>suffixEvil-&gt;doron</li>
+    <li>suffixEvil-&gt;nax</li>
+    <li>suffixEvil-&gt;novicon</li>
+    <li>suffixEvil-&gt;vokon</li>
+    <li>suffixEvil-&gt;mancy</li>
+    <li>suffixEvil-&gt;gorgon</li>
+    <li>suffixEvil-&gt;morth</li>
+    <li>suffixEvil-&gt;cypher</li>
+    <li>suffixEvil-&gt;vex</li>
+    <li>suffixEvil-&gt;vortex</li>
+    <li>suffixEvil-&gt;nox</li>
+    <li>suffixEvil-&gt;cybex</li>
+    <li>suffixEvil-&gt;voron</li>
+    <li>suffixEvil-&gt;karnix</li>
+    <li>suffixEvil-&gt;nemex</li>
+    <li>suffixEvil-&gt;vexor</li>
+    <li>suffixEvil-&gt;tronix</li>
+    <li>suffixEvil-&gt;cryptex</li>
+    <li>suffixEvil-&gt;chaonix</li>
+    <li>suffixEvil-&gt;nix</li>
+    <li>suffixEvil-&gt;vix</li>
+  </Namer_Tome.rulePack.rulesStrings>
+</LanguageData>

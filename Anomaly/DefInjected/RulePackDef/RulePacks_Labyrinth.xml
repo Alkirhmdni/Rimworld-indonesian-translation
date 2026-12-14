@@ -1,0 +1,155 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!-- EN:
+    <li>r_root-&gt;[textDescSentence] [horrorDescSentence] [maybeSignature]</li>
+    <li>maybeSignature(p=3)-&gt;</li>
+    <li>maybeSignature-&gt;The author signs [PAWN_possessive] name: [PAWN_nameDef].</li>
+    <li>maybeSignature-&gt;It ends with a name: [PAWN_nameDef].</li>
+    <li>maybeSignature-&gt;The name [PAWN_nameDef] is scrawled at the bottom.</li>
+    <li>textDescSentence-&gt;The floor etchings are rambling and incoherent.</li>
+    <li>textDescSentence-&gt;The words are hard to make sense of.</li>
+    <li>textDescSentence-&gt;The strange etchings are written backwards.</li>
+    <li>textDescSentence-&gt;The writing is wobbly and weak.</li>
+    <li>textDescSentence-&gt;The writing becomes more and more bizarre as it goes on.</li>
+    <li>textDescSentence-&gt;The text is written in [writingMaterial] and has been partially wiped away.</li>
+    <li>textDescSentence-&gt;Cryptic symbols mix with jagged lettering.</li>
+    <li>textDescSentence-&gt;The writing is fragmented, as if interrupted multiple times.</li>
+    <li>textDescSentence-&gt;The inscriptions fade and reappear as the text goes on.</li>
+    <li>textDescSentence-&gt;This text is scrawled in [writingMaterial], forming frantic patterns.</li>
+    <li>horrorDescSentence-&gt;Only one phrase can clearly be read: [rambling].</li>
+    <li>horrorDescSentence-&gt;One phrase repeats over and over: [rambling].</li>
+    <li>horrorDescSentence-&gt;Every sentence ends with the same phrase: [rambling].</li>
+    <li>horrorDescSentence-&gt;Words run in a circle, endlessly repeating the same phrase: [rambling].</li>
+    <li>horrorDescSentence-&gt;The author seems convinced that a metal parasite lives under [PAWN_possessive] skin. [PAWN_pronoun] describes intense pain as it shifts and squirms.</li>
+    <li>horrorDescSentence-&gt;The author accuses her friend of injecting her with a metal parasite. [PAWN_pronoun] describes the horrible feeling of it growing inside [PAWN_objective].</li>
+    <li>horrorDescSentence-&gt;The author begs for freedom from [PAWN_possessive] tormentor: [horrorDesc].</li>
+    <li>horrorDescSentence-&gt;The same lines repeat over and over, describing [horrorDesc].</li>
+    <li>horrorDescSentence-&gt;An odd poem describes [horrorDesc].</li>
+    <li>horrorDescSentence-&gt;The words struggle to describe [horrorDesc].</li>
+    <li>horrorDescSentence-&gt;The shaky writing describes the author's reaction to a vision of [horrorDesc].</li>
+    <li>horrorDescSentence-&gt;Drawings accompany the text, depicting [horrorDesc].</li>
+    <li>horrorDescSentence-&gt;Frantic sketches illustrate [horrorDesc], with notes annotating its features.</li>
+    <li>horrorDescSentence-&gt;A chilling chant describes [horrorDesc].</li>
+    <li>horrorDescSentence-&gt;Visceral illustrations intersperse the text, all hinting at [horrorDesc].</li>
+    <li>horrorDescSentence-&gt;Whispered tales in the margins tell of [horrorDesc].</li>
+    <li>horrorDescSentence-&gt;The writer's frantic tone builds to a climax focused on [horrorDesc].</li>
+    <li>horrorDescSentence-&gt;Patterns form within the etchings, each culminating in a depiction of [horrorDesc].</li>
+    <li>horrorDescSentence-&gt;The words are intertwined with vivid images of [horrorDesc].</li>
+    <li>horrorDescSentence-&gt;A haunting lullaby is written alongside descriptions of [horrorDesc].</li>
+    <li>horrorDescSentence-&gt;Desperate pleas for mercy are juxtaposed with tales of [horrorDesc].</li>
+    <li>horrorDesc-&gt;an invisible creature that consumes the minds of the unbelievers</li>
+    <li>horrorDesc-&gt;an impossible void-black sphere that pulses with pure suffering</li>
+    <li>horrorDesc-&gt;a creature with bones for limbs, made of twisted meat and flesh</li>
+    <li>horrorDesc-&gt;a being made entirely of shadow, eyes gleaming like stars</li>
+    <li>horrorDesc-&gt;a man made of razor-sharp, blood-soaked knives</li>
+    <li>horrorDesc-&gt;a mass of spinning blades emerging from an abyss</li>
+    <li>horrorDesc-&gt;a silent child with a mouth stretching across its entire face</li>
+    <li>horrorDesc-&gt;a grand twisted tower made of spikes and blades</li>
+    <li>horrorDesc-&gt;a bizarre animal-like creature with features from several different species</li>
+    <li>horrorDesc-&gt;a misshapen human figure with its body parts rearranged</li>
+    <li>horrorDesc-&gt;a vast crowd of humans, all dead and rotten</li>
+    <li>horrorDesc-&gt;human figures in terrifying masks of spikes</li>
+    <li>rambling-&gt;let me out</li>
+    <li>rambling-&gt;help me</li>
+    <li>rambling-&gt;save me</li>
+    <li>rambling-&gt;it watches</li>
+    <li>rambling-&gt;it won't let go</li>
+    <li>rambling-&gt;let go</li>
+    <li>rambling-&gt;I hear its voice</li>
+    <li>rambling-&gt;time is a lie</li>
+    <li>rambling-&gt;take the pain away</li>
+    <li>rambling-&gt;black ocean</li>
+    <li>rambling-&gt;cutting and cutting</li>
+    <li>rambling-&gt;whispers in the void</li>
+    <li>rambling-&gt;it's always behind me</li>
+    <li>rambling-&gt;so many eyes</li>
+    <li>rambling-&gt;inside my head</li>
+    <li>rambling-&gt;drowning in silence</li>
+    <li>rambling-&gt;it knows my name</li>
+    <li>rambling-&gt;shadows move</li>
+    <li>rambling-&gt;no way out</li>
+    <li>rambling-&gt;the darkness speaks</li>
+    <li>rambling-&gt;they are watching</li>
+    <li>writingMaterial-&gt;chalk</li>
+    <li>writingMaterial-&gt;soot</li>
+    <li>writingMaterial-&gt;smeared fluid</li>
+    <li>writingMaterial-&gt;burned ash</li>
+    <li>writingMaterial-&gt;dark ink</li>
+  -->
+  <LabyrinthRamblings.rulePack.rulesStrings>
+    <li>r_root-&gt;[textDescSentence] [horrorDescSentence] [maybeSignature]</li>
+    <li>maybeSignature(p=3)-&gt;</li>
+    <li>maybeSignature-&gt;The author signs [PAWN_possessive] name: [PAWN_nameDef].</li>
+    <li>maybeSignature-&gt;It ends with a name: [PAWN_nameDef].</li>
+    <li>maybeSignature-&gt;The name [PAWN_nameDef] is scrawled at the bottom.</li>
+    <li>textDescSentence-&gt;The floor etchings are rambling and incoherent.</li>
+    <li>textDescSentence-&gt;The words are hard to make sense of.</li>
+    <li>textDescSentence-&gt;The strange etchings are written backwards.</li>
+    <li>textDescSentence-&gt;The writing is wobbly and weak.</li>
+    <li>textDescSentence-&gt;The writing becomes more and more bizarre as it goes on.</li>
+    <li>textDescSentence-&gt;The text is written in [writingMaterial] and has been partially wiped away.</li>
+    <li>textDescSentence-&gt;Cryptic symbols mix with jagged lettering.</li>
+    <li>textDescSentence-&gt;The writing is fragmented, as if interrupted multiple times.</li>
+    <li>textDescSentence-&gt;The inscriptions fade and reappear as the text goes on.</li>
+    <li>textDescSentence-&gt;This text is scrawled in [writingMaterial], forming frantic patterns.</li>
+    <li>horrorDescSentence-&gt;Only one phrase can clearly be read: [rambling].</li>
+    <li>horrorDescSentence-&gt;One phrase repeats over and over: [rambling].</li>
+    <li>horrorDescSentence-&gt;Every sentence ends with the same phrase: [rambling].</li>
+    <li>horrorDescSentence-&gt;Words run in a circle, endlessly repeating the same phrase: [rambling].</li>
+    <li>horrorDescSentence-&gt;The author seems convinced that a metal parasite lives under [PAWN_possessive] skin. [PAWN_pronoun] describes intense pain as it shifts and squirms.</li>
+    <li>horrorDescSentence-&gt;The author accuses her friend of injecting her with a metal parasite. [PAWN_pronoun] describes the horrible feeling of it growing inside [PAWN_objective].</li>
+    <li>horrorDescSentence-&gt;The author begs for freedom from [PAWN_possessive] tormentor: [horrorDesc].</li>
+    <li>horrorDescSentence-&gt;The same lines repeat over and over, describing [horrorDesc].</li>
+    <li>horrorDescSentence-&gt;An odd poem describes [horrorDesc].</li>
+    <li>horrorDescSentence-&gt;The words struggle to describe [horrorDesc].</li>
+    <li>horrorDescSentence-&gt;The shaky writing describes the author's reaction to a vision of [horrorDesc].</li>
+    <li>horrorDescSentence-&gt;Drawings accompany the text, depicting [horrorDesc].</li>
+    <li>horrorDescSentence-&gt;Frantic sketches illustrate [horrorDesc], with notes annotating its features.</li>
+    <li>horrorDescSentence-&gt;A chilling chant describes [horrorDesc].</li>
+    <li>horrorDescSentence-&gt;Visceral illustrations intersperse the text, all hinting at [horrorDesc].</li>
+    <li>horrorDescSentence-&gt;Whispered tales in the margins tell of [horrorDesc].</li>
+    <li>horrorDescSentence-&gt;The writer's frantic tone builds to a climax focused on [horrorDesc].</li>
+    <li>horrorDescSentence-&gt;Patterns form within the etchings, each culminating in a depiction of [horrorDesc].</li>
+    <li>horrorDescSentence-&gt;The words are intertwined with vivid images of [horrorDesc].</li>
+    <li>horrorDescSentence-&gt;A haunting lullaby is written alongside descriptions of [horrorDesc].</li>
+    <li>horrorDescSentence-&gt;Desperate pleas for mercy are juxtaposed with tales of [horrorDesc].</li>
+    <li>horrorDesc-&gt;an invisible creature that consumes the minds of the unbelievers</li>
+    <li>horrorDesc-&gt;an impossible void-black sphere that pulses with pure suffering</li>
+    <li>horrorDesc-&gt;a creature with bones for limbs, made of twisted meat and flesh</li>
+    <li>horrorDesc-&gt;a being made entirely of shadow, eyes gleaming like stars</li>
+    <li>horrorDesc-&gt;a man made of razor-sharp, blood-soaked knives</li>
+    <li>horrorDesc-&gt;a mass of spinning blades emerging from an abyss</li>
+    <li>horrorDesc-&gt;a silent child with a mouth stretching across its entire face</li>
+    <li>horrorDesc-&gt;a grand twisted tower made of spikes and blades</li>
+    <li>horrorDesc-&gt;a bizarre animal-like creature with features from several different species</li>
+    <li>horrorDesc-&gt;a misshapen human figure with its body parts rearranged</li>
+    <li>horrorDesc-&gt;a vast crowd of humans, all dead and rotten</li>
+    <li>horrorDesc-&gt;human figures in terrifying masks of spikes</li>
+    <li>rambling-&gt;let me out</li>
+    <li>rambling-&gt;help me</li>
+    <li>rambling-&gt;save me</li>
+    <li>rambling-&gt;it watches</li>
+    <li>rambling-&gt;it won't let go</li>
+    <li>rambling-&gt;let go</li>
+    <li>rambling-&gt;I hear its voice</li>
+    <li>rambling-&gt;time is a lie</li>
+    <li>rambling-&gt;take the pain away</li>
+    <li>rambling-&gt;black ocean</li>
+    <li>rambling-&gt;cutting and cutting</li>
+    <li>rambling-&gt;whispers in the void</li>
+    <li>rambling-&gt;it's always behind me</li>
+    <li>rambling-&gt;so many eyes</li>
+    <li>rambling-&gt;inside my head</li>
+    <li>rambling-&gt;drowning in silence</li>
+    <li>rambling-&gt;it knows my name</li>
+    <li>rambling-&gt;shadows move</li>
+    <li>rambling-&gt;no way out</li>
+    <li>rambling-&gt;the darkness speaks</li>
+    <li>rambling-&gt;they are watching</li>
+    <li>writingMaterial-&gt;chalk</li>
+    <li>writingMaterial-&gt;soot</li>
+    <li>writingMaterial-&gt;smeared fluid</li>
+    <li>writingMaterial-&gt;burned ash</li>
+    <li>writingMaterial-&gt;dark ink</li>
+  </LabyrinthRamblings.rulePack.rulesStrings>
+</LanguageData>

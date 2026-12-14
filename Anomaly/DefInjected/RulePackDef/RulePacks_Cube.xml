@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!-- EN:
+    <li>PersonalCharacteristicCube-&gt;relationship with the cube</li>
+    <li>PersonalCharacteristicCube-&gt;knowledge of the cube</li>
+    <li>PersonalCharacteristicCube-&gt;favorite geometric shape</li>
+    <li>PersonalCharacteristicCube-&gt;understanding of cubic structures</li>
+    <li>PersonalCharacteristicCube-&gt;worship of the cube</li>
+    <li>PersonalCharacteristicCube-&gt;comfort drawn from the cube's companionship</li>
+    <li>PersonalCharacteristicCube-&gt;restraint, regarding the cube</li>
+    <li>PersonalCharacteristicCube-&gt;platonic objects in general</li>
+  -->
+  <PersonalCharacteristicsCube.rulePack.rulesStrings>
+    <li>PersonalCharacteristicCube-&gt;relationship with the cube</li>
+    <li>PersonalCharacteristicCube-&gt;knowledge of the cube</li>
+    <li>PersonalCharacteristicCube-&gt;favorite geometric shape</li>
+    <li>PersonalCharacteristicCube-&gt;understanding of cubic structures</li>
+    <li>PersonalCharacteristicCube-&gt;worship of the cube</li>
+    <li>PersonalCharacteristicCube-&gt;comfort drawn from the cube's companionship</li>
+    <li>PersonalCharacteristicCube-&gt;restraint, regarding the cube</li>
+    <li>PersonalCharacteristicCube-&gt;platonic objects in general</li>
+  </PersonalCharacteristicsCube.rulePack.rulesStrings>
+  <!-- EN:
+    <li>TalkTopicCube-&gt;the cube</li>
+    <li>TalkTopicCube-&gt;cubes</li>
+    <li>TalkTopicCube-&gt;gold</li>
+    <li>TalkTopicCube-&gt;golden cubes</li>
+    <li>TalkTopicCube-&gt;the best geometric shape</li>
+    <li>TalkTopicCube-&gt;purity of gold</li>
+    <li>TalkTopicCube-&gt;atomic number 79</li>
+    <li>TalkTopicCube-&gt;the noblest metal</li>
+    <li>TalkTopicCube-&gt;gold's origins in space</li>
+    <li>TalkTopicCube-&gt;the oceanic content of gold</li>
+    <li>TalkTopicCube-&gt;the cube in religious iconography</li>
+    <li>TalkTopicCube-&gt;the only regular hexahedron</li>
+    <li>TalkTopicCube-&gt;square parallelepipeds</li>
+    <li>TalkTopicCube-&gt;equilateral cuboids</li>
+    <li>TalkTopicCube-&gt;the cubic New Jerusalem</li>
+    <li>TalkTopicCube-&gt;the possibility of gold hypercubes</li>
+    <li>TalkTopicCube-&gt;the heresy of the sphere</li>
+    <li>TalkTopicCube-&gt;golden tesseracts</li>
+  -->
+  <TalkTopicsCube.rulePack.rulesStrings>
+    <li>TalkTopicCube-&gt;the cube</li>
+    <li>TalkTopicCube-&gt;cubes</li>
+    <li>TalkTopicCube-&gt;gold</li>
+    <li>TalkTopicCube-&gt;golden cubes</li>
+    <li>TalkTopicCube-&gt;the best geometric shape</li>
+    <li>TalkTopicCube-&gt;purity of gold</li>
+    <li>TalkTopicCube-&gt;atomic number 79</li>
+    <li>TalkTopicCube-&gt;the noblest metal</li>
+    <li>TalkTopicCube-&gt;gold's origins in space</li>
+    <li>TalkTopicCube-&gt;the oceanic content of gold</li>
+    <li>TalkTopicCube-&gt;the cube in religious iconography</li>
+    <li>TalkTopicCube-&gt;the only regular hexahedron</li>
+    <li>TalkTopicCube-&gt;square parallelepipeds</li>
+    <li>TalkTopicCube-&gt;equilateral cuboids</li>
+    <li>TalkTopicCube-&gt;the cubic New Jerusalem</li>
+    <li>TalkTopicCube-&gt;the possibility of gold hypercubes</li>
+    <li>TalkTopicCube-&gt;the heresy of the sphere</li>
+    <li>TalkTopicCube-&gt;golden tesseracts</li>
+  </TalkTopicsCube.rulePack.rulesStrings>
+</LanguageData>

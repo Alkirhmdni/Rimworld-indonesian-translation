@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!-- EN:
+    <li>damage_source-&gt;[source] [attacked]</li>
+    <li>source-&gt;something from within the [dark]</li>
+    <li>source-&gt;something in the [dark]</li>
+    <li>source-&gt;a creature in the [dark]</li>
+    <li>source-&gt;an invisible creature</li>
+    <li>source-&gt;a shadowy creature</li>
+    <li>source-&gt;an invisible foe within the [dark]</li>
+    <li>dark-&gt;darkness</li>
+    <li>dark-&gt;unnatural darkness</li>
+    <li>dark-&gt;inky blackness</li>
+    <li>dark-&gt;shadows</li>
+    <li>attacked-&gt;attacked</li>
+    <li>attacked-&gt;struck</li>
+    <li>attacked-&gt;hit</li>
+    <li>damaged_present-&gt;wounding</li>
+    <li>damaged_present-&gt;injuring</li>
+    <li>destroyed_present-&gt;removing</li>
+    <li>destroyed_present-&gt;crippling</li>
+    <li>destroyed_present-&gt;severing</li>
+  -->
+  <DamageEvent_UnnaturalDarkness.rulePack.rulesStrings>
+    <li>damage_source-&gt;[source] [attacked]</li>
+    <li>source-&gt;something from within the [dark]</li>
+    <li>source-&gt;something in the [dark]</li>
+    <li>source-&gt;a creature in the [dark]</li>
+    <li>source-&gt;an invisible creature</li>
+    <li>source-&gt;a shadowy creature</li>
+    <li>source-&gt;an invisible foe within the [dark]</li>
+    <li>dark-&gt;darkness</li>
+    <li>dark-&gt;unnatural darkness</li>
+    <li>dark-&gt;inky blackness</li>
+    <li>dark-&gt;shadows</li>
+    <li>attacked-&gt;attacked</li>
+    <li>attacked-&gt;struck</li>
+    <li>attacked-&gt;hit</li>
+    <li>damaged_present-&gt;wounding</li>
+    <li>damaged_present-&gt;injuring</li>
+    <li>destroyed_present-&gt;removing</li>
+    <li>destroyed_present-&gt;crippling</li>
+    <li>destroyed_present-&gt;severing</li>
+  </DamageEvent_UnnaturalDarkness.rulePack.rulesStrings>
+</LanguageData>

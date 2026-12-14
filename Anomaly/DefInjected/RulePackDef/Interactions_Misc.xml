@@ -1,0 +1,141 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!-- EN:
+    <li>rambled-&gt;rambled</li>
+    <li>rambled-&gt;whispered</li>
+    <li>rambled-&gt;chuckled</li>
+    <li>rambled-&gt;raved</li>
+    <li>rambled-&gt;ranted</li>
+    <li>rambled-&gt;mumbled</li>
+    <li>rambled-&gt;babbled</li>
+    <li>rambled-&gt;murmured</li>
+    <li>rambled-&gt;chattered</li>
+    <li>rambled-&gt;spluttered</li>
+    <li>darkSpeechAdverb-&gt;softly</li>
+    <li>darkSpeechAdverb-&gt;haltingly</li>
+    <li>darkSpeechAdverb-&gt;erratically</li>
+    <li>darkSpeechAdverb-&gt;darkly</li>
+    <li>darkSpeechAdverb-&gt;incoherently</li>
+    <li>darkSpeechAdverb-&gt;madly</li>
+    <li>subjectInsane-&gt;humanity's failings</li>
+    <li>subjectInsane-&gt;the end of existence</li>
+    <li>subjectInsane-&gt;the tyranny of time</li>
+    <li>subjectInsane-&gt;the void</li>
+    <li>subjectInsane-&gt;the illusion of reality</li>
+    <li>subjectInsane-&gt;the mind's labyrinthine horrors</li>
+    <li>subjectInsane-&gt;sinister shadows</li>
+    <li>subjectInsane-&gt;the inevitability of decay</li>
+    <li>subjectInsane-&gt;the madness of the cosmos</li>
+    <li>subjectInsane-&gt;dreams' deceptive truth</li>
+    <li>subjectInsane-&gt;the cryptic language of pain</li>
+    <li>subjectInsane-&gt;life's futile cycle</li>
+    <li>subjectInsane-&gt;the futility of hope</li>
+    <li>subjectInsane-&gt;the fragility of sanity</li>
+    <li>subjectInsane-&gt;the mockery of happiness</li>
+    <li>subjectInsane-&gt;the grotesqueness of existence</li>
+    <li>subjectInsane-&gt;the silence of the universe</li>
+    <li>subjectInsane-&gt;the cruel dance of fate</li>
+    <li>subjectInsane-&gt;the irrelevance of morality</li>
+    <li>subjectInsane-&gt;the mockery of love</li>
+    <li>subjectInsane-&gt;the bitter taste of truth</li>
+    <li>subjectInsane-&gt;the echoes of forgotten screams</li>
+    <li>subjectInsane-&gt;the deceit of memory</li>
+    <li>subjectInsane-&gt;the relentless march of entropy</li>
+    <li>subjectInsane-&gt;the cold embrace of solitude</li>
+    <li>subjectInsane-&gt;the harsh light of despair</li>
+    <li>subjectInsane-&gt;the emptiness of ambition</li>
+    <li>subjectInsane-&gt;the bitter irony of joy</li>
+    <li>subjectInsane-&gt;the hollow promises of faith</li>
+    <li>subjectInsane-&gt;the perverse beauty of suffering</li>
+    <li>subjectInsane-&gt;the inevitable fall of civilization</li>
+    <li>subjectDarkStudy-&gt;Horax</li>
+    <li>subjectDarkStudy-&gt;humanity</li>
+    <li>subjectDarkStudy-&gt;shamblers</li>
+    <li>subjectDarkStudy-&gt;machine horrors</li>
+    <li>subjectDarkStudy-&gt;fleshbeasts</li>
+    <li>subjectDarkStudy-&gt;pit gates</li>
+    <li>subjectDarkStudy-&gt;the unnatural darkness</li>
+    <li>subjectDarkStudy-&gt;void conduits</li>
+    <li>subjectDarkStudy-&gt;the monolith</li>
+    <li>subjectDarkStudy-&gt;the void</li>
+    <li>subjectDarkStudy-&gt;the physicality of fear</li>
+    <li>subjectDarkStudy-&gt;the power of rage</li>
+    <li>subjectDarkStudy-&gt;connections between humans</li>
+    <li>subjectDarkStudy-&gt;human goals and machine goals</li>
+    <li>subjectDarkStudy-&gt;where dark entities come from</li>
+    <li>subjectDarkStudy-&gt;the source of knowledge</li>
+    <li>subjectDarkStudy-&gt;psychic flows</li>
+    <li>subjectDarkStudy-&gt;psychic mechanisms</li>
+    <li>subjectDarkStudy-&gt;psychic manifestation</li>
+    <li>subjectDarkStudy-&gt;mechanisms of power</li>
+  -->
+  <DarkDialogue.rulePack.rulesStrings>
+    <li>rambled-&gt;rambled</li>
+    <li>rambled-&gt;whispered</li>
+    <li>rambled-&gt;chuckled</li>
+    <li>rambled-&gt;raved</li>
+    <li>rambled-&gt;ranted</li>
+    <li>rambled-&gt;mumbled</li>
+    <li>rambled-&gt;babbled</li>
+    <li>rambled-&gt;murmured</li>
+    <li>rambled-&gt;chattered</li>
+    <li>rambled-&gt;spluttered</li>
+    <li>darkSpeechAdverb-&gt;softly</li>
+    <li>darkSpeechAdverb-&gt;haltingly</li>
+    <li>darkSpeechAdverb-&gt;erratically</li>
+    <li>darkSpeechAdverb-&gt;darkly</li>
+    <li>darkSpeechAdverb-&gt;incoherently</li>
+    <li>darkSpeechAdverb-&gt;madly</li>
+    <li>subjectInsane-&gt;humanity's failings</li>
+    <li>subjectInsane-&gt;the end of existence</li>
+    <li>subjectInsane-&gt;the tyranny of time</li>
+    <li>subjectInsane-&gt;the void</li>
+    <li>subjectInsane-&gt;the illusion of reality</li>
+    <li>subjectInsane-&gt;the mind's labyrinthine horrors</li>
+    <li>subjectInsane-&gt;sinister shadows</li>
+    <li>subjectInsane-&gt;the inevitability of decay</li>
+    <li>subjectInsane-&gt;the madness of the cosmos</li>
+    <li>subjectInsane-&gt;dreams' deceptive truth</li>
+    <li>subjectInsane-&gt;the cryptic language of pain</li>
+    <li>subjectInsane-&gt;life's futile cycle</li>
+    <li>subjectInsane-&gt;the futility of hope</li>
+    <li>subjectInsane-&gt;the fragility of sanity</li>
+    <li>subjectInsane-&gt;the mockery of happiness</li>
+    <li>subjectInsane-&gt;the grotesqueness of existence</li>
+    <li>subjectInsane-&gt;the silence of the universe</li>
+    <li>subjectInsane-&gt;the cruel dance of fate</li>
+    <li>subjectInsane-&gt;the irrelevance of morality</li>
+    <li>subjectInsane-&gt;the mockery of love</li>
+    <li>subjectInsane-&gt;the bitter taste of truth</li>
+    <li>subjectInsane-&gt;the echoes of forgotten screams</li>
+    <li>subjectInsane-&gt;the deceit of memory</li>
+    <li>subjectInsane-&gt;the relentless march of entropy</li>
+    <li>subjectInsane-&gt;the cold embrace of solitude</li>
+    <li>subjectInsane-&gt;the harsh light of despair</li>
+    <li>subjectInsane-&gt;the emptiness of ambition</li>
+    <li>subjectInsane-&gt;the bitter irony of joy</li>
+    <li>subjectInsane-&gt;the hollow promises of faith</li>
+    <li>subjectInsane-&gt;the perverse beauty of suffering</li>
+    <li>subjectInsane-&gt;the inevitable fall of civilization</li>
+    <li>subjectDarkStudy-&gt;Horax</li>
+    <li>subjectDarkStudy-&gt;humanity</li>
+    <li>subjectDarkStudy-&gt;shamblers</li>
+    <li>subjectDarkStudy-&gt;machine horrors</li>
+    <li>subjectDarkStudy-&gt;fleshbeasts</li>
+    <li>subjectDarkStudy-&gt;pit gates</li>
+    <li>subjectDarkStudy-&gt;the unnatural darkness</li>
+    <li>subjectDarkStudy-&gt;void conduits</li>
+    <li>subjectDarkStudy-&gt;the monolith</li>
+    <li>subjectDarkStudy-&gt;the void</li>
+    <li>subjectDarkStudy-&gt;the physicality of fear</li>
+    <li>subjectDarkStudy-&gt;the power of rage</li>
+    <li>subjectDarkStudy-&gt;connections between humans</li>
+    <li>subjectDarkStudy-&gt;human goals and machine goals</li>
+    <li>subjectDarkStudy-&gt;where dark entities come from</li>
+    <li>subjectDarkStudy-&gt;the source of knowledge</li>
+    <li>subjectDarkStudy-&gt;psychic flows</li>
+    <li>subjectDarkStudy-&gt;psychic mechanisms</li>
+    <li>subjectDarkStudy-&gt;psychic manifestation</li>
+    <li>subjectDarkStudy-&gt;mechanisms of power</li>
+  </DarkDialogue.rulePack.rulesStrings>
+</LanguageData>

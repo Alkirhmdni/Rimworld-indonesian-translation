@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!-- EN:
+    <li>r_logentry-&gt;[INITIATOR_definite] leaped onto [SUBJECT_definite] and began digesting [SUBJECT_objective].</li>
+  -->
+  <Event_DevourerConsumeLeap.rulePack.rulesStrings>
+    <li>r_logentry-&gt;[INITIATOR_definite] leaped onto [SUBJECT_definite] and began digesting [SUBJECT_objective].</li>
+  </Event_DevourerConsumeLeap.rulePack.rulesStrings>
+  <!-- EN:
+    <li>r_logentry-&gt;[INITIATOR_definite] vomited [SUBJECT_definite] up.</li>
+  -->
+  <Event_DevourerDigestionAborted.rulePack.rulesStrings>
+    <li>r_logentry-&gt;[INITIATOR_definite] vomited [SUBJECT_definite] up.</li>
+  </Event_DevourerDigestionAborted.rulePack.rulesStrings>
+  <!-- EN:
+    <li>r_logentry-&gt;[INITIATOR_definite] digested [SUBJECT_definite].</li>
+  -->
+  <Event_DevourerDigestionCompleted.rulePack.rulesStrings>
+    <li>r_logentry-&gt;[INITIATOR_definite] digested [SUBJECT_definite].</li>
+  </Event_DevourerDigestionCompleted.rulePack.rulesStrings>
+  <!-- EN:
+    <li>r_logentry-&gt;[INITIATOR_definite] put [SUBJECT_definite] into a trance.</li>
+  -->
+  <Event_Hypnotized.rulePack.rulesStrings>
+    <li>r_logentry-&gt;[INITIATOR_definite] put [SUBJECT_definite] into a trance.</li>
+  </Event_Hypnotized.rulePack.rulesStrings>
+  <!-- EN:
+    <li>r_logentry-&gt;[INITIATOR_definite] emerged from [SUBJECT_definite].</li>
+  -->
+  <Event_MetalhorrorEmerged.rulePack.rulesStrings>
+    <li>r_logentry-&gt;[INITIATOR_definite] emerged from [SUBJECT_definite].</li>
+  </Event_MetalhorrorEmerged.rulePack.rulesStrings>
+  <!-- EN:
+    <li>r_logentry-&gt;[INITIATOR_definite] psychically incinerated [SUBJECT_definite]'s brain.</li>
+  -->
+  <Event_UnnaturalCorpseAttack.rulePack.rulesStrings>
+    <li>r_logentry-&gt;[INITIATOR_definite] psychically incinerated [SUBJECT_definite]'s brain.</li>
+  </Event_UnnaturalCorpseAttack.rulePack.rulesStrings>
+  <!-- EN:
+    <li>verb-&gt;breathing</li>
+    <li>verb-&gt;shuddering</li>
+    <li>verb-&gt;shivering</li>
+    <li>verb-&gt;creaking</li>
+    <li>verb-&gt;rasping</li>
+    <li>verb-&gt;scraping</li>
+    <li>verb-&gt;hissing</li>
+    <li>verb-&gt;groaning</li>
+    <li>verb-&gt;grumbling</li>
+    <li>verb-&gt;chattering</li>
+    <li>verb-&gt;clicking</li>
+    <li>verb-&gt;wheezing</li>
+    <li>verb-&gt;rattling</li>
+    <li>verb-&gt;twitching</li>
+    <li>verb-&gt;gnashing</li>
+    <li>verb-&gt;coughing</li>
+  -->
+  <RevenantNoises.rulePack.rulesStrings>
+    <li>verb-&gt;breathing</li>
+    <li>verb-&gt;shuddering</li>
+    <li>verb-&gt;shivering</li>
+    <li>verb-&gt;creaking</li>
+    <li>verb-&gt;rasping</li>
+    <li>verb-&gt;scraping</li>
+    <li>verb-&gt;hissing</li>
+    <li>verb-&gt;groaning</li>
+    <li>verb-&gt;grumbling</li>
+    <li>verb-&gt;chattering</li>
+    <li>verb-&gt;clicking</li>
+    <li>verb-&gt;wheezing</li>
+    <li>verb-&gt;rattling</li>
+    <li>verb-&gt;twitching</li>
+    <li>verb-&gt;gnashing</li>
+    <li>verb-&gt;coughing</li>
+  </RevenantNoises.rulePack.rulesStrings>
+</LanguageData>

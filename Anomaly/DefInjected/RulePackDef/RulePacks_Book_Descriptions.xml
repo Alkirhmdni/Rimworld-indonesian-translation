@@ -1,0 +1,547 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!-- EN:
+    <li>desc-&gt;[inThisBook], [author] [experiencesWithMonsters]. [specificHorrorStory] [writingQualitySentence].</li>
+    <li>inThisBook-&gt;In this [writingQualityAdjective] [bookTypeSingle]</li>
+    <li>inThisBook-&gt;In these [writingQualityAdjective] [bookTypePlural]</li>
+    <li>bookTypeSingle-&gt;account</li>
+    <li>bookTypeSingle-&gt;almanac</li>
+    <li>bookTypeSingle-&gt;analysis</li>
+    <li>bookTypeSingle-&gt;article</li>
+    <li>bookTypeSingle-&gt;book</li>
+    <li>bookTypeSingle-&gt;commentary</li>
+    <li>bookTypeSingle-&gt;composition</li>
+    <li>bookTypeSingle-&gt;conclusions</li>
+    <li>bookTypeSingle-&gt;critique</li>
+    <li>bookTypeSingle-&gt;diabologue</li>
+    <li>bookTypeSingle-&gt;disquisition</li>
+    <li>bookTypeSingle-&gt;dissertation</li>
+    <li>bookTypeSingle-&gt;editorial</li>
+    <li>bookTypeSingle-&gt;essay</li>
+    <li>bookTypeSingle-&gt;exposé</li>
+    <li>bookTypeSingle-&gt;findings</li>
+    <li>bookTypeSingle-&gt;grimoire</li>
+    <li>bookTypeSingle-&gt;inquiry</li>
+    <li>bookTypeSingle-&gt;investigation</li>
+    <li>bookTypeSingle-&gt;manifesto</li>
+    <li>bookTypeSingle-&gt;manuscript</li>
+    <li>bookTypeSingle-&gt;opus</li>
+    <li>bookTypeSingle-&gt;paper</li>
+    <li>bookTypeSingle-&gt;piece</li>
+    <li>bookTypeSingle-&gt;piece of research</li>
+    <li>bookTypeSingle-&gt;record</li>
+    <li>bookTypeSingle-&gt;report</li>
+    <li>bookTypeSingle-&gt;review</li>
+    <li>bookTypeSingle-&gt;survey</li>
+    <li>bookTypeSingle-&gt;testament</li>
+    <li>bookTypeSingle-&gt;testimony</li>
+    <li>bookTypeSingle-&gt;text</li>
+    <li>bookTypeSingle-&gt;thesis</li>
+    <li>bookTypeSingle-&gt;tract</li>
+    <li>bookTypeSingle-&gt;treatise</li>
+    <li>bookTypeSingle-&gt;treatment</li>
+    <li>bookTypeSingle-&gt;volume</li>
+    <li>bookTypeSingle-&gt;work</li>
+    <li>bookTypePlural-&gt;writings</li>
+    <li>bookTypePlural-&gt;chronicles</li>
+    <li>bookTypePlural-&gt;lamentations</li>
+    <li>bookTypePlural-&gt;annals</li>
+    <li>bookTypePlural-&gt;revelations</li>
+    <li>author(p=3)-&gt;the author</li>
+    <li>author(p=3)-&gt;[anAuthorDesc] [PersonJob]</li>
+    <li>author-&gt;[anAuthorDesc] researcher</li>
+    <li>author-&gt;[anAuthorDesc] spiritualist</li>
+    <li>author-&gt;[anAuthorDesc] occultist</li>
+    <li>author-&gt;[anAuthorDesc] cultist</li>
+    <li>author-&gt;[anAuthorDesc] cult member</li>
+    <li>author-&gt;[anAuthorDesc] cult escapee</li>
+    <li>author-&gt;[anAuthorDesc] antique dealer</li>
+    <li>author-&gt;[anAuthorDesc] gravedigger</li>
+    <li>author-&gt;[anAuthorDesc] void researcher</li>
+    <li>author-&gt;[anAuthorDesc] wanderer</li>
+    <li>author-&gt;[anAuthorDesc] skeptic</li>
+    <li>author-&gt;[anAuthorDesc] scholar</li>
+    <li>author-&gt;[anAuthorDesc] hunter</li>
+    <li>author-&gt;[anAuthorDesc] investigator</li>
+    <li>author-&gt;[anAuthorDesc] elder</li>
+    <li>author-&gt;[anAuthorDesc] believer</li>
+    <li>author-&gt;[anAuthorDesc] harbinger</li>
+    <li>author-&gt;[anAuthorDesc] heir</li>
+    <li>author-&gt;[anAuthorDesc] noble</li>
+    <li>author-&gt;[anAuthorDesc] translator</li>
+    <li>author-&gt;[anAuthorDesc] monk</li>
+    <li>author-&gt;[anAuthorDesc] doppelgänger</li>
+    <li>author-&gt;[anAuthorDesc] author</li>
+    <li>author-&gt;[anAuthorDesc] agent</li>
+    <li>author-&gt;[anAuthorDesc] hero</li>
+    <li>author-&gt;[anAuthorDesc] author</li>
+    <li>anAuthorDesc(p=2)-&gt;a</li>
+    <li>anAuthorDesc-&gt;a young</li>
+    <li>anAuthorDesc-&gt;an old</li>
+    <li>anAuthorDesc-&gt;a terrified</li>
+    <li>anAuthorDesc-&gt;a sorrowful</li>
+    <li>anAuthorDesc-&gt;an elderly</li>
+    <li>anAuthorDesc-&gt;a wise</li>
+    <li>anAuthorDesc-&gt;a headstrong</li>
+    <li>anAuthorDesc-&gt;a foolish</li>
+    <li>anAuthorDesc-&gt;an innocent</li>
+    <li>anAuthorDesc-&gt;a disturbed</li>
+    <li>anAuthorDesc-&gt;an eldritch</li>
+    <li>anAuthorDesc-&gt;an outrageous</li>
+    <li>anAuthorDesc-&gt;an archetypal</li>
+    <li>anAuthorDesc-&gt;a boring</li>
+    <li>anAuthorDesc-&gt;a crazed</li>
+    <li>anAuthorDesc-&gt;an immoral</li>
+    <li>anAuthorDesc-&gt;a moral</li>
+    <li>anAuthorDesc-&gt;an amoral</li>
+    <li>anAuthorDesc-&gt;a shadowy</li>
+    <li>tellsAStoryOf-&gt;tells a story of</li>
+    <li>tellsAStoryOf-&gt;reveals</li>
+    <li>tellsAStoryOf-&gt;discusses</li>
+    <li>tellsAStoryOf-&gt;describes</li>
+    <li>tellsAStoryOf-&gt;details</li>
+    <li>tellsAStoryOf-&gt;elaborates on</li>
+    <li>tellsAStoryOf-&gt;goes into detail about</li>
+    <li>tellsAStoryOf-&gt;narrates</li>
+    <li>tellsAStoryOf-&gt;recounts </li>
+    <li>tellsAStoryOf-&gt;reports</li>
+    <li>tellsAStoryOf-&gt;chronicles </li>
+    <li>tellsAStoryOf-&gt;depicts</li>
+    <li>tellsAStoryOf-&gt;unfolds</li>
+    <li>experiencesWithMonsters-&gt;[tellsAStoryOf] experiences [ANYPAWN_pronoun] shared with [entities]</li>
+    <li>experiencesWithMonsters-&gt;[tellsAStoryOf] explorations into a secret cult with a base under a remote [TerrainFeature]</li>
+    <li>experiencesWithMonsters-&gt;[tellsAStoryOf] the hunt for a mysterious golden cube</li>
+    <li>experiencesWithMonsters-&gt;[tellsAStoryOf] deep meditations guided by a highthrall from an archist cult</li>
+    <li>experiencesWithMonsters-&gt;[tellsAStoryOf] the collapse of [ANYPAWN_possessive] life under the psychic influence of something called Horax</li>
+    <li>experiencesWithMonsters-&gt;[tellsAStoryOf] a remote archaeological dig where the researchers went violently insane one by one</li>
+    <li>experiencesWithMonsters-&gt;[tellsAStoryOf] a tribe that was somehow transformed to serve the dark god of a bloody pleasure cult</li>
+    <li>experiencesWithMonsters-&gt;attempts to describe a tribe with a tradition of mutilation rituals performed in firelight using rusty blades</li>
+    <li>experiencesWithMonsters-&gt;[tellsAStoryOf] a teacher whose student would speak deathly truths that she could not possibly know</li>
+    <li>experiencesWithMonsters-&gt;[tellsAStoryOf] a scientist who attempts to use ancient archotechnological means to reanimate his dead wife</li>
+    <li>experiencesWithMonsters-&gt;[tellsAStoryOf] an outlander exploratory expedition that survived rains of blood and a sky that attempted to crush them to death with inky blackness</li>
+    <li>experiencesWithMonsters-&gt;[tellsAStoryOf] a team investigating an ancient pit in the ground full of terrifying fleshy creatures</li>
+    <li>experiencesWithMonsters-&gt;[tellsAStoryOf] a tribal shaman's attempt to find a way to stop nightly attacks on his village by reanimated dead [Animal]s</li>
+    <li>experiencesWithMonsters-&gt;[tellsAStoryOf] a tribal myth of an ancient god of rage whose influence touches all people, and the heroes who sealed it away inside a tiny stone prison</li>
+    <li>experiencesWithMonsters-&gt;[tellsAStoryOf] [ANYPAWN_possessive] brutal experiments on a captured [entity]</li>
+    <li>experiencesWithMonsters-&gt;[tellsAStoryOf] [ANYPAWN_possessive] recurring visions where [vision]</li>
+    <li>vision-&gt;dark figures reached into [ANYPAWN_possessive] mind and took [ANYPAWN_possessive] memories</li>
+    <li>vision-&gt;[ANYPAWN_pronoun] is being chased by [ANYPAWN_objective]self, and could not escape no matter how far [ANYPAWN_pronoun] traveled</li>
+    <li>vision-&gt;[ANYPAWN_pronoun] is torn apart by a [entity]</li>
+    <li>experiencesWithMonsters-&gt;[tellsAStoryOf] [ANYPAWN_possessive] [findings] [objective]</li>
+    <li>findings-&gt;experience with</li>
+    <li>findings-&gt;research into</li>
+    <li>objective-&gt;[maybeAdjectiveEvil]rituals which was prompted by an incident where [ritual_incident]</li>
+    <li>objective-&gt;dark sciences after [entity_incident]</li>
+    <li>ritual_incident-&gt;[ANYPAWN_pronoun] observed [targetHuman] appear out of thin air</li>
+    <li>targetHuman-&gt;[anAuthorDesc] woman</li>
+    <li>targetHuman-&gt;[anAuthorDesc] man</li>
+    <li>ritual_incident-&gt;it rained blood for three days and drove [ANYPAWN_possessive] friends mad</li>
+    <li>ritual_incident-&gt;[entity_incident]</li>
+    <li>entity_incident-&gt;[ANYPAWN_pronoun] lost [ANYPAWN_possessive] [BodyPart] in an attack by a [entity]</li>
+    <li>entity_incident-&gt;[ANYPAWN_pronoun] gazed upon a [entity]</li>
+    <li>specificHorrorStory-&gt;At one point, the author recounts dark rituals where victims were forced to mutilate themselves with broken glass.</li>
+    <li>specificHorrorStory-&gt;At one point, the protagonist stumbles upon a ritual where he witnesses bloody figures chanting eerie incantations while self-mutilating with shards of obsidian.</li>
+    <li>specificHorrorStory-&gt;The book includes many illustrations attempting to depict something it refers to as "the black ocean". This seems to be a metaphor for a psychic plane dominated by a horrifying but seductive psychic hyperintelligence.</li>
+    <li>specificHorrorStory-&gt;It repeatedly alludes to a multi-plane nature of reality - the idea that there are more dimensions than the ones we see, so an object or entity could be right beside you but outside your ability to perceive.</li>
+    <li>specificHorrorStory-&gt;It spends a long time attempting to describe a hyperintelligent entity called "Horax" that exists in an adjacent plane of reality.</li>
+    <li>specificHorrorStory-&gt;One section describes the mechanics of dark psychic influence, wherein an entity on another plane can unintentionally influence the thoughts of human beings by synchronizing them to its emotional resonance.</li>
+    <li>specificHorrorStory-&gt;One section describes different archotech hyperintelligences and the varying nature of their emotional and psychic emanations. Where some are regarded as neutral or even benevolent, others are entities of pure rage.</li>
+    <li>specificHorrorStory-&gt;[ANYPAWN_pronoun] describes the feeling of [ANYPAWN_possessive] mind being forcibly reconfigured by the dark psychic influence of a larger intelligence.</li>
+    <li>specificHorrorStory-&gt;In one section, the author attempts to commit suicide, but is found and saved by a kindly [PersonJob].</li>
+    <li>specificHorrorStory-&gt;The volume is adorned with disturbing illustrations portraying a grotesque, otherworldly entity whose formless, inky tendrils writhe across pages, invoking a sense of dread and fascination in equal measure.</li>
+    <li>specificHorrorStory-&gt;Throughout the narrative, the concept of parallel dimensions is recurrent, with the characters encountering entities that exist just beyond the veil of perception, coexisting in a reality that intersects with our own but remains hidden from sight.</li>
+    <li>specificHorrorStory-&gt;The book delves into a chilling exposition about "Horax," a machine hyperintelligence that shifted itself through a hidden dimension into a place called the Void.</li>
+    <li>specificHorrorStory-&gt;One chapter describes a theory wherein a distant hyperintelligence can psychically manipulate human cognition, reshaping a person's thoughts to align with its own mind-patterns.</li>
+    <li>specificHorrorStory-&gt;The protagonist recounts feeling [ANYPAWN_possessive] mind being forcibly rewired by an ominous psychic force emanating from nowhere.</li>
+    <li>entities-&gt;demons</li>
+    <li>entities-&gt;walking corpses</li>
+    <li>entities-&gt;pain-seeking monsters</li>
+    <li>entities-&gt;creatures made of meat and exposed bone</li>
+    <li>entities-&gt;walking corpses of [Animal]s</li>
+    <li>entities-&gt;man-like figures made of metal and blades</li>
+    <li>entities-&gt;floating mechanical spheres that emanate pain</li>
+    <li>entities-&gt;beautiful golden cubes that destroys minds</li>
+    <li>entities-&gt;beasts made of bloody flesh</li>
+    <li>entities-&gt;dark shapes that hide in plain sight</li>
+    <li>entities-&gt;hunters that steal souls</li>
+    <li>entity-&gt;demon</li>
+    <li>entity-&gt;walking corpse</li>
+    <li>entity-&gt;pain-seeking monster</li>
+    <li>entity-&gt;creature made of meat and exposed bone</li>
+    <li>entity-&gt;walking corpse of an [Animal]</li>
+    <li>entity-&gt;man-like figure made of metal and blades</li>
+    <li>entity-&gt;floating mechanical sphere that emanates pain</li>
+    <li>entity-&gt;beautiful golden cube that destroys minds</li>
+    <li>entity-&gt;beast made of bloody flesh</li>
+    <li>entity-&gt;shape that hides in plain sight</li>
+    <li>entity-&gt;hunter that steals souls</li>
+    <li>maybeAdjectiveEvil(p=2)-&gt;</li>
+    <li>maybeAdjectiveEvil-&gt;[adjectiveEvil] </li>
+    <li>adjectiveEvil-&gt;deadly</li>
+    <li>adjectiveEvil-&gt;ancient</li>
+    <li>adjectiveEvil-&gt;bloody</li>
+    <li>adjectiveEvil-&gt;twisted</li>
+    <li>adjectiveEvil-&gt;powerful</li>
+    <li>adjectiveEvil-&gt;nefarious</li>
+    <li>adjectiveEvil-&gt;spectral</li>
+    <li>adjectiveEvil-&gt;ethereal</li>
+    <li>adjectiveEvil-&gt;ominous</li>
+    <li>adjectiveEvil-&gt;arcane</li>
+    <li>adjectiveEvil-&gt;surreal</li>
+    <li>adjectiveEvil-&gt;uncanny</li>
+    <li>adjectiveEvil-&gt;phantom</li>
+    <li>adjectiveEvil-&gt;cryptic</li>
+    <li>adjectiveEvil-&gt;infernal</li>
+    <li>adjectiveEvil-&gt;aberrant</li>
+    <li>writingQualityAdjective(quality==0)-&gt;disjointed</li>
+    <li>writingQualityAdjective(quality==0)-&gt;incoherent</li>
+    <li>writingQualityAdjective(quality==0)-&gt;meaningless</li>
+    <li>writingQualityAdjective(quality==0)-&gt;appalling</li>
+    <li>writingQualityAdjective(quality==0)-&gt;puerile</li>
+    <li>writingQualityAdjective(quality==1)-&gt;feeble</li>
+    <li>writingQualityAdjective(quality==1)-&gt;roughly scribbled</li>
+    <li>writingQualityAdjective(quality==1)-&gt;tedious</li>
+    <li>writingQualityAdjective(quality==1)-&gt;inconsistent</li>
+    <li>writingQualityAdjective(quality==1)-&gt;rambling</li>
+    <li>writingQualityAdjective(quality==2)-&gt;jumbled</li>
+    <li>writingQualityAdjective(quality==2)-&gt;uninspired</li>
+    <li>writingQualityAdjective(quality==2)-&gt;mediocre</li>
+    <li>writingQualityAdjective(quality==2)-&gt;unremarkable</li>
+    <li>writingQualityAdjective(quality==2)-&gt;vanilla</li>
+    <li>writingQualityAdjective(quality==2)-&gt;passable</li>
+    <li>writingQualityAdjective(quality==3)-&gt;humdrum</li>
+    <li>writingQualityAdjective(quality==3)-&gt;well-written</li>
+    <li>writingQualityAdjective(quality==3)-&gt;well-organized</li>
+    <li>writingQualityAdjective(quality==3)-&gt;thoughtful</li>
+    <li>writingQualityAdjective(quality==3)-&gt;readable</li>
+    <li>writingQualityAdjective(quality==3)-&gt;unexceptional</li>
+    <li>writingQualityAdjective(quality==4)-&gt;amusing</li>
+    <li>writingQualityAdjective(quality==4)-&gt;smooth</li>
+    <li>writingQualityAdjective(quality==4)-&gt;emotionally expressive</li>
+    <li>writingQualityAdjective(quality==4)-&gt;precisely structured</li>
+    <li>writingQualityAdjective(quality==4)-&gt;persuasive</li>
+    <li>writingQualityAdjective(quality==4)-&gt;respectable</li>
+    <li>writingQualityAdjective(quality==5)-&gt;solid</li>
+    <li>writingQualityAdjective(quality==5)-&gt;accomplished</li>
+    <li>writingQualityAdjective(quality==5)-&gt;keenly perceptive</li>
+    <li>writingQualityAdjective(quality==5)-&gt;sterling</li>
+    <li>writingQualityAdjective(quality==5)-&gt;first-class</li>
+    <li>writingQualityAdjective(quality==5)-&gt;inspired</li>
+    <li>writingQualityAdjective(quality==6)-&gt;clever</li>
+    <li>writingQualityAdjective(quality==6)-&gt;terrifyingly insightful</li>
+    <li>writingQualityAdjective(quality==6)-&gt;peerless</li>
+    <li>writingQualityAdjective(quality==6)-&gt;first-class</li>
+    <li>writingQualityAdjective(quality==6)-&gt;masterful</li>
+    <li>writingQualityAdjective(quality==6)-&gt;exquisite</li>
+    <li>writingQualitySentence(quality[greater_than]4)-&gt;The book is [excellentDesc]</li>
+    <li>writingQualitySentence(quality[less_than]5,quality[greater_than]1)-&gt;The book is [decentDesc]</li>
+    <li>writingQualitySentence(quality[less_than]2)-&gt;The book is [awfulDesc]</li>
+    <li>awfulDesc-&gt;illegible</li>
+    <li>awfulDesc-&gt;scrawled in a shaky hand</li>
+    <li>awfulDesc-&gt;stained with dried liquor</li>
+    <li>awfulDesc-&gt;nearly incoherent</li>
+    <li>awfulDesc-&gt;repetitive and many sections lack detail</li>
+    <li>awfulDesc-&gt;faded beyond legibility in many parts</li>
+    <li>awfulDesc-&gt;missing many pages</li>
+    <li>awfulDesc-&gt;totally disorganized and skips topics constantly</li>
+    <li>awfulDesc-&gt;written in a lost language</li>
+    <li>awfulDesc-&gt;full of incomprehensible jargon</li>
+    <li>awfulDesc-&gt;childlike</li>
+    <li>awfulDesc-&gt;mingling reality with fantasy willy-nilly</li>
+    <li>awfulDesc-&gt;reads like automatic writing</li>
+    <li>awfulDesc-&gt;saturated with ichor and blood</li>
+    <li>awfulDesc-&gt;mainly a romance about two [entities]</li>
+    <li>decentDesc-&gt;solid but would have benefitted from editing</li>
+    <li>decentDesc-&gt;insightful during some parts, but other sections are unnecessary</li>
+    <li>decentDesc-&gt;perceptive, but only from a twisted point of view</li>
+    <li>decentDesc-&gt;high on detail but lacking in useful interpretation</li>
+    <li>decentDesc-&gt;missing some pages</li>
+    <li>decentDesc-&gt;useful, but often too concerned with the author's own personal interests</li>
+    <li>decentDesc-&gt;full of useful information, despite the author's distortions and biases</li>
+    <li>decentDesc-&gt;workmanlike</li>
+    <li>decentDesc-&gt;pleasurable if not all that useful</li>
+    <li>decentDesc-&gt;full of intriguing ideas but a chore to get through</li>
+    <li>decentDesc-&gt;written by a first-rate intellect with a second-rate temperament</li>
+    <li>decentDesc-&gt;decent, if thoroughly corrupted</li>
+    <li>decentDesc-&gt;terrifying in content, tedious in execution</li>
+    <li>excellentDesc-&gt;the apogee of literature</li>
+    <li>excellentDesc-&gt;deeply insightful</li>
+    <li>excellentDesc-&gt;remarkably well-crafted</li>
+    <li>excellentDesc-&gt;well-organized and professional in its structure</li>
+    <li>excellentDesc-&gt;almost poetic in many areas</li>
+    <li>excellentDesc-&gt;frighteningly descriptive - many sections are almost poetic in their style</li>
+    <li>excellentDesc-&gt;full of scintillating ideas that explode in the mind</li>
+  -->
+  <Description_Tome.rulePack.rulesStrings>
+    <li>desc-&gt;[inThisBook], [author] [experiencesWithMonsters]. [specificHorrorStory] [writingQualitySentence].</li>
+    <li>inThisBook-&gt;In this [writingQualityAdjective] [bookTypeSingle]</li>
+    <li>inThisBook-&gt;In these [writingQualityAdjective] [bookTypePlural]</li>
+    <li>bookTypeSingle-&gt;account</li>
+    <li>bookTypeSingle-&gt;almanac</li>
+    <li>bookTypeSingle-&gt;analysis</li>
+    <li>bookTypeSingle-&gt;article</li>
+    <li>bookTypeSingle-&gt;book</li>
+    <li>bookTypeSingle-&gt;commentary</li>
+    <li>bookTypeSingle-&gt;composition</li>
+    <li>bookTypeSingle-&gt;conclusions</li>
+    <li>bookTypeSingle-&gt;critique</li>
+    <li>bookTypeSingle-&gt;diabologue</li>
+    <li>bookTypeSingle-&gt;disquisition</li>
+    <li>bookTypeSingle-&gt;dissertation</li>
+    <li>bookTypeSingle-&gt;editorial</li>
+    <li>bookTypeSingle-&gt;essay</li>
+    <li>bookTypeSingle-&gt;exposé</li>
+    <li>bookTypeSingle-&gt;findings</li>
+    <li>bookTypeSingle-&gt;grimoire</li>
+    <li>bookTypeSingle-&gt;inquiry</li>
+    <li>bookTypeSingle-&gt;investigation</li>
+    <li>bookTypeSingle-&gt;manifesto</li>
+    <li>bookTypeSingle-&gt;manuscript</li>
+    <li>bookTypeSingle-&gt;opus</li>
+    <li>bookTypeSingle-&gt;paper</li>
+    <li>bookTypeSingle-&gt;piece</li>
+    <li>bookTypeSingle-&gt;piece of research</li>
+    <li>bookTypeSingle-&gt;record</li>
+    <li>bookTypeSingle-&gt;report</li>
+    <li>bookTypeSingle-&gt;review</li>
+    <li>bookTypeSingle-&gt;survey</li>
+    <li>bookTypeSingle-&gt;testament</li>
+    <li>bookTypeSingle-&gt;testimony</li>
+    <li>bookTypeSingle-&gt;text</li>
+    <li>bookTypeSingle-&gt;thesis</li>
+    <li>bookTypeSingle-&gt;tract</li>
+    <li>bookTypeSingle-&gt;treatise</li>
+    <li>bookTypeSingle-&gt;treatment</li>
+    <li>bookTypeSingle-&gt;volume</li>
+    <li>bookTypeSingle-&gt;work</li>
+    <li>bookTypePlural-&gt;writings</li>
+    <li>bookTypePlural-&gt;chronicles</li>
+    <li>bookTypePlural-&gt;lamentations</li>
+    <li>bookTypePlural-&gt;annals</li>
+    <li>bookTypePlural-&gt;revelations</li>
+    <li>author(p=3)-&gt;the author</li>
+    <li>author(p=3)-&gt;[anAuthorDesc] [PersonJob]</li>
+    <li>author-&gt;[anAuthorDesc] researcher</li>
+    <li>author-&gt;[anAuthorDesc] spiritualist</li>
+    <li>author-&gt;[anAuthorDesc] occultist</li>
+    <li>author-&gt;[anAuthorDesc] cultist</li>
+    <li>author-&gt;[anAuthorDesc] cult member</li>
+    <li>author-&gt;[anAuthorDesc] cult escapee</li>
+    <li>author-&gt;[anAuthorDesc] antique dealer</li>
+    <li>author-&gt;[anAuthorDesc] gravedigger</li>
+    <li>author-&gt;[anAuthorDesc] void researcher</li>
+    <li>author-&gt;[anAuthorDesc] wanderer</li>
+    <li>author-&gt;[anAuthorDesc] skeptic</li>
+    <li>author-&gt;[anAuthorDesc] scholar</li>
+    <li>author-&gt;[anAuthorDesc] hunter</li>
+    <li>author-&gt;[anAuthorDesc] investigator</li>
+    <li>author-&gt;[anAuthorDesc] elder</li>
+    <li>author-&gt;[anAuthorDesc] believer</li>
+    <li>author-&gt;[anAuthorDesc] harbinger</li>
+    <li>author-&gt;[anAuthorDesc] heir</li>
+    <li>author-&gt;[anAuthorDesc] noble</li>
+    <li>author-&gt;[anAuthorDesc] translator</li>
+    <li>author-&gt;[anAuthorDesc] monk</li>
+    <li>author-&gt;[anAuthorDesc] doppelgänger</li>
+    <li>author-&gt;[anAuthorDesc] author</li>
+    <li>author-&gt;[anAuthorDesc] agent</li>
+    <li>author-&gt;[anAuthorDesc] hero</li>
+    <li>author-&gt;[anAuthorDesc] author</li>
+    <li>anAuthorDesc(p=2)-&gt;a</li>
+    <li>anAuthorDesc-&gt;a young</li>
+    <li>anAuthorDesc-&gt;an old</li>
+    <li>anAuthorDesc-&gt;a terrified</li>
+    <li>anAuthorDesc-&gt;a sorrowful</li>
+    <li>anAuthorDesc-&gt;an elderly</li>
+    <li>anAuthorDesc-&gt;a wise</li>
+    <li>anAuthorDesc-&gt;a headstrong</li>
+    <li>anAuthorDesc-&gt;a foolish</li>
+    <li>anAuthorDesc-&gt;an innocent</li>
+    <li>anAuthorDesc-&gt;a disturbed</li>
+    <li>anAuthorDesc-&gt;an eldritch</li>
+    <li>anAuthorDesc-&gt;an outrageous</li>
+    <li>anAuthorDesc-&gt;an archetypal</li>
+    <li>anAuthorDesc-&gt;a boring</li>
+    <li>anAuthorDesc-&gt;a crazed</li>
+    <li>anAuthorDesc-&gt;an immoral</li>
+    <li>anAuthorDesc-&gt;a moral</li>
+    <li>anAuthorDesc-&gt;an amoral</li>
+    <li>anAuthorDesc-&gt;a shadowy</li>
+    <li>tellsAStoryOf-&gt;tells a story of</li>
+    <li>tellsAStoryOf-&gt;reveals</li>
+    <li>tellsAStoryOf-&gt;discusses</li>
+    <li>tellsAStoryOf-&gt;describes</li>
+    <li>tellsAStoryOf-&gt;details</li>
+    <li>tellsAStoryOf-&gt;elaborates on</li>
+    <li>tellsAStoryOf-&gt;goes into detail about</li>
+    <li>tellsAStoryOf-&gt;narrates</li>
+    <li>tellsAStoryOf-&gt;recounts </li>
+    <li>tellsAStoryOf-&gt;reports</li>
+    <li>tellsAStoryOf-&gt;chronicles </li>
+    <li>tellsAStoryOf-&gt;depicts</li>
+    <li>tellsAStoryOf-&gt;unfolds</li>
+    <li>experiencesWithMonsters-&gt;[tellsAStoryOf] experiences [ANYPAWN_pronoun] shared with [entities]</li>
+    <li>experiencesWithMonsters-&gt;[tellsAStoryOf] explorations into a secret cult with a base under a remote [TerrainFeature]</li>
+    <li>experiencesWithMonsters-&gt;[tellsAStoryOf] the hunt for a mysterious golden cube</li>
+    <li>experiencesWithMonsters-&gt;[tellsAStoryOf] deep meditations guided by a highthrall from an archist cult</li>
+    <li>experiencesWithMonsters-&gt;[tellsAStoryOf] the collapse of [ANYPAWN_possessive] life under the psychic influence of something called Horax</li>
+    <li>experiencesWithMonsters-&gt;[tellsAStoryOf] a remote archaeological dig where the researchers went violently insane one by one</li>
+    <li>experiencesWithMonsters-&gt;[tellsAStoryOf] a tribe that was somehow transformed to serve the dark god of a bloody pleasure cult</li>
+    <li>experiencesWithMonsters-&gt;attempts to describe a tribe with a tradition of mutilation rituals performed in firelight using rusty blades</li>
+    <li>experiencesWithMonsters-&gt;[tellsAStoryOf] a teacher whose student would speak deathly truths that she could not possibly know</li>
+    <li>experiencesWithMonsters-&gt;[tellsAStoryOf] a scientist who attempts to use ancient archotechnological means to reanimate his dead wife</li>
+    <li>experiencesWithMonsters-&gt;[tellsAStoryOf] an outlander exploratory expedition that survived rains of blood and a sky that attempted to crush them to death with inky blackness</li>
+    <li>experiencesWithMonsters-&gt;[tellsAStoryOf] a team investigating an ancient pit in the ground full of terrifying fleshy creatures</li>
+    <li>experiencesWithMonsters-&gt;[tellsAStoryOf] a tribal shaman's attempt to find a way to stop nightly attacks on his village by reanimated dead [Animal]s</li>
+    <li>experiencesWithMonsters-&gt;[tellsAStoryOf] a tribal myth of an ancient god of rage whose influence touches all people, and the heroes who sealed it away inside a tiny stone prison</li>
+    <li>experiencesWithMonsters-&gt;[tellsAStoryOf] [ANYPAWN_possessive] brutal experiments on a captured [entity]</li>
+    <li>experiencesWithMonsters-&gt;[tellsAStoryOf] [ANYPAWN_possessive] recurring visions where [vision]</li>
+    <li>vision-&gt;dark figures reached into [ANYPAWN_possessive] mind and took [ANYPAWN_possessive] memories</li>
+    <li>vision-&gt;[ANYPAWN_pronoun] is being chased by [ANYPAWN_objective]self, and could not escape no matter how far [ANYPAWN_pronoun] traveled</li>
+    <li>vision-&gt;[ANYPAWN_pronoun] is torn apart by a [entity]</li>
+    <li>experiencesWithMonsters-&gt;[tellsAStoryOf] [ANYPAWN_possessive] [findings] [objective]</li>
+    <li>findings-&gt;experience with</li>
+    <li>findings-&gt;research into</li>
+    <li>objective-&gt;[maybeAdjectiveEvil]rituals which was prompted by an incident where [ritual_incident]</li>
+    <li>objective-&gt;dark sciences after [entity_incident]</li>
+    <li>ritual_incident-&gt;[ANYPAWN_pronoun] observed [targetHuman] appear out of thin air</li>
+    <li>targetHuman-&gt;[anAuthorDesc] woman</li>
+    <li>targetHuman-&gt;[anAuthorDesc] man</li>
+    <li>ritual_incident-&gt;it rained blood for three days and drove [ANYPAWN_possessive] friends mad</li>
+    <li>ritual_incident-&gt;[entity_incident]</li>
+    <li>entity_incident-&gt;[ANYPAWN_pronoun] lost [ANYPAWN_possessive] [BodyPart] in an attack by a [entity]</li>
+    <li>entity_incident-&gt;[ANYPAWN_pronoun] gazed upon a [entity]</li>
+    <li>specificHorrorStory-&gt;At one point, the author recounts dark rituals where victims were forced to mutilate themselves with broken glass.</li>
+    <li>specificHorrorStory-&gt;At one point, the protagonist stumbles upon a ritual where he witnesses bloody figures chanting eerie incantations while self-mutilating with shards of obsidian.</li>
+    <li>specificHorrorStory-&gt;The book includes many illustrations attempting to depict something it refers to as "the black ocean". This seems to be a metaphor for a psychic plane dominated by a horrifying but seductive psychic hyperintelligence.</li>
+    <li>specificHorrorStory-&gt;It repeatedly alludes to a multi-plane nature of reality - the idea that there are more dimensions than the ones we see, so an object or entity could be right beside you but outside your ability to perceive.</li>
+    <li>specificHorrorStory-&gt;It spends a long time attempting to describe a hyperintelligent entity called "Horax" that exists in an adjacent plane of reality.</li>
+    <li>specificHorrorStory-&gt;One section describes the mechanics of dark psychic influence, wherein an entity on another plane can unintentionally influence the thoughts of human beings by synchronizing them to its emotional resonance.</li>
+    <li>specificHorrorStory-&gt;One section describes different archotech hyperintelligences and the varying nature of their emotional and psychic emanations. Where some are regarded as neutral or even benevolent, others are entities of pure rage.</li>
+    <li>specificHorrorStory-&gt;[ANYPAWN_pronoun] describes the feeling of [ANYPAWN_possessive] mind being forcibly reconfigured by the dark psychic influence of a larger intelligence.</li>
+    <li>specificHorrorStory-&gt;In one section, the author attempts to commit suicide, but is found and saved by a kindly [PersonJob].</li>
+    <li>specificHorrorStory-&gt;The volume is adorned with disturbing illustrations portraying a grotesque, otherworldly entity whose formless, inky tendrils writhe across pages, invoking a sense of dread and fascination in equal measure.</li>
+    <li>specificHorrorStory-&gt;Throughout the narrative, the concept of parallel dimensions is recurrent, with the characters encountering entities that exist just beyond the veil of perception, coexisting in a reality that intersects with our own but remains hidden from sight.</li>
+    <li>specificHorrorStory-&gt;The book delves into a chilling exposition about "Horax," a machine hyperintelligence that shifted itself through a hidden dimension into a place called the Void.</li>
+    <li>specificHorrorStory-&gt;One chapter describes a theory wherein a distant hyperintelligence can psychically manipulate human cognition, reshaping a person's thoughts to align with its own mind-patterns.</li>
+    <li>specificHorrorStory-&gt;The protagonist recounts feeling [ANYPAWN_possessive] mind being forcibly rewired by an ominous psychic force emanating from nowhere.</li>
+    <li>entities-&gt;demons</li>
+    <li>entities-&gt;walking corpses</li>
+    <li>entities-&gt;pain-seeking monsters</li>
+    <li>entities-&gt;creatures made of meat and exposed bone</li>
+    <li>entities-&gt;walking corpses of [Animal]s</li>
+    <li>entities-&gt;man-like figures made of metal and blades</li>
+    <li>entities-&gt;floating mechanical spheres that emanate pain</li>
+    <li>entities-&gt;beautiful golden cubes that destroys minds</li>
+    <li>entities-&gt;beasts made of bloody flesh</li>
+    <li>entities-&gt;dark shapes that hide in plain sight</li>
+    <li>entities-&gt;hunters that steal souls</li>
+    <li>entity-&gt;demon</li>
+    <li>entity-&gt;walking corpse</li>
+    <li>entity-&gt;pain-seeking monster</li>
+    <li>entity-&gt;creature made of meat and exposed bone</li>
+    <li>entity-&gt;walking corpse of an [Animal]</li>
+    <li>entity-&gt;man-like figure made of metal and blades</li>
+    <li>entity-&gt;floating mechanical sphere that emanates pain</li>
+    <li>entity-&gt;beautiful golden cube that destroys minds</li>
+    <li>entity-&gt;beast made of bloody flesh</li>
+    <li>entity-&gt;shape that hides in plain sight</li>
+    <li>entity-&gt;hunter that steals souls</li>
+    <li>maybeAdjectiveEvil(p=2)-&gt;</li>
+    <li>maybeAdjectiveEvil-&gt;[adjectiveEvil] </li>
+    <li>adjectiveEvil-&gt;deadly</li>
+    <li>adjectiveEvil-&gt;ancient</li>
+    <li>adjectiveEvil-&gt;bloody</li>
+    <li>adjectiveEvil-&gt;twisted</li>
+    <li>adjectiveEvil-&gt;powerful</li>
+    <li>adjectiveEvil-&gt;nefarious</li>
+    <li>adjectiveEvil-&gt;spectral</li>
+    <li>adjectiveEvil-&gt;ethereal</li>
+    <li>adjectiveEvil-&gt;ominous</li>
+    <li>adjectiveEvil-&gt;arcane</li>
+    <li>adjectiveEvil-&gt;surreal</li>
+    <li>adjectiveEvil-&gt;uncanny</li>
+    <li>adjectiveEvil-&gt;phantom</li>
+    <li>adjectiveEvil-&gt;cryptic</li>
+    <li>adjectiveEvil-&gt;infernal</li>
+    <li>adjectiveEvil-&gt;aberrant</li>
+    <li>writingQualityAdjective(quality==0)-&gt;disjointed</li>
+    <li>writingQualityAdjective(quality==0)-&gt;incoherent</li>
+    <li>writingQualityAdjective(quality==0)-&gt;meaningless</li>
+    <li>writingQualityAdjective(quality==0)-&gt;appalling</li>
+    <li>writingQualityAdjective(quality==0)-&gt;puerile</li>
+    <li>writingQualityAdjective(quality==1)-&gt;feeble</li>
+    <li>writingQualityAdjective(quality==1)-&gt;roughly scribbled</li>
+    <li>writingQualityAdjective(quality==1)-&gt;tedious</li>
+    <li>writingQualityAdjective(quality==1)-&gt;inconsistent</li>
+    <li>writingQualityAdjective(quality==1)-&gt;rambling</li>
+    <li>writingQualityAdjective(quality==2)-&gt;jumbled</li>
+    <li>writingQualityAdjective(quality==2)-&gt;uninspired</li>
+    <li>writingQualityAdjective(quality==2)-&gt;mediocre</li>
+    <li>writingQualityAdjective(quality==2)-&gt;unremarkable</li>
+    <li>writingQualityAdjective(quality==2)-&gt;vanilla</li>
+    <li>writingQualityAdjective(quality==2)-&gt;passable</li>
+    <li>writingQualityAdjective(quality==3)-&gt;humdrum</li>
+    <li>writingQualityAdjective(quality==3)-&gt;well-written</li>
+    <li>writingQualityAdjective(quality==3)-&gt;well-organized</li>
+    <li>writingQualityAdjective(quality==3)-&gt;thoughtful</li>
+    <li>writingQualityAdjective(quality==3)-&gt;readable</li>
+    <li>writingQualityAdjective(quality==3)-&gt;unexceptional</li>
+    <li>writingQualityAdjective(quality==4)-&gt;amusing</li>
+    <li>writingQualityAdjective(quality==4)-&gt;smooth</li>
+    <li>writingQualityAdjective(quality==4)-&gt;emotionally expressive</li>
+    <li>writingQualityAdjective(quality==4)-&gt;precisely structured</li>
+    <li>writingQualityAdjective(quality==4)-&gt;persuasive</li>
+    <li>writingQualityAdjective(quality==4)-&gt;respectable</li>
+    <li>writingQualityAdjective(quality==5)-&gt;solid</li>
+    <li>writingQualityAdjective(quality==5)-&gt;accomplished</li>
+    <li>writingQualityAdjective(quality==5)-&gt;keenly perceptive</li>
+    <li>writingQualityAdjective(quality==5)-&gt;sterling</li>
+    <li>writingQualityAdjective(quality==5)-&gt;first-class</li>
+    <li>writingQualityAdjective(quality==5)-&gt;inspired</li>
+    <li>writingQualityAdjective(quality==6)-&gt;clever</li>
+    <li>writingQualityAdjective(quality==6)-&gt;terrifyingly insightful</li>
+    <li>writingQualityAdjective(quality==6)-&gt;peerless</li>
+    <li>writingQualityAdjective(quality==6)-&gt;first-class</li>
+    <li>writingQualityAdjective(quality==6)-&gt;masterful</li>
+    <li>writingQualityAdjective(quality==6)-&gt;exquisite</li>
+    <li>writingQualitySentence(quality[greater_than]4)-&gt;The book is [excellentDesc]</li>
+    <li>writingQualitySentence(quality[less_than]5,quality[greater_than]1)-&gt;The book is [decentDesc]</li>
+    <li>writingQualitySentence(quality[less_than]2)-&gt;The book is [awfulDesc]</li>
+    <li>awfulDesc-&gt;illegible</li>
+    <li>awfulDesc-&gt;scrawled in a shaky hand</li>
+    <li>awfulDesc-&gt;stained with dried liquor</li>
+    <li>awfulDesc-&gt;nearly incoherent</li>
+    <li>awfulDesc-&gt;repetitive and many sections lack detail</li>
+    <li>awfulDesc-&gt;faded beyond legibility in many parts</li>
+    <li>awfulDesc-&gt;missing many pages</li>
+    <li>awfulDesc-&gt;totally disorganized and skips topics constantly</li>
+    <li>awfulDesc-&gt;written in a lost language</li>
+    <li>awfulDesc-&gt;full of incomprehensible jargon</li>
+    <li>awfulDesc-&gt;childlike</li>
+    <li>awfulDesc-&gt;mingling reality with fantasy willy-nilly</li>
+    <li>awfulDesc-&gt;reads like automatic writing</li>
+    <li>awfulDesc-&gt;saturated with ichor and blood</li>
+    <li>awfulDesc-&gt;mainly a romance about two [entities]</li>
+    <li>decentDesc-&gt;solid but would have benefitted from editing</li>
+    <li>decentDesc-&gt;insightful during some parts, but other sections are unnecessary</li>
+    <li>decentDesc-&gt;perceptive, but only from a twisted point of view</li>
+    <li>decentDesc-&gt;high on detail but lacking in useful interpretation</li>
+    <li>decentDesc-&gt;missing some pages</li>
+    <li>decentDesc-&gt;useful, but often too concerned with the author's own personal interests</li>
+    <li>decentDesc-&gt;full of useful information, despite the author's distortions and biases</li>
+    <li>decentDesc-&gt;workmanlike</li>
+    <li>decentDesc-&gt;pleasurable if not all that useful</li>
+    <li>decentDesc-&gt;full of intriguing ideas but a chore to get through</li>
+    <li>decentDesc-&gt;written by a first-rate intellect with a second-rate temperament</li>
+    <li>decentDesc-&gt;decent, if thoroughly corrupted</li>
+    <li>decentDesc-&gt;terrifying in content, tedious in execution</li>
+    <li>excellentDesc-&gt;the apogee of literature</li>
+    <li>excellentDesc-&gt;deeply insightful</li>
+    <li>excellentDesc-&gt;remarkably well-crafted</li>
+    <li>excellentDesc-&gt;well-organized and professional in its structure</li>
+    <li>excellentDesc-&gt;almost poetic in many areas</li>
+    <li>excellentDesc-&gt;frighteningly descriptive - many sections are almost poetic in their style</li>
+    <li>excellentDesc-&gt;full of scintillating ideas that explode in the mind</li>
+  </Description_Tome.rulePack.rulesStrings>
+</LanguageData>
