@@ -1,17 +1,17 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
   <!-- EN: activity suppression speed -->
-  <ActivitySuppressionRate.label>activity suppression speed</ActivitySuppressionRate.label>
+  <ActivitySuppressionRate.label>kecepatan penekanan aktivitas</ActivitySuppressionRate.label>
   <!-- EN: The speed at which this person can suppress unnatural entities. A higher speed means they take less time to suppress each entity. -->
-  <ActivitySuppressionRate.description>The speed at which this person can suppress unnatural entities. A higher speed means they take less time to suppress each entity.</ActivitySuppressionRate.description>
+  <ActivitySuppressionRate.description>Kecepatan orang ini dapat menekan entitas gaib. Kecepatan lebih tinggi berarti mereka membutuhkan lebih sedikit waktu untuk menekan setiap entitas.</ActivitySuppressionRate.description>
   <!-- EN: {0} per hour -->
-  <ActivitySuppressionRate.formatString>{0} per hour</ActivitySuppressionRate.formatString>
+  <ActivitySuppressionRate.formatString>{0} per jam</ActivitySuppressionRate.formatString>
   <!-- EN: entity study rate -->
-  <EntityStudyRate.label>entity study rate</EntityStudyRate.label>
+  <EntityStudyRate.label>laju studi entitas</EntityStudyRate.label>
   <!-- EN: The rate at which this person generates knowledge from studying unnatural entities. -->
-  <EntityStudyRate.description>The rate at which this person generates knowledge from studying unnatural entities.</EntityStudyRate.description>
+  <EntityStudyRate.description>Laju orang ini menghasilkan pengetahuan dari mempelajari entitas gaib.</EntityStudyRate.description>
   <!-- EN: study efficiency -->
-  <StudyEfficiency.label>study efficiency</StudyEfficiency.label>
+  <StudyEfficiency.label>efisiensi studi</StudyEfficiency.label>
   <!-- EN: A multiplier on how much knowledge a person gets when studying unnatural entities. -->
-  <StudyEfficiency.description>A multiplier on how much knowledge a person gets when studying unnatural entities.</StudyEfficiency.description>
+  <StudyEfficiency.description>Pengganda berapa banyak pengetahuan yang diperoleh orang saat mempelajari entitas gaib.</StudyEfficiency.description>
 </LanguageData>

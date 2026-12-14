@@ -1,15 +1,15 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
   <!-- EN: [PAWN_nameDef]'s origins are unknown. -->
-  <UnknownAdulthood.description>[PAWN_nameDef]'s origins are unknown.</UnknownAdulthood.description>
+  <UnknownAdulthood.description>Asal-usul [PAWN_nameDef] tidak diketahui.</UnknownAdulthood.description>
   <!-- EN: unknown -->
-  <UnknownAdulthood.title>unknown</UnknownAdulthood.title>
+  <UnknownAdulthood.title>tidak diketahui</UnknownAdulthood.title>
   <!-- EN: unknown -->
-  <UnknownAdulthood.titleShort>unknown</UnknownAdulthood.titleShort>
+  <UnknownAdulthood.titleShort>tidak diketahui</UnknownAdulthood.titleShort>
   <!-- EN: [PAWN_nameDef]'s origins are unknown. -->
-  <UnknownChildhood.description>[PAWN_nameDef]'s origins are unknown.</UnknownChildhood.description>
+  <UnknownChildhood.description>Asal-usul [PAWN_nameDef] tidak diketahui.</UnknownChildhood.description>
   <!-- EN: unknown -->
-  <UnknownChildhood.title>unknown</UnknownChildhood.title>
+  <UnknownChildhood.title>tidak diketahui</UnknownChildhood.title>
   <!-- EN: unknown -->
-  <UnknownChildhood.titleShort>unknown</UnknownChildhood.titleShort>
+  <UnknownChildhood.titleShort>tidak diketahui</UnknownChildhood.titleShort>
 </LanguageData>
