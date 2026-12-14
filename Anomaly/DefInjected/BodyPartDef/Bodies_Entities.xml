@@ -1,43 +1,43 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
   <!-- EN: fin -->
-  <Fin.label>fin</Fin.label>
+  <Fin.label>sirip</Fin.label>
   <!-- EN: flesh club -->
-  <FleshClub_Gorehulk.label>flesh club</FleshClub_Gorehulk.label>
+  <FleshClub_Gorehulk.label>pentungan daging</FleshClub_Gorehulk.label>
   <!-- EN: core -->
-  <FleshmassNucleusCore.label>core</FleshmassNucleusCore.label>
+  <FleshmassNucleusCore.label>inti</FleshmassNucleusCore.label>
   <!-- EN: arm -->
-  <MetalhorrorArm.label>arm</MetalhorrorArm.label>
+  <MetalhorrorArm.label>lengan</MetalhorrorArm.label>
   <!-- EN: blade -->
-  <MetalhorrorBlade.label>blade</MetalhorrorBlade.label>
+  <MetalhorrorBlade.label>bilah</MetalhorrorBlade.label>
   <!-- EN: mind core -->
-  <MetalhorrorBrain.label>mind core</MetalhorrorBrain.label>
+  <MetalhorrorBrain.label>inti pikiran</MetalhorrorBrain.label>
   <!-- EN: core -->
-  <MetalhorrorCore.label>core</MetalhorrorCore.label>
+  <MetalhorrorCore.label>inti</MetalhorrorCore.label>
   <!-- EN: eye -->
-  <MetalhorrorEye.label>eye</MetalhorrorEye.label>
+  <MetalhorrorEye.label>mata</MetalhorrorEye.label>
   <!-- EN: foot -->
-  <MetalhorrorFoot.label>foot</MetalhorrorFoot.label>
+  <MetalhorrorFoot.label>kaki</MetalhorrorFoot.label>
   <!-- EN: head -->
-  <MetalhorrorHead.label>head</MetalhorrorHead.label>
+  <MetalhorrorHead.label>kepala</MetalhorrorHead.label>
   <!-- EN: leg -->
-  <MetalhorrorLeg.label>leg</MetalhorrorLeg.label>
+  <MetalhorrorLeg.label>kaki</MetalhorrorLeg.label>
   <!-- EN: neck -->
-  <MetalhorrorNeck.label>neck</MetalhorrorNeck.label>
+  <MetalhorrorNeck.label>leher</MetalhorrorNeck.label>
   <!-- EN: arm -->
-  <MetalhorrorShoulder.label>arm</MetalhorrorShoulder.label>
+  <MetalhorrorShoulder.label>lengan</MetalhorrorShoulder.label>
   <!-- EN: torso -->
-  <MetalhorrorTorso.label>torso</MetalhorrorTorso.label>
+  <MetalhorrorTorso.label>tubuh</MetalhorrorTorso.label>
   <!-- EN: body -->
-  <MovingBody.label>body</MovingBody.label>
+  <MovingBody.label>tubuh</MovingBody.label>
   <!-- EN: core -->
-  <NociosphereCore.label>core</NociosphereCore.label>
+  <NociosphereCore.label>inti</NociosphereCore.label>
   <!-- EN: shell -->
-  <NociosphereShell.label>shell</NociosphereShell.label>
+  <NociosphereShell.label>cangkang</NociosphereShell.label>
   <!-- EN: claw -->
-  <NoctolClaw.label>claw</NoctolClaw.label>
+  <NoctolClaw.label>cakar</NoctolClaw.label>
   <!-- EN: shell section -->
-  <ShellSection.label>shell section</ShellSection.label>
+  <ShellSection.label>bagian cangkang</ShellSection.label>
   <!-- EN: spine cluster -->
-  <SpineLauncher_Gorehulk.label>spine cluster</SpineLauncher_Gorehulk.label>
+  <SpineLauncher_Gorehulk.label>gugus tulang belakang</SpineLauncher_Gorehulk.label>
 </LanguageData>

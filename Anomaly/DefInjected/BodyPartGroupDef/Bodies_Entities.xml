@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
   <!-- EN: front left claw -->
-  <FrontLeftClaw.label>front left claw</FrontLeftClaw.label>
+  <FrontLeftClaw.label>cakar depan kiri</FrontLeftClaw.label>
   <!-- EN: claw -->
-  <FrontLeftClaw.labelShort>claw</FrontLeftClaw.labelShort>
+  <FrontLeftClaw.labelShort>cakar</FrontLeftClaw.labelShort>
   <!-- EN: front right claw -->
-  <FrontRightClaw.label>front right claw</FrontRightClaw.label>
+  <FrontRightClaw.label>cakar depan kanan</FrontRightClaw.label>
   <!-- EN: claw -->
-  <FrontRightClaw.labelShort>claw</FrontRightClaw.labelShort>
+  <FrontRightClaw.labelShort>cakar</FrontRightClaw.labelShort>
 </LanguageData>

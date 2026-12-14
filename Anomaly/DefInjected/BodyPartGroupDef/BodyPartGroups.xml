@@ -1,19 +1,19 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
   <!-- EN: left fin -->
-  <LeftFin.label>left fin</LeftFin.label>
+  <LeftFin.label>sirip kiri</LeftFin.label>
   <!-- EN: fin -->
-  <LeftFin.labelShort>fin</LeftFin.labelShort>
+  <LeftFin.labelShort>sirip</LeftFin.labelShort>
   <!-- EN: left flesh club -->
-  <LeftFleshClub.label>left flesh club</LeftFleshClub.label>
+  <LeftFleshClub.label>pentungan daging kiri</LeftFleshClub.label>
   <!-- EN: flesh club -->
-  <LeftFleshClub.labelShort>flesh club</LeftFleshClub.labelShort>
+  <LeftFleshClub.labelShort>pentungan daging</LeftFleshClub.labelShort>
   <!-- EN: right fin -->
-  <RightFin.label>right fin</RightFin.label>
+  <RightFin.label>sirip kanan</RightFin.label>
   <!-- EN: fin -->
-  <RightFin.labelShort>fin</RightFin.labelShort>
+  <RightFin.labelShort>sirip</RightFin.labelShort>
   <!-- EN: right flesh club -->
-  <RightFleshClub.label>right flesh club</RightFleshClub.label>
+  <RightFleshClub.label>pentungan daging kanan</RightFleshClub.label>
   <!-- EN: flesh club -->
-  <RightFleshClub.labelShort>flesh club</RightFleshClub.labelShort>
+  <RightFleshClub.labelShort>pentungan daging</RightFleshClub.labelShort>
 </LanguageData>

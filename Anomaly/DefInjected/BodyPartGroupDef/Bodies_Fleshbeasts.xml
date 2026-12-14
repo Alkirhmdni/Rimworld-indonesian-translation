@@ -1,25 +1,25 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
   <!-- EN: tentacle -->
-  <FifthTentacle.label>tentacle</FifthTentacle.label>
+  <FifthTentacle.label>tentakel</FifthTentacle.label>
   <!-- EN: tentacle -->
-  <FirstTentacle.label>tentacle</FirstTentacle.label>
+  <FirstTentacle.label>tentakel</FirstTentacle.label>
   <!-- EN: tentacle -->
-  <FourthTentacle.label>tentacle</FourthTentacle.label>
+  <FourthTentacle.label>tentakel</FourthTentacle.label>
   <!-- EN: left spike -->
-  <LeftSpike.label>left spike</LeftSpike.label>
+  <LeftSpike.label>duri kiri</LeftSpike.label>
   <!-- EN: spike -->
-  <LeftSpike.labelShort>spike</LeftSpike.labelShort>
+  <LeftSpike.labelShort>duri</LeftSpike.labelShort>
   <!-- EN: middle spike -->
-  <MiddleSpike.label>middle spike</MiddleSpike.label>
+  <MiddleSpike.label>duri tengah</MiddleSpike.label>
   <!-- EN: spike -->
-  <MiddleSpike.labelShort>spike</MiddleSpike.labelShort>
+  <MiddleSpike.labelShort>duri</MiddleSpike.labelShort>
   <!-- EN: right spike -->
-  <RightSpike.label>right spike</RightSpike.label>
+  <RightSpike.label>duri kanan</RightSpike.label>
   <!-- EN: spike -->
-  <RightSpike.labelShort>spike</RightSpike.labelShort>
+  <RightSpike.labelShort>duri</RightSpike.labelShort>
   <!-- EN: tentacle -->
-  <SecondTentacle.label>tentacle</SecondTentacle.label>
+  <SecondTentacle.label>tentakel</SecondTentacle.label>
   <!-- EN: tentacle -->
-  <ThirdTentacle.label>tentacle</ThirdTentacle.label>
+  <ThirdTentacle.label>tentakel</ThirdTentacle.label>
 </LanguageData>

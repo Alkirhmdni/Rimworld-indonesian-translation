@@ -1,15 +1,15 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
   <!-- EN: Research Expedition -->
-  <ResearchExpedition.label>Research Expedition</ResearchExpedition.label>
+  <ResearchExpedition.label>Ekspedisi Riset</ResearchExpedition.label>
   <!-- EN: A team of scientists. -->
-  <ResearchExpedition.description>A team of scientists.</ResearchExpedition.description>
+  <ResearchExpedition.description>Tim ilmuwan.</ResearchExpedition.description>
   <!-- EN: leader -->
-  <ResearchExpedition.leaderTitle>leader</ResearchExpedition.leaderTitle>
+  <ResearchExpedition.leaderTitle>pemimpin</ResearchExpedition.leaderTitle>
   <!-- EN: {0} from {1} are attacking your {2}. -->
-  <ResearchExpedition.messageDefendersAttacking>{0} from {1} are attacking your {2}.</ResearchExpedition.messageDefendersAttacking>
+  <ResearchExpedition.messageDefendersAttacking>{0} dari {1} menyerang {2} milikmu.</ResearchExpedition.messageDefendersAttacking>
   <!-- EN: colonist -->
-  <ResearchExpedition.pawnSingular>colonist</ResearchExpedition.pawnSingular>
+  <ResearchExpedition.pawnSingular>pemukim</ResearchExpedition.pawnSingular>
   <!-- EN: colonists -->
-  <ResearchExpedition.pawnsPlural>colonists</ResearchExpedition.pawnsPlural>
+  <ResearchExpedition.pawnsPlural>pemukim</ResearchExpedition.pawnsPlural>
 </LanguageData>
