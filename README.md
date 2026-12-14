@@ -14,13 +14,12 @@ Core/        DefInjected/ Keyed/ Strings/
 Royalty/     DefInjected/ Keyed/
 Biotech/     DefInjected/ Keyed/ Strings/
 Odyssey/     DefInjected/ Keyed/
-Ideology/    DefInjected/        (baru berisi entri AncientBridge; terjemahan Ideology belum termasuk)
 LanguageInfo.xml
 LangIcon.png
 ```
 
-Folder **Anomaly** belum termasuk (entri ber-MayRequire Anomaly sengaja tidak disertakan
-di build ini; teksnya tetap tersedia di proyek Odyssey terpisah).
+Folder **Ideology** dan **Anomaly** belum termasuk (entri ber-MayRequire Anomaly
+sengaja tidak disertakan di build ini; teksnya tetap tersedia di proyek Odyssey terpisah).
 
 String yang dipertahankan apa adanya adalah aturan token, fragmen suku kata nama,
 nama diri, istilah teknis/rekaan, dan kata serapan yang sama ejaannya dalam Bahasa Indonesia.
