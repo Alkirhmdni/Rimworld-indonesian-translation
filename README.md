@@ -50,6 +50,10 @@ Jalankan sendiri dengan:
 python3 tools/validate.py
 ```
 
+Template workflow CI ada di `tools/validate.workflow.yml.example`. Untuk
+mengaktifkannya, salin file itu ke `.github/workflows/validate.yml` melalui
+GitHub web atau token dengan scope `workflow`.
+
 Laporan **Generate translation report** bawaan game tidak diklaim di sini karena
 hasilnya bergantung pada versi game, DLC yang aktif, dan mod lain. Jalankan di
 dalam game untuk memeriksa hasil akhir.
@@ -102,7 +106,7 @@ hewan. Game akan memakai fallback untuk entri yang tidak ada.
 ├── Biotech/         # DefInjected/  Keyed/  Strings/
 ├── Odyssey/         # DefInjected/  Keyed/
 ├── About/           # About.xml  Preview.png (metadata mod)
-├── tools/           # validate.py  build_pack.py
+├── tools/           # validate.py  build_pack.py  validate.workflow.yml.example
 ├── LanguageInfo.xml
 ├── LangIcon.png
 ├── README-ID.txt
