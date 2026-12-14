@@ -103,7 +103,6 @@ hewan. Game akan memakai fallback untuk entri yang tidak ada.
 ├── Odyssey/         # DefInjected/  Keyed/
 ├── About/           # About.xml  Preview.png (metadata mod)
 ├── tools/           # validate.py  build_pack.py
-├── .github/         # workflow validasi
 ├── LanguageInfo.xml
 ├── LangIcon.png
 ├── README-ID.txt
@@ -173,7 +172,7 @@ placeholder ada di [**GLOSSARY.md**](GLOSSARY.md).
 
 1. Fork repo ini, lalu buat branch dari `main`.
 2. Kerjakan perubahan di folder DLC yang sesuai (`Core/`, `Royalty/`, `Biotech/`, `Odyssey/`).
-3. Jaga placeholder tetap utuh dan pastikan XML valid.
+3. Jaga placeholder tetap utuh, lalu jalankan `python3 tools/validate.py` sebelum commit.
 4. Uji di dalam game, lalu generate *Translation report* — pastikan tidak ada error baru.
 5. Kirim pull request dengan deskripsi singkat perubahannya. PR kecil per kategori file lebih disukai.
 
