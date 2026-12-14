@@ -1,11 +1,11 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version='1.0' encoding='utf-8'?>
 <LanguageData>
   <!-- EN: blok batu vakum -->
   <BlocksVacstone.label>blok batu vakum</BlocksVacstone.label>
   <!-- EN: Blok batuan vacstone yang dipadatkan yang diambil dari asteroid. -->
   <BlocksVacstone.description>Blok batuan vacstone yang dipadatkan yang diambil dari asteroid.</BlocksVacstone.description>
   <!-- EN: batu vaksin -->
-  <BlocksVacstone.stuffProps.stuffAdjective>batu vaksin</BlocksVacstone.stuffProps.stuffAdjective>
+  <BlocksVacstone.stuffProps.stuffAdjective>batu vakum</BlocksVacstone.stuffProps.stuffAdjective>
   <!-- EN: potongan batu vakum -->
   <ChunkVacstone.label>potongan batu vakum</ChunkVacstone.label>
   <!-- EN: Sebongkah batu. Dapat dipotong menjadi balok batu yang bisa digunakan. -->
@@ -23,7 +23,7 @@
   <!-- EN: Es glasial padat. Itu dapat ditambang dengan relatif mudah. -->
   <SolidIce.description>Es glasial padat. Itu dapat ditambang dengan relatif mudah.</SolidIce.description>
   <!-- EN: batu vaksin -->
-  <Vacstone.label>batu vaksin</Vacstone.label>
+  <Vacstone.label>batu vakum</Vacstone.label>
   <!-- EN: Batuan dan debu yang dipadatkan yang diambil dari asteroid. -->
   <Vacstone.description>Batuan dan debu yang dipadatkan yang diambil dari asteroid.</Vacstone.description>
 </LanguageData>

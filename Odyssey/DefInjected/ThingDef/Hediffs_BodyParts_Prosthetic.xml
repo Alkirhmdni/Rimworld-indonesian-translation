@@ -1,11 +1,11 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version='1.0' encoding='utf-8'?>
 <LanguageData>
   <!-- EN: asisten pilot -->
   <PilotAssistant.label>asisten pilot</PilotAssistant.label>
   <!-- EN: Antarmuka saraf yang menghubungkan otak pilot langsung ke kendaraan, meningkatkan kendali pilot dan kecepatan reaksi. Hanya saja, jangan berpikir untuk jatuh. -->
   <PilotAssistant.description>Antarmuka saraf yang menghubungkan otak pilot langsung ke kendaraan, meningkatkan kendali pilot dan kecepatan reaksi. Hanya saja, jangan berpikir untuk jatuh.</PilotAssistant.description>
   <!-- EN: kelenjar kulit vaksin -->
-  <VacskinGland.label>kelenjar kulit vaksin</VacskinGland.label>
+  <VacskinGland.label>kelenjar kulit vakum</VacskinGland.label>
   <!-- EN: Kelenjar bionik ini melepaskan zat lilin yang membentuk penghalang isolasi pada kulit, mencegah luka bakar akibat vakum namun membatasi pergerakan. Kelenjar ini juga mengatur kadar oksigen darah, memungkinkan kelangsungan hidup lebih lama di ruang hampa. -->
   <VacskinGland.description>Kelenjar bionik ini melepaskan zat lilin yang membentuk penghalang isolasi pada kulit, mencegah luka bakar akibat vakum namun membatasi pergerakan. Kelenjar ini juga mengatur kadar oksigen darah, memungkinkan kelangsungan hidup lebih lama di ruang hampa.</VacskinGland.description>
 </LanguageData>

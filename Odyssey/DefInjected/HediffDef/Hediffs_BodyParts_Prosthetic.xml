@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version='1.0' encoding='utf-8'?>
 <LanguageData>
   <!-- EN: asisten pilot -->
   <PilotAssistant.label>asisten pilot</PilotAssistant.label>
@@ -13,9 +13,9 @@
   <!-- EN: katalis perasaan -->
   <SentienceCatalyst.labelNoun>katalis perasaan</SentienceCatalyst.labelNoun>
   <!-- EN: kelenjar kulit vaksin -->
-  <VacskinGland.label>kelenjar kulit vaksin</VacskinGland.label>
+  <VacskinGland.label>kelenjar kulit vakum</VacskinGland.label>
   <!-- EN: Kelenjar vaksin yang terpasang. Melepaskan zat lilin yang membentuk penghalang isolasi pada kulit, mencegah luka bakar akibat vakum namun membatasi pergerakan. Kelenjar ini juga mengatur kadar oksigen darah, memungkinkan kelangsungan hidup lebih lama di ruang hampa. -->
-  <VacskinGland.description>Kelenjar vaksin yang terpasang. Melepaskan zat lilin yang membentuk penghalang isolasi pada kulit, mencegah luka bakar akibat vakum namun membatasi pergerakan. Kelenjar ini juga mengatur kadar oksigen darah, memungkinkan kelangsungan hidup lebih lama di ruang hampa.</VacskinGland.description>
+  <VacskinGland.description>Kelenjar vakum yang terpasang. Melepaskan zat lilin yang membentuk penghalang isolasi pada kulit, mencegah luka bakar akibat vakum namun membatasi pergerakan. Kelenjar ini juga mengatur kadar oksigen darah, memungkinkan kelangsungan hidup lebih lama di ruang hampa.</VacskinGland.description>
   <!-- EN: kelenjar kulit vaksin -->
-  <VacskinGland.labelNoun>kelenjar kulit vaksin</VacskinGland.labelNoun>
+  <VacskinGland.labelNoun>kelenjar kulit vakum</VacskinGland.labelNoun>
 </LanguageData>

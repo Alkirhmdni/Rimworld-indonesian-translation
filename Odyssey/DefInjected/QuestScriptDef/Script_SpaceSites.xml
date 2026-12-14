@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version='1.0' encoding='utf-8'?>
 <LanguageData>
   <!-- EN:
     <li>questDescription->[discoveryMethod] lokasi platform orbital yang ditinggalkan. kamu tidak mendeteksi tanda-tanda kehidupan.\n\nkamu dapat menerobos masuk untuk mendapatkan jarahan di dalamnya, tetapi platform tersebut mungkin memiliki sistem pertahanan.\n\nkamu dapat melakukan perjalanan ke lokasi orbit menggunakan kapal gravitasi, angkutan, atau pod transportasi.</li>
@@ -184,7 +184,7 @@
     <li>mechanoid-&gt;sabit</li>
     <li>mechanoid-&gt;lancer</li>
     <li>mechanoid-&gt;lipan</li>
-    <li>mechanoid-&gt;cyclop</li>
+    <li>mechanoid-&gt;cyclops</li>
   </OpportunitySite_MechanoidPlatform.questNameRules.rulesStrings>
   <!-- EN: kamu telah menemukan -->
   <OpportunitySite_MechanoidPlatform.root.nodes.IsSet.elseNode.nodes.Set.value.slateRef>kamu telah menemukan</OpportunitySite_MechanoidPlatform.root.nodes.IsSet.elseNode.nodes.Set.value.slateRef>

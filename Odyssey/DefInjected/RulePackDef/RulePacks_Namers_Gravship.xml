@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version='1.0' encoding='utf-8'?>
 <LanguageData>
   <NamerGravship.rulePack.rulesStrings>
     <li>r_name(p=2)-&gt;[narrative_name]</li>
@@ -67,7 +67,7 @@
     <li>greekmyth_noun-&gt;helios</li>
     <li>greekmyth_noun-&gt;Achilles</li>
     <li>greekmyth_noun-&gt;sirene</li>
-    <li>greekmyth_noun-&gt;cyclop</li>
+    <li>greekmyth_noun-&gt;cyclops</li>
     <li>greekmyth_noun-&gt;medusa</li>
     <li>greekmyth_noun-&gt;gorgon</li>
     <li>bird-&gt;elang</li>

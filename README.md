@@ -136,6 +136,9 @@ lalu restart game.
 
 ## Catatan terjemahan
 
+Glosarium lengkap (Core, Royalty, Biotech, Odyssey), aturan gaya bahasa, dan
+placeholder ada di [**GLOSSARY.md**](GLOSSARY.md).
+
 - Sapaan pemain memakai **“kamu”** (bukan “Anda”), sesuai glosarium proyek.
 - Label UI ditulis huruf kecil di awal tanpa titik akhir; deskripsi dan surat memakai kalimat lengkap.
 - Placeholder **tidak boleh diubah**: `{0}`, `{PAWN_nameDef}`, `[token]`, `\n`, dan markup
