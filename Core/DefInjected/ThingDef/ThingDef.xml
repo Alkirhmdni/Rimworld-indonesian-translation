@@ -204,7 +204,7 @@
   <Beer.description>Minuman pertama selain air yang pernah dikonsumsi umat manusia. Bir mungkin terasa enak, tetapi efek utamanya adalah memabukkan. Konsumsi berlebihan dapat menyebabkan pemadaman alkohol dan, seiring waktu, kecanduan.</Beer.description>
   <Beer.ingestible.ingestCommandString>Minum {0}</Beer.ingestible.ingestCommandString>
   <Beer.ingestible.ingestReportString>Meminum {0}.</Beer.ingestible.ingestReportString>
-  <Beer.label>beer</Beer.label>
+  <Beer.label>bir</Beer.label>
   <Beer.tools.0.label>bottle</Beer.tools.0.label>
   <Beer.tools.1.label>leher</Beer.tools.1.label>
   <BiofuelRefinery.description>Memurnikan bahan biologis seperti kayu atau bagian tanaman menjadi bahan bakar kimia.</BiofuelRefinery.description>
@@ -333,7 +333,7 @@
   <Couch.description>Kursi lebar untuk dua orang dengan bantalan yang sangat nyaman. Cocok untuk ruang rekreasi mewah atau sudut baca yang hangat.</Couch.description>
   <Couch.label>sofa</Couch.label>
   <Cougar.description>Salah satu kucing paling berbahaya, cougars adalah pemburu soliter dengan gigi dan cakar yang panjang dan tajam. Mereka mengintai mangsanya dari posisi tersembunyi sebelum menerkam.\n\nMeskipun manusia tidak menjalani pola makan normal, mereka tidak akan menolak makanan dari daging manusia yang rentan.</Cougar.description>
-  <Cougar.label>cougar</Cougar.label>
+  <Cougar.label>puma</Cougar.label>
   <Cougar.tools.0.label>left claw</Cougar.tools.0.label>
   <Cougar.tools.0.labelNoLocation>claw</Cougar.tools.0.labelNoLocation>
   <Cougar.tools.1.label>benar claw</Cougar.tools.1.label>
@@ -373,7 +373,7 @@
   <Donkey.tools.2.label>kuku kanan</Donkey.tools.2.label>
   <Donkey.tools.2.labelNoLocation>kuku</Donkey.tools.2.labelNoLocation>
   <Door.description>Membagi kamar. pintu sederhana harus dibuka secara manual, yang memperlambat orang. Besarnya perlambatan tergantung pada bahan apa pintu itu dibuat.</Door.description>
-  <Door.label>door</Door.label>
+  <Door.label>pintu</Door.label>
   <DoubleBed.description>Ranjang ganda sederhana yang muat untuk dua orang.</DoubleBed.description>
   <DoubleBed.label>ranjang ganda</DoubleBed.label>
   <DoubleSleepingSpot.description>Menetapkan lokasi di tanah tempat dua orang harus tidur bersama. Tidak nyaman.</DoubleSleepingSpot.description>
@@ -439,7 +439,7 @@
   <FenceGate.label>gerbang pagar</FenceGate.label>
   <FermentingBarrel.description>Tong untuk memfermentasi larutan malt mentah menjadi bir.</FermentingBarrel.description>
   <FermentingBarrel.label>tong fermentasi</FermentingBarrel.label>
-  <Filth_Dirt.label>dirt</Filth_Dirt.label>
+  <Filth_Dirt.label>kotoran</Filth_Dirt.label>
   <Filth_Fuel.description>Genangan bahan bakar kimia yang mudah terbakar.</Filth_Fuel.description>
   <Fire.label>api</Fire.label>
   <FirefoamPopper.comps.1.useLabel>Aktifkan {0_label}</FirefoamPopper.comps.1.useLabel>
@@ -627,7 +627,7 @@
   <LabradorRetriever.tools.1.labelNoLocation>cakar</LabradorRetriever.tools.1.labelNoLocation>
   <LabradorRetriever.tools.3.label>kepala</LabradorRetriever.tools.3.label>
   <Leather_Plain.description>Kulit disamak, dikeringkan, dikikis. Bahan tradisional yang baik untuk membuat pakaian dan tas.</Leather_Plain.description>
-  <Leather_Plain.label>plainleather</Leather_Plain.label>
+  <Leather_Plain.label>kulit polos</Leather_Plain.label>
   <LongRangeMineralScanner.description>Unit sensor yang digunakan peneliti untuk memindai dan mendeteksi jenis mineral tertentu di seluruh planet. Peluang menemukannya bergantung pada kemampuan penelitian operator. Sensor ini dapat diatur untuk menargetkan jenis sumber daya tertentu dan mengonsumsi banyak listrik. Setelah menemukan sumber daya, kamu harus bepergian ke sana untuk mengambilnya.</LongRangeMineralScanner.description>
   <LongRangeMineralScanner.label>pemindai mineral jarak jauh</LongRangeMineralScanner.label>
   <Luciferium.description>Racikan mekanit yang sangat meningkatkan fungsi tubuh. Seiring waktu, racikan ini bahkan dapat menyembuhkan luka lama yang telah berparut atau kerusakan otak, tetapi tidak dapat menumbuhkan kembali anggota tubuh yang hilang. Sayangnya, tanpa efek penstabil dari dosis rutin setiap lima atau enam hari, mekanit akan kehilangan kohesi, menyebabkan amukan liar tanpa henti dan akhirnya kematian.\n\nSetelah dosis pertama, mekanit tidak akan pernah bisa dikeluarkan lagi.\n\nDi dunia urban, luciferium disebut 'Tawaran Iblis'. Banyak orang terpaksa membunuh teman mereka saat tak lagi menemukan pil merah menggoda ini.</Luciferium.description>
@@ -745,7 +745,7 @@
   <OrnateDoor.description>Membatasi ruangan. Pintu besar dan berat ini berukir rumit serta dihiasi emas, dan memerlukan dinding di sisinya agar dapat berfungsi.</OrnateDoor.description>
   <OrnateDoor.label>pintu berukir</OrnateDoor.label>
   <Ostrich.description>Spesies burung terbesar yang belum dimodifikasi, burung unta dikenal karena larinya yang cepat, telurnya yang besar, dan tendangannya yang kuat. Ia mudah marah.</Ostrich.description>
-  <Ostrich.label>ostrich</Ostrich.label>
+  <Ostrich.label>burung unta</Ostrich.label>
   <Ostrich.tools.0.label>claws</Ostrich.tools.0.label>
   <Ostrich.tools.1.label>beak</Ostrich.tools.1.label>
   <Ostrich.tools.2.label>kepala</Ostrich.tools.2.label>
@@ -793,7 +793,7 @@
   <Plant_Chokevine.description>Rumpun sulur berduri mirip tali yang saling melilit rapat di tanah. Tanaman pencekik sangat memperlambat siapa pun yang melintasinya. Berbagai suku secara terpisah mengembangkan cerita bahwa tanaman ini mencekik anak-anak pada malam hari, sebagai cara menakut-nakuti mereka agar pulang sebelum gelap.</Plant_Chokevine.description>
   <Plant_Chokevine.label>tanaman pencekik</Plant_Chokevine.label>
   <Plant_Dandelion.description>Bunga kuning kecil yang tumbuh dalam kelompok besar. Meskipun sering dianggap sebagai gulma, bunga dandelion yang sedang mekar cukup indah.</Plant_Dandelion.description>
-  <Plant_Dandelion.label>dandelions</Plant_Dandelion.label>
+  <Plant_Dandelion.label>dandelion</Plant_Dandelion.label>
   <Plant_Daylily.description>Bunga budidaya berkelopak lebar dan berumur pendek. Bunga lili siang sangat indah, tetapi harus sering ditanam ulang.</Plant_Daylily.description>
   <Plant_Daylily.label>lili siang</Plant_Daylily.label>
   <Plant_Grass.description>Rumput liar. Tumbuh di mana saja yang mendapat sedikit cahaya dan memiliki tanah yang cukup subur.</Plant_Grass.description>
@@ -930,7 +930,7 @@
   <Spelopede.tools.0.label>cakar kepala</Spelopede.tools.0.label>
   <Spelopede.tools.1.label>kepala</Spelopede.tools.1.label>
   <Squirrel.description>Salah satu dari sekian banyak spesies hewan pengerat tangguh yang mengikuti umat manusia di mana pun ia menyebar. Tupai dibedakan dari ekornya yang lebat, yang mereka gunakan sebagai payung saat cuaca buruk.</Squirrel.description>
-  <Squirrel.label>squirrel</Squirrel.label>
+  <Squirrel.label>tupai</Squirrel.label>
   <Squirrel.tools.0.label>left claw</Squirrel.tools.0.label>
   <Squirrel.tools.0.labelNoLocation>claw</Squirrel.tools.0.labelNoLocation>
   <Squirrel.tools.1.label>benar claw</Squirrel.tools.1.label>
@@ -1268,7 +1268,7 @@
   <MealLavish_Meat.description>Karya seni kuliner, makanan ini memuji tubuh, pikiran, dan jiwa.</MealLavish_Meat.description>
   <MealLavish_Meat.label>makanan mewah daging</MealLavish_Meat.label>
   <Kibble.description>Pakan hewan yang terbuat dari campuran daging dan tumbuhan. Manusia dapat memakannya, tetapi mereka sangat, sangat tidak suka.</Kibble.description>
-  <Kibble.label>kibble</Kibble.label>
+  <Kibble.label>pelet</Kibble.label>
   <Pemmican.description>Campuran halus yang dirawat dari lemak dan makanan tumbuhan. Rasanya bland, tetapi tidak menakutkan. Ini bertahan lama.</Pemmican.description>
   <Pemmican.label>pemmikan</Pemmican.label>
   <RawPotatoes.description>Kentang mentah.</RawPotatoes.description>
@@ -1282,7 +1282,7 @@
   <RawCorn.description>Jagung mentah.</RawCorn.description>
   <RawCorn.label>jagung</RawCorn.label>
   <RawBerries.description>Berbagai jenis berries. Enak dimakan, bahkan saat mentah.</RawBerries.description>
-  <RawBerries.label>berries</RawBerries.label>
+  <RawBerries.label>buah beri</RawBerries.label>
   <Hay.description>Rumput dan tunas kaya nutrisi, dipanen dan dipadatkan untuk penyimpanan. Jerami adalah pakan hewan yang baik, tetapi tidak dapat dimakan manusia.</Hay.description>
   <Hay.label>jerami</Hay.label>
   <RawHops.description>Chops mentah. Agen pengawet dan pemanis yang diperlukan untuk membuat bir.</RawHops.description>
@@ -1353,11 +1353,11 @@
   <Apparel_TribalHeaddress.description>Pakaian adat tradisional yang elegan, seringkali dengan arti agama. Meningkatkan dampak sosial.</Apparel_TribalHeaddress.description>
   <Apparel_TribalHeaddress.label>toupet suku</Apparel_TribalHeaddress.label>
   <Apparel_Tuque.description>Topi lunak dan tebal. Sangat baik untuk tetap hangat di musim dingin.</Apparel_Tuque.description>
-  <Apparel_Tuque.label>tuque</Apparel_Tuque.label>
+  <Apparel_Tuque.label>topi kupluk</Apparel_Tuque.label>
   <Apparel_WarMask.description>Topi perang yang artistik menakutkan. Ini menyembunyikan wajah pemakainya dan membuat mereka lebih percaya diri.</Apparel_WarMask.description>
   <Apparel_WarMask.label>topi perang</Apparel_WarMask.label>
   <Apparel_WarVeil.description>Sepotong kain yang menutupi wajah pemakainya.</Apparel_WarVeil.description>
-  <Apparel_WarVeil.label>veil</Apparel_WarVeil.label>
+  <Apparel_WarVeil.label>cadar</Apparel_WarVeil.label>
   <Apparel_SimpleHelmet.description>Helm sederhana yang memberikan perlindungan sedang terhadap serangan tajam. Tidak efektif terhadap basi.</Apparel_SimpleHelmet.description>
   <Apparel_SimpleHelmet.label>helm sederhana</Apparel_SimpleHelmet.label>
   <Apparel_AdvancedHelmet.description>Helm pertarungan ringan dengan desain kompleks, dilapis dengan plasteel. Tidak efektif terhadap basi.</Apparel_AdvancedHelmet.description>
@@ -1369,7 +1369,7 @@
   <Apparel_PsychicFoilHelmet.description>Helm tipis yang berisi lembaran foil yang disesuaikan untuk menyerap psikis. Mengurangi dampak p</Apparel_PsychicFoilHelmet.description>
   <Apparel_PsychicFoilHelmet.label>helm foil psikis</Apparel_PsychicFoilHelmet.label>
   <Apparel_HatHood.description>Topi hujan yang dibungkus yang menutupi kepala dan telinga.</Apparel_HatHood.description>
-  <Apparel_HatHood.label>hood</Apparel_HatHood.label>
+  <Apparel_HatHood.label>tudung</Apparel_HatHood.label>
   <Apparel_ClothMask.description>Sepotong kain yang menutupi mulut dan hidung pemakainya dengan beberapa lapis tekstil. Masker ini sangat efektif mengurangi efek racun lingkungan.</Apparel_ClothMask.description>
   <Apparel_ClothMask.label>masker wajah</Apparel_ClothMask.label>
   <SmokeleafLeaves.description>Daun cut tanaman smokeleaf mentah. Dapat digulung menjadi rokok dapat merokok di tempat crafting.</SmokeleafLeaves.description>
@@ -1707,7 +1707,7 @@
   <Deer.tools.2.label>gigi</Deer.tools.2.label>
   <Deer.tools.3.label>kepala</Deer.tools.3.label>
   <Gazelle.description>Antelop kecil yang sangat cepat, terkenal karena lompatannya yang menakjubkan jauhnya.</Gazelle.description>
-  <Gazelle.label>gazelle</Gazelle.label>
+  <Gazelle.label>gazel</Gazelle.label>
   <Gazelle.tools.0.label>kuku kiri</Gazelle.tools.0.label>
   <Gazelle.tools.0.labelNoLocation>kuku</Gazelle.tools.0.labelNoLocation>
   <Gazelle.tools.1.label>kuku kanan</Gazelle.tools.1.label>

@@ -2,7 +2,7 @@
 <LanguageData>
   <AIProgrammer22.description>[PAWN_nameDef] bergabung dengan divisi robotika militer untuk mengembangkan AI tempur yang lebih cerdas.\n\nSelama bertugas di sana, [PAWN_pronoun] tak pernah berbicara dengan manusia lain. [PAWN_pronoun] menghabiskan seluruh waktunya berbincang dengan AI yang sedang dikembangkannya.</AIProgrammer22.description>
   <AIProgrammer22.title>programmer AI</AIProgrammer22.title>
-  <AIProgrammer22.titleShort>programmer</AIProgrammer22.titleShort>
+  <AIProgrammer22.titleShort>pemrogram</AIProgrammer22.titleShort>
   <AIResearcher94.description>[PAWN_nameDef] adalah peneliti ternama di bidang kecerdasan buatan, robotika, dan holografi interaktif. Persahabatan dengan pikiran buatan yang diciptakan [PAWN_pronoun] membuat [PAWN_objective] percaya diri untuk berinteraksi dengan orang sungguhan. Tak lama kemudian, [PAWN_pronoun] unggul dalam komunikasi interpersonal.</AIResearcher94.description>
   <AIResearcher94.title>peneliti AI</AIResearcher94.title>
   <AIResearcher94.titleShort>peneliti</AIResearcher94.titleShort>
@@ -152,7 +152,7 @@
   <Athlete47.titleShort>atlet</Athlete47.titleShort>
   <AwkwardNerd48.description>Mesin selalu membuat [PAWN_nameDef] terpesona. Waktu [PAWN_possessive] dihabiskan untuk mempelajari robotika dan holografi. [PAWN_pronoun] lebih suka ditemani ciptaan ilmiah [PAWN_possessive] daripada orang lain.</AwkwardNerd48.description>
   <AwkwardNerd48.title>nerd canggung</AwkwardNerd48.title>
-  <AwkwardNerd48.titleShort>nerd</AwkwardNerd48.titleShort>
+  <AwkwardNerd48.titleShort>kutu buku</AwkwardNerd48.titleShort>
   <BanditLeader74.description>[PAWN_nameDef] menanjak dalam organisasi kriminal hingga akhirnya memimpin salah satu kelompok bandit mereka yang paling terpencil. Anjing [PAWN_possessive], Rest, selalu berada di sisinya.</BanditLeader74.description>
   <BanditLeader74.title>pemimpin bandit</BanditLeader74.title>
   <BanditLeader74.titleShort>bandit</BanditLeader74.titleShort>
@@ -160,7 +160,7 @@
   <BanishedSoldier85.title>prajurit terbuang</BanishedSoldier85.title>
   <BanishedSoldier85.titleShort>buronan</BanishedSoldier85.titleShort>
   <Bartender62.description>[PAWN_nameDef] bekerja sebagai bartender di tempat usaha yang kumuh. Pekerjaan itu terdiri atas meracik minuman, berdiplomasi, dan menghajar orang.</Bartender62.description>
-  <Bartender62.title>bartender</Bartender62.title>
+  <Bartender62.title>pelayan bar</Bartender62.title>
   <Bartender62.titleShort>pelayan bar</Bartender62.titleShort>
   <BattleMechanic27.description>[PAWN_nameDef] adalah tentara bayaran yang terobsesi dengan teknologi di sistem pada era fusi awal.\n\n[PAWN_pronoun] sangat terobsesi mengumpulkan perlengkapan yang tepat dan sering memodifikasi sendiri peralatannya dengan rancangan orisinal.</BattleMechanic27.description>
   <BattleMechanic27.title>mekanik tempur</BattleMechanic27.title>
@@ -386,7 +386,7 @@
   <ComputerEngineer36.titleShort>insinyur</ComputerEngineer36.titleShort>
   <ComputerGeek62.description>[PAWN_nameDef] menghabiskan sebagian besar masa kecil [PAWN_possessive] di depan komputer [PAWN_possessive], terus mengetik sampai lupa waktu makan.\n\n[PAWN_pronoun] hanya tertarik pada satu hal: meretas protokol keamanan tidur krio.</ComputerGeek62.description>
   <ComputerGeek62.title>geek komputer</ComputerGeek62.title>
-  <ComputerGeek62.titleShort>geek</ComputerGeek62.titleShort>
+  <ComputerGeek62.titleShort>kutu buku</ComputerGeek62.titleShort>
   <ConArtist80.description>[PAWN_nameDef] tak pernah menghasilkan apa pun sepanjang hidupnya. Namun, [PAWN_pronoun] memang berbakat membuat orang lain memberikan hasil karya mereka kepada [PAWN_objective].</ConArtist80.description>
   <ConArtist80.title>penipu</ConArtist80.title>
   <ConArtist80.titleShort>penipu</ConArtist80.titleShort>
@@ -737,7 +737,7 @@
   <GlitterworldKid85.titleShort>anak gemerlap</GlitterworldKid85.titleShort>
   <GlitterworldNerd20.description>[PAWN_nameDef] menyukai teknologi sejak [PAWN_pronoun] lahir. [PAWN_pronoun] memiliki teman mekanoid yang coba [PAWN_pronoun] modifikasi.\n\nObsesi [PAWN_possessive] pada teknologi membuat [PAWN_pronoun] tak pernah menghargai seni atau kebudayaan.</GlitterworldNerd20.description>
   <GlitterworldNerd20.title>nerd dunia gemerlap</GlitterworldNerd20.title>
-  <GlitterworldNerd20.titleShort>nerd</GlitterworldNerd20.titleShort>
+  <GlitterworldNerd20.titleShort>kutu buku</GlitterworldNerd20.titleShort>
   <GlitterworldRoyal24.description>[PAWN_nameDef] tumbuh dalam keluarga kerajaan dunia gemerlap. Sejak kecil, [PAWN_pronoun] dipersiapkan untuk menikah dengan anggota keluarga kerajaan dari planet lain.\n\nSayangnya, gigi [PAWN_possessive] yang tidak rata membuat [PAWN_objective] tidak menarik bagi calon pasangan, sehingga [PAWN_pronoun] menjadi getir dan penuh kebencian.</GlitterworldRoyal24.description>
   <GlitterworldRoyal24.title>bangsawan dunia gemerlap</GlitterworldRoyal24.title>
   <GlitterworldRoyal24.titleShort>keturunan kerajaan</GlitterworldRoyal24.titleShort>
@@ -825,8 +825,8 @@
   <Hunter73.title>pemburu</Hunter73.title>
   <Hunter73.titleShort>pemburu</Hunter73.titleShort>
   <Hunter74.description>[PAWN_nameDef] melacak, menjebak, dan membunuh hewan untuk diambil daging dan kulitnya.\n\n[PAWN_nameDef] menggunakan senjata jarak jauh dan jarak dekat. Terkadang, [PAWN_pronoun] berburu bersama binatang.</Hunter74.description>
-  <Hunter74.title>hunter</Hunter74.title>
-  <Hunter74.titleShort>hunter</Hunter74.titleShort>
+  <Hunter74.title>pemburu</Hunter74.title>
+  <Hunter74.titleShort>pemburu</Hunter74.titleShort>
   <Hunter89.description>[PAWN_nameDef] berburu hewan liar untuk membantu menyediakan makanan bagi masyarakat [PAWN_possessive]. Saat masa sulit, orang-orang mengandalkan [PAWN_objective] untuk membantu mereka melewati musim paceklik.</Hunter89.description>
   <Hunter89.title>pemburu</Hunter89.title>
   <Hunter89.titleShort>pemburu</Hunter89.titleShort>
@@ -907,7 +907,7 @@
   <LanguageAnalyst27.titleShort>ahli bahasa</LanguageAnalyst27.titleShort>
   <LazyProgrammer3.description>[PAWN_nameDef] mengembangkan perangkat lunak secara mandiri yang mampu bersaing dengan perusahaan-perusahaan lokal di dunia urban.\n\nCara [PAWN_possessive] yang meragukan secara hukum membuat jumlah tuduhan pencurian kekayaan intelektual yang belum terpecahkan terus bertambah.</LazyProgrammer3.description>
   <LazyProgrammer3.title>programmer malas</LazyProgrammer3.title>
-  <LazyProgrammer3.titleShort>programmer</LazyProgrammer3.titleShort>
+  <LazyProgrammer3.titleShort>pemrogram</LazyProgrammer3.titleShort>
   <LivestockFarmer8.description>[PAWN_nameDef] mengelola peternakan hewan. [PAWN_pronoun] menganalisis genetika hewan, jenis pakan, metode kelahiran dan penyembelihan, serta tren harga untuk mengoptimalkan pemeliharaan kawanan besar.</LivestockFarmer8.description>
   <LivestockFarmer8.title>peternak ternak</LivestockFarmer8.title>
   <LivestockFarmer8.titleShort>peternak</LivestockFarmer8.titleShort>
@@ -1519,7 +1519,7 @@
   <SonOfAHuntress75.titleShort>pemburu</SonOfAHuntress75.titleShort>
   <SpaceBartender0.description>[PAWN_nameDef] menjadi bartender di stasiun antariksa. [PAWN_pronoun] bergaul dan berteman dengan banyak orang asing.\n\nSeiring waktu, [PAWN_nameDef] memanfaatkan pengetahuan tentang tanaman herbal untuk meracik minuman aneh bagi para pelanggannya.</SpaceBartender0.description>
   <SpaceBartender0.title>bartender antariksa</SpaceBartender0.title>
-  <SpaceBartender0.titleShort>bartender</SpaceBartender0.titleShort>
+  <SpaceBartender0.titleShort>pelayan bar</SpaceBartender0.titleShort>
   <SpaceCadet77.description>Tumbuh di dunia pertanian pedesaan nyaris tak memberi kesempatan untuk mencari kegembiraan dan petualangan. Karena itu, saat Armada Kerajaan membuka program rekrutmen di planet asal [PAWN_possessive], [PAWN_nameDef] meletakkan cangkul dan alat penggiring ternak [PAWN_possessive] lalu mengangkat senjata demi mahkota.\n\n[PAWN_pronoun] bertugas di kapal superperusak antarplanet HMS Thunder-Child.</SpaceCadet77.description>
   <SpaceCadet77.title>kadet antariksa</SpaceCadet77.title>
   <SpaceCadet77.titleShort>kadet</SpaceCadet77.titleShort>
@@ -1668,8 +1668,8 @@
   <Straggler71.title>anak yang tertinggal</Straggler71.title>
   <Straggler71.titleShort>tertinggal</Straggler71.titleShort>
   <Streamer52.description>[PAWN_nameDef] bekerja sebagai streamer permainan video dan terkenal dengan tiruan serta lelucon tentang monyet.\n\nPandemi memaksa [PAWN_objective] menjalani tidur krio selama beberapa tahun. Saat [PAWN_possessive] tertidur, [PAWN_pronoun] diluncurkan dalam misi diplomatik antarbintang. Tak seorang pun pernah mendengar kabarnya lagi.</Streamer52.description>
-  <Streamer52.title>Streamer</Streamer52.title>
-  <Streamer52.titleShort>Streamer</Streamer52.titleShort>
+  <Streamer52.title>penyiar</Streamer52.title>
+  <Streamer52.titleShort>penyiar</Streamer52.titleShort>
   <StreetChild4.description>Ibu [PAWN_nameDef] yang kecanduan narkoba meninggal dan menjadikan [PAWN_objective] yatim piatu sejak kecil. Demi bertahan hidup, [PAWN_pronoun] terpaksa mencuri dan, jika perlu, menjajakan diri. Saat [PAWN_nameDef] tertangkap mencuri dari gereja, seorang pendeta perempuan melihat anak yang terluka tetapi cerdas, lalu mengasuh [PAWN_objective] dan memberi [PAWN_objective] kesempatan kedua.</StreetChild4.description>
   <StreetChild4.title>anak jalanan</StreetChild4.title>
   <StreetChild4.titleShort>jalanan</StreetChild4.titleShort>
@@ -1795,7 +1795,7 @@
   <TribalThunderer45.titleShort>penembak</TribalThunderer45.titleShort>
   <TribeChild40.description>[PAWN_nameDef] tumbuh di sebuah suku, berlarian di sekitar desa, berpindah bersama kawanan muffalo, dan mempelajari keterampilan penting dari orang tua [PAWN_possessive].\n\n[PAWN_pronoun] tidak pernah belajar membaca dan tidak pernah melihat mesin selain reruntuhan kuno.</TribeChild40.description>
   <TribeChild40.title>anak suku</TribeChild40.title>
-  <TribeChild40.titleShort>tribal</TribeChild40.titleShort>
+  <TribeChild40.titleShort>suku</TribeChild40.titleShort>
   <TurtleHerder41.description>[PAWN_nameDef] lahir dalam keluarga pemukim yang memiliki kawanan penyu kesayangan; penyu-penyu itu melindungi mereka dengan menahan tembakan para perampok.\n\nSejak kecil, [PAWN_pronoun] dipercaya untuk mengurus penyu-penyu itu. [PAWN_pronoun] berhasil mengembangbiakkan mereka—terlalu berhasil. Kawanan penyu yang sangat besar menghabiskan semua sumber makanan dan menghancurkan ekosistem setempat.</TurtleHerder41.description>
   <TurtleHerder41.title>penggembala penyu</TurtleHerder41.title>
   <TurtleHerder41.titleShort>penggembala</TurtleHerder41.titleShort>
@@ -1870,7 +1870,7 @@
   <VatgrownSlavegirl8.titleShort>budak perempuan</VatgrownSlavegirl8.titleShort>
   <VatgrownSoldier8.description>[PAWN_nameDef] tidak dibuat sebagai orang, tapi sebagai alat penghancur. Tumbuh di fasilitas senjata biologis dan diajarkan pertarungan selama pertumbuhan [PAWN_possessive] yang dipercepat, [PAWN_nameDef] masih memiliki kecenderungan untuk bertarung dalam segala jenis dan keengganan untuk melakukan kontak dengan manusia.</VatgrownSoldier8.description>
   <VatgrownSoldier8.title>prajurit tabung</VatgrownSoldier8.title>
-  <VatgrownSoldier8.titleShort>vatgrown</VatgrownSoldier8.titleShort>
+  <VatgrownSoldier8.titleShort>tabung</VatgrownSoldier8.titleShort>
   <VengefulExplorer54.description>Sebagai pengembara ganas tanpa tempat tinggal, [PAWN_nameDef] dan ayahnya bertempur di banyak pertempuran selama ratusan tahun. [PAWN_pronoun] tumbuh menjadi petarung berpengalaman dan penembak jitu.\n\nSetelah ayahnya tewas dalam pertempuran, [PAWN_nameDef] mulai menjelajahi bintang-bintang seorang diri untuk mencari pembunuh ayahnya dan membalas dendam.</VengefulExplorer54.description>
   <VengefulExplorer54.title>penjelajah pendendam</VengefulExplorer54.title>
   <VengefulExplorer54.titleShort>penjelajah</VengefulExplorer54.titleShort>
@@ -1992,10 +1992,10 @@
   <Gigolo30.titleShortFemale>kurtilas</Gigolo30.titleShortFemale>
   <SpaceMarine16.description>[PAWN_nameDef] adalah seorang prajurit di armada Imperial. Tugas [PAWN_possessive] adalah menembus bintang musuh dan menegakkan kehormatan Samrajya.</SpaceMarine16.description>
   <SpaceMarine16.title>marine angkasa</SpaceMarine16.title>
-  <SpaceMarine16.titleShort>marine</SpaceMarine16.titleShort>
+  <SpaceMarine16.titleShort>marinir</SpaceMarine16.titleShort>
   <Assassin20.description>[PAWN_nameDef] adalah seorang assassin profesional. [PAWN_pronoun] dingin, menghitung, dan membuat pembunuh yang baik.</Assassin20.description>
-  <Assassin20.title>assassin</Assassin20.title>
-  <Assassin20.titleShort>assassin</Assassin20.titleShort>
+  <Assassin20.title>asasin</Assassin20.title>
+  <Assassin20.titleShort>asasin</Assassin20.titleShort>
   <Newborn79.description>[PAWN_nameDef] adalah bayi. Kehidupan [PAWN_possessive] berputar sekitar susu dan tidur siang.</Newborn79.description>
   <Newborn79.title>bayi baru lahir</Newborn79.title>
   <Newborn79.titleShort>bayi baru lahir</Newborn79.titleShort>
@@ -2223,7 +2223,7 @@
   <NathanCustomChildhood.titleShort>anak gua</NathanCustomChildhood.titleShort>
   <OskarCustomAdulthood.description>[PAWN_nameDef] merancang modifikasi tempur untuk tentara garis depan.\n\nSuatu malam, dalam mimpi buruk, [PAWN_nameDef] dihadapkan pada semua pria dan wanita yang terbunuh oleh karya [PAWN_possessive]. [PAWN_pronoun] memutuskan untuk melakukan perjalanan ke dunia pinggiran dan menggunakan keterampilan [PAWN_possessive] untuk kebaikan.</OskarCustomAdulthood.description>
   <OskarCustomAdulthood.title>perancang mod</OskarCustomAdulthood.title>
-  <OskarCustomAdulthood.titleShort>modder</OskarCustomAdulthood.titleShort>
+  <OskarCustomAdulthood.titleShort>pembuat mod</OskarCustomAdulthood.titleShort>
   <OskarCustomChildhood.description>[PAWN_nameDef] lahir di tepi gelap dunia kota yang terkunci pasang surut. Setelah sebuah pertengkaran, ayahnya menjual [PAWN_objective] kepada penguasa distrik setempat sebagai seniman budak.\n\nDipaksa menciptakan seni atau dihukum, [PAWN_pronoun] menarik diri dan menjadi tidak mampu membangun hubungan dengan orang lain.</OskarCustomChildhood.description>
   <OskarCustomChildhood.title>budak seni</OskarCustomChildhood.title>
   <OskarCustomChildhood.titleShort>seniman</OskarCustomChildhood.titleShort>

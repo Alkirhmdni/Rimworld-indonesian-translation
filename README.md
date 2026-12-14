@@ -63,7 +63,9 @@ dalam game untuk memeriksa hasil akhir.
 Sebagian entri memang sama dengan bahasa Inggris dan bukan kekurangan terjemahan:
 format seperti `{0} {1}`, singkatan, nama diri, nama model mekanoid, dan kata serapan
 seperti *normal*, *total*, *ultra*. Jumlahnya dapat dihitung ulang dari repo:
-**104 entri Keyed** dan **291 entri DefInjected**.
+**104 entri Keyed** dan **254 entri DefInjected**. Sisanya sebagian besar nama diri,
+nama model mekanoid, istilah rekaan, nama ilmiah, dan kata serapan yang memang sama
+ejaannya.
 
 ### Progres per DLC dan Core
 

@@ -60,7 +60,7 @@
   <IntelligenceAgent21.description>[PAWN_nameDef] adalah agen kontra intelijen tingkat tinggi yang bertugas menggagalkan mata-mata musuh.</IntelligenceAgent21.description>
   <!-- EN: intelligence agent -->
   <IntelligenceAgent21.title>agen intelijen</IntelligenceAgent21.title>
-  <IntelligenceAgent21.titleShort>intel</IntelligenceAgent21.titleShort>
+  <IntelligenceAgent21.titleShort>intelijen</IntelligenceAgent21.titleShort>
   <!-- EN: [PAWN_nameDef] was an ordinary infanteer in an imperial battalion.\n\nConscripted at a young age to add bodies the army, [PAWN_nameDef] learned the methods of fighting well enough to satisfy [PAWN_possessive] officers. However, [PAWN_pronoun] never quite understood what was going on around [PAWN_objective] enough to really believe in it. -->
   <LineInfanteer20.description>[PAWN_nameDef] adalah seorang infanteri biasa di batalion kekaisaran. \n\nDiwajibkan pada usia muda untuk menambah badan tentara, [PAWN_nameDef] mempelajari metode pertempuran dengan cukup baik untuk memuaskan perwira [PAWN_possessive]. Namun, [PAWN_pronoun] tidak pernah cukup memahami apa yang terjadi di sekitar [PAWN_objective] untuk benar-benar mempercayainya.</LineInfanteer20.description>
   <!-- EN: line infanteer -->
