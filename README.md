@@ -9,10 +9,10 @@
 <p>
   <img src="https://img.shields.io/badge/RimWorld-1.6%20%7C%201.7-blue?style=for-the-badge&logo=steam" alt="RimWorld 1.6 / 1.7">
   <img src="https://img.shields.io/badge/Bahasa-Indonesia-red?style=for-the-badge" alt="Bahasa Indonesia">
-  <img src="https://img.shields.io/github/actions/workflow/status/Alkirhmdni/Rimworld-indonesian-translation-/validate.yml?branch=main&label=Validasi&style=for-the-badge" alt="CI validasi">
-  <img src="https://img.shields.io/github/v/release/Alkirhmdni/Rimworld-indonesian-translation-?style=for-the-badge&label=Rilis" alt="Rilis terbaru">
-  <img src="https://img.shields.io/github/downloads/Alkirhmdni/Rimworld-indonesian-translation-/total?style=for-the-badge&label=Unduhan" alt="Total unduhan">
-  <img src="https://img.shields.io/github/license/Alkirhmdni/Rimworld-indonesian-translation-?style=for-the-badge" alt="Lisensi MIT">
+  <img src="https://img.shields.io/github/actions/workflow/status/Alkirhmdni/Rimworld-indonesian-translation/validate.yml?branch=main&label=Validasi&style=for-the-badge" alt="CI validasi">
+  <img src="https://img.shields.io/github/v/release/Alkirhmdni/Rimworld-indonesian-translation?style=for-the-badge&label=Rilis" alt="Rilis terbaru">
+  <img src="https://img.shields.io/github/downloads/Alkirhmdni/Rimworld-indonesian-translation/total?style=for-the-badge&label=Unduhan" alt="Total unduhan">
+  <img src="https://img.shields.io/github/license/Alkirhmdni/Rimworld-indonesian-translation?style=for-the-badge" alt="Lisensi MIT">
 </p>
 
 <p>
@@ -238,8 +238,8 @@ placeholder ada di [**GLOSSARY.md**](GLOSSARY.md).
 5. Kirim pull request dengan deskripsi singkat. PR kecil per kategori file lebih disukai.
 
 ```bash
-git clone https://github.com/Alkirhmdni/Rimworld-indonesian-translation-.git
-cd Rimworld-indonesian-translation-
+git clone https://github.com/Alkirhmdni/Rimworld-indonesian-translation.git
+cd Rimworld-indonesian-translation
 python3 tools/validate.py
 ```
 
