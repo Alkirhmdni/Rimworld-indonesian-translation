@@ -2,14 +2,14 @@ RimWorld Indonesian Language Pack
 ================================
 
 Terjemahan Bahasa Indonesia untuk RimWorld 1.6 dan 1.7, mencakup Core,
-Royalty, Biotech, dan Odyssey dalam satu paket mod.
+Royalty, Biotech, Odyssey, Ideology, dan Anomaly dalam satu paket mod.
 
 Isi paket
 ---------
-- Core, Royalty, Biotech, dan Odyssey dalam satu folder Languages/Indonesian.
+- Core, Royalty, Biotech, Odyssey, Ideology, dan Anomaly dalam satu folder
+  Languages/Indonesian.
 - Entri duplikat antar-DLC sudah dibuang saat build.
 - Nama diri, nama model mekanoid, dan istilah rekaan dipertahankan.
-- Ideology dan Anomaly belum diterjemahkan dan tidak termasuk dalam paket ini.
 
 Cara pasang
 -----------

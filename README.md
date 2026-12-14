@@ -83,7 +83,7 @@ Repo ini diverifikasi secara **statis** pada **14 Desember 2026**:
 
 | Pemeriksaan statis | Hasil |
 |---|---:|
-| File XML dapat di-parse | **727 / 727** |
+| File XML dapat di-parse | **1.188 / 1.188** |
 | Key duplikat dalam satu file | **0** |
 | Newline/tab literal di nilai | **0** |
 | Kurung kurawal `{ }` dan token `[ ]` tidak valid | **0** |
@@ -108,7 +108,7 @@ setiap push ke `main` serta pull request. Template yang sama tersedia di
 Sebagian entri memang sama dengan bahasa Inggris dan **bukan** kekurangan terjemahan:
 format seperti `{0} {1}`, singkatan, nama diri, nama model mekanoid, nama ilmiah, dan
 kata serapan seperti *normal*, *total*, *ultra*. Jumlahnya dapat dihitung ulang dari
-repo: **104 entri Keyed** dan **254 entri DefInjected**.
+repo: **123 entri Keyed** dan **540 entri DefInjected**.
 
 ---
 
@@ -120,19 +120,18 @@ repo: **104 entri Keyed** dan **254 entri DefInjected**.
 | **Royalty** | 146 | 1.571 | 307 | — |
 | **Biotech** | 206 | 2.812 | 974 | 1 file |
 | **Odyssey** | 193 | 2.488 | 359 | — |
-| **Total** | **727** | **17.760** | **6.537** | **71 file** |
+| **Ideology** | 284 | 3.680 | 916 | — |
+| **Anomaly** | 177 | 2.213 | 769 | 2 file |
+| **Total** | **1.187** | **23.653** | **8.222** | **73 file** |
 
 Varian opsional yang belum semuanya diterjemahkan antara lain `titleFemale` /
 `titleShortFemale` pada backstory, label `Blueprint_` / `Frame_` / `Corpse_` implisit,
 resep `Administer_*` / `Make_Apparel_*` implisit, serta `labelPlural` dan life stage
 hewan. Game akan memakai fallback untuk entri yang tidak ada.
 
-### DLC yang belum dikerjakan
-
-| DLC | Status | Keterangan |
-|---|---|---|
-| **Ideology** | ❌ Belum dikerjakan | Tidak ada folder `Ideology/` di repo ini; teksnya tampil Bahasa Inggris bila DLC ini aktif |
-| **Anomaly** | ❌ Belum dikerjakan | Tidak ada folder `Anomaly/` di repo ini; termasuk entri ber-MayRequire Anomaly yang sengaja tidak disertakan |
+Semua DLC resmi RimWorld (Core, Royalty, Biotech, Odyssey, Ideology, Anomaly)
+sudah termasuk dalam repo ini. Entri yang hanya muncul bila DLC tertentu aktif
+akan tampil Bahasa Inggris dari game bila DLC tersebut tidak kamu miliki.
 
 ---
 
@@ -155,6 +154,8 @@ hewan. Game akan memakai fallback untuk entri yang tidak ada.
 ├── Royalty/         # DefInjected/  Keyed/
 ├── Biotech/         # DefInjected/  Keyed/  Strings/
 ├── Odyssey/         # DefInjected/  Keyed/
+├── Ideology/        # DefInjected/  Keyed/
+├── Anomaly/         # DefInjected/  Keyed/  Strings/
 ├── About/           # About.xml  Preview.png (metadata mod)
 ├── assets/          # hero-id.jpg  rimworld.jpg  social-preview.jpg
 ├── tools/           # validate.py  build_pack.py  validate.workflow.yml.example
