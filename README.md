@@ -1,42 +1,149 @@
 # RimWorld Bahasa Indonesia
 
-Terjemahan Bahasa Indonesia untuk RimWorld 1.6/1.7 (RimDroid) — Core, Royalty, Biotech, dan Odyssey.
+![RimWorld](https://img.shields.io/badge/RimWorld-1.6_%2F_1.7_%28RimDroid%29-blue)
+![Status terjemahan](https://img.shields.io/badge/Terjemahan-Core%20%C2%B7%20Royalty%20%C2%B7%20Biotech%20%C2%B7%20Odyssey-brightgreen)
+![Translation report](https://img.shields.io/badge/Translation%20Report-0%20error-brightgreen)
+![Bahasa Indonesia](https://img.shields.io/badge/Bahasa-Indonesia-redwhite)
 
-**Status:** laporan terjemahan dari game bersih total (0 load error, 0 keyed hilang,
-0 def-injected hilang) untuk Core + Royalty + Biotech + Odyssey, terverifikasi 14 Desember 2026.
+Terjemahan Bahasa Indonesia lengkap untuk **RimWorld** — mencakup game inti (**Core**)
+dan tiga DLC (**Royalty**, **Biotech**, **Odyssey**) — disusun dalam struktur folder
+per-DLC mengikuti format repo lokalisasi resmi Ludeon.
 
-## Struktur folder
+---
 
-Mengikuti struktur repo resmi Ludeon, dipisah per DLC:
+## Daftar isi
+
+- [Tentang](#tentang)
+- [Status dan verifikasi](#status-dan-verifikasi)
+- [Cakupan terjemahan](#cakupan-terjemahan)
+- [Struktur repo](#struktur-repo)
+- [Cara pemasangan](#cara-pemasangan)
+- [Catatan terjemahan](#catatan-terjemahan)
+- [Kontribusi](#kontribusi)
+- [Kredit dan pemilik game](#kredit-dan-pemilik-game)
+- [Lisensi](#lisensi)
+- [Riwayat](#riwayat)
+
+## Tentang
+
+Proyek ini menerjemahkan seluruh teks RimWorld ke Bahasa Indonesia: label dan deskripsi
+item, bangunan, trait, dan event; teks antarmuka; backstory pawn; quest dan surat;
+deskripsi seni/kisah (tale); serta daftar kata pembentuk nama.
+
+Halaman resmi permainan: <https://rimworldgame.com>
+
+## Status dan verifikasi
+
+Terverifikasi pada **14 Desember 2026** di RimDroid (RimWorld 1.7.4990) dengan DLC
+Royalty, Biotech, dan Odyssey aktif, menggunakan **Generate translation report**
+bawaan game:
+
+| Pemeriksaan | Hasil |
+|---|---|
+| General load errors | 0 |
+| Def-injected load errors | 0 |
+| Missing keyed translations | 0 |
+| Def-injected translations missing | 0 |
+| Argument count mismatches | 0 |
+| Unnecessary translations | 0 |
+
+104 entri *“Keyed translations matching English”* adalah string yang memang identik
+dalam Bahasa Indonesia (format seperti `{0} {1}`, singkatan, nama diri, dan kata serapan
+seperti *normal*, *total*, *ultra*) — bukan kekurangan terjemahan.
+
+| DLC | Status |
+|---|---|
+| Core | ✅ Lengkap |
+| Royalty | ✅ Lengkap |
+| Biotech | ✅ Lengkap |
+| Odyssey | ✅ Lengkap |
+| Ideology | ❌ Belum termasuk |
+| Anomaly | ❌ Belum termasuk |
+
+## Cakupan terjemahan
+
+- **DefInjected** — label, deskripsi, dan field teks pada semua def (ThingDef, TraitDef,
+  HediffDef, ResearchProjectDef, QuestScriptDef, TaleDef, SkillDef, PawnKindDef, dll.)
+- **Keyed** — string antarmuka, menu, opsi, pesan, dan surat dari kode game
+- **Strings** — daftar kata untuk generator nama pawn/faksi/kota, deskripsi seni, dan teks prosedural
+- File bahasa disertai `LanguageInfo.xml` dan `LangIcon.png` dengan kredit penerjemah
+
+## Struktur repo
 
 ```
-Core/        DefInjected/ Keyed/ Strings/
-Royalty/     DefInjected/ Keyed/
-Biotech/     DefInjected/ Keyed/ Strings/
-Odyssey/     DefInjected/ Keyed/
-LanguageInfo.xml
-LangIcon.png
+.
+├── Core/            # DefInjected/  Keyed/  Strings/
+├── Royalty/         # DefInjected/  Keyed/
+├── Biotech/         # DefInjected/  Keyed/  Strings/
+├── Odyssey/         # DefInjected/  Keyed/
+├── LanguageInfo.xml
+├── LangIcon.png
+└── README.md
 ```
 
-Folder **Ideology** dan **Anomaly** belum termasuk (entri ber-MayRequire Anomaly
-sengaja tidak disertakan di build ini; teksnya tetap tersedia di proyek Odyssey terpisah).
+## Cara pemasangan
 
-String yang dipertahankan apa adanya adalah aturan token, fragmen suku kata nama,
-nama diri, istilah teknis/rekaan, dan kata serapan yang sama ejaannya dalam Bahasa Indonesia.
-Sapaan memakai “kamu” sesuai glosarium proyek.
+Salin setiap folder DLC ke folder bahasa Indonesia pada instalasi game kamu, misalnya:
 
-## Cara pakai
+```
+<folder game>/Data/Core/Languages/Indonesian/       ← isi folder Core/ di repo ini
+<folder game>/Data/Royalty/Languages/Indonesian/    ← isi folder Royalty/ di repo ini
+<folder game>/Data/Biotech/Languages/Indonesian/    ← isi folder Biotech/ di repo ini
+<folder game>/Data/Odyssey/Languages/Indonesian/    ← isi folder Odyssey/ di repo ini
+```
 
-Salin setiap folder DLC ke folder bahasa game, misalnya:
+lalu salin `LanguageInfo.xml` dan `LangIcon.png` ke
+`<folder game>/Data/Core/Languages/Indonesian/`.
 
-- `Core/` → `<folder game>/Data/Core/Languages/Indonesian/`
-- `Royalty/` → `<folder game>/Data/Royalty/Languages/Indonesian/`
-- `Biotech/` → `<folder game>/Data/Biotech/Languages/Indonesian/`
-- `Odyssey/` → `<folder game>/Data/Odyssey/Languages/Indonesian/`
+Di RimDroid (Android), sesuaikan jalur di atas dengan folder instalasi/instance RimDroid
+di perangkatmu, aktifkan DLC yang kamu miliki, pilih **Bahasa Indonesia** di
+*Options > Language*, lalu restart game.
 
-lalu salin `LanguageInfo.xml` dan `LangIcon.png` ke `<folder game>/Data/Core/Languages/Indonesian/`,
-pilih **Bahasa Indonesia** di Options > Language, dan restart game.
-Di RimDroid/Android, sesuaikan dengan folder instalasi RimDroid di perangkatmu.
+## Catatan terjemahan
 
-Alternatif: seluruh isi repo ini juga bisa dikemas sebagai satu mod language-pack
-dengan folder `Languages/Indonesian/` berisi gabungan semua folder DLC di atas.
+- Sapaan pemain memakai **“kamu”** (bukan “Anda”), sesuai glosarium proyek.
+- Label UI ditulis huruf kecil di awal tanpa titik akhir; deskripsi dan surat memakai kalimat lengkap.
+- Placeholder **tidak boleh diubah**: `{0}`, `{PAWN_nameDef}`, `[token]`, `\n`, dan markup
+  seperti `(*Threat*)…(/Threat)` selalu dipertahankan persis.
+- Nama key, defName, dan sisi kiri aturan grammar (`token->`) tidak diterjemahkan.
+- Istilah teknis, nama diri, fragmen suku kata nama, dan aturan yang hanya berisi token
+  dipertahankan apa adanya (misalnya *bandwidth*, *hemogen*, *deathrest*, *xenogerm*),
+  karena padanannya memang sama dalam Bahasa Indonesia atau berfungsi sebagai nama.
+- Terjemahan awal dibantu machine translation, kemudian dipoles manual dan divalidasi
+  dengan laporan terjemahan bawaan game hingga bersih total.
+
+## Kontribusi
+
+1. Fork repo ini, lalu buat branch dari `main`.
+2. Kerjakan perubahan di folder DLC yang sesuai (`Core/`, `Royalty/`, `Biotech/`, `Odyssey/`).
+3. Jaga placeholder tetap utuh dan pastikan XML valid.
+4. Uji di dalam game, lalu generate *Translation report* — pastikan tidak ada error baru.
+5. Kirim pull request dengan deskripsi singkat perubahannya. PR kecil per kategori file lebih disukai.
+
+## Kredit dan pemilik game
+
+| Peran | Nama |
+|---|---|
+| Pengembang & pemilik game | **Ludeon Studios** — <https://ludeon.com> |
+| Desainer RimWorld | Tynan Sylvester |
+| Penerjemah & pemelihara repo | **Alkirhmdni** — <https://github.com/Alkirhmdni> |
+
+Repo lokalisasi resmi Ludeon di GitHub: <https://github.com/Ludeon>  
+Beli dan dukung pengembangnya di Steam: <https://store.steampowered.com/app/294100/RimWorld/>
+
+> **Disclaimer:** proyek penggemar tidak resmi. Repo ini **tidak berafiliasi dengan,
+> tidak didukung, dan tidak disetujui oleh Ludeon Studios**. *RimWorld* dan semua aset
+> terkait adalah milik Ludeon Studios.
+
+## Lisensi
+
+Teks terjemahan dalam repo ini dirilis di bawah Lisensi MIT (lihat [`LICENSE`](LICENSE)),
+**tidak termasuk** RimWorld itu sendiri dan aset game lainnya, yang tetap menjadi hak
+cipta Ludeon Studios.
+
+## Riwayat
+
+| Tanggal | Perubahan |
+|---|---|
+| 14 Des 2026 | Rilis awal sebagai pack gabungan (FINAL-100), dilengkapi hingga TranslationReport bersih (FINAL-101), poles kualitas menyeluruh (FINAL-102), dukungan versi 1.7 (FINAL-103) |
+| 14 Des 2026 | Dikonversi ke struktur folder per-DLC dan dipublikasikan di GitHub |
