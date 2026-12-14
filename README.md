@@ -62,7 +62,7 @@ dan kata serapan yang sama ejaannya tidak dihitung sebagai kekurangan).
 | **Core** | 10.889 | 4.895 | 70 file | ✅ 100% |
 | **Royalty** | 1.571 | 307 | — | ✅ 100% (2.606/2.606 string) |
 | **Biotech** | 2.812 | 974 | 1 file | ✅ 100% (3.863/3.863 string) |
-| **Odyssey** | 2.484 | 359 | — | ✅ 100% (4.217/4.217 string) |
+| **Odyssey** | 2.488 | 359 | — | ✅ 100% (4.217/4.217 string) |
 
 String yang sengaja dipertahankan apa adanya (bukan kekurangan): Royalty 227 string,
 Biotech 1.086 string, Odyssey 312 string — isinya aturan token, fragmen suku kata nama,
