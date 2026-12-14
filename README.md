@@ -98,6 +98,26 @@ nama diri, istilah teknis/rekaan, dan kata serapan yang sama ejaannya.
 
 ## Cara pemasangan
 
+Ada dua cara memasang terjemahan ini: sebagai **mod** (paling mudah, disarankan)
+atau **manual** per folder DLC. Keduanya menghasilkan terjemahan yang sama persis.
+
+### A. Pasang sebagai mod (disarankan)
+
+Cara ini cocok kalau kamu tidak ingin menyalin file secara manual.
+
+1. Unduh `RimWorld-Indonesian-Language-Pack-FINAL-104.zip` dari halaman
+   [**Releases**](../../releases) repo ini.
+2. Ekstrak zip tersebut supaya kamu mendapatkan folder `RimWorld-Indonesian-Language-Pack/`.
+3. Salin folder itu ke folder **Mods** RimWorld kamu
+   (di RimDroid/Android: folder `Mods` pada instance RimDroid yang kamu pakai).
+4. Buka game → **Mods** → aktifkan **RimWorld Indonesian Language Pack**, lalu tutup dan restart game.
+5. Pilih **Bahasa Indonesia** di *Options > Language*.
+
+Pack mod ini berisi gabungan Core, Royalty, Biotech, dan Odyssey dalam satu paket,
+dengan `supportedVersions` untuk RimWorld 1.6 dan 1.7 (RimDroid).
+
+### B. Pasang manual per folder DLC
+
 Salin setiap folder DLC ke folder bahasa Indonesia pada instalasi game kamu, misalnya:
 
 ```
