@@ -1,53 +1,119 @@
 <?xml version='1.0' encoding='utf-8'?>
 <LanguageData>
-  <!-- EN: advanced gravtech -->
   <AdvancedGravtech.label>teknologi gravitasi canggih</AdvancedGravtech.label>
-  <!-- EN: Build advanced gravship parts. -->
   <AdvancedGravtech.description>Bangun bagian gravitasi tingkat lanjut.</AdvancedGravtech.description>
   <!-- EN:
-    basic gravtech -->
+    <li>subject->teknologi gravitasi canggih</li>
+    <li>subject_story->meneliti komponen gravitasi tingkat lanjut</li>
+    <li>subject_gerund->meneliti gangguan sinyal</li>
+  -->
+  <AdvancedGravtech.generalRules.rulesStrings>
+    <li>subject-&gt;teknologi gravitasi canggih</li>
+    <li>subject_story-&gt;meneliti komponen gravitasi tingkat lanjut</li>
+    <li>subject_gerund-&gt;meneliti gangguan sinyal</li>
+  </AdvancedGravtech.generalRules.rulesStrings>
   <BasicGravtech.label>teknologi gravitasi dasar</BasicGravtech.label>
-  <!-- EN: Build a gravship and use it to travel the planet. Without a grav anchor, launching a gravship will abandon your current map. -->
   <BasicGravtech.description>Bangun gravship dan gunakan untuk menjelajahi planet ini. Tanpa grav jangkar, meluncurkan gravship akan meninggalkan peta kamu saat ini.</BasicGravtech.description>
   <!-- EN:
-    beam weapons -->
+    <li>subject->gravitasi</li>
+    <li>subject_story->menerbangkan gravship untuk perusahaan pariwisata</li>
+    <li>subject_gerund->membangun gravship</li>
+  -->
+  <BasicGravtech.generalRules.rulesStrings>
+    <li>subject-&gt;gravitasi</li>
+    <li>subject_story-&gt;menerbangkan gravship untuk perusahaan pariwisata</li>
+    <li>subject_gerund-&gt;membangun gravship</li>
+  </BasicGravtech.generalRules.rulesStrings>
   <BeamWeapons.label>senjata balok</BeamWeapons.label>
-  <!-- EN: Construct weapons that use gamma ray beams to burn through armor and ignite targets. -->
   <BeamWeapons.description>Buatlah senjata yang menggunakan sinar gamma untuk membakar baju besi dan membakar target.</BeamWeapons.description>
   <!-- EN:
-    fishing -->
+    <li>subject->senjata balok</li>
+    <li>subject_story->membuat persenjataan sinar gamma</li>
+    <li>subject_gerund->membuat senjata balok</li>
+  -->
+  <BeamWeapons.generalRules.rulesStrings>
+    <li>subject-&gt;senjata balok</li>
+    <li>subject_story-&gt;membuat persenjataan sinar gamma</li>
+    <li>subject_gerund-&gt;membuat senjata balok</li>
+  </BeamWeapons.generalRules.rulesStrings>
   <Fishing.label>penangkapan ikan</Fishing.label>
-  <!-- EN: Place zones where your colonists can go fishing. -->
   <Fishing.description>Tempatkan zona di mana kolonis kamu bisa memancing.</Fishing.description>
   <Fishing.customUnlockTexts.0>Zona memancing</Fishing.customUnlockTexts.0>
   <!-- EN:
-    heavy bridges -->
+    <li>subject->penangkapan ikan</li>
+    <li>subject_story->memancing untuk mencari nafkah</li>
+    <li>subject_gerund->penangkapan ikan</li>
+  -->
+  <Fishing.generalRules.rulesStrings>
+    <li>subject-&gt;penangkapan ikan</li>
+    <li>subject_story-&gt;memancing untuk mencari nafkah</li>
+    <li>subject_gerund-&gt;penangkapan ikan</li>
+  </Fishing.generalRules.rulesStrings>
   <HeavyBridges.label>jembatan berat</HeavyBridges.label>
-  <!-- EN: Build heavy bridges that support heavy buildings. You can use this to build whole colonies on the water. -->
   <HeavyBridges.description>Bangun jembatan berat yang menopang bangunan berat. kamu dapat menggunakan ini untuk membangun seluruh koloni di atas air.</HeavyBridges.description>
   <!-- EN:
-    hunter drone -->
+    <li>subject->konstruksi</li>
+    <li>subject_story->jembatan yang dibangun</li>
+    <li>subject_gerund->membangun</li>
+  -->
+  <HeavyBridges.generalRules.rulesStrings>
+    <li>subject-&gt;konstruksi</li>
+    <li>subject_story-&gt;jembatan yang dibangun</li>
+    <li>subject_gerund-&gt;membangun</li>
+  </HeavyBridges.generalRules.rulesStrings>
   <HunterDrones.label>drone pemburu</HunterDrones.label>
-  <!-- EN: Build traps and wearable packs that release hunter drones. These explosive drones pursue hostiles and detonate when within range. -->
   <HunterDrones.description>Buat perangkap dan paket yang dapat dipakai untuk melepaskan drone pemburu. Drone eksplosif ini mengejar musuh dan meledak ketika berada dalam jangkauan.</HunterDrones.description>
   <!-- EN:
-    orbital tech -->
+    <li>subject->drone pemburu</li>
+    <li>subject_story->membuat drone yang bisa meledak sendiri</li>
+    <li>subject_gerund->membuat drone pemburu</li>
+  -->
+  <HunterDrones.generalRules.rulesStrings>
+    <li>subject-&gt;drone pemburu</li>
+    <li>subject_story-&gt;membuat drone yang bisa meledak sendiri</li>
+    <li>subject_gerund-&gt;membuat drone pemburu</li>
+  </HunterDrones.generalRules.rulesStrings>
   <OrbitalTech.label>teknologi orbital</OrbitalTech.label>
-  <!-- EN: Construct buildings and apparel that can protect against the harsh vacuum of space. -->
   <OrbitalTech.description>Bangun gedung dan pakaian yang dapat melindungi dari ruang hampa udara yang keras.</OrbitalTech.description>
   <!-- EN:
-    shuttle -->
+    <li>subject->pakaian orbital</li>
+    <li>subject_story->rakitan liner untuk pakaian vakum</li>
+    <li>subject_story->pakaian vakum yang telah diuji</li>
+    <li>subject_story->mengembangkan teknologi rebreathing</li>
+    <li>subject_story->mempelajari efek radiasi ruang angkasa pada jaringan manusia</li>
+    <li>subject_gerund->merakit pakaian vakum</li>
+    <li>subject_gerund->merakit alat bantu pernapasan</li>
+    <li>subject_gerund->pengujian vakum</li>
+  -->
+  <OrbitalTech.generalRules.rulesStrings>
+    <li>subject-&gt;pakaian orbital</li>
+    <li>subject_story-&gt;rakitan liner untuk pakaian vakum</li>
+    <li>subject_story-&gt;pakaian vakum yang telah diuji</li>
+    <li>subject_story-&gt;mengembangkan teknologi rebreathing</li>
+    <li>subject_story-&gt;mempelajari efek radiasi ruang angkasa pada jaringan manusia</li>
+    <li>subject_gerund-&gt;merakit pakaian vakum</li>
+    <li>subject_gerund-&gt;merakit alat bantu pernapasan</li>
+    <li>subject_gerund-&gt;pengujian vakum</li>
+  </OrbitalTech.generalRules.rulesStrings>
   <Shuttles.label>antar-jemput</Shuttles.label>
-  <!-- EN: Build a shuttle which can be used for long distance travel or to reach orbit. This requires a shuttle engine which can be bought from orbital traders, salvaged from other shuttles, or obtained through quests. -->
   <Shuttles.description>Bangun pesawat ulang-alik yang dapat digunakan untuk perjalanan jarak jauh atau untuk mencapai orbit. Ini membutuhkan mesin pesawat ulang-alik yang dapat dibeli dari pedagang orbital, diselamatkan dari pesawat ulang-alik lain, atau diperoleh melalui misi.</Shuttles.description>
   <!-- EN:
-    standard gravtech -->
+    <li>subject->angkutan</li>
+    <li>subject_story->terbang dengan pesawat ulang-alik</li>
+    <li>subject_story->merancang pesawat ulang-alik</li>
+    <li>subject_gerund->angkutan teknik</li>
+    <li>subject_gerund->mengemudikan angkutan</li>
+  -->
+  <Shuttles.generalRules.rulesStrings>
+    <li>subject-&gt;angkutan</li>
+    <li>subject_story-&gt;terbang dengan pesawat ulang-alik</li>
+    <li>subject_story-&gt;merancang pesawat ulang-alik</li>
+    <li>subject_gerund-&gt;angkutan teknik</li>
+    <li>subject_gerund-&gt;mengemudikan angkutan</li>
+  </Shuttles.generalRules.rulesStrings>
   <StandardGravtech.label>teknologi gravitasi standar</StandardGravtech.label>
-  <!-- EN: Build complex gravship parts. -->
   <StandardGravtech.description>Bangun bagian gravitasi yang rumit.</StandardGravtech.description>
-  <!-- EN: You now have the technology to build large thrusters. These require vacstone blocks which can be obtained from orbital asteroids.\n\nYou can travel to orbital locations using transport pods, shuttles, or a gravship. Make sure to equip your colonists with vacsuits or other advanced armors to survive in space. -->
   <StandardGravtech.discoveredLetterText>kamu sekarang memiliki teknologi untuk membuat pendorong besar. Ini memerlukan blok vacstone yang dapat diperoleh dari asteroid yang mengorbit.\n\nkamu dapat melakukan perjalanan ke lokasi orbit menggunakan transport pod, pesawat ulang-alik, atau gravship. Pastikan untuk melengkapi kolonis kamu dengan pakaian vakum atau baju besi canggih lainnya untuk bertahan hidup di luar angkasa.</StandardGravtech.discoveredLetterText>
-  <!-- EN: About: Getting vacstone -->
   <StandardGravtech.discoveredLetterTitle>Tentang: Mendapatkan vacstone</StandardGravtech.discoveredLetterTitle>
   <!-- EN:
     <li>subject->gravtech</li>

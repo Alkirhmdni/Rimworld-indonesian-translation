@@ -45,24 +45,25 @@
   <!-- EN: dahaga hemogen -->
   <HemogenCraving.stages.hemogen_craving-2.label>dahaga hemogen</HemogenCraving.stages.hemogen_craving-2.label>
   <HemogenCraving.stages.hemogen_craving-2.description>Tak bisa berpikir. Dahaga. Dahaga. Harus. Dapatkan. Darah.</HemogenCraving.stages.hemogen_craving-2.description>
-  <!-- EN: haus membunuh -->
   <KillThirst.stages.kill_thirst.label>haus membunuh</KillThirst.stages.kill_thirst.label>
   <KillThirst.stages.kill_thirst.description>Harus membunuh... sudah terlalu lama sejak terakhir kali aku membunuh seseorang dari dekat.</KillThirst.stages.kill_thirst.description>
   <NoxiousHaze.stages.acidic_smog.label>kabut asam</NoxiousHaze.stages.acidic_smog.label>
   <NoxiousHaze.stages.acidic_smog.description>Kabut ini membuat mataku berair dan baunya busuk. Andai aku bisa menghirup udara segar beberapa kali saja.</NoxiousHaze.stages.acidic_smog.description>
-  <!-- EN: collapse -->
+  <!-- EN: kehamilan baru -->
+  <PregnancyAttitude.stages.new_pregnancy-0.label>kehamilan baru</PregnancyAttitude.stages.new_pregnancy-0.label>
+  <PregnancyAttitude.stages.new_pregnancy-0.description>Aku hamil! Rasanya membahagiakan.</PregnancyAttitude.stages.new_pregnancy-0.description>
+  <!-- EN: kehamilan baru -->
+  <PregnancyAttitude.stages.new_pregnancy-1.label>kehamilan baru</PregnancyAttitude.stages.new_pregnancy-1.label>
+  <PregnancyAttitude.stages.new_pregnancy-1.description>Aku hamil dan tidak terlalu senang karenanya.</PregnancyAttitude.stages.new_pregnancy-1.description>
   <PregnancyMood_Collapse.labelInBracketsExtraForHediff>jatuh</PregnancyMood_Collapse.labelInBracketsExtraForHediff>
   <PregnancyMood_Collapse.stages.pregnancy_mood_collapse.label>suasana hati kehamilan ambruk</PregnancyMood_Collapse.stages.pregnancy_mood_collapse.label>
   <PregnancyMood_Collapse.stages.pregnancy_mood_collapse.description>Kehamilan ini berat sekali. Tubuhku selalu terasa tidak enak. Melelahkan sekali!</PregnancyMood_Collapse.stages.pregnancy_mood_collapse.description>
-  <!-- EN: down -->
   <PregnancyMood_Down.labelInBracketsExtraForHediff>murung</PregnancyMood_Down.labelInBracketsExtraForHediff>
   <PregnancyMood_Down.stages.pregnancy_mood_down.label>suasana hati kehamilan menurun</PregnancyMood_Down.stages.pregnancy_mood_down.label>
   <PregnancyMood_Down.stages.pregnancy_mood_down.description>Rasanya semua hal hari ini berjalan salah. Kehamilan memang berat.</PregnancyMood_Down.stages.pregnancy_mood_down.description>
-  <!-- EN: high -->
   <PregnancyMood_High.labelInBracketsExtraForHediff>gembira</PregnancyMood_High.labelInBracketsExtraForHediff>
   <PregnancyMood_High.stages.pregnancy_mood_high.label>suasana hati kehamilan melonjak</PregnancyMood_High.stages.pregnancy_mood_high.label>
   <PregnancyMood_High.stages.pregnancy_mood_high.description>Rasanya luar biasa! Kehamilan adalah anugerah!</PregnancyMood_High.stages.pregnancy_mood_high.description>
-  <!-- EN: up -->
   <PregnancyMood_Up.labelInBracketsExtraForHediff>senang</PregnancyMood_Up.labelInBracketsExtraForHediff>
   <PregnancyMood_Up.stages.pregnancy_mood_up.label>suasana hati kehamilan membaik</PregnancyMood_Up.stages.pregnancy_mood_up.label>
   <PregnancyMood_Up.stages.pregnancy_mood_up.description>Hari ini semuanya terasa sedikit lebih menyenangkan. Kehamilan itu menyenangkan.</PregnancyMood_Up.stages.pregnancy_mood_up.description>

@@ -1,26 +1,70 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <!-- EN: basic mechtech -->
   <BasicMechtech.label>teknologi mek dasar</BasicMechtech.label>
-  <!-- EN: The technology needed for your mechanitor to create and control basic-tier mechanoids. -->
   <BasicMechtech.description>Teknologi yang dibutuhkan mekanitor untuk membuat dan mengendalikan mekanoid tingkat dasar.</BasicMechtech.description>
   <!-- EN:
-    high mechtech -->
+    <li>subject->mekanoid</li>
+    <li>subject_story->menulis buku anak-anak tentang jenis-jenis dasar mekanoid</li>
+    <li>subject_story->ditanami prototipe mechlink</li>
+    <li>subject_story->mempelajari teknik biomedis dasar secara mandiri</li>
+    <li>subject_story->menambang reruntuhan eksostrider kuno dan menemukan mechlink yang masih utuh di dalamnya</li>
+    <li>subject_gerund->membuat mekanoid dasar</li>
+  -->
+  <BasicMechtech.generalRules.rulesStrings>
+    <li>subject-&gt;mekanoid</li>
+    <li>subject_story-&gt;menulis buku anak-anak tentang jenis-jenis dasar mekanoid</li>
+    <li>subject_story-&gt;ditanami prototipe mechlink</li>
+    <li>subject_story-&gt;mempelajari teknik biomedis dasar secara mandiri</li>
+    <li>subject_story-&gt;menambang reruntuhan eksostrider kuno dan menemukan mechlink yang masih utuh di dalamnya</li>
+    <li>subject_gerund-&gt;membuat mekanoid dasar</li>
+  </BasicMechtech.generalRules.rulesStrings>
   <HighMechtech.label>teknologi mek tingkat tinggi</HighMechtech.label>
-  <!-- EN: The technology needed for your mechanitor to create and control high-tier mechanoids.\n\nYou can get powerfocus chips by using a mechanitor to summon a war queen threat. -->
   <HighMechtech.description>Teknologi yang dibutuhkan mekanitor untuk membuat dan mengendalikan mekanoid tingkat tinggi.\n\nKamu bisa mendapatkan chip fokus daya dengan menggunakan mekanitor untuk memanggil ancaman ratu perang.</HighMechtech.description>
+  <HighMechtech.generalRules.rulesStrings>
+    <li>subject-&gt;mekanoid tingkat tinggi</li>
+    <li>subject_story-&gt;selamat dari serangan Ratu Perang di dunia Kekaisaran</li>
+    <li>subject_story-&gt;membeli chip Powerfocus dari pedagang yang tidak tahu nilainya</li>
+    <li>subject_story-&gt;menginterogasi para mekanitor yang ditangkap dalam serangan di planet</li>
+    <li>subject_story-&gt;membuat prototipe organ mikro mekanoid untuk klien dari luar dunia</li>
+    <li>subject_gerund-&gt;membuat mekanoid tingkat tinggi</li>
+  </HighMechtech.generalRules.rulesStrings>
   <StandardMechtech.label>teknologi mek standar</StandardMechtech.label>
-  <!-- EN: The technology needed for your mechanitor to create and control standard-tier mechanoids.\n\nYou can get signal chips by using a mechanitor to summon a diabolus threat. -->
   <StandardMechtech.description>Teknologi yang dibutuhkan mekanitor untuk membuat dan mengendalikan mekanoid tingkat standar.\n\nKamu bisa mendapatkan chip sinyal dengan menggunakan mekanitor untuk memanggil ancaman diabolus.</StandardMechtech.description>
   <!-- EN:
-    ultra mechtech -->
+    <li>subject->mekanoid</li>
+    <li>subject_story->mendapatkan chip sinyal melalui cara-cara yang mencurigakan</li>
+    <li>subject_story->menemukan chip sinyal utuh di reruntuhan diabolus</li>
+    <li>subject_story->selamat dari serangan sarang mekanoid</li>
+    <li>subject_story->mengumpulkan laporan serangan mekanoid dan mencari pola yang sama</li>
+    <li>subject_gerund->membuat mekanoid standar</li>
+  -->
+  <StandardMechtech.generalRules.rulesStrings>
+    <li>subject-&gt;mekanoid</li>
+    <li>subject_story-&gt;mendapatkan chip sinyal melalui cara-cara yang mencurigakan</li>
+    <li>subject_story-&gt;menemukan chip sinyal utuh di reruntuhan diabolus</li>
+    <li>subject_story-&gt;selamat dari serangan sarang mekanoid</li>
+    <li>subject_story-&gt;mengumpulkan laporan serangan mekanoid dan mencari pola yang sama</li>
+    <li>subject_gerund-&gt;membuat mekanoid standar</li>
+  </StandardMechtech.generalRules.rulesStrings>
   <UltraMechtech.label>teknologi mek ultra</UltraMechtech.label>
-  <!-- EN: The advanced technology needed for your mechanitor to create and control ultra-tier mechanoids, including large mechs and ultra-tier mechanitor gear.\n\nYou can get nano structuring chips by using a mechanitor to summon an apocriton threat. -->
   <UltraMechtech.description>Teknologi canggih yang dibutuhkan mekanitor untuk membuat dan mengendalikan mekanoid tingkat ultra, termasuk mek besar dan perlengkapan mekanitor tingkat ultra.\n\nKamu bisa mendapatkan chip struktur nano dengan menggunakan mekanitor untuk memanggil ancaman apokriton.</UltraMechtech.description>
   <!-- EN:
-    wastepack atomizer -->
+    <li>subject->mekanoid tingkat ultra</li>
+    <li>subject_story->menemukan apokriton yang mati daya di reruntuhan dunia mati</li>
+    <li>subject_story->mengamati apokriton membangkitkan mek dari jarak aman</li>
+    <li>subject_story->menyelami kebencian psikis mendalam yang dirasakan para apokriton terhadap umat manusia</li>
+    <li>subject_story->menemukan catatan kenaikan derajat di samping archonexus yang tak aktif</li>
+    <li>subject_gerund->membuat mekanoid tingkat ultra</li>
+  -->
+  <UltraMechtech.generalRules.rulesStrings>
+    <li>subject-&gt;mekanoid tingkat ultra</li>
+    <li>subject_story-&gt;menemukan apokriton yang mati daya di reruntuhan dunia mati</li>
+    <li>subject_story-&gt;mengamati apokriton membangkitkan mek dari jarak aman</li>
+    <li>subject_story-&gt;menyelami kebencian psikis mendalam yang dirasakan para apokriton terhadap umat manusia</li>
+    <li>subject_story-&gt;menemukan catatan kenaikan derajat di samping archonexus yang tak aktif</li>
+    <li>subject_gerund-&gt;membuat mekanoid tingkat ultra</li>
+  </UltraMechtech.generalRules.rulesStrings>
   <WastepackAtomizer.label>atomizer paket limbah</WastepackAtomizer.label>
-  <!-- EN: Build wastepack atomizers which can safely dispose of toxic wastepacks by decomposing them at the molecular level. -->
   <WastepackAtomizer.description>Bangun atomizer paket limbah untuk membuang paket limbah beracun dengan aman melalui penguraian pada tingkat molekuler.</WastepackAtomizer.description>
   <!-- EN:
     <li>subject->penguraian atomik limbah beracun</li>

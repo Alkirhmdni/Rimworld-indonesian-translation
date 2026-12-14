@@ -61,7 +61,6 @@
     <li>questMapText-&gt;pelanggar akan dikuliti</li>
     <li>questMapText-&gt;pedagang berhati-hatilah - penjahat</li>
   </OpportunitySite_BanditCamp_Giver.questSubjectRules.rulesStrings>
-  <!-- EN: Quest kedaluwarsa: [resolvedQuestName] -->
   <OpportunitySite_BanditCamp_Giver.LetterLabelQuestExpired.slateRef>Quest kedaluwarsa: [resolvedQuestName]</OpportunitySite_BanditCamp_Giver.LetterLabelQuestExpired.slateRef>
   <OpportunitySite_BanditCamp_Giver.LetterTextQuestExpired.slateRef>Kamp bandit telah berkemas dan melanjutkan perjalanan. Pencarian [resolvedQuestName] telah kedaluwarsa.</OpportunitySite_BanditCamp_Giver.LetterTextQuestExpired.slateRef>
   <OpportunitySite_BanditCamp_Giver.LetterLabelQuestFailed.slateRef>Pencarian gagal: [resolvedQuestName]</OpportunitySite_BanditCamp_Giver.LetterLabelQuestFailed.slateRef>

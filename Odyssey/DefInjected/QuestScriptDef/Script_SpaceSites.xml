@@ -122,6 +122,15 @@
   <OpportunitySite_AbandonedPlatform.root.nodes.IsSet.elseNode.nodes.Set.value.slateRef>kamu telah menemukan</OpportunitySite_AbandonedPlatform.root.nodes.IsSet.elseNode.nodes.Set.value.slateRef>
   <OpportunitySite_AbandonedPlatform.LetterLabelQuestExpired.slateRef>Quest kedaluwarsa: [resolvedQuestName]</OpportunitySite_AbandonedPlatform.LetterLabelQuestExpired.slateRef>
   <OpportunitySite_AbandonedPlatform.LetterTextQuestExpired.slateRef>Komunikasi yang disadap menunjukkan bahwa platform tersebut telah diklaim oleh orang lain. Pencarian [resolvedQuestName] telah kedaluwarsa.</OpportunitySite_AbandonedPlatform.LetterTextQuestExpired.slateRef>
+  <OpportunitySite_Asteroid.questDescriptionRules.rulesStrings>
+    <li>questDescription-&gt;[discoveryMethod] lokasi asteroid yang mengorbit planet ini. Ini mengandung sejumlah besar [resource], dan mungkin juga sumber daya lainnya. \n\nPenambang orbital mengarahkan asteroid ke orbit sehingga mereka dapat ditambang dan bijihnya dijual ke pedagang orbital. kamu tidak mendeteksi tanda-tanda kehidupan apa pun dari asteroid ini.\n\nkamu dapat mencapai asteroid dengan transport pod, pesawat ulang-alik, atau gravship. Lengkapi kolonis kamu dengan pakaian orbital yang memadai sebelum berangkat.</li>
+  </OpportunitySite_Asteroid.questDescriptionRules.rulesStrings>
+  <!-- EN:
+    <li>questName->Asteroid [resource]</li>
+  -->
+  <OpportunitySite_Asteroid.questNameRules.rulesStrings>
+    <li>questName-&gt;Asteroid [resource]</li>
+  </OpportunitySite_Asteroid.questNameRules.rulesStrings>
   <OpportunitySite_Asteroid.root.nodes.IsSet.elseNode.nodes.Set.value.slateRef>kamu telah menemukan</OpportunitySite_Asteroid.root.nodes.IsSet.elseNode.nodes.Set.value.slateRef>
   <OpportunitySite_MechanoidPlatform.questDescriptionRules.rulesStrings>
     <li>questDescription-&gt;[discoveryMethod] lokasi platform orbital. kamu mendeteksi aktivitas mekanoid tingkat tinggi.\n\nkamu dapat mengais barang berharga dari platform.\n\nkamu dapat melakukan perjalanan ke lokasi orbit menggunakan kapal gravitasi, angkutan, atau pod transportasi.</li>

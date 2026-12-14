@@ -50,7 +50,6 @@
     <li>questMapText-&gt;menjarah di sini</li>
     <li>questMapText-&gt;barang berharga yang tersembunyi</li>
   </OpportunitySite_ItemStash_Giver.questSubjectRules.rulesStrings>
-  <!-- EN: Quest kedaluwarsa: [resolvedQuestName] -->
   <OpportunitySite_ItemStash_Giver.LetterLabelQuestExpired.slateRef>Quest kedaluwarsa: [resolvedQuestName]</OpportunitySite_ItemStash_Giver.LetterLabelQuestExpired.slateRef>
   <OpportunitySite_ItemStash_Giver.LetterTextQuestExpired.slateRef>Komunikasi yang disadap menunjukkan bahwa simpanan barang tersebut telah diklaim oleh orang lain. Pencarian [resolvedQuestName] telah kedaluwarsa.</OpportunitySite_ItemStash_Giver.LetterTextQuestExpired.slateRef>
 </LanguageData>

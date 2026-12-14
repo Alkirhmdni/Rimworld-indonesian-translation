@@ -24,7 +24,6 @@
   <PregnancyTerminated.stages.pregnancy_terminated-2.label>kehamilan dihentikan</PregnancyTerminated.stages.pregnancy_terminated-2.label>
   <!-- EN: Kehamilanku dihentikan. -->
   <PregnancyTerminated.stages.pregnancy_terminated-2.description>Kehamilanku dihentikan.</PregnancyTerminated.stages.pregnancy_terminated-2.description>
-  <!-- EN: ikatan psikis terputus ({0}) -->
   <PsychicBondTorn.stages.psychic_bond_torn.label>ikatan psikis terputus ({0})</PsychicBondTorn.stages.psychic_bond_torn.label>
   <PsychicBondTorn.stages.psychic_bond_torn.description>Ikatan psisku dengan {OTHERPAWN} terputus. Rasanya sebagian pikiranku dan emosiku hilang.</PsychicBondTorn.stages.psychic_bond_torn.description>
   <Stillbirth.stages.stillbirth.label>bayi lahir mati</Stillbirth.stages.stillbirth.label>

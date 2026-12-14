@@ -3,7 +3,28 @@
   <!-- EN: attended concert -->
   <AttendedConcert.label>menghadiri konser</AttendedConcert.label>
   <!-- EN:
-    held concert -->
+    <li>tale_noun->[ATTENDER_nameDef] attending [ORGANIZER_nameDef]'s concert</li>
+    <li>tale_noun->[ATTENDER_nameDef] listening to [ORGANIZER_nameDef]'s performance</li>
+    <li>image->[ATTENDER_nameFull] listening quietly, [circumstance_group]</li>
+    <li>image->[ATTENDER_nameFull] enjoying [ORGANIZER_nameFull]'s performance [circumstance_group]</li>
+    <li>image->[ATTENDER_nameFull] swaying to the music [circumstance_group]</li>
+    <li>image->[ATTENDER_nameFull] absorbed in the sound [circumstance_group]</li>
+    <li>circumstance_phrase->while clapping</li>
+    <li>desc_sentence->[Quantity_adjphrase] [PersonJob]s dance along.</li>
+    <li>desc_sentence->[Quantity_adjphrase] [Animal]s listen attentively.</li>
+  -->
+  <AttendedConcert.rulePack.rulesStrings>
+    <li>tale_noun-&gt;[ATTENDER_nameDef] menghadiri konser [ORGANIZER_nameDef]</li>
+    <li>tale_noun-&gt;[ATTENDER_nameDef] mendengarkan penampilan [ORGANIZER_nameDef]</li>
+    <li>image-&gt;[ATTENDER_nameFull] mendengarkan dengan tenang, [circumstance_group]</li>
+    <li>image-&gt;[ATTENDER_nameFull] menikmati penampilan [ORGANIZER_nameFull] [circumstance_group]</li>
+    <li>image-&gt;[ATTENDER_nameFull] bergoyang mengikuti musik [circumstance_group]</li>
+    <li>image-&gt;[ATTENDER_nameFull] terserap dalam suara [circumstance_group]</li>
+    <li>circumstance_phrase-&gt;sambil bertepuk tangan</li>
+    <li>desc_sentence-&gt;[Quantity_adjphrase] [PersonJob] ikut menari.</li>
+    <li>desc_sentence-&gt;[Quantity_adjphrase] [Animal] mendengarkan dengan penuh perhatian.</li>
+  </AttendedConcert.rulePack.rulesStrings>
+  <!-- EN: held concert -->
   <HeldConcert.label>menyelenggarakan konser</HeldConcert.label>
   <!-- EN:
     <li>tale_noun->[ORGANIZER_nameDef] performing a concert</li>
