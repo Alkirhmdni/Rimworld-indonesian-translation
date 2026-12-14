@@ -175,19 +175,20 @@
     <li>conferencePrefix-&gt;Pertama</li>
     <li>conferencePrefix-&gt;Kedua</li>
     <li>conferencePrefix-&gt;Ketiga</li>
+    <li>conferencePrefix-&gt;Keempat</li>
     <li>conferencePrefix-&gt;Terakhir</li>
     <li>conferencePrefix-&gt;Pamungkas</li>
     <li>conferencePrefix-&gt;Antarbintang</li>
     <li>conferencePrefix-&gt;Planet</li>
     <li>conferencePrefix-&gt;Universal</li>
-    <li>conferencePrefix-&gt;Konferensi</li>
+    <li>conferenceType-&gt;Konferensi</li>
     <li>conferenceType-&gt;Majelis</li>
     <li>conferenceType-&gt;Pertemuan</li>
     <li>conferenceType-&gt;Diskusi</li>
     <li>conferenceType-&gt;Forum</li>
-    <li>conferenceType-&gt;Pidato</li>
+    <li>speech-&gt;Pidato</li>
     <li>speech-&gt;Sambutan</li>
-    <li>speech-&gt;Satu pelajaran paling sulit diterima pengikutku:</li>
+    <li>lessonIntro-&gt;Satu pelajaran paling sulit diterima pengikutku:</li>
     <li>lessonIntro-&gt;Kejahatanku terbesar adalah memakan waktu lama untuk memahami bahwa</li>
     <li>lessonIntro-&gt;Perjuanganku melawan [foeLeader] tampak tak berujung. Tetapi itu mengajariku satu hal:</li>
     <li>lessonIntro-&gt;Bahkan sebagai anak di [place_summary] [place_name], aku tahu bahwa</li>
@@ -198,13 +199,13 @@
     <li>lessonIntro-&gt;Melihat ke belakang, kuharap aku menyadari ini lebih awal - bahwa</li>
     <li>lessonIntro-&gt;Mereka semua tampak begitu tersesat. Kukatakan kepada mereka bahwa</li>
     <li>lessonIntro-&gt;Mereka menangis meminta petunjuk. Kutunjukkan kepada mereka bahwa</li>
-    <li>lessonIntro-&gt;buku</li>
+    <li>thrownObject-&gt;buku</li>
     <li>thrownObject-&gt;sandwich</li>
     <li>thrownObject-&gt;mainan [place_personalWeapon]</li>
     <li>thrownObject-&gt;[Animal] boneka</li>
-    <li>thrownObject-&gt;-nya</li>
     <li>doctor_possessive-&gt;-nya</li>
-    <li>doctor_possessive-&gt;Tidak ada yang dapat berargumen dengan itu.</li>
+    <li>doctor_possessive-&gt;-nya</li>
+    <li>lessonReinforcement-&gt;Tidak ada yang dapat berargumen dengan itu.</li>
     <li>lessonReinforcement-&gt;Hanya orang bodoh yang berpikir sebaliknya.</li>
     <li>lessonReinforcement-&gt;Dan seperti kita ketahui sekarang, itu segera menjadi jelas bagi semua orang.</li>
     <li>lessonReinforcement-&gt;Semua yang telah terjadi sejak saat itu telah memperkuat fakta itu.</li>
