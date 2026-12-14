@@ -103,7 +103,9 @@ atau **manual** per folder DLC. Keduanya menghasilkan terjemahan yang sama persi
 
 ### A. Pasang sebagai mod (disarankan)
 
-Cara ini cocok kalau kamu tidak ingin menyalin file secara manual.
+> Build mod ini **opsional**: cara pasang otomatis untuk kamu yang tidak ingin
+> memasang terjemahan secara manual. Hasil terjemahannya sama persis dengan cara
+> manual — pasang **salah satu saja**, jangan keduanya sekaligus.
 
 1. Unduh `RimWorld-Indonesian-Language-Pack-FINAL-104.zip` dari halaman
    [**Releases**](../../releases) repo ini.
