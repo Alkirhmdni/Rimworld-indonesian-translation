@@ -217,3 +217,4 @@ cipta Ludeon Studios.
 | 14 Desember 2026 | Konversi ke struktur folder per-DLC dan publikasi di GitHub |
 | 14 Desember 2026 | Rilis v1.7.1: perbaikan istilah Odyssey dan dokumentasi cakupan |
 | 14 Desember 2026 | Perbaikan hasil audit: 11 backstory dan 10 deskripsi Core terpotong, 70 label BodyDef, istilah mekanoid/klaster/deathrest, 4 key hilang, token placeholder, newline literal, komentar sumber Inggris, serta validasi statis dan build script |
+| 14 Desember 2026 | Rilis v1.7.2: paket dibangun ulang dari repo yang sudah diperbaiki, plus CI validasi |
