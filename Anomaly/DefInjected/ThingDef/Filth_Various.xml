@@ -1,21 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
   <!-- EN: dark blood -->
-  <Filth_DarkBlood.label>dark blood</Filth_DarkBlood.label>
+  <Filth_DarkBlood.label>darah gelap</Filth_DarkBlood.label>
   <!-- EN: dark blood smear -->
-  <Filth_DarkBloodSmear.label>dark blood smear</Filth_DarkBloodSmear.label>
+  <Filth_DarkBloodSmear.label>olesan darah gelap</Filth_DarkBloodSmear.label>
   <!-- EN: fleshmass debris -->
-  <Filth_Fleshmass.label>fleshmass debris</Filth_Fleshmass.label>
+  <Filth_Fleshmass.label>puing fleshmass</Filth_Fleshmass.label>
   <!-- EN: gray flesh -->
-  <Filth_GrayFlesh.label>gray flesh</Filth_GrayFlesh.label>
+  <Filth_GrayFlesh.label>daging kelabu</Filth_GrayFlesh.label>
   <!-- EN: gray flesh -->
-  <Filth_GrayFleshNoticeable.label>gray flesh</Filth_GrayFleshNoticeable.label>
+  <Filth_GrayFleshNoticeable.label>daging kelabu</Filth_GrayFleshNoticeable.label>
   <!-- EN: metalhorror debris -->
-  <Filth_MetalhorrorDebris.label>metalhorror debris</Filth_MetalhorrorDebris.label>
+  <Filth_MetalhorrorDebris.label>puing metalhorror</Filth_MetalhorrorDebris.label>
   <!-- EN: revenant gore pool -->
-  <Filth_RevenantBloodPool.label>revenant gore pool</Filth_RevenantBloodPool.label>
+  <Filth_RevenantBloodPool.label>genangan gore revenant</Filth_RevenantBloodPool.label>
   <!-- EN: revenant smear -->
-  <Filth_RevenantSmear.label>revenant smear</Filth_RevenantSmear.label>
+  <Filth_RevenantSmear.label>olesan revenant</Filth_RevenantSmear.label>
   <!-- EN: twisted flesh -->
-  <Filth_TwistedFlesh.label>twisted flesh</Filth_TwistedFlesh.label>
+  <Filth_TwistedFlesh.label>daging bengkok</Filth_TwistedFlesh.label>
 </LanguageData>
