@@ -160,5 +160,6 @@ cipta Ludeon Studios.
 
 | Tanggal | Perubahan |
 |---|---|
-| 14 Des 2026 | Rilis awal sebagai pack gabungan (FINAL-100), dilengkapi hingga TranslationReport bersih (FINAL-101), poles kualitas menyeluruh (FINAL-102), dukungan versi 1.7 (FINAL-103) |
-| 14 Des 2026 | Dikonversi ke struktur folder per-DLC dan dipublikasikan di GitHub |
+| 14 Desember 2026 | Rilis awal terjemahan Bahasa Indonesia untuk Core, Royalty, Biotech, dan Odyssey |
+| 14 Desember 2026 | Verifikasi TranslationReport bersih total (0 error, 0 missing) dan poles kualitas menyeluruh, termasuk dukungan RimWorld 1.7 (RimDroid) |
+| 14 Desember 2026 | Konversi ke struktur folder per-DLC dan publikasi di GitHub |
