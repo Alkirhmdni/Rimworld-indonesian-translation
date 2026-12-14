@@ -51,14 +51,29 @@ bawaan game:
 dalam Bahasa Indonesia (format seperti `{0} {1}`, singkatan, nama diri, dan kata serapan
 seperti *normal*, *total*, *ultra*) — bukan kekurangan terjemahan.
 
-| DLC | Status |
-|---|---|
-| Core | ✅ Lengkap |
-| Royalty | ✅ Lengkap |
-| Biotech | ✅ Lengkap |
-| Odyssey | ✅ Lengkap |
-| Ideology | ❌ Belum termasuk |
-| Anomaly | ❌ Belum termasuk |
+### Progres per DLC dan Core
+
+Angka entri adalah jumlah entri terjemahan yang ada di repo ini. Persentase dihitung
+dari string teks yang benar-benar tampil di game (aturan token, fragmen nama, nama diri,
+dan kata serapan yang sama ejaannya tidak dihitung sebagai kekurangan).
+
+| Bagian | DefInjected | Keyed | Strings | Progres teks |
+|---|---:|---:|---:|---|
+| **Core** | 10.889 | 4.895 | 70 file | ✅ 100% |
+| **Royalty** | 1.571 | 307 | — | ✅ 100% (2.606/2.606 string) |
+| **Biotech** | 2.812 | 974 | 1 file | ✅ 100% (3.863/3.863 string) |
+| **Odyssey** | 2.484 | 359 | — | ✅ 100% (4.217/4.217 string) |
+
+String yang sengaja dipertahankan apa adanya (bukan kekurangan): Royalty 227 string,
+Biotech 1.086 string, Odyssey 312 string — isinya aturan token, fragmen suku kata nama,
+nama diri, istilah teknis/rekaan, dan kata serapan yang sama ejaannya.
+
+### DLC yang belum dikerjakan
+
+| DLC | Status | Keterangan |
+|---|---|---|
+| **Ideology** | ❌ Belum dikerjakan | Tidak ada folder `Ideology/` di repo ini; teksnya tampil Bahasa Inggris bila DLC ini aktif |
+| **Anomaly** | ❌ Belum dikerjakan | Tidak ada folder `Anomaly/` di repo ini; termasuk entri ber-MayRequire Anomaly yang sengaja tidak disertakan di build repo ini |
 
 ## Cakupan terjemahan
 
