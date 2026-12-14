@@ -1,75 +1,75 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
   <!-- EN: suppress entity activity -->
-  <ActivitySuppression.label>suppress entity activity</ActivitySuppression.label>
+  <ActivitySuppression.label>tekan aktivitas entitas</ActivitySuppression.label>
   <!-- EN: suppressing -->
-  <ActivitySuppression.gerund>suppressing</ActivitySuppression.gerund>
+  <ActivitySuppression.gerund>menekan</ActivitySuppression.gerund>
   <!-- EN: suppress -->
-  <ActivitySuppression.verb>suppress</ActivitySuppression.verb>
+  <ActivitySuppression.verb>tekan</ActivitySuppression.verb>
   <!-- EN: make things at bioferrite shaper -->
-  <DoBillsBioferriteShaper.label>make things at bioferrite shaper</DoBillsBioferriteShaper.label>
+  <DoBillsBioferriteShaper.label>buat barang di pembentuk bioferrit</DoBillsBioferriteShaper.label>
   <!-- EN: working at -->
-  <DoBillsBioferriteShaper.gerund>working at</DoBillsBioferriteShaper.gerund>
+  <DoBillsBioferriteShaper.gerund>bekerja di</DoBillsBioferriteShaper.gerund>
   <!-- EN: work at -->
-  <DoBillsBioferriteShaper.verb>work at</DoBillsBioferriteShaper.verb>
+  <DoBillsBioferriteShaper.verb>bekerja di</DoBillsBioferriteShaper.verb>
   <!-- EN: make things at serum lab -->
-  <DoBillsSerumCentrifuge.label>make things at serum lab</DoBillsSerumCentrifuge.label>
+  <DoBillsSerumCentrifuge.label>buat barang di lab serum</DoBillsSerumCentrifuge.label>
   <!-- EN: working at -->
-  <DoBillsSerumCentrifuge.gerund>working at</DoBillsSerumCentrifuge.gerund>
+  <DoBillsSerumCentrifuge.gerund>bekerja di</DoBillsSerumCentrifuge.gerund>
   <!-- EN: work at -->
-  <DoBillsSerumCentrifuge.verb>work at</DoBillsSerumCentrifuge.verb>
+  <DoBillsSerumCentrifuge.verb>bekerja di</DoBillsSerumCentrifuge.verb>
   <!-- EN: tend to entities -->
-  <DoctorTendToEntities.label>tend to entities</DoctorTendToEntities.label>
+  <DoctorTendToEntities.label>rawat entitas</DoctorTendToEntities.label>
   <!-- EN: tending to -->
-  <DoctorTendToEntities.gerund>tending to</DoctorTendToEntities.gerund>
+  <DoctorTendToEntities.gerund>merawat</DoctorTendToEntities.gerund>
   <!-- EN: tend to -->
-  <DoctorTendToEntities.verb>tend to</DoctorTendToEntities.verb>
+  <DoctorTendToEntities.verb>rawat</DoctorTendToEntities.verb>
   <!-- EN: execute entities -->
-  <ExecuteEntity.label>execute entities</ExecuteEntity.label>
+  <ExecuteEntity.label>eksekusi entitas</ExecuteEntity.label>
   <!-- EN: executing -->
-  <ExecuteEntity.gerund>executing</ExecuteEntity.gerund>
+  <ExecuteEntity.gerund>mengeksekusi</ExecuteEntity.gerund>
   <!-- EN: execute -->
-  <ExecuteEntity.verb>execute</ExecuteEntity.verb>
+  <ExecuteEntity.verb>eksekusi</ExecuteEntity.verb>
   <!-- EN: extract bioferrite from entities -->
-  <ExtractBioferrite.label>extract bioferrite from entities</ExtractBioferrite.label>
+  <ExtractBioferrite.label>ekstrak bioferrit dari entitas</ExtractBioferrite.label>
   <!-- EN: extracting from -->
-  <ExtractBioferrite.gerund>extracting from</ExtractBioferrite.gerund>
+  <ExtractBioferrite.gerund>mengekstrak dari</ExtractBioferrite.gerund>
   <!-- EN: extract from -->
-  <ExtractBioferrite.verb>extract from</ExtractBioferrite.verb>
+  <ExtractBioferrite.verb>ekstrak dari</ExtractBioferrite.verb>
   <!-- EN: interrogate identity -->
-  <InterrogatePrisoner.label>interrogate identity</InterrogatePrisoner.label>
+  <InterrogatePrisoner.label>interogasi identitas</InterrogatePrisoner.label>
   <!-- EN: interrogating -->
-  <InterrogatePrisoner.gerund>interrogating</InterrogatePrisoner.gerund>
+  <InterrogatePrisoner.gerund>menginterogasi</InterrogatePrisoner.gerund>
   <!-- EN: interrogate -->
-  <InterrogatePrisoner.verb>interrogate</InterrogatePrisoner.verb>
+  <InterrogatePrisoner.verb>interogasi</InterrogatePrisoner.verb>
   <!-- EN: release entities -->
-  <ReleaseEntity.label>release entities</ReleaseEntity.label>
+  <ReleaseEntity.label>lepaskan entitas</ReleaseEntity.label>
   <!-- EN: releasing -->
-  <ReleaseEntity.gerund>releasing</ReleaseEntity.gerund>
+  <ReleaseEntity.gerund>melepaskan</ReleaseEntity.gerund>
   <!-- EN: release -->
-  <ReleaseEntity.verb>release</ReleaseEntity.verb>
+  <ReleaseEntity.verb>lepaskan</ReleaseEntity.verb>
   <!-- EN: study -->
-  <StudyInteract.label>study</StudyInteract.label>
+  <StudyInteract.label>pelajari</StudyInteract.label>
   <!-- EN: studying -->
-  <StudyInteract.gerund>studying</StudyInteract.gerund>
+  <StudyInteract.gerund>mempelajari</StudyInteract.gerund>
   <!-- EN: study -->
-  <StudyInteract.verb>study</StudyInteract.verb>
+  <StudyInteract.verb>pelajari</StudyInteract.verb>
   <!-- EN: take bioferrite out of bioferrite harvester -->
-  <TakeBioferriteOutOfHarvester.label>take bioferrite out of bioferrite harvester</TakeBioferriteOutOfHarvester.label>
+  <TakeBioferriteOutOfHarvester.label>ambil bioferrit dari pemanen bioferrit</TakeBioferriteOutOfHarvester.label>
   <!-- EN: taking bioferrite from -->
-  <TakeBioferriteOutOfHarvester.gerund>taking bioferrite from</TakeBioferriteOutOfHarvester.gerund>
+  <TakeBioferriteOutOfHarvester.gerund>mengambil bioferrit dari</TakeBioferriteOutOfHarvester.gerund>
   <!-- EN: take bioferrite -->
-  <TakeBioferriteOutOfHarvester.verb>take bioferrite</TakeBioferriteOutOfHarvester.verb>
+  <TakeBioferriteOutOfHarvester.verb>ambil bioferrit</TakeBioferriteOutOfHarvester.verb>
   <!-- EN: capture entity -->
-  <TakeEntityToHoldingPlatform.label>capture entity</TakeEntityToHoldingPlatform.label>
+  <TakeEntityToHoldingPlatform.label>tangkap entitas</TakeEntityToHoldingPlatform.label>
   <!-- EN: capturing -->
-  <TakeEntityToHoldingPlatform.gerund>capturing</TakeEntityToHoldingPlatform.gerund>
+  <TakeEntityToHoldingPlatform.gerund>menangkap</TakeEntityToHoldingPlatform.gerund>
   <!-- EN: capture -->
-  <TakeEntityToHoldingPlatform.verb>capture</TakeEntityToHoldingPlatform.verb>
+  <TakeEntityToHoldingPlatform.verb>tangkap</TakeEntityToHoldingPlatform.verb>
   <!-- EN: transfer entities -->
-  <TransferEntity.label>transfer entities</TransferEntity.label>
+  <TransferEntity.label>transfer entitas</TransferEntity.label>
   <!-- EN: transferring -->
-  <TransferEntity.gerund>transferring</TransferEntity.gerund>
+  <TransferEntity.gerund>mentransfer</TransferEntity.gerund>
   <!-- EN: transfer -->
   <TransferEntity.verb>transfer</TransferEntity.verb>
 </LanguageData>
