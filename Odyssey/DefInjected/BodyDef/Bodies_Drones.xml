@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!-- EN: dengung -->
+  <Drone.label>dengung</Drone.label>
+  <!-- EN: dengung -->
+  <DroneWithThreeLegs.label>dengung</DroneWithThreeLegs.label>
+  <!-- EN: kaki tengah -->
+  <DroneWithThreeLegs.corePart.parts.center_leg.customLabel>kaki tengah</DroneWithThreeLegs.corePart.parts.center_leg.customLabel>
+  <!-- EN: kaki kiri belakang -->
+  <DroneWithThreeLegs.corePart.parts.rear_left_leg.customLabel>kaki kiri belakang</DroneWithThreeLegs.corePart.parts.rear_left_leg.customLabel>
+  <!-- EN: kaki kanan belakang -->
+  <DroneWithThreeLegs.corePart.parts.rear_right_leg.customLabel>kaki kanan belakang</DroneWithThreeLegs.corePart.parts.rear_right_leg.customLabel>
+  <!-- EN: dengung -->
+  <DroneWithTreads.label>dengung</DroneWithTreads.label>
+  <!-- EN: tapak kiri depan -->
+  <DroneWithTreads.corePart.parts.front_left_tread.customLabel>tapak kiri depan</DroneWithTreads.corePart.parts.front_left_tread.customLabel>
+  <!-- EN: tapak kiri belakang -->
+  <DroneWithTreads.corePart.parts.back_left_tread.customLabel>tapak kiri belakang</DroneWithTreads.corePart.parts.back_left_tread.customLabel>
+  <!-- EN: tapak kanan depan -->
+  <DroneWithTreads.corePart.parts.front_right_tread.customLabel>tapak kanan depan</DroneWithTreads.corePart.parts.front_right_tread.customLabel>
+  <!-- EN: tapak belakang kanan -->
+  <DroneWithTreads.corePart.parts.back_right_tread.customLabel>tapak belakang kanan</DroneWithTreads.corePart.parts.back_right_tread.customLabel>
+</LanguageData>

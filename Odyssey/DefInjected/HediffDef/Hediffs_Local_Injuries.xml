@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!-- EN: duri landak -->
+  <PorcupineQuill.label>duri landak</PorcupineQuill.label>
+  <!-- EN: Duri tajam dari landak. Meskipun umumnya tidak berakibat fatal, hal ini sangat menyakitkan. Itu harus diangkat melalui pembedahan. -->
+  <PorcupineQuill.description>Duri tajam dari landak. Meskipun umumnya tidak berakibat fatal, hal ini sangat menyakitkan. Itu harus diangkat melalui pembedahan.</PorcupineQuill.description>
+  <!-- EN: pembakaran vakum -->
+  <VacuumBurn.label>pembakaran vakum</VacuumBurn.label>
+  <!-- EN: Kerusakan jaringan akibat paparan ruang hampa. Ini bisa sangat menyakitkan. -->
+  <VacuumBurn.description>Kerusakan jaringan akibat paparan ruang hampa. Ini bisa sangat menyakitkan.</VacuumBurn.description>
+  <!-- EN: luka bakar vakum -->
+  <VacuumBurn.labelNoun>luka bakar vakum</VacuumBurn.labelNoun>
+  <!-- EN: {0} di {1} -->
+  <VacuumBurn.labelNounPretty>{0} di {1}</VacuumBurn.labelNounPretty>
+</LanguageData>

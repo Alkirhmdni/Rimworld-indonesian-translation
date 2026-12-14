@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!-- EN: tidak disetujui -->
+  <Fishing_Disapproved.label>tidak disetujui</Fishing_Disapproved.label>
+  <!-- EN: Memancing itu mengerikan. Kita harus menghindarinya. -->
+  <Fishing_Disapproved.description>Memancing itu mengerikan. Kita harus menghindarinya.</Fishing_Disapproved.description>
+  <!-- EN: Seseorang menyembelih seekor ikan -->
+  <Fishing_Disapproved.comps.1.description>Seseorang menyembelih seekor ikan</Fishing_Disapproved.comps.1.description>
+  <!-- EN: dilarang -->
+  <Fishing_Prohibited.label>dilarang</Fishing_Prohibited.label>
+  <!-- EN: Memancing itu tidak bermoral. Kita seharusnya tidak pernah melakukannya. -->
+  <Fishing_Prohibited.description>Memancing itu tidak bermoral. Kita seharusnya tidak pernah melakukannya.</Fishing_Prohibited.description>
+  <!-- EN: Seseorang menyembelih ikan -->
+  <Fishing_Prohibited.comps.1.description>Seseorang menyembelih ikan</Fishing_Prohibited.comps.1.description>
+  <!-- EN: Menyembelih ikan -->
+  <Fishing_Prohibited.comps.2.description>Menyembelih ikan</Fishing_Prohibited.comps.2.description>
+  <!-- EN: suci -->
+  <Fishing_Sacred.label>suci</Fishing_Sacred.label>
+  <!-- EN: Memancing adalah bagian dari jalan yang benar. -->
+  <Fishing_Sacred.description>Memancing adalah bagian dari jalan yang benar.</Fishing_Sacred.description>
+  <!-- EN: Ikan tidak cukup -->
+  <Fishing_Sacred.comps.0.description>Ikan tidak cukup</Fishing_Sacred.comps.0.description>
+</LanguageData>

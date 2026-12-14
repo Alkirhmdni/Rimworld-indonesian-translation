@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!-- EN: senturion -->
+  <Mech_Centurion.label>senturion</Mech_Centurion.label>
+  <!-- EN: sensor penglihatan kiri -->
+  <Mech_Centurion.corePart.parts.MechanicalNeck.parts.MechanicalHead.parts.left_sight_sensor.customLabel>sensor penglihatan kiri</Mech_Centurion.corePart.parts.MechanicalNeck.parts.MechanicalHead.parts.left_sight_sensor.customLabel>
+  <!-- EN: sensor penglihatan kanan -->
+  <Mech_Centurion.corePart.parts.MechanicalNeck.parts.MechanicalHead.parts.right_sight_sensor.customLabel>sensor penglihatan kanan</Mech_Centurion.corePart.parts.MechanicalNeck.parts.MechanicalHead.parts.right_sight_sensor.customLabel>
+  <!-- EN: sensor pendengaran kiri -->
+  <Mech_Centurion.corePart.parts.MechanicalNeck.parts.MechanicalHead.parts.left_hearing_sensor.customLabel>sensor pendengaran kiri</Mech_Centurion.corePart.parts.MechanicalNeck.parts.MechanicalHead.parts.left_hearing_sensor.customLabel>
+  <!-- EN: sensor pendengaran kanan -->
+  <Mech_Centurion.corePart.parts.MechanicalNeck.parts.MechanicalHead.parts.right_hearing_sensor.customLabel>sensor pendengaran kanan</Mech_Centurion.corePart.parts.MechanicalNeck.parts.MechanicalHead.parts.right_hearing_sensor.customLabel>
+  <!-- EN: kaki depan kiri -->
+  <Mech_Centurion.corePart.parts.front_left_leg.customLabel>kaki depan kiri</Mech_Centurion.corePart.parts.front_left_leg.customLabel>
+  <!-- EN: telapak kaki depan kiri -->
+  <Mech_Centurion.corePart.parts.front_left_leg.parts.front_left_foot.customLabel>telapak kaki depan kiri</Mech_Centurion.corePart.parts.front_left_leg.parts.front_left_foot.customLabel>
+  <!-- EN: kaki depan kanan -->
+  <Mech_Centurion.corePart.parts.front_right_leg.customLabel>kaki depan kanan</Mech_Centurion.corePart.parts.front_right_leg.customLabel>
+  <!-- EN: telapak kaki depan kanan -->
+  <Mech_Centurion.corePart.parts.front_right_leg.parts.front_right_foot.customLabel>telapak kaki depan kanan</Mech_Centurion.corePart.parts.front_right_leg.parts.front_right_foot.customLabel>
+  <!-- EN: kaki belakang kiri -->
+  <Mech_Centurion.corePart.parts.rear_left_leg.customLabel>kaki belakang kiri</Mech_Centurion.corePart.parts.rear_left_leg.customLabel>
+  <!-- EN: telapak kaki belakang kiri -->
+  <Mech_Centurion.corePart.parts.rear_left_leg.parts.rear_left_foot.customLabel>telapak kaki belakang kiri</Mech_Centurion.corePart.parts.rear_left_leg.parts.rear_left_foot.customLabel>
+  <!-- EN: kaki belakang kanan -->
+  <Mech_Centurion.corePart.parts.rear_right_leg.customLabel>kaki belakang kanan</Mech_Centurion.corePart.parts.rear_right_leg.customLabel>
+  <!-- EN: telapak kaki belakang kanan -->
+  <Mech_Centurion.corePart.parts.rear_right_leg.parts.rear_right_foot.customLabel>telapak kaki belakang kanan</Mech_Centurion.corePart.parts.rear_right_leg.parts.rear_right_foot.customLabel>
+  <!-- EN: meriam bulat -->
+  <Mech_Centurion.corePart.parts.bulb_turret.customLabel>meriam bulat</Mech_Centurion.corePart.parts.bulb_turret.customLabel>
+  <!-- EN: sensor penglihatan kiri -->
+  <Mech_Diabolus.corePart.parts.MechanicalHead.parts.left_sight_sensor.customLabel>sensor penglihatan kiri</Mech_Diabolus.corePart.parts.MechanicalHead.parts.left_sight_sensor.customLabel>
+  <!-- EN: sensor penglihatan kanan -->
+  <Mech_Diabolus.corePart.parts.MechanicalHead.parts.right_sight_sensor.customLabel>sensor penglihatan kanan</Mech_Diabolus.corePart.parts.MechanicalHead.parts.right_sight_sensor.customLabel>
+  <!-- EN: sensor pendengaran kiri -->
+  <Mech_Diabolus.corePart.parts.MechanicalHead.parts.left_hearing_sensor.customLabel>sensor pendengaran kiri</Mech_Diabolus.corePart.parts.MechanicalHead.parts.left_hearing_sensor.customLabel>
+  <!-- EN: sensor pendengaran kanan -->
+  <Mech_Diabolus.corePart.parts.MechanicalHead.parts.right_hearing_sensor.customLabel>sensor pendengaran kanan</Mech_Diabolus.corePart.parts.MechanicalHead.parts.right_hearing_sensor.customLabel>
+  <!-- EN: meriam bulat -->
+  <Mech_Diabolus.corePart.parts.bulb_turret.customLabel>meriam bulat</Mech_Diabolus.corePart.parts.bulb_turret.customLabel>
+  <!-- EN: ratu perang -->
+  <Mech_Warqueen.label>ratu perang</Mech_Warqueen.label>
+  <!-- EN: sensor penglihatan kiri -->
+  <Mech_Warqueen.corePart.parts.MechanicalHead.parts.left_sight_sensor.customLabel>sensor penglihatan kiri</Mech_Warqueen.corePart.parts.MechanicalHead.parts.left_sight_sensor.customLabel>
+  <!-- EN: sensor penglihatan kanan -->
+  <Mech_Warqueen.corePart.parts.MechanicalHead.parts.right_sight_sensor.customLabel>sensor penglihatan kanan</Mech_Warqueen.corePart.parts.MechanicalHead.parts.right_sight_sensor.customLabel>
+  <!-- EN: sensor pendengaran kiri -->
+  <Mech_Warqueen.corePart.parts.MechanicalHead.parts.left_hearing_sensor.customLabel>sensor pendengaran kiri</Mech_Warqueen.corePart.parts.MechanicalHead.parts.left_hearing_sensor.customLabel>
+  <!-- EN: sensor pendengaran kanan -->
+  <Mech_Warqueen.corePart.parts.MechanicalHead.parts.right_hearing_sensor.customLabel>sensor pendengaran kanan</Mech_Warqueen.corePart.parts.MechanicalHead.parts.right_hearing_sensor.customLabel>
+  <!-- EN: meriam bulat -->
+  <Mech_Warqueen.corePart.parts.bulb_turret.customLabel>meriam bulat</Mech_Warqueen.corePart.parts.bulb_turret.customLabel>
+  <Mech_Diabolus.label>setan</Mech_Diabolus.label>
+</LanguageData>

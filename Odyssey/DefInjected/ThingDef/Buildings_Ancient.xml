@@ -1,0 +1,235 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!-- EN: kotak amunisi kuno -->
+  <AncientAmmoStack.label>kotak amunisi kuno</AncientAmmoStack.label>
+  <!-- EN: Sebuah wadah amunisi kuno. Itu kosong dan sisa putarannya terkorosi hingga tidak berguna. -->
+  <AncientAmmoStack.description>Sebuah wadah amunisi kuno. Itu kosong dan sisa putarannya terkorosi hingga tidak berguna.</AncientAmmoStack.description>
+  <!-- EN: antena kuno -->
+  <AncientAntenna.label>antena kuno</AncientAntenna.label>
+  <!-- EN: Antena berkarat yang digunakan untuk mengirimkan komunikasi yang sudah lama terlupakan. -->
+  <AncientAntenna.description>Antena berkarat yang digunakan untuk mengirimkan komunikasi yang sudah lama terlupakan.</AncientAntenna.description>
+  <!-- EN: kursi kuno -->
+  <AncientArmchair.label>kursi kuno</AncientArmchair.label>
+  <!-- EN: Kursi berlengan yang pudar dan robek. Itu tidak dapat digunakan dalam kondisi saat ini. -->
+  <AncientArmchair.description>Kursi berlengan yang pudar dan robek. Itu tidak dapat digunakan dalam kondisi saat ini.</AncientArmchair.description>
+  <!-- EN: menara autocannon rusak -->
+  <AncientAutocannonTurret.label>menara autocannon rusak</AncientAutocannonTurret.label>
+  <!-- EN: Menara autocannon dengan laras yang hancur. Sistem penargetan tidak ada dan semua komponen berkarat dan tidak berguna. -->
+  <AncientAutocannonTurret.description>Menara autocannon dengan laras yang hancur. Sistem penargetan tidak ada dan semua komponen berkarat dan tidak berguna.</AncientAutocannonTurret.description>
+  <!-- EN: penghalang beton besar -->
+  <AncientBarrierLong.label>penghalang beton besar</AncientBarrierLong.label>
+  <!-- EN: Penghalang beton digunakan untuk menghalangi jalur kendaraan. -->
+  <AncientBarrierLong.description>Penghalang beton digunakan untuk menghalangi jalur kendaraan.</AncientBarrierLong.description>
+  <!-- EN: bak mandi retak -->
+  <AncientBathtub.label>bak mandi retak</AncientBathtub.label>
+  <!-- EN: Bak mandi dengan retakan dalam dan noda karat. Ini benar-benar tidak dapat digunakan. -->
+  <AncientBathtub.description>Bak mandi dengan retakan dalam dan noda karat. Ini benar-benar tidak dapat digunakan.</AncientBathtub.description>
+  <!-- EN: kotak karton bekas -->
+  <AncientCardboardBox.label>kotak karton bekas</AncientCardboardBox.label>
+  <!-- EN: Sebuah kotak karton basah berisi sisa-sisa tua. -->
+  <AncientCardboardBox.description>Sebuah kotak karton basah berisi sisa-sisa tua.</AncientCardboardBox.description>
+  <!-- EN: chemrel kuno -->
+  <AncientChembarrel.label>chemrel kuno</AncientChembarrel.label>
+  <!-- EN: Sebuah tong berkarat yang pernah menyimpan bahan bakar kimia. Itu kosong dan terkorosi. -->
+  <AncientChembarrel.description>Sebuah tong berkarat yang pernah menyimpan bahan bakar kimia. Itu kosong dan terkorosi.</AncientChembarrel.description>
+  <!-- EN: palet chembarrel kuno -->
+  <AncientChembarrelPallet.label>palet chembarrel kuno</AncientChembarrelPallet.label>
+  <!-- EN: Tumpukan tong berkarat di atas palet yang sudah lapuk. Bahan bakar berharga apa pun sudah lama bocor. -->
+  <AncientChembarrelPallet.description>Tumpukan tong berkarat di atas palet yang sudah lapuk. Bahan bakar berharga apa pun sudah lama bocor.</AncientChembarrelPallet.description>
+  <!-- EN: truk kimia kuno -->
+  <AncientChemtruck.label>truk kimia kuno</AncientChemtruck.label>
+  <!-- EN: Sebuah truk pengangkut bahan bakar kimia yang ditinggalkan. Semua bagian yang dapat digunakan telah lama dijarah. -->
+  <AncientChemtruck.description>Sebuah truk pengangkut bahan bakar kimia yang ditinggalkan. Semua bagian yang dapat digunakan telah lama dijarah.</AncientChemtruck.description>
+  <!-- EN: penyimpanan dingin kuno -->
+  <AncientColdStorage.label>penyimpanan dingin kuno</AncientColdStorage.label>
+  <!-- EN: Unit pendingin lama, sekarang tertutup karat. Isinya sudah lama membusuk menjadi debu. -->
+  <AncientColdStorage.description>Unit pendingin lama, sekarang tertutup karat. Isinya sudah lama membusuk menjadi debu.</AncientColdStorage.description>
+  <!-- EN: lengan derek rusak -->
+  <AncientCraneArm.label>lengan derek rusak</AncientCraneArm.label>
+  <!-- EN: Lengan derek berkarat, terpelintir dan patah. -->
+  <AncientCraneArm.description>Lengan derek berkarat, terpelintir dan patah.</AncientCraneArm.description>
+  <!-- EN: lengan derek rusak -->
+  <AncientCraneArmSmall.label>lengan derek rusak</AncientCraneArmSmall.label>
+  <!-- EN: Sepotong kecil lengan derek patah dan berkarat. -->
+  <AncientCraneArmSmall.description>Sepotong kecil lengan derek patah dan berkarat.</AncientCraneArmSmall.description>
+  <!-- EN: dasar derek yang hancur -->
+  <AncientCraneBase.label>dasar derek yang hancur</AncientCraneBase.label>
+  <!-- EN: Dasar derek industri besar. -->
+  <AncientCraneBase.description>Dasar derek industri besar.</AncientCraneBase.description>
+  <!-- EN: kolom crane rusak -->
+  <AncientCraneColumn.label>kolom crane rusak</AncientCraneColumn.label>
+  <!-- EN: Kolom penyangga vertikal dari derek yang rusak. Sudah berkarat dan tidak lagi stabil. -->
+  <AncientCraneColumn.description>Kolom penyangga vertikal dari derek yang rusak. Sudah berkarat dan tidak lagi stabil.</AncientCraneColumn.description>
+  <!-- EN: palet peti kuno -->
+  <AncientCratePallet.label>palet peti kuno</AncientCratePallet.label>
+  <!-- EN: Palet untuk menumpuk dan mengangkut peti. Isinya sudah lama dimulung. -->
+  <AncientCratePallet.description>Palet untuk menumpuk dan mengangkut peti. Isinya sudah lama dimulung.</AncientCratePallet.description>
+  <!-- EN: konsol kuno yang hancur -->
+  <AncientDestroyedConsole.label>konsol kuno yang hancur</AncientDestroyedConsole.label>
+  <!-- EN: Konsol yang hancur. Sekarang sudah tidak bisa dioperasikan sama sekali. Bagian-bagiannya yang dapat digunakan telah lama dihancurkan atau dijarah. -->
+  <AncientDestroyedConsole.description>Konsol yang hancur. Sekarang sudah tidak bisa dioperasikan sama sekali. Bagian-bagiannya yang dapat digunakan telah lama dihancurkan atau dijarah.</AncientDestroyedConsole.description>
+  <!-- EN: konsol kuno yang hancur -->
+  <AncientDestroyedConsoleLarge.label>konsol kuno yang hancur</AncientDestroyedConsoleLarge.label>
+  <!-- EN: Konsol yang hancur. Sekarang sudah tidak bisa dioperasikan sama sekali. Bagian-bagiannya yang dapat digunakan telah lama dihancurkan atau dijarah. -->
+  <AncientDestroyedConsoleLarge.description>Konsol yang hancur. Sekarang sudah tidak bisa dioperasikan sama sekali. Bagian-bagiannya yang dapat digunakan telah lama dihancurkan atau dijarah.</AncientDestroyedConsoleLarge.description>
+  <!-- EN: tempat tidur ganda berkarat -->
+  <AncientDoubleBed.label>tempat tidur ganda berkarat</AncientDoubleBed.label>
+  <!-- EN: Tempat tidur ganda dengan rangka yang kendur dan berkarat. Itu lebih baik daripada tidur di tanah, tapi pas-pasan. -->
+  <AncientDoubleBed.description>Tempat tidur ganda dengan rangka yang kendur dan berkarat. Itu lebih baik daripada tidur di tanah, tapi pas-pasan.</AncientDoubleBed.description>
+  <!-- EN: alat pengeboran kuno -->
+  <AncientDrillPlatform.label>alat pengeboran kuno</AncientDrillPlatform.label>
+  <!-- EN: Sebuah perangkat yang dimaksudkan untuk mengebor jauh ke dalam bumi. Semua bagian berharga telah dijarah sejak lama. -->
+  <AncientDrillPlatform.description>Sebuah perangkat yang dimaksudkan untuk mengebor jauh ke dalam bumi. Semua bagian berharga telah dijarah sejak lama.</AncientDrillPlatform.description>
+  <!-- EN: ekskavator kuno -->
+  <AncientExcavator.label>ekskavator kuno</AncientExcavator.label>
+  <!-- EN: Sisa-sisa kendaraan penambangan. Bagian-bagian berharganya sudah lama dijarah. -->
+  <AncientExcavator.description>Sisa-sisa kendaraan penambangan. Bagian-bagian berharganya sudah lama dijarah.</AncientExcavator.description>
+  <!-- EN: lemari arsip berkarat -->
+  <AncientFilingCabinet.label>lemari arsip berkarat</AncientFilingCabinet.label>
+  <!-- EN: Lemari arsip yang berkarat. Tidak ada sesuatu pun yang berguna tersisa di dalamnya. -->
+  <AncientFilingCabinet.description>Lemari arsip yang berkarat. Tidak ada sesuatu pun yang berguna tersisa di dalamnya.</AncientFilingCabinet.description>
+  <!-- EN: forklift rusak -->
+  <AncientForklift.label>forklift rusak</AncientForklift.label>
+  <!-- EN: Forklift rusak, berkarat dan ada bagian yang hilang. Terlalu rusak untuk diperbaiki. -->
+  <AncientForklift.description>Forklift rusak, berkarat dan ada bagian yang hilang. Terlalu rusak untuk diperbaiki.</AncientForklift.description>
+  <!-- EN: rak industri kuno -->
+  <AncientIndustrialShelf.label>rak industri kuno</AncientIndustrialShelf.label>
+  <!-- EN: Rak industri tertutup karat. Ia tidak memberikan sesuatu yang berharga. -->
+  <AncientIndustrialShelf.description>Rak industri tertutup karat. Ia tidak memberikan sesuatu yang berharga.</AncientIndustrialShelf.description>
+  <!-- EN: truk industri berkarat -->
+  <AncientIndustrialTruck.label>truk industri berkarat</AncientIndustrialTruck.label>
+  <!-- EN: Sebuah truk industri, berkarat parah dan ditinggalkan. Mesinnya tidak bisa diperbaiki. -->
+  <AncientIndustrialTruck.description>Sebuah truk industri, berkarat parah dan ditinggalkan. Mesinnya tidak bisa diperbaiki.</AncientIndustrialTruck.description>
+  <!-- EN: loker berkarat -->
+  <AncientLockers.label>loker berkarat</AncientLockers.label>
+  <!-- EN: Satu set loker logam, sangat berkarat dan bengkok. Mereka telah dijarah seluruhnya. -->
+  <AncientLockers.description>Satu set loker logam, sangat berkarat dan bengkok. Mereka telah dijarah seluruhnya.</AncientLockers.description>
+  <!-- EN: wadah kuno -->
+  <AncientMediumContainer.label>wadah kuno</AncientMediumContainer.label>
+  <!-- EN: Kontainer pengiriman yang berkarat. Itu benar-benar kosong. -->
+  <AncientMediumContainer.description>Kontainer pengiriman yang berkarat. Itu benar-benar kosong.</AncientMediumContainer.description>
+  <!-- EN: peti logam berkarat -->
+  <AncientMetalCrate.label>peti logam berkarat</AncientMetalCrate.label>
+  <!-- EN: Peti logam, sekarang tertutup karat. Itu kosong dan tidak berharga. -->
+  <AncientMetalCrate.description>Peti logam, sekarang tertutup karat. Itu kosong dan tidak berharga.</AncientMetalCrate.description>
+  <!-- EN: penghalang militer kuno -->
+  <AncientMilitaryBarrier.label>penghalang militer kuno</AncientMilitaryBarrier.label>
+  <!-- EN: Sebuah penghalang beton yang pernah digunakan sebagai penghalang jalan militer. -->
+  <AncientMilitaryBarrier.description>Sebuah penghalang beton yang pernah digunakan sebagai penghalang jalan militer.</AncientMilitaryBarrier.description>
+  <!-- EN: generator militer kuno -->
+  <AncientMilitaryGeneratorSmall.label>generator militer kuno</AncientMilitaryGeneratorSmall.label>
+  <!-- EN: Generator kecil yang berkarat. Tangki bahan bakar kosong dan mesin tidak dapat diperbaiki. -->
+  <AncientMilitaryGeneratorSmall.description>Generator kecil yang berkarat. Tangki bahan bakar kosong dan mesin tidak dapat diperbaiki.</AncientMilitaryGeneratorSmall.description>
+  <!-- EN: mortar rusak -->
+  <AncientMortar.label>mortar rusak</AncientMortar.label>
+  <!-- EN: Tempat penempatan mortir yang hancur. Itu hancur dan tidak akan berfungsi lagi. -->
+  <AncientMortar.description>Tempat penempatan mortir yang hancur. Itu hancur dan tidak akan berfungsi lagi.</AncientMortar.description>
+  <!-- EN: wadah terbuka berkarat -->
+  <AncientOpenContainer.label>wadah terbuka berkarat</AncientOpenContainer.label>
+  <!-- EN: Kontainer pengiriman yang berkarat. Isinya tidak berharga. -->
+  <AncientOpenContainer.description>Kontainer pengiriman yang berkarat. Isinya tidak berharga.</AncientOpenContainer.description>
+  <!-- EN: pipa kuno -->
+  <AncientPipe.label>pipa kuno</AncientPipe.label>
+  <!-- EN: Bagian dari pipa tua yang terkorosi. -->
+  <AncientPipe.description>Bagian dari pipa tua yang terkorosi.</AncientPipe.description>
+  <!-- EN: pot tanaman kuno -->
+  <AncientPlantPot.label>pot tanaman kuno</AncientPlantPot.label>
+  <!-- EN: Pot besar yang retak dengan tanah mati. Tidak ada lagi yang bisa tumbuh di sini. -->
+  <AncientPlantPot.description>Pot besar yang retak dengan tanah mati. Tidak ada lagi yang bisa tumbuh di sini.</AncientPlantPot.description>
+  <!-- EN: microwave berkarat -->
+  <AncientRustedMicrowave.label>microwave berkarat</AncientRustedMicrowave.label>
+  <!-- EN: Microwave kuno tertutup karat. Ini tidak dapat diperbaiki lagi. -->
+  <AncientRustedMicrowave.description>Microwave kuno tertutup karat. Ini tidak dapat diperbaiki lagi.</AncientRustedMicrowave.description>
+  <!-- EN: rak kuno -->
+  <AncientShelf.label>rak kuno</AncientShelf.label>
+  <!-- EN: Rak kuno. Tidak ada yang menarik. -->
+  <AncientShelf.description>Rak kuno. Tidak ada yang menarik.</AncientShelf.description>
+  <!-- EN: pancuran retak -->
+  <AncientShower.label>pancuran retak</AncientShower.label>
+  <!-- EN: Kamar mandi yang rusak. Pipanya berkarat dan keramiknya pecah. -->
+  <AncientShower.description>Kamar mandi yang rusak. Pipanya berkarat dan keramiknya pecah.</AncientShower.description>
+  <!-- EN: bangku penelitian kuno -->
+  <AncientSimpleResearchBench.label>bangku penelitian kuno</AncientSimpleResearchBench.label>
+  <!-- EN: Sebuah bangku penelitian tua yang belum sempurna dengan peralatan berkarat dan catatan pudar. Tidak ada barang berharga yang tersisa. -->
+  <AncientSimpleResearchBench.description>Sebuah bangku penelitian tua yang belum sempurna dengan peralatan berkarat dan catatan pudar. Tidak ada barang berharga yang tersisa.</AncientSimpleResearchBench.description>
+  <!-- EN: tempat tidur berkarat -->
+  <AncientSingleBed.label>tempat tidur berkarat</AncientSingleBed.label>
+  <!-- EN: Rangka tempat tidur single dengan logam berkarat dan kasur robek. Itu lebih baik daripada tidur di tanah, tapi pas-pasan. -->
+  <AncientSingleBed.description>Rangka tempat tidur single dengan logam berkarat dan kasur robek. Itu lebih baik daripada tidur di tanah, tapi pas-pasan.</AncientSingleBed.description>
+  <!-- EN: wadah kuno -->
+  <AncientSmallContainer.label>wadah kuno</AncientSmallContainer.label>
+  <!-- EN: Kontainer pengiriman yang berkarat. Itu benar-benar kosong. -->
+  <AncientSmallContainer.description>Kontainer pengiriman yang berkarat. Itu benar-benar kosong.</AncientSmallContainer.description>
+  <!-- EN: rak kecil kuno -->
+  <AncientSmallShelf.label>rak kecil kuno</AncientSmallShelf.label>
+  <!-- EN: Rak kuno. Tidak ada lagi yang berguna di dalamnya. -->
+  <AncientSmallShelf.description>Rak kuno. Tidak ada lagi yang berguna di dalamnya.</AncientSmallShelf.description>
+  <!-- EN: tempat pembuatan bir kuno -->
+  <AncientTableBrewery.label>tempat pembuatan bir kuno</AncientTableBrewery.label>
+  <!-- EN: Meja pembuatan bir bobrok yang pernah digunakan untuk fermentasi. Peralatannya berkarat dan tidak bisa digunakan. -->
+  <AncientTableBrewery.description>Meja pembuatan bir bobrok yang pernah digunakan untuk fermentasi. Peralatannya berkarat dan tidak bisa digunakan.</AncientTableBrewery.description>
+  <!-- EN: meja daging kuno -->
+  <AncientTableButcher.label>meja daging kuno</AncientTableButcher.label>
+  <!-- EN: Meja tukang daging yang rusak penuh dengan noda lama. -->
+  <AncientTableButcher.description>Meja tukang daging yang rusak penuh dengan noda lama.</AncientTableButcher.description>
+  <!-- EN: laboratorium obat kuno -->
+  <AncientTableDrugLab.label>laboratorium obat kuno</AncientTableDrugLab.label>
+  <!-- EN: Meja lab yang hancur dengan peralatan gelas yang pecah. Peralatan tersebut tidak berguna dan terkontaminasi. -->
+  <AncientTableDrugLab.description>Meja lab yang hancur dengan peralatan gelas yang pecah. Peralatan tersebut tidak berguna dan terkontaminasi.</AncientTableDrugLab.description>
+  <!-- EN: meja permesinan kuno -->
+  <AncientTableMachining.label>meja permesinan kuno</AncientTableMachining.label>
+  <!-- EN: Meja permesinan berkarat yang dipenuhi puing-puing. Semua bagian yang berguna telah diambil. -->
+  <AncientTableMachining.description>Meja permesinan berkarat yang dipenuhi puing-puing. Semua bagian yang berguna telah diambil.</AncientTableMachining.description>
+  <!-- EN: bengkel listrik kuno -->
+  <AncientTableSmithingElectric.label>bengkel listrik kuno</AncientTableSmithingElectric.label>
+  <!-- EN: Sebuah bengkel listrik yang hancur dengan kabel-kabel yang rusak dan permukaan yang hangus. Ini tidak dapat diperbaiki lagi. -->
+  <AncientTableSmithingElectric.description>Sebuah bengkel listrik yang hancur dengan kabel-kabel yang rusak dan permukaan yang hangus. Ini tidak dapat diperbaiki lagi.</AncientTableSmithingElectric.description>
+  <!-- EN: bengkel berbahan bakar kuno -->
+  <AncientTableSmithingFueled.label>bengkel berbahan bakar kuno</AncientTableSmithingFueled.label>
+  <!-- EN: Sebuah bengkel kuno yang pernah membakar bahan bakar untuk kerajinan. Sekarang, seluruhnya tertutup jelaga dan karat. -->
+  <AncientTableSmithingFueled.description>Sebuah bengkel kuno yang pernah membakar bahan bakar untuk kerajinan. Sekarang, seluruhnya tertutup jelaga dan karat.</AncientTableSmithingFueled.description>
+  <!-- EN: kompor listrik kuno -->
+  <AncientTableStoveElectric.label>kompor listrik kuno</AncientTableStoveElectric.label>
+  <!-- EN: Kompor listrik tua dengan elemen pemanas yang hancur. Terlalu rusak untuk digunakan. -->
+  <AncientTableStoveElectric.description>Kompor listrik tua dengan elemen pemanas yang hancur. Terlalu rusak untuk digunakan.</AncientTableStoveElectric.description>
+  <!-- EN: kompor berbahan bakar kuno -->
+  <AncientTableStoveFueled.label>kompor berbahan bakar kuno</AncientTableStoveFueled.label>
+  <!-- EN: Kompor masak yang berkarat. Itu sudah tidak dapat digunakan lagi. -->
+  <AncientTableStoveFueled.description>Kompor masak yang berkarat. Itu sudah tidak dapat digunakan lagi.</AncientTableStoveFueled.description>
+  <!-- EN: bangku penjahit listrik kuno -->
+  <AncientTableTailorElectric.label>bangku penjahit listrik kuno</AncientTableTailorElectric.label>
+  <!-- EN: Bangku penjahit yang rusak dengan kain robek dan peralatan rusak. Itu sudah tidak bisa diselamatkan lagi. -->
+  <AncientTableTailorElectric.description>Bangku penjahit yang rusak dengan kain robek dan peralatan rusak. Itu sudah tidak bisa diselamatkan lagi.</AncientTableTailorElectric.description>
+  <!-- EN: bangku penjahit tangan kuno -->
+  <AncientTableTailorHand.label>bangku penjahit tangan kuno</AncientTableTailorHand.label>
+  <!-- EN: Bangku penjahit sederhana dengan serpihan kayu dan jarum berkarat. Tidak ada hal berguna yang tersisa. -->
+  <AncientTableTailorHand.description>Bangku penjahit sederhana dengan serpihan kayu dan jarum berkarat. Tidak ada hal berguna yang tersisa.</AncientTableTailorHand.description>
+  <!-- EN: cakar terowongan kuno -->
+  <AncientTunnelerClaw.label>cakar terowongan kuno</AncientTunnelerClaw.label>
+  <!-- EN: Cakar dari mekanoid pertambangan kuno. Semua bagian terdegradasi hingga tidak berguna. -->
+  <AncientTunnelerClaw.description>Cakar dari mekanoid pertambangan kuno. Semua bagian terdegradasi hingga tidak berguna.</AncientTunnelerClaw.description>
+  <!-- EN: sekam terowongan kuno -->
+  <AncientTunnelerHusk.label>sekam terowongan kuno</AncientTunnelerHusk.label>
+  <!-- EN: Sisa-sisa mekanoid pertambangan kuno. Bagian-bagian rumitnya semuanya terdegradasi hingga tidak berguna. -->
+  <AncientTunnelerHusk.description>Sisa-sisa mekanoid pertambangan kuno. Bagian-bagian rumitnya semuanya terdegradasi hingga tidak berguna.</AncientTunnelerHusk.description>
+  <!-- EN: televisi rusak -->
+  <AncientTV.label>televisi rusak</AncientTV.label>
+  <!-- EN: Pesawat televisi yang hancur. Layarnya rusak dan barang elektroniknya dilucuti. -->
+  <AncientTV.description>Pesawat televisi yang hancur. Layarnya rusak dan barang elektroniknya dilucuti.</AncientTV.description>
+  <!-- EN: menara siput uranium rusak -->
+  <AncientUraniumSlugTurret.label>menara siput uranium rusak</AncientUraniumSlugTurret.label>
+  <!-- EN: Menara berat yang dirancang untuk menembakkan peluru uranium. Mekanismenya hancur dan amunisinya habis. -->
+  <AncientUraniumSlugTurret.description>Menara berat yang dirancang untuk menembakkan peluru uranium. Mekanismenya hancur dan amunisinya habis.</AncientUraniumSlugTurret.description>
+  <!-- EN: turbin angin kuno -->
+  <AncientWindTurbineBody.label>turbin angin kuno</AncientWindTurbineBody.label>
+  <!-- EN: Turbin angin yang roboh dengan bilah patah. Bagian-bagiannya sudah lama diambil. -->
+  <AncientWindTurbineBody.description>Turbin angin yang roboh dengan bilah patah. Bagian-bagiannya sudah lama diambil.</AncientWindTurbineBody.description>
+  <!-- EN: peti kayu tua -->
+  <AncientWoodenCrate.label>peti kayu tua</AncientWoodenCrate.label>
+  <!-- EN: Sebuah peti kayu yang lapuk. Itu kosong, dan kayunya rapuh. -->
+  <AncientWoodenCrate.description>Sebuah peti kayu yang lapuk. Itu kosong, dan kayunya rapuh.</AncientWoodenCrate.description>
+  <!-- EN: tumpukan puing -->
+  <RubblePile.label>tumpukan puing</RubblePile.label>
+  <!-- EN: Sisa-sisa bangunan kuno yang hancur. -->
+  <RubblePile.description>Sisa-sisa bangunan kuno yang hancur.</RubblePile.description>
+</LanguageData>

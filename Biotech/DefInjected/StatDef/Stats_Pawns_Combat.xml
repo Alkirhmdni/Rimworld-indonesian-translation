@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!-- EN: faktor kerusakan pintu jarak dekat -->
+  <MeleeDoorDamageFactor.label>faktor kerusakan pintu jarak dekat</MeleeDoorDamageFactor.label>
+  <!-- EN: Pengali khusus untuk jumlah kerusakan jarak dekat yang ditimpakan pada pintu. -->
+  <MeleeDoorDamageFactor.description>Pengali khusus untuk jumlah kerusakan jarak dekat yang ditimpakan pada pintu.</MeleeDoorDamageFactor.description>
+  <!-- EN: pengali akurasi menembak -->
+  <ShootingAccuracyChildFactor.label>pengali akurasi menembak</ShootingAccuracyChildFactor.label>
+</LanguageData>

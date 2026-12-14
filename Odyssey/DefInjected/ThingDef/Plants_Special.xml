@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!-- EN: benih kuno -->
+  <ArcheanSeed.label>benih kuno</ArcheanSeed.label>
+  <!-- EN: Benih pohon archean. Pohon ini dapat ditanam untuk menumbuhkan pohon archean, yang mengubah medan di dekatnya menjadi tanah yang subur. \n\nPohon Archean direkayasa secara biologis untuk mengubah bentuk dunia mati dan dunia rim tahap awal. Mereka cukup kuat untuk bertahan hidup di ruang hampa dan menghasilkan sedikit oksigen. Akar pohon yang halus menghalangi penanaman kembali. -->
+  <ArcheanSeed.description>Benih pohon archean. Pohon ini dapat ditanam untuk menumbuhkan pohon archean, yang mengubah medan di dekatnya menjadi tanah yang subur. \n\nPohon Archean direkayasa secara biologis untuk mengubah bentuk dunia mati dan dunia rim tahap awal. Mereka cukup kuat untuk bertahan hidup di ruang hampa dan menghasilkan sedikit oksigen. Akar pohon yang halus menghalangi penanaman kembali.</ArcheanSeed.description>
+  <!-- EN: tunggul Archean cincang -->
+  <ChoppedStump_Archean.label>tunggul Archean cincang</ChoppedStump_Archean.label>
+  <!-- EN: Tunggul tertinggal setelah pohon archean ditebang. Tunggulnya dapat diekstraksi tetapi hanya menghasilkan sedikit kayu yang dapat digunakan. Jika dibiarkan di luar ruangan, tunggulnya akan rusak seiring berjalannya waktu. -->
+  <ChoppedStump_Archean.description>Tunggul tertinggal setelah pohon archean ditebang. Tunggulnya dapat diekstraksi tetapi hanya menghasilkan sedikit kayu yang dapat digunakan. Jika dibiarkan di luar ruangan, tunggulnya akan rusak seiring berjalannya waktu.</ChoppedStump_Archean.description>
+  <!-- EN: pohon kuno -->
+  <Plant_TreeArchean.label>pohon kuno</Plant_TreeArchean.label>
+  <!-- EN: Sebuah pohon yang direkayasa secara biologis untuk mengubah bentuk dunia mati dan dunia rim tahap awal. Pohon itu menampung komunitas mikroba khusus di akarnya yang memperkaya daerah di sekitarnya menjadi tanah yang subur. Pohon-pohon tersebut cukup kuat untuk bertahan hidup di ruang hampa udara dan menghasilkan sedikit oksigen. \n\nPohon Archean steril, mencegahnya menjadi spesies invasif setelah terraforming selesai. Mereka hanya dapat ditanam dari benih yang dihasilkan di planet dunia berkilauan. Sistem akar pohon yang rapuh mencegah penanaman kembali. -->
+  <Plant_TreeArchean.description>Sebuah pohon yang direkayasa secara biologis untuk mengubah bentuk dunia mati dan dunia rim tahap awal. Pohon itu menampung komunitas mikroba khusus di akarnya yang memperkaya daerah di sekitarnya menjadi tanah yang subur. Pohon-pohon tersebut cukup kuat untuk bertahan hidup di ruang hampa udara dan menghasilkan sedikit oksigen. \n\nPohon Archean steril, mencegahnya menjadi spesies invasif setelah terraforming selesai. Mereka hanya dapat ditanam dari benih yang dihasilkan di planet dunia berkilauan. Sistem akar pohon yang rapuh mencegah penanaman kembali.</Plant_TreeArchean.description>
+  <!-- EN: menghancurkan tunggul Archean -->
+  <SmashedStump_Archean.label>menghancurkan tunggul Archean</SmashedStump_Archean.label>
+  <!-- EN: Sisa-sisa pohon archean hancur karena kerusakan. Itu jelek. Tunggulnya dapat diekstraksi tetapi hanya menghasilkan sedikit kayu yang dapat digunakan. Jika dibiarkan di luar ruangan, tunggulnya akan rusak seiring berjalannya waktu. -->
+  <SmashedStump_Archean.description>Sisa-sisa pohon archean hancur karena kerusakan. Itu jelek. Tunggulnya dapat diekstraksi tetapi hanya menghasilkan sedikit kayu yang dapat digunakan. Jika dibiarkan di luar ruangan, tunggulnya akan rusak seiring berjalannya waktu.</SmashedStump_Archean.description>
+</LanguageData>

@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!-- EN: ratu sarang -->
+  <HiveQueen.label>ratu sarang</HiveQueen.label>
+  <!-- EN: Ibu kandung dari serangga megahif. Dalam kondisi yang sesuai, beberapa sarang serangga yang berbeda akan bergabung dan menghasilkan ratu sarang. Sang ratu dengan cepat bertambah besar, terjebak di liangnya sendiri. -->
+  <HiveQueen.description>Ibu kandung dari serangga megahif. Dalam kondisi yang sesuai, beberapa sarang serangga yang berbeda akan bergabung dan menghasilkan ratu sarang. Sang ratu dengan cepat bertambah besar, terjebak di liangnya sendiri.</HiveQueen.description>
+  <!-- EN: ratu sarang -->
+  <HiveQueen.comps.CompLetterOnRevealed.label>ratu sarang</HiveQueen.comps.CompLetterOnRevealed.label>
+  <!-- EN: kamu telah menemukan pusat sarangnya. Itu dijaga oleh ratu serangga raksasa! -->
+  <HiveQueen.comps.CompLetterOnRevealed.text>kamu telah menemukan pusat sarangnya. Itu dijaga oleh ratu serangga raksasa!</HiveQueen.comps.CompLetterOnRevealed.text>
+  <!-- EN: cakar kepala -->
+  <HiveQueen.tools.head_claw.label>cakar kepala</HiveQueen.tools.head_claw.label>
+  <!-- EN: kepala -->
+  <HiveQueen.tools.head.label>kepala</HiveQueen.tools.head.label>
+  <!-- EN: Bentuk remaja dari serangga rekayasa hayati yang lebih besar. Larva memelihara dan memperluas sarang menggunakan sekresi asam. Jika terprovokasi, mereka membela diri dengan memuntahkan lumpur. -->
+  <Larva.description>Bentuk remaja dari serangga rekayasa hayati yang lebih besar. Larva memelihara dan memperluas sarang menggunakan sekresi asam. Jika terprovokasi, mereka membela diri dengan memuntahkan lumpur.</Larva.description>
+  <!-- EN: mandibula -->
+  <Larva.tools.mandibles.label>mandibula</Larva.tools.mandibles.label>
+  <!-- EN: kepala -->
+  <Larva.tools.head.label>kepala</Larva.tools.head.label>
+  <!-- EN: belalang -->
+  <Locust.label>belalang</Locust.label>
+  <!-- EN: Serangga rekayasa hayati yang mampu terbang jarak pendek. Reseptor kimia khusus memungkinkan belalang mencari makanan secara efektif. Meskipun relatif lemah, kawanan belalang bisa mematikan. -->
+  <Locust.description>Serangga rekayasa hayati yang mampu terbang jarak pendek. Reseptor kimia khusus memungkinkan belalang mencari makanan secara efektif. Meskipun relatif lemah, kawanan belalang bisa mematikan.</Locust.description>
+  <!-- EN: mandibula -->
+  <Locust.tools.mandibles.label>mandibula</Locust.tools.mandibles.label>
+  <!-- EN: kepala -->
+  <Locust.tools.head.label>kepala</Locust.tools.head.label>
+  <Larva.label>larva</Larva.label>
+</LanguageData>

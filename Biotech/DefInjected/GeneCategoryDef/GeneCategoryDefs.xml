@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!-- EN: kemampuan khusus -->
+  <Ability.label>kemampuan khusus</Ability.label>
+  <!-- EN: bakat -->
+  <Aptitudes.label>bakat</Aptitudes.label>
+  <!-- EN: arkit -->
+  <Archite.label>arkit</Archite.label>
+  <!-- EN: kecantikan -->
+  <Beauty.label>kecantikan</Beauty.label>
+  <!-- EN: kosmetik - tipe tubuh -->
+  <Cosmetic_Body.label>kosmetik - tipe tubuh</Cosmetic_Body.label>
+  <!-- EN: obat -->
+  <Drugs.label>obat</Drugs.label>
+  <!-- EN: kesehatan -->
+  <Healing.label>kesehatan</Healing.label>
+  <!-- EN: suasana hati -->
+  <Mood.label>suasana hati</Mood.label>
+  <!-- EN: pergerakan -->
+  <Movement.label>pergerakan</Movement.label>
+  <!-- EN: rasa sakit -->
+  <Pain.label>rasa sakit</Pain.label>
+  <!-- EN: psikis -->
+  <Psychic.label>psikis</Psychic.label>
+  <!-- EN: reproduksi -->
+  <Reproduction.label>reproduksi</Reproduction.label>
+  <!-- EN: resistensi dan sensitivitas -->
+  <ResistanceAndWeakness.label>resistensi dan sensitivitas</ResistanceAndWeakness.label>
+  <!-- EN: tidur -->
+  <Sleep.label>tidur</Sleep.label>
+  <!-- EN: suhu -->
+  <Temperature.label>suhu</Temperature.label>
+  <!-- EN: kekerasan -->
+  <Violence.label>kekerasan</Violence.label>
+</LanguageData>

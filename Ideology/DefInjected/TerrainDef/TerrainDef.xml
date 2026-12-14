@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <AncientBridge.label>jembatan kuno</AncientBridge.label>
+  <AncientBridge.description>Sebuah jembatan kuno yang terbuat dari kayu. kamu dapat membangun struktur ringan di jembatan, tapi hati-hati - jembatan itu rapuh. Jika sebuah jembatan roboh, maka bangunan yang berada di atasnya pun ikut roboh.</AncientBridge.description>
+  <AncientHeavyBridge.label>jembatan berat kuno</AncientHeavyBridge.label>
+  <AncientHeavyBridge.description>Sebuah jembatan kuno yang menopang struktur berat di atasnya. kamu dapat membangun seluruh koloni di atas air dengan ini.</AncientHeavyBridge.description>
+</LanguageData>

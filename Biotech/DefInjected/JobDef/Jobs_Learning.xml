@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!-- EN: sedang menggambar di lantai. -->
+  <Floordrawing.reportString>sedang menggambar di lantai.</Floordrawing.reportString>
+  <!-- EN: sedang mengajar pelajaran. -->
+  <Lessongiving.reportString>sedang mengajar pelajaran.</Lessongiving.reportString>
+  <!-- EN: sedang belajar pelajaran -->
+  <Lessontaking.reportString>sedang belajar pelajaran</Lessontaking.reportString>
+  <!-- EN: sedang berlari di alam. -->
+  <NatureRunning.reportString>sedang berlari di alam.</NatureRunning.reportString>
+  <!-- EN: sedang berbicara di radio. -->
+  <Radiotalking.reportString>sedang berbicara di radio.</Radiotalking.reportString>
+  <!-- EN: sedang melamun di langit. -->
+  <Skydreaming.reportString>sedang melamun di langit.</Skydreaming.reportString>
+  <!-- EN: sedang mengamati pekerjaan. -->
+  <Workwatching.reportString>sedang mengamati pekerjaan.</Workwatching.reportString>
+</LanguageData>

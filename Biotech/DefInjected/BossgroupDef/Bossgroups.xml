@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!-- EN: {LEADERKIND_label} adalah komandan mekanoid yang hadir secara psikis dan dapat menghidupkan kembali mek yang baru mati serta melompat jarak jauh. Ia membawa senjata jarum beracun jarak jauh. -->
+  <Apocriton.leaderDescription>{LEADERKIND_label} adalah komandan mekanoid yang hadir secara psikis dan dapat menghidupkan kembali mek yang baru mati serta melompat jarak jauh. Ia membawa senjata jarum beracun jarak jauh.</Apocriton.leaderDescription>
+  <!-- EN: {LEADERKIND_label} dilengkapi meriam bola neraka yang melelehkan beton. Lambat diisi, tetapi saat menembak akan memusnahkan apa pun di lingkaran ledakan. -->
+  <Diabolus.leaderDescription>{LEADERKIND_label} dilengkapi meriam bola neraka yang melelehkan beton. Lambat diisi, tetapi saat menembak akan memusnahkan apa pun di lingkaran ledakan.</Diabolus.leaderDescription>
+  <!-- EN: {LEADERKIND_label} memiliki gestator mek bawaan dan mampu mengerahkan mek tempur urchin perang. -->
+  <Warqueen.leaderDescription>{LEADERKIND_label} memiliki gestator mek bawaan dan mampu mengerahkan mek tempur urchin perang.</Warqueen.leaderDescription>
+</LanguageData>

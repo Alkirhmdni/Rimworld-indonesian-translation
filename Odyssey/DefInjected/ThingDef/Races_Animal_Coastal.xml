@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!-- EN: kelomang -->
+  <HermitCrab.label>kelomang</HermitCrab.label>
+  <!-- EN: Seekor krustasea kecil ditemukan di sepanjang garis pantai. Kelomang mengais berbagai cangkang untuk melindungi diri. -->
+  <HermitCrab.description>Seekor krustasea kecil ditemukan di sepanjang garis pantai. Kelomang mengais berbagai cangkang untuk melindungi diri.</HermitCrab.description>
+  <!-- EN: cakar kanan -->
+  <HermitCrab.tools.right_claw.label>cakar kanan</HermitCrab.tools.right_claw.label>
+  <!-- EN: cakar -->
+  <HermitCrab.tools.right_claw.labelNoLocation>cakar</HermitCrab.tools.right_claw.labelNoLocation>
+  <!-- EN: cakar kiri -->
+  <HermitCrab.tools.left_claw.label>cakar kiri</HermitCrab.tools.left_claw.label>
+  <!-- EN: cakar -->
+  <HermitCrab.tools.left_claw.labelNoLocation>cakar</HermitCrab.tools.left_claw.labelNoLocation>
+  <!-- EN: kepala -->
+  <HermitCrab.tools.head.label>kepala</HermitCrab.tools.head.label>
+  <!-- EN: berang-berang -->
+  <Otter.label>berang-berang</Otter.label>
+  <!-- EN: Makhluk laut yang lucu. Mereka menggunakan alat seperti batu untuk memecahkan kerang. -->
+  <Otter.description>Makhluk laut yang lucu. Mereka menggunakan alat seperti batu untuk memecahkan kerang.</Otter.description>
+  <!-- EN: cakar kiri -->
+  <Otter.tools.left_claw.label>cakar kiri</Otter.tools.left_claw.label>
+  <!-- EN: cakar -->
+  <Otter.tools.left_claw.labelNoLocation>cakar</Otter.tools.left_claw.labelNoLocation>
+  <!-- EN: cakar kanan -->
+  <Otter.tools.right_claw.label>cakar kanan</Otter.tools.right_claw.label>
+  <!-- EN: cakar -->
+  <Otter.tools.right_claw.labelNoLocation>cakar</Otter.tools.right_claw.labelNoLocation>
+  <!-- EN: kepala -->
+  <Otter.tools.head.label>kepala</Otter.tools.head.label>
+  <!-- EN: segel -->
+  <Seal.label>segel</Seal.label>
+  <!-- EN: Mamalia laut bertubuh ramping yang mahir berburu ikan. Meskipun lambat di darat, anjing laut relatif cepat di air. -->
+  <Seal.description>Mamalia laut bertubuh ramping yang mahir berburu ikan. Meskipun lambat di darat, anjing laut relatif cepat di air.</Seal.description>
+  <!-- EN: kepala -->
+  <Seal.tools.head.label>kepala</Seal.tools.head.label>
+  <!-- EN: singa laut -->
+  <SeaLion.label>singa laut</SeaLion.label>
+  <!-- EN: Hewan laut yang besar dan cerdas. Singa laut jantan memiliki bulu tebal di sekitar lehernya, sehingga menyerupai surai singa. -->
+  <SeaLion.description>Hewan laut yang besar dan cerdas. Singa laut jantan memiliki bulu tebal di sekitar lehernya, sehingga menyerupai surai singa.</SeaLion.description>
+  <!-- EN: kepala -->
+  <SeaLion.tools.head.label>kepala</SeaLion.tools.head.label>
+  <!-- EN: penyu -->
+  <SeaTurtle.label>penyu</SeaTurtle.label>
+  <!-- EN: Penyu laut berukuran besar. Cangkangnya yang ramping dan siripnya yang kuat menjadikan mereka perenang yang hebat. -->
+  <SeaTurtle.description>Penyu laut berukuran besar. Cangkangnya yang ramping dan siripnya yang kuat menjadikan mereka perenang yang hebat.</SeaTurtle.description>
+  <!-- EN: paruh -->
+  <SeaTurtle.tools.beak.label>paruh</SeaTurtle.tools.beak.label>
+  <!-- EN: kepala -->
+  <SeaTurtle.tools.head.label>kepala</SeaTurtle.tools.head.label>
+  <!-- EN: kepiting batu -->
+  <StoneCrab.label>kepiting batu</StoneCrab.label>
+  <!-- EN: Crustacea yang kuat dengan cakar yang kuat. Kepiting batu merupakan makanan lezat di beberapa daerah. -->
+  <StoneCrab.description>Crustacea yang kuat dengan cakar yang kuat. Kepiting batu merupakan makanan lezat di beberapa daerah.</StoneCrab.description>
+  <!-- EN: cakar kanan -->
+  <StoneCrab.tools.right_claw.label>cakar kanan</StoneCrab.tools.right_claw.label>
+  <!-- EN: cakar -->
+  <StoneCrab.tools.right_claw.labelNoLocation>cakar</StoneCrab.tools.right_claw.labelNoLocation>
+  <!-- EN: cakar kiri -->
+  <StoneCrab.tools.left_claw.label>cakar kiri</StoneCrab.tools.left_claw.label>
+  <!-- EN: cakar -->
+  <StoneCrab.tools.left_claw.labelNoLocation>cakar</StoneCrab.tools.left_claw.labelNoLocation>
+  <!-- EN: kepala -->
+  <StoneCrab.tools.head.label>kepala</StoneCrab.tools.head.label>
+  <!-- EN: anjing laut -->
+  <Walrus.label>anjing laut</Walrus.label>
+  <!-- EN: Hewan laut berukuran besar dengan gading dan kumis. Ukurannya yang besar memungkinkannya bertahan hidup di lingkungan yang sangat dingin. Meskipun lambat di darat, ia relatif cepat di air. -->
+  <Walrus.description>Hewan laut berukuran besar dengan gading dan kumis. Ukurannya yang besar memungkinkannya bertahan hidup di lingkungan yang sangat dingin. Meskipun lambat di darat, ia relatif cepat di air.</Walrus.description>
+  <!-- EN: gading -->
+  <Walrus.tools.tusk.label>gading</Walrus.tools.tusk.label>
+  <!-- EN: kepala -->
+  <Walrus.tools.head.label>kepala</Walrus.tools.head.label>
+</LanguageData>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!-- EN: bom penambangan -->
+  <MiningBomb.label>bom penambangan</MiningBomb.label>
+  <!-- EN: {0} tewas dalam ledakan. -->
+  <MiningBomb.deathMessage>{0} tewas dalam ledakan.</MiningBomb.deathMessage>
+  <!-- EN: pembakaran vakum -->
+  <VacuumBurn.label>pembakaran vakum</VacuumBurn.label>
+  <!-- EN: {0} meninggal karena luka bakar vakum. -->
+  <VacuumBurn.deathMessage>{0} meninggal karena luka bakar vakum.</VacuumBurn.deathMessage>
+</LanguageData>

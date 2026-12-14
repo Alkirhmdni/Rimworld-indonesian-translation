@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!-- EN: Mesin gravitasi harus diperiksa -->
+  <MissingGravEngineInspection>Mesin gravitasi harus diperiksa</MissingGravEngineInspection>
+  <!-- EN: Membutuhkan pemeriksaan -->
+  <RequiresInspectionof>Membutuhkan pemeriksaan</RequiresInspectionof>
+  <!-- EN: Mesin Grav diperiksa -->
+  <RequireGravEngineInspected>Mesin Grav diperiksa</RequireGravEngineInspected>
+  <!-- EN: ventilasi asap. -->
+  <AncientSmokeVentActive>ventilasi asap.</AncientSmokeVentActive>
+  <!-- EN: menciptakan dampak beracun. -->
+  <AncientToxVentActive>menciptakan dampak beracun.</AncientToxVentActive>
+  <!-- EN: melepaskan panas. -->
+  <AncientHeatVentActive>melepaskan panas.</AncientHeatVentActive>
+</LanguageData>

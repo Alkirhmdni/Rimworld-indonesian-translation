@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!-- EN: Tengara -->
+  <PlanetLandmarkDensity>Tengara</PlanetLandmarkDensity>
+  <!-- EN: Jarang -->
+  <PlanetLandmarkDensity_Low>Jarang</PlanetLandmarkDensity_Low>
+  <!-- EN: Penuh sesak -->
+  <PlanetLandmarkDensity_High>Penuh sesak</PlanetLandmarkDensity_High>
+  <!-- EN: Mempersiapkan lepas landas -->
+  <GeneratingGravship>Mempersiapkan lepas landas</GeneratingGravship>
+  <!-- EN: Mempersiapkan pendaratan -->
+  <PreparingForLanding>Mempersiapkan pendaratan</PreparingForLanding>
+  <!-- EN: Subjek -->
+  <Subject>Subjek</Subject>
+  <!-- EN: Hasil penangkapan ikan -->
+  <Difficulty_FishingYieldFactor_Label>Hasil penangkapan ikan</Difficulty_FishingYieldFactor_Label>
+  <!-- EN: Sesuaikan berapa banyak ikan yang ditangkap saat memancing. -->
+  <Difficulty_FishingYieldFactor_Info>Sesuaikan berapa banyak ikan yang ditangkap saat memancing.</Difficulty_FishingYieldFactor_Info>
+  <!-- EN: Menonaktifkan {0} akan membuat misi Odyssey besar tidak dapat diselesaikan. -->
+  <OdysseyFactionDisabledContentWarning>Menonaktifkan {0} akan membuat misi Odyssey besar tidak dapat diselesaikan.</OdysseyFactionDisabledContentWarning>
+  <PlanetLandmarkDensity_Normal>Normal</PlanetLandmarkDensity_Normal>
+</LanguageData>

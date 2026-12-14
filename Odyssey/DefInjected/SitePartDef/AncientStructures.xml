@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!-- EN: kilang bahan bakar kimia kuno -->
+  <OpportunitySite_AncientChemfuelRefinery.label>kilang bahan bakar kimia kuno</OpportunitySite_AncientChemfuelRefinery.label>
+  <!-- EN: Instalasi industri terbengkalai yang mengandung bahan bakar kimia dalam jumlah besar. Ini mungkin juga berisi sistem keamanan aktif. -->
+  <OpportunitySite_AncientChemfuelRefinery.description>Instalasi industri terbengkalai yang mengandung bahan bakar kimia dalam jumlah besar. Ini mungkin juga berisi sistem keamanan aktif.</OpportunitySite_AncientChemfuelRefinery.description>
+  <!-- EN: Menyelidiki {0}. -->
+  <OpportunitySite_AncientChemfuelRefinery.approachingReportString>Menyelidiki {0}.</OpportunitySite_AncientChemfuelRefinery.approachingReportString>
+  <!-- EN: Selidiki {0} -->
+  <OpportunitySite_AncientChemfuelRefinery.approachOrderString>Selidiki {0}</OpportunitySite_AncientChemfuelRefinery.approachOrderString>
+  <!-- EN: garnisun kuno -->
+  <OpportunitySite_AncientGarrison.label>garnisun kuno</OpportunitySite_AncientGarrison.label>
+  <!-- EN: Struktur militer yang sudah lama ditinggalkan. Mungkin masih berisi barang-barang berharga, serta sistem keamanan aktif. Berhati-hatilah saat menjelajahi reruntuhan ini. -->
+  <OpportunitySite_AncientGarrison.description>Struktur militer yang sudah lama ditinggalkan. Mungkin masih berisi barang-barang berharga, serta sistem keamanan aktif. Berhati-hatilah saat menjelajahi reruntuhan ini.</OpportunitySite_AncientGarrison.description>
+  <!-- EN: Menyelidiki {0}. -->
+  <OpportunitySite_AncientGarrison.approachingReportString>Menyelidiki {0}.</OpportunitySite_AncientGarrison.approachingReportString>
+  <!-- EN: Selidiki {0} -->
+  <OpportunitySite_AncientGarrison.approachOrderString>Selidiki {0}</OpportunitySite_AncientGarrison.approachOrderString>
+  <!-- EN: pemukiman yang terinfestasi -->
+  <OpportunitySite_AncientInfestedSettlement.label>pemukiman yang terinfestasi</OpportunitySite_AncientInfestedSettlement.label>
+  <!-- EN: Permukiman yang dulunya makmur namun kini takluk pada serangan serangga. Ini mungkin masih mengandung sumber daya yang berharga. -->
+  <OpportunitySite_AncientInfestedSettlement.description>Permukiman yang dulunya makmur namun kini takluk pada serangan serangga. Ini mungkin masih mengandung sumber daya yang berharga.</OpportunitySite_AncientInfestedSettlement.description>
+  <!-- EN: Menyelidiki {0}. -->
+  <OpportunitySite_AncientInfestedSettlement.approachingReportString>Menyelidiki {0}.</OpportunitySite_AncientInfestedSettlement.approachingReportString>
+  <!-- EN: Selidiki {0} -->
+  <OpportunitySite_AncientInfestedSettlement.approachOrderString>Selidiki {0}</OpportunitySite_AncientInfestedSettlement.approachOrderString>
+  <!-- EN: situs peluncuran kuno -->
+  <OpportunitySite_AncientLaunchSite.label>situs peluncuran kuno</OpportunitySite_AncientLaunchSite.label>
+  <!-- EN: Kumpulan landasan peluncuran yang digunakan untuk mengirimkan pasokan ke platform orbital. Ini berisi pod transportasi yang berfungsi. -->
+  <OpportunitySite_AncientLaunchSite.description>Kumpulan landasan peluncuran yang digunakan untuk mengirimkan pasokan ke platform orbital. Ini berisi pod transportasi yang berfungsi.</OpportunitySite_AncientLaunchSite.description>
+  <!-- EN: Menyelidiki {0}. -->
+  <OpportunitySite_AncientLaunchSite.approachingReportString>Menyelidiki {0}.</OpportunitySite_AncientLaunchSite.approachingReportString>
+  <!-- EN: Selidiki {0} -->
+  <OpportunitySite_AncientLaunchSite.approachOrderString>Selidiki {0}</OpportunitySite_AncientLaunchSite.approachOrderString>
+  <!-- EN: gudang kuno -->
+  <OpportunitySite_AncientWarehouse.label>gudang kuno</OpportunitySite_AncientWarehouse.label>
+  <!-- EN: Gudang yang ditinggalkan. Masih berisi barang-barang berharga. Ini mungkin juga berisi sistem keamanan aktif. -->
+  <OpportunitySite_AncientWarehouse.description>Gudang yang ditinggalkan. Masih berisi barang-barang berharga. Ini mungkin juga berisi sistem keamanan aktif.</OpportunitySite_AncientWarehouse.description>
+  <!-- EN: Menyelidiki {0}. -->
+  <OpportunitySite_AncientWarehouse.approachingReportString>Menyelidiki {0}.</OpportunitySite_AncientWarehouse.approachingReportString>
+  <!-- EN: Selidiki {0} -->
+  <OpportunitySite_AncientWarehouse.approachOrderString>Selidiki {0}</OpportunitySite_AncientWarehouse.approachOrderString>
+</LanguageData>

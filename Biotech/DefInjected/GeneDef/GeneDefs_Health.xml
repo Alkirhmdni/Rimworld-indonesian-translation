@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!-- EN: subur -->
+  <Fertile.label>subur</Fertile.label>
+  <!-- EN: Pembawa gen ini memiliki peluang lebih tinggi untuk hamil atau menghamili orang lain. -->
+  <Fertile.description>Pembawa gen ini memiliki peluang lebih tinggi untuk hamil atau menghamili orang lain.</Fertile.description>
+  <!-- EN: kekebalan kuat -->
+  <Immunity_Strong.label>kekebalan kuat</Immunity_Strong.label>
+  <!-- EN: Pembawa gen ini memperoleh kekebalan terhadap penyakit lebih cepat dari biasanya. -->
+  <Immunity_Strong.description>Pembawa gen ini memperoleh kekebalan terhadap penyakit lebih cepat dari biasanya.</Immunity_Strong.description>
+  <!-- EN: kebal -->
+  <Immunity_Strong.labelShortAdj>kebal</Immunity_Strong.labelShortAdj>
+  <!-- EN: kekebalan super -->
+  <Immunity_SuperStrong.label>kekebalan super</Immunity_SuperStrong.label>
+  <!-- EN: Pembawa gen ini memperoleh kekebalan terhadap penyakit jauh lebih cepat dari biasanya. -->
+  <Immunity_SuperStrong.description>Pembawa gen ini memperoleh kekebalan terhadap penyakit jauh lebih cepat dari biasanya.</Immunity_SuperStrong.description>
+  <!-- EN: sangat kebal -->
+  <Immunity_SuperStrong.labelShortAdj>sangat kebal</Immunity_SuperStrong.labelShortAdj>
+  <!-- EN: kekebalan lemah -->
+  <Immunity_Weak.label>kekebalan lemah</Immunity_Weak.label>
+  <!-- EN: Pembawa gen ini memperoleh kekebalan terhadap penyakit lebih lambat dari biasanya. Mereka bisa meninggal akibat infeksi yang dapat ditahan orang lain. -->
+  <Immunity_Weak.description>Pembawa gen ini memperoleh kekebalan terhadap penyakit lebih lambat dari biasanya. Mereka bisa meninggal akibat infeksi yang dapat ditahan orang lain.</Immunity_Weak.description>
+  <!-- EN: rentan -->
+  <Immunity_Weak.labelShortAdj>rentan</Immunity_Weak.labelShortAdj>
+  <!-- EN: mandul -->
+  <Sterile.label>mandul</Sterile.label>
+  <!-- EN: Pembawa gen ini tidak dapat bereproduksi secara alami. -->
+  <Sterile.description>Pembawa gen ini tidak dapat bereproduksi secara alami.</Sterile.description>
+  <!-- EN: pembekuan darah super -->
+  <Superclotting.label>pembekuan darah super</Superclotting.label>
+  <!-- EN: Darah pembawa gen ini memiliki faktor pembekuan ekstra kuat, sehingga pendarahan berhenti dengan sangat cepat saat terluka. -->
+  <Superclotting.description>Darah pembawa gen ini memiliki faktor pembekuan ekstra kuat, sehingga pendarahan berhenti dengan sangat cepat saat terluka.</Superclotting.description>
+  <!-- EN: Luka berdarah menutup dengan sangat cepat. -->
+  <Superclotting.customEffectDescriptions.0>Luka berdarah menutup dengan sangat cepat.</Superclotting.customEffectDescriptions.0>
+  <!-- EN: paru-paru antitoksin parsial -->
+  <ToxicEnvironmentResistance_Partial.label>paru-paru antitoksin parsial</ToxicEnvironmentResistance_Partial.label>
+  <!-- EN: Pembawa gen ini tahan terhadap toksin lingkungan. Mereka mengalami penumpukan toksin lebih sedikit akibat gas toksik, medan tercemar, dan hujan toksik, tetapi tetap rentan terhadap serangan langsung dengan bisa atau racun suntik. Selain itu, paparan bau pembusukan menumpuk lebih lambat. -->
+  <ToxicEnvironmentResistance_Partial.description>Pembawa gen ini tahan terhadap toksin lingkungan. Mereka mengalami penumpukan toksin lebih sedikit akibat gas toksik, medan tercemar, dan hujan toksik, tetapi tetap rentan terhadap serangan langsung dengan bisa atau racun suntik. Selain itu, paparan bau pembusukan menumpuk lebih lambat.</ToxicEnvironmentResistance_Partial.description>
+  <!-- EN: tahan toksin -->
+  <ToxicEnvironmentResistance_Partial.labelShortAdj>tahan toksin</ToxicEnvironmentResistance_Partial.labelShortAdj>
+  <!-- EN: paru-paru antitoksin total -->
+  <ToxicEnvironmentResistance_Total.label>paru-paru antitoksin total</ToxicEnvironmentResistance_Total.label>
+  <!-- EN: Pembawa gen ini kebal terhadap toksin lingkungan, tetapi tidak terhadap serangan toksik langsung. Mereka tidak mengalami penumpukan toksin akibat gas toksik, medan tercemar, atau hujan toksik, dan tidak terganggu oleh kabut asam. Namun, mereka tetap rentan terhadap serangan langsung seperti bisa dan racun suntik. Selain itu, mereka kebal terhadap paparan bau pembusukan. -->
+  <ToxicEnvironmentResistance_Total.description>Pembawa gen ini kebal terhadap toksin lingkungan, tetapi tidak terhadap serangan toksik langsung. Mereka tidak mengalami penumpukan toksin akibat gas toksik, medan tercemar, atau hujan toksik, dan tidak terganggu oleh kabut asam. Namun, mereka tetap rentan terhadap serangan langsung seperti bisa dan racun suntik. Selain itu, mereka kebal terhadap paparan bau pembusukan.</ToxicEnvironmentResistance_Total.description>
+  <!-- EN: Kebal terhadap gas toksik -->
+  <ToxicEnvironmentResistance_Total.customEffectDescriptions.0>Kebal terhadap gas toksik</ToxicEnvironmentResistance_Total.customEffectDescriptions.0>
+  <!-- EN: kebal toksin -->
+  <ToxicEnvironmentResistance_Total.labelShortAdj>kebal toksin</ToxicEnvironmentResistance_Total.labelShortAdj>
+  <!-- EN: penyembuhan luka cepat -->
+  <WoundHealing_Fast.label>penyembuhan luka cepat</WoundHealing_Fast.label>
+  <!-- EN: Pembawa gen ini sembuh dari luka dua kali lebih cepat dari biasanya. -->
+  <WoundHealing_Fast.description>Pembawa gen ini sembuh dari luka dua kali lebih cepat dari biasanya.</WoundHealing_Fast.description>
+  <!-- EN: cepat sembuh -->
+  <WoundHealing_Fast.labelShortAdj>cepat sembuh</WoundHealing_Fast.labelShortAdj>
+  <!-- EN: penyembuhan luka lambat -->
+  <WoundHealing_Slow.label>penyembuhan luka lambat</WoundHealing_Slow.label>
+  <!-- EN: Pembawa gen ini sembuh dari luka dengan kecepatan setengah dari biasanya. -->
+  <WoundHealing_Slow.description>Pembawa gen ini sembuh dari luka dengan kecepatan setengah dari biasanya.</WoundHealing_Slow.description>
+  <!-- EN: lambat sembuh -->
+  <WoundHealing_Slow.labelShortAdj>lambat sembuh</WoundHealing_Slow.labelShortAdj>
+  <!-- EN: penyembuhan luka supercepat -->
+  <WoundHealing_SuperFast.label>penyembuhan luka supercepat</WoundHealing_SuperFast.label>
+  <!-- EN: Pembawa gen ini sembuh dari luka empat kali lebih cepat dari biasanya. -->
+  <WoundHealing_SuperFast.description>Pembawa gen ini sembuh dari luka empat kali lebih cepat dari biasanya.</WoundHealing_SuperFast.description>
+  <!-- EN: supercepat sembuh -->
+  <WoundHealing_SuperFast.labelShortAdj>supercepat sembuh</WoundHealing_SuperFast.labelShortAdj>
+  <WoundHealing_Slow.symbolPack.prefixSymbols.0.symbol>soft</WoundHealing_Slow.symbolPack.prefixSymbols.0.symbol>
+  <WoundHealing_Fast.symbolPack.prefixSymbols.0.symbol>stout</WoundHealing_Fast.symbolPack.prefixSymbols.0.symbol>
+  <WoundHealing_Fast.symbolPack.prefixSymbols.1.symbol>hard</WoundHealing_Fast.symbolPack.prefixSymbols.1.symbol>
+  <WoundHealing_SuperFast.symbolPack.prefixSymbols.0.symbol>stout</WoundHealing_SuperFast.symbolPack.prefixSymbols.0.symbol>
+  <WoundHealing_SuperFast.symbolPack.prefixSymbols.1.symbol>hard</WoundHealing_SuperFast.symbolPack.prefixSymbols.1.symbol>
+  <Immunity_Weak.symbolPack.prefixSymbols.0.symbol>sick</Immunity_Weak.symbolPack.prefixSymbols.0.symbol>
+  <Immunity_Weak.symbolPack.prefixSymbols.1.symbol>frail</Immunity_Weak.symbolPack.prefixSymbols.1.symbol>
+  <Immunity_Strong.symbolPack.prefixSymbols.0.symbol>stout</Immunity_Strong.symbolPack.prefixSymbols.0.symbol>
+  <Immunity_SuperStrong.symbolPack.prefixSymbols.0.symbol>stout</Immunity_SuperStrong.symbolPack.prefixSymbols.0.symbol>
+  <ToxicEnvironmentResistance_Partial.symbolPack.prefixSymbols.0.symbol>tox</ToxicEnvironmentResistance_Partial.symbolPack.prefixSymbols.0.symbol>
+  <ToxicEnvironmentResistance_Total.symbolPack.prefixSymbols.0.symbol>tox</ToxicEnvironmentResistance_Total.symbolPack.prefixSymbols.0.symbol>
+  <Superclotting.symbolPack.prefixSymbols.0.symbol>clot</Superclotting.symbolPack.prefixSymbols.0.symbol>
+  <Superclotting.symbolPack.prefixSymbols.1.symbol>scab</Superclotting.symbolPack.prefixSymbols.1.symbol>
+  <Superclotting.symbolPack.suffixSymbols.0.symbol>clot</Superclotting.symbolPack.suffixSymbols.0.symbol>
+  <Superclotting.symbolPack.suffixSymbols.1.symbol>scab</Superclotting.symbolPack.suffixSymbols.1.symbol>
+</LanguageData>

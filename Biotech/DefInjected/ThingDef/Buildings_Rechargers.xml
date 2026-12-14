@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!-- EN: pengisi ulang mek -->
+  <BasicRecharger.label>pengisi ulang mek</BasicRecharger.label>
+  <!-- EN: Mekanoid ringan dapat mengisi ulang daya di sini. Saat mengisi ulang, alat ini menghasilkan paket limbah beracun dan menyimpannya di dalam. Pengangkut harus membuang paket limbah itu dari waktu ke waktu. -->
+  <BasicRecharger.description>Mekanoid ringan dapat mengisi ulang daya di sini. Saat mengisi ulang, alat ini menghasilkan paket limbah beracun dan menyimpannya di dalam. Pengangkut harus membuang paket limbah itu dari waktu ke waktu.</BasicRecharger.description>
+  <!-- EN: pengisi ulang mek besar -->
+  <StandardRecharger.label>pengisi ulang mek besar</StandardRecharger.label>
+  <!-- EN: Mekanoid menengah, berat, dan ultra berat dapat mengisi ulang daya di sini. Saat mengisi ulang, alat ini menghasilkan paket limbah beracun dan menyimpannya di dalam. Pengangkut harus membuang paket limbah itu dari waktu ke waktu. -->
+  <StandardRecharger.description>Mekanoid menengah, berat, dan ultra berat dapat mengisi ulang daya di sini. Saat mengisi ulang, alat ini menghasilkan paket limbah beracun dan menyimpannya di dalam. Pengangkut harus membuang paket limbah itu dari waktu ke waktu.</StandardRecharger.description>
+</LanguageData>

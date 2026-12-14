@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!-- EN: ginjal detoksifikasi -->
+  <DetoxifierKidney.label>ginjal detoksifikasi</DetoxifierKidney.label>
+  <!-- EN: Ginjal detoksifikasi yang telah dipasang. Dengan serangkaian nanofilter, ginjal ini dapat membuang berbagai macam toksin dari darah dengan cepat, sehingga efektif melawan toksin lingkungan, bisa, dan racun suntik. -->
+  <DetoxifierKidney.description>Ginjal detoksifikasi yang telah dipasang. Dengan serangkaian nanofilter, ginjal ini dapat membuang berbagai macam toksin dari darah dengan cepat, sehingga efektif melawan toksin lingkungan, bisa, dan racun suntik.</DetoxifierKidney.description>
+  <!-- EN: ginjal detoksifikasi -->
+  <DetoxifierKidney.labelNoun>ginjal detoksifikasi</DetoxifierKidney.labelNoun>
+  <!-- EN: paru-paru detoksifikasi -->
+  <DetoxifierLung.label>paru-paru detoksifikasi</DetoxifierLung.label>
+  <!-- EN: Paru-paru detoksifikasi yang telah dipasang. Organ ini mencegah pembusukan pada paru-paru tersebut dan meniadakan iritasi akibat kabut asam.\n\nPerlu diingat bahwa paru-paru detoksifikasi tidak mencegah iritasi akibat gas toksik. -->
+  <DetoxifierLung.description>Paru-paru detoksifikasi yang telah dipasang. Organ ini mencegah pembusukan pada paru-paru tersebut dan meniadakan iritasi akibat kabut asam.\n\nPerlu diingat bahwa paru-paru detoksifikasi tidak mencegah iritasi akibat gas toksik.</DetoxifierLung.description>
+  <!-- EN: paru-paru detoksifikasi -->
+  <DetoxifierLung.labelNoun>paru-paru detoksifikasi</DetoxifierLung.labelNoun>
+</LanguageData>

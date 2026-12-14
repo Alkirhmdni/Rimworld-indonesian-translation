@@ -1,0 +1,123 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!-- EN: Resep {0} memerlukan mekanitor untuk mengerjakannya. Tidak ada kolonismu yang merupakan mekanitor, jadi tidak ada yang akan mengerjakan tagihan ini. -->
+  <RecipeRequiresMechanitor>Resep {0} memerlukan mekanitor untuk mengerjakannya. Tidak ada kolonismu yang merupakan mekanitor, jadi tidak ada yang akan mengerjakan tagihan ini.</RecipeRequiresMechanitor>
+  <!-- EN: paket gen -->
+  <GenepackPlural>paket gen</GenepackPlural>
+  <!-- EN: Sifat berkembang nanti selama masa kanak-kanak -->
+  <TraitsDevelopLaterBaby>Sifat berkembang nanti selama masa kanak-kanak</TraitsDevelopLaterBaby>
+  <!-- EN: Keterampilan berkembang nanti selama masa kanak-kanak -->
+  <SkillsDevelopLaterBaby>Keterampilan berkembang nanti selama masa kanak-kanak</SkillsDevelopLaterBaby>
+  <!-- EN: Gen -->
+  <TabGenes>Gen</TabGenes>
+  <!-- EN: Lihat gen -->
+  <ViewGenes>Lihat gen</ViewGenes>
+  <!-- EN: Klik untuk melihat gen {PAWN_nameDef}. -->
+  <ViewGenesDesc>Klik untuk melihat gen {PAWN_nameDef}.</ViewGenesDesc>
+  <!-- EN: Pemberian makan -->
+  <TabFeeding>Pemberian makan</TabFeeding>
+  <!-- EN: Pengaturan pemberian makan otomatis -->
+  <AutofeedSectionHeader>Pengaturan pemberian makan otomatis</AutofeedSectionHeader>
+  <!-- EN: tidak pernah -->
+  <AutofeedModeNever>tidak pernah</AutofeedModeNever>
+  <!-- EN: pengasuhan anak -->
+  <AutofeedModeChildcare>pengasuhan anak</AutofeedModeChildcare>
+  <!-- EN: mendesak -->
+  <AutofeedModeUrgent>mendesak</AutofeedModeUrgent>
+  <!-- EN: Tidak ada yang bisa memberi makan bayi ini. -->
+  <AutofeedNone>Tidak ada yang bisa memberi makan bayi ini.</AutofeedNone>
+  <!-- EN: {FEEDER_nameDef} tidak akan otomatis memberi makan {BABY_nameDef}. -->
+  <AutofeedModeTooltipNever>{FEEDER_nameDef} tidak akan otomatis memberi makan {BABY_nameDef}.</AutofeedModeTooltipNever>
+  <!-- EN: {FEEDER_nameDef} akan memberi makan {BABY_nameDef} sebagai pekerjaan pengasuhan anak. -->
+  <AutofeedModeTooltipChildcare>{FEEDER_nameDef} akan memberi makan {BABY_nameDef} sebagai pekerjaan pengasuhan anak.</AutofeedModeTooltipChildcare>
+  <!-- EN: {FEEDER_nameDef} akan memberi makan {BABY_nameDef} siang atau malam, bahkan jika {FEEDER_nameDef} tidak ditugaskan untuk pengasuhan anak atau tidak mampu mengasuh anak. -->
+  <AutofeedModeTooltipUrgent>{FEEDER_nameDef} akan memberi makan {BABY_nameDef} siang atau malam, bahkan jika {FEEDER_nameDef} tidak ditugaskan untuk pengasuhan anak atau tidak mampu mengasuh anak.</AutofeedModeTooltipUrgent>
+  <!-- EN: Makanan yang dapat dikonsumsi -->
+  <BabyFoodConsumables>Makanan yang dapat dikonsumsi</BabyFoodConsumables>
+  <!-- EN: paparan ideologi -->
+  <IdeoExposureSectionHeader>paparan ideologi</IdeoExposureSectionHeader>
+  <!-- EN: {BABY_labelShort} belum terpapar ideologi apa pun. -->
+  <IdeoExposureNoExposure>{BABY_labelShort} belum terpapar ideologi apa pun.</IdeoExposureNoExposure>
+  <!-- EN: {BABY_pronoun} dapat terpapar ideologi dengan berinteraksi dengan penganut ideologi. Interaksi ini termasuk disusui, digendong, diajak bermain, dan lainnya. Pada usia {CHILDAGE}, {BABY_labelShort} akan bergabung dengan salah satu ideologi yang pernah {BABY_pronoun} alami. -->
+  <IdeoExposureNoExposureDetail>{BABY_pronoun} dapat terpapar ideologi dengan berinteraksi dengan penganut ideologi. Interaksi ini termasuk disusui, digendong, diajak bermain, dan lainnya. Pada usia {CHILDAGE}, {BABY_labelShort} akan bergabung dengan salah satu ideologi yang pernah {BABY_pronoun} alami.</IdeoExposureNoExposureDetail>
+  <!-- EN: {BABY_labelShort} memiliki peluang {PERCENT} untuk bergabung dengan ideologi {IDEO_name}. -->
+  <IdeoExposurePointsTooltipJoinLikelihood>{BABY_labelShort} memiliki peluang {PERCENT} untuk bergabung dengan ideologi {IDEO_name}.</IdeoExposurePointsTooltipJoinLikelihood>
+  <!-- EN: Saat {BABY_labelShort} berinteraksi dengan penganut ideologi, {BABY_pronoun} semakin mungkin bergabung dengan ideologi itu. {BABY_labelShort} akan bergabung dengan salah satu ideologi yang pernah {BABY_pronoun} alami pada usia {CHILDAGE}. -->
+  <IdeoExposurePointsTooltipJoinDescription>Saat {BABY_labelShort} berinteraksi dengan penganut ideologi, {BABY_pronoun} semakin mungkin bergabung dengan ideologi itu. {BABY_labelShort} akan bergabung dengan salah satu ideologi yang pernah {BABY_pronoun} alami pada usia {CHILDAGE}.</IdeoExposurePointsTooltipJoinDescription>
+  <!-- EN: Paparan ideologi diukur dengan poin paparan. Interaksi seperti disusui, digendong, atau diajak bermain akan membuat {BABY_labelShort} mendapatkan poin paparan untuk ideologi yang dianut oleh orang-orang yang {BABY_pronoun} ajak berinteraksi. -->
+  <IdeoExposurePointsTooltipExposureDescription>Paparan ideologi diukur dengan poin paparan. Interaksi seperti disusui, digendong, atau diajak bermain akan membuat {BABY_labelShort} mendapatkan poin paparan untuk ideologi yang dianut oleh orang-orang yang {BABY_pronoun} ajak berinteraksi.</IdeoExposurePointsTooltipExposureDescription>
+  <!-- EN: Poin paparan {IDEO_name} -->
+  <IdeoExposurePointsTooltipIdeoExposure>Poin paparan {IDEO_name}</IdeoExposurePointsTooltipIdeoExposure>
+  <!-- EN: Total poin paparan -->
+  <IdeoExposurePointsTooltipTotalExposure>Total poin paparan</IdeoExposurePointsTooltipTotalExposure>
+  <!-- EN: Rayu -->
+  <TryRomanceButtonLabel>Rayu</TryRomanceButtonLabel>
+  <!-- EN: Tidak ada orang yang bisa dirayu {0_labelShort}. -->
+  <TryRomanceNoOptsMessage>Tidak ada orang yang bisa dirayu {0_labelShort}.</TryRomanceNoOptsMessage>
+  <!-- EN: tidak terjangkau -->
+  <CantRomanceTargetUnreachable>tidak terjangkau</CantRomanceTargetUnreachable>
+  <!-- EN: sedang tidur -->
+  <CantRomanceTargetSleeping>sedang tidur</CantRomanceTargetSleeping>
+  <!-- EN: tumbang -->
+  <CantRomanceTargetDowned>tumbang</CantRomanceTargetDowned>
+  <!-- EN: sedang diperintah bertempur -->
+  <CantRomanceTargetDrafted>sedang diperintah bertempur</CantRomanceTargetDrafted>
+  <!-- EN: gangguan mental -->
+  <CantRomanceTargetMentalState>gangguan mental</CantRomanceTargetMentalState>
+  <!-- EN: inses -->
+  <CantRomanceTargetIncest>inses</CantRomanceTargetIncest>
+  <!-- EN: opini rendah -->
+  <CantRomanceTargetOpinion>opini rendah</CantRomanceTargetOpinion>
+  <!-- EN: orientasi tidak cocok -->
+  <CantRomanceTargetSexuality>orientasi tidak cocok</CantRomanceTargetSexuality>
+  <!-- EN: tahanan -->
+  <CantRomanceTargetPrisoner>tahanan</CantRomanceTargetPrisoner>
+  <!-- EN: terlalu muda -->
+  <CantRomanceTargetYoung>terlalu muda</CantRomanceTargetYoung>
+  <!-- EN: peluang nol -->
+  <CantRomanceTargetZeroChance>peluang nol</CantRomanceTargetZeroChance>
+  <!-- EN: {0_labelShort} tidak dapat mencoba merayu karena {0_pronoun} adalah tahanan. -->
+  <CantRomanceInitiateMessagePrisoner>{0_labelShort} tidak dapat mencoba merayu karena {0_pronoun} adalah tahanan.</CantRomanceInitiateMessagePrisoner>
+  <!-- EN: {0_labelShort} tidak dapat mencoba merayu karena {0_pronoun} adalah budak. -->
+  <CantRomanceInitiateMessageSlave>{0_labelShort} tidak dapat mencoba merayu karena {0_pronoun} adalah budak.</CantRomanceInitiateMessageSlave>
+  <!-- EN: {0_labelShort} tidak dapat mencoba merayu karena {0_pronoun} memiliki sifat aseksual. -->
+  <CantRomanceInitiateMessageAsexual>{0_labelShort} tidak dapat mencoba merayu karena {0_pronoun} memiliki sifat aseksual.</CantRomanceInitiateMessageAsexual>
+  <!-- EN: {0_labelShort} tidak dapat mencoba merayu karena {0_pronoun} tumbang. -->
+  <CantRomanceInitiateMessageDowned>{0_labelShort} tidak dapat mencoba merayu karena {0_pronoun} tumbang.</CantRomanceInitiateMessageDowned>
+  <!-- EN: {0_labelShort} tidak dapat mencoba merayu karena {0_pronoun} sedang diperintah bertempur. -->
+  <CantRomanceInitiateMessageDrafted>{0_labelShort} tidak dapat mencoba merayu karena {0_pronoun} sedang diperintah bertempur.</CantRomanceInitiateMessageDrafted>
+  <!-- EN: {0_labelShort} tidak dapat mencoba merayu karena {0_pronoun} berada dalam kondisi mental yang tidak layak. -->
+  <CantRomanceInitiateMessageMentalState>{0_labelShort} tidak dapat mencoba merayu karena {0_pronoun} berada dalam kondisi mental yang tidak layak.</CantRomanceInitiateMessageMentalState>
+  <!-- EN: {0_labelShort} tidak dapat mencoba merayu karena {0_pronoun} tidak dapat berbicara. -->
+  <CantRomanceInitiateMessageTalk>{0_labelShort} tidak dapat mencoba merayu karena {0_pronoun} tidak dapat berbicara.</CantRomanceInitiateMessageTalk>
+  <!-- EN: {0_labelShort} baru saja mencoba merayu dan harus menunggu {1} sebelum mencoba lagi. -->
+  <CantRomanceInitiateMessageCooldown>{0_labelShort} baru saja mencoba merayu dan harus menunggu {1} sebelum mencoba lagi.</CantRomanceInitiateMessageCooldown>
+  <!-- EN: Upaya {0_labelShort} untuk merayu {1_labelShort} tidak berhasil. -->
+  <TryRomanceFailedMessage>Upaya {0_labelShort} untuk merayu {1_labelShort} tidak berhasil.</TryRomanceFailedMessage>
+  <!-- EN: Membuat {INITIATOR_nameDef} merayu {TARGET_nameDef} dapat menimbulkan kebencian di antara pasangan yang sudah ada, menyebabkan perpisahan, dan memicu pertengkaran. -->
+  <RomanceExistingRelationshipWarning>Membuat {INITIATOR_nameDef} merayu {TARGET_nameDef} dapat menimbulkan kebencian di antara pasangan yang sudah ada, menyebabkan perpisahan, dan memicu pertengkaran.</RomanceExistingRelationshipWarning>
+  <!-- EN: Peluang merayu -->
+  <RomanceChance>Peluang merayu</RomanceChance>
+  <!-- EN: sudah menjadi {RELATION} {PAWN_nameDef} -->
+  <RomanceChanceExistingRelation>sudah menjadi {RELATION} {PAWN_nameDef}</RomanceChanceExistingRelation>
+  <!-- EN: Tidak dapat merayu -->
+  <RomanceChanceCant>Tidak dapat merayu</RomanceChanceCant>
+  <!-- EN: Usia relatif -->
+  <RomanceChanceAgeFactor>Usia relatif</RomanceChanceAgeFactor>
+  <!-- EN: Kecantikan -->
+  <RomanceChanceBeautyFactor>Kecantikan</RomanceChanceBeautyFactor>
+  <!-- EN: Opini -->
+  <RomanceChanceOpinionFactor>Opini</RomanceChanceOpinionFactor>
+  <!-- EN: Opini terhadap pasangan -->
+  <RomanceChancePartnerFactor>Opini terhadap pasangan</RomanceChancePartnerFactor>
+  <!-- EN: {0_labelShort} tidak dapat merayu {1_labelShort} -->
+  <RomanceFailedUnexpected>{0_labelShort} tidak dapat merayu {1_labelShort}</RomanceFailedUnexpected>
+  <!-- EN: {0_nameDef} sudah menjalin hubungan. -->
+  <RomanceWarningMonogamous>{0_nameDef} sudah menjalin hubungan.</RomanceWarningMonogamous>
+  <!-- EN: {0_nameDef} sudah memiliki {1} pasangan. -->
+  <RomanceWarningPolygamous>{0_nameDef} sudah memiliki {1} pasangan.</RomanceWarningPolygamous>
+  <!-- EN: Gen -->
+  <FactorForGenes>Gen</FactorForGenes>
+  <!-- EN: Upaya kabur dari penjara dinonaktifkan oleh gen {GENE_label}. -->
+  <PrisonBreakingDisabledDueToGene>Upaya kabur dari penjara dinonaktifkan oleh gen {GENE_label}.</PrisonBreakingDisabledDueToGene>
+</LanguageData>

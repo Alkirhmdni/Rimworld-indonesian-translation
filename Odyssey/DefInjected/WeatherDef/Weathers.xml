@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!-- EN: kabut buta -->
+  <BlindFog.label>kabut buta</BlindFog.label>
+  <!-- EN: Kabut tebal yang mengurangi keakuratan senjata jarak jauh, serta jangkauan maksimumnya. -->
+  <BlindFog.description>Kabut tebal yang mengurangi keakuratan senjata jarak jauh, serta jangkauan maksimumnya.</BlindFog.description>
+  <!-- EN: Kabut buta -->
+  <BlindFog.letterLabel>Kabut buta</BlindFog.letterLabel>
+  <!-- EN: Kabut tebal mulai menyelimuti, mengurangi penglihatan secara drastis. Senjata jarak jauh akan menjadi kurang akurat dan jangkauan maksimumnya akan berkurang. -->
+  <BlindFog.letterText>Kabut tebal mulai menyelimuti, mengurangi penglihatan secara drastis. Senjata jarak jauh akan menjadi kurang akurat dan jangkauan maksimumnya akan berkurang.</BlindFog.letterText>
+  <!-- EN: badai salju -->
+  <Blizzard.label>badai salju</Blizzard.label>
+  <!-- EN: Salju mengurangi keakuratan senjata jarak jauh, memadamkan api, dan memperlambat kecepatan orang. -->
+  <Blizzard.description>Salju mengurangi keakuratan senjata jarak jauh, memadamkan api, dan memperlambat kecepatan orang.</Blizzard.description>
+  <!-- EN: Tidak ada cuaca di orbit. -->
+  <Orbit.description>Tidak ada cuaca di orbit.</Orbit.description>
+  <!-- EN: mendung -->
+  <Overcast.label>mendung</Overcast.label>
+  <!-- EN: Awan tebal mengaburkan langit, mengurangi tingkat cahaya. -->
+  <Overcast.description>Awan tebal mengaburkan langit, mengurangi tingkat cahaya.</Overcast.description>
+  <!-- EN: badai pasir -->
+  <Sandstorm.label>badai pasir</Sandstorm.label>
+  <!-- EN: Badai pasir mengurangi keakuratan senjata jarak jauh, memperlambat orang, dan menyebarkan pasir ke mana-mana. -->
+  <Sandstorm.description>Badai pasir mengurangi keakuratan senjata jarak jauh, memperlambat orang, dan menyebarkan pasir ke mana-mana.</Sandstorm.description>
+  <!-- EN: hujan deras -->
+  <TorrentialRain.label>hujan deras</TorrentialRain.label>
+  <!-- EN: Hujan deras menyebabkan banjir. Ini juga mengurangi keakuratan senjata jarak jauh, memadamkan api, dan memperlambat orang. -->
+  <TorrentialRain.description>Hujan deras menyebabkan banjir. Ini juga mengurangi keakuratan senjata jarak jauh, memadamkan api, dan memperlambat orang.</TorrentialRain.description>
+  <!-- EN: Hujan deras -->
+  <TorrentialRain.letterLabel>Hujan deras</TorrentialRain.letterLabel>
+  <!-- EN: Hujan deras mulai turun dari langit. Ini akan menyebabkan banjir sementara di sekitar badan air. Membangun penghalang untuk mencegah penyebaran air banjir. -->
+  <TorrentialRain.letterText>Hujan deras mulai turun dari langit. Ini akan menyebabkan banjir sementara di sekitar badan air. Membangun penghalang untuk mencegah penyebaran air banjir.</TorrentialRain.letterText>
+  <!-- EN: hujan racun -->
+  <ToxRain.label>hujan racun</ToxRain.label>
+  <!-- EN: Hujan racun membuat makhluk hidup sakit karena penumpukan racun. Ini juga mengurangi keakuratan senjata jarak jauh, memadamkan api, dan memperlambat orang. -->
+  <ToxRain.description>Hujan racun membuat makhluk hidup sakit karena penumpukan racun. Ini juga mengurangi keakuratan senjata jarak jauh, memadamkan api, dan memperlambat orang.</ToxRain.description>
+  <!-- EN: Hujan racun -->
+  <ToxRain.letterLabel>Hujan racun</ToxRain.letterLabel>
+  <!-- EN: Hujan beracun mulai turun dari langit. Perlahan-lahan akan membuat siapa pun yang disentuhnya sakit. Jaga penjajah kamu tetap di bawah atap. -->
+  <ToxRain.letterText>Hujan beracun mulai turun dari langit. Perlahan-lahan akan membuat siapa pun yang disentuhnya sakit. Jaga penjajah kamu tetap di bawah atap.</ToxRain.letterText>
+  <!-- EN: berangin -->
+  <Windy.label>berangin</Windy.label>
+  <!-- EN: Angin kencang mengurangi kecepatan gerak. -->
+  <Windy.description>Angin kencang mengurangi kecepatan gerak.</Windy.description>
+  <Orbit.label>orbit</Orbit.label>
+</LanguageData>

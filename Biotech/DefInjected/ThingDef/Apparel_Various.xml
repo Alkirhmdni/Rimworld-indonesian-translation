@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!-- EN: sabuk amunisi berat -->
+  <Apparel_Bandolier.label>sabuk amunisi berat</Apparel_Bandolier.label>
+  <!-- EN: Sabuk bahu berat untuk menyimpan amunisi cadangan agar mudah dijangkau. Sabuk ini mempercepat akses ke peluru, granat, panah, atau apa pun yang dibutuhkan pemakainya, sehingga mengurangi jeda tembak senjata jarak jauh. Karena ukurannya besar, sabuk ini tidak dapat dikenakan di balik pakaian lain. Sabuk ini tidak menutupi tubuh, jadi pemeluk nudisme dan Yttakin dapat mengenakannya tanpa masalah. -->
+  <Apparel_Bandolier.description>Sabuk bahu berat untuk menyimpan amunisi cadangan agar mudah dijangkau. Sabuk ini mempercepat akses ke peluru, granat, panah, atau apa pun yang dibutuhkan pemakainya, sehingga mengurangi jeda tembak senjata jarak jauh. Karena ukurannya besar, sabuk ini tidak dapat dikenakan di balik pakaian lain. Sabuk ini tidak menutupi tubuh, jadi pemeluk nudisme dan Yttakin dapat mengenakannya tanpa masalah.</Apparel_Bandolier.description>
+  <!-- EN: baju zirah lord mek -->
+  <Apparel_MechlordSuit.label>baju zirah lord mek</Apparel_MechlordSuit.label>
+  <!-- EN: Baju zirah bertenaga yang dilengkapi perlengkapan bantuan mekanitor. Baju zirah lord mek meningkatkan bandwidth mekanitor secara drastis, tetapi perlindungannya sedikit lebih lemah daripada zirah berat khusus. -->
+  <Apparel_MechlordSuit.description>Baju zirah bertenaga yang dilengkapi perlengkapan bantuan mekanitor. Baju zirah lord mek meningkatkan bandwidth mekanitor secara drastis, tetapi perlindungannya sedikit lebih lemah daripada zirah berat khusus.</Apparel_MechlordSuit.description>
+  <!-- EN: selempang -->
+  <Apparel_Sash.label>selempang</Apparel_Sash.label>
+  <!-- EN: Selembar kain panjang yang dikenakan melewati satu bahu. Kain ini memberi sedikit perlindungan dari panas, dingin, dan serangan. Karena bentuknya sederhana, pemeluk nudisme tidak akan keberatan mengenakannya. -->
+  <Apparel_Sash.description>Selembar kain panjang yang dikenakan melewati satu bahu. Kain ini memberi sedikit perlindungan dari panas, dingin, dan serangan. Karena bentuknya sederhana, pemeluk nudisme tidak akan keberatan mengenakannya.</Apparel_Sash.description>
+</LanguageData>

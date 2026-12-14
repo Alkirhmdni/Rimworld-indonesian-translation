@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!-- EN: biaya bandwidth -->
+  <BandwidthCost.label>biaya bandwidth</BandwidthCost.label>
+  <!-- EN: Berapa banyak bandwidth yang dikonsumsi mek ini saat dikendalikan mekanitor. -->
+  <BandwidthCost.description>Berapa banyak bandwidth yang dikonsumsi mek ini saat dikendalikan mekanitor.</BandwidthCost.description>
+  <!-- EN: faktor tingkat kanker -->
+  <CancerRate.label>faktor tingkat kanker</CancerRate.label>
+  <!-- EN: Pengali seberapa besar kemungkinan orang ini mengembangkan kanker dalam jangka waktu tertentu. -->
+  <CancerRate.description>Pengali seberapa besar kemungkinan orang ini mengembangkan kanker dalam jangka waktu tertentu.</CancerRate.description>
+  <!-- EN: waktu mengambil kendali -->
+  <ControlTakingTime.label>waktu mengambil kendali</ControlTakingTime.label>
+  <!-- EN: Berapa detik yang dibutuhkan mekanitor untuk mengambil kendali mek ini. -->
+  <ControlTakingTime.description>Berapa detik yang dibutuhkan mekanitor untuk mengambil kendali mek ini.</ControlTakingTime.description>
+  <!-- EN: {0} dtk -->
+  <ControlTakingTime.formatString>{0} dtk</ControlTakingTime.formatString>
+  <!-- EN: kesuburan -->
+  <Fertility.label>kesuburan</Fertility.label>
+  <!-- EN: Kesuburan memengaruhi peluang terjadinya kehamilan. Peluang kehamilan bergantung pada kesuburan kedua pasangan. Ini juga memengaruhi peluang berhasil menanamkan embrio ke ibu pengganti. -->
+  <Fertility.description>Kesuburan memengaruhi peluang terjadinya kehamilan. Peluang kehamilan bergantung pada kesuburan kedua pasangan. Ini juga memengaruhi peluang berhasil menanamkan embrio ke ibu pengganti.</Fertility.description>
+  <!-- EN: kecepatan penghuni tabung pertumbuhan -->
+  <GrowthVatOccupantSpeed.label>kecepatan penghuni tabung pertumbuhan</GrowthVatOccupantSpeed.label>
+  <!-- EN: Pengali seberapa cepat orang ini tumbuh saat berada di tabung pertumbuhan. -->
+  <GrowthVatOccupantSpeed.description>Pengali seberapa cepat orang ini tumbuh saat berada di tabung pertumbuhan.</GrowthVatOccupantSpeed.description>
+  <!-- EN: pengali perolehan hemogen -->
+  <HemogenGainFactor.label>pengali perolehan hemogen</HemogenGainFactor.label>
+  <!-- EN: Pengali jumlah hemogen yang diperoleh. -->
+  <HemogenGainFactor.description>Pengali jumlah hemogen yang diperoleh.</HemogenGainFactor.description>
+  <!-- EN: faktor laju belajar -->
+  <LearningRateFactor.label>faktor laju belajar</LearningRateFactor.label>
+  <!-- EN: Pengali seberapa cepat kebutuhan belajar anak terpenuhi oleh aktivitas belajar. -->
+  <LearningRateFactor.description>Pengali seberapa cepat kebutuhan belajar anak terpenuhi oleh aktivitas belajar.</LearningRateFactor.description>
+  <!-- EN: bandwidth mek -->
+  <MechBandwidth.label>bandwidth mek</MechBandwidth.label>
+  <!-- EN: Berapa banyak bandwidth yang dimiliki mekanitor. Semakin banyak bandwidth memungkinkan mekanitor memproduksi dan mengendalikan lebih banyak mek sekaligus.\n\nKehilangan bandwidth berarti kehilangan kendali atas mek, membuat mereka tanpa pengawas. Mek seperti itu akhirnya bisa menjadi liar jika tidak dikendalikan kembali. -->
+  <MechBandwidth.description>Berapa banyak bandwidth yang dimiliki mekanitor. Semakin banyak bandwidth memungkinkan mekanitor memproduksi dan mengendalikan lebih banyak mek sekaligus.\n\nKehilangan bandwidth berarti kehilangan kendali atas mek, membuat mereka tanpa pengawas. Mek seperti itu akhirnya bisa menjadi liar jika tidak dikendalikan kembali.</MechBandwidth.description>
+  <!-- EN: grup kendali mek -->
+  <MechControlGroups.label>grup kendali mek</MechControlGroups.label>
+  <!-- EN: Berapa banyak grup kendali yang dapat diarahkan mekanitor ini secara independen. Setiap grup kendali dapat diberi perintah terpisah. -->
+  <MechControlGroups.description>Berapa banyak grup kendali yang dapat diarahkan mekanitor ini secara independen. Setiap grup kendali dapat diberi perintah terpisah.</MechControlGroups.description>
+  <!-- EN: biaya energi perbaikan -->
+  <MechEnergyLossPerHP.label>biaya energi perbaikan</MechEnergyLossPerHP.label>
+  <!-- EN: Jumlah energi yang hilang oleh mekanoid ini untuk setiap 100 kerusakan yang diperbaiki. -->
+  <MechEnergyLossPerHP.description>Jumlah energi yang hilang oleh mekanoid ini untuk setiap 100 kerusakan yang diperbaiki.</MechEnergyLossPerHP.description>
+  <!-- EN: pengali penggunaan energi -->
+  <MechEnergyUsageFactor.label>pengali penggunaan energi</MechEnergyUsageFactor.label>
+  <!-- EN: Pengali seberapa cepat mekanoid menghabiskan cadangan energinya saat beroperasi. -->
+  <MechEnergyUsageFactor.description>Pengali seberapa cepat mekanoid menghabiskan cadangan energinya saat beroperasi.</MechEnergyUsageFactor.description>
+  <!-- EN: kecepatan gestasi mek -->
+  <MechFormingSpeed.label>kecepatan gestasi mek</MechFormingSpeed.label>
+  <!-- EN: Pengali kecepatan mekanitor ini membentuk mekanoid baru di gestator. -->
+  <MechFormingSpeed.description>Pengali kecepatan mekanitor ini membentuk mekanoid baru di gestator.</MechFormingSpeed.description>
+  <!-- EN: jarak perbaikan jarak jauh mek -->
+  <MechRemoteRepairDistance.label>jarak perbaikan jarak jauh mek</MechRemoteRepairDistance.label>
+  <!-- EN: Seberapa jauh mek dapat berada saat perbaikan jarak jauh. -->
+  <MechRemoteRepairDistance.description>Seberapa jauh mek dapat berada saat perbaikan jarak jauh.</MechRemoteRepairDistance.description>
+  <!-- EN: jarak perisai jarak jauh mek -->
+  <MechRemoteShieldDistance.label>jarak perisai jarak jauh mek</MechRemoteShieldDistance.label>
+  <!-- EN: Jarak maksimum di mana mekanitor dapat menempatkan perisai pada mekanoid. -->
+  <MechRemoteShieldDistance.description>Jarak maksimum di mana mekanitor dapat menempatkan perisai pada mekanoid.</MechRemoteShieldDistance.description>
+  <!-- EN: energi perisai jarak jauh mek -->
+  <MechRemoteShieldEnergy.label>energi perisai jarak jauh mek</MechRemoteShieldEnergy.label>
+  <!-- EN: Energi yang dimiliki perisai jarak jauh saat dibuat oleh mekanitor. -->
+  <MechRemoteShieldEnergy.description>Energi yang dimiliki perisai jarak jauh saat dibuat oleh mekanitor.</MechRemoteShieldEnergy.description>
+  <!-- EN: kecepatan perbaikan mek -->
+  <MechRepairSpeed.label>kecepatan perbaikan mek</MechRepairSpeed.label>
+  <!-- EN: Pengali seberapa cepat mekanitor dapat memperbaiki mekanoid. -->
+  <MechRepairSpeed.description>Pengali seberapa cepat mekanitor dapat memperbaiki mekanoid.</MechRepairSpeed.description>
+  <!-- EN: pengali nutrisi mentah -->
+  <RawNutritionFactor.label>pengali nutrisi mentah</RawNutritionFactor.label>
+  <!-- EN: Pengali seberapa bergizi makanan mentah bagi orang ini. Perhatikan bahwa karena makanan biasanya memiliki lebih banyak nutrisi daripada bahan mentahnya, peningkatan stat ini mungkin hanya berarti orang tersebut mendapatkan nutrisi yang sama dari makanan mentah seperti jika dimasak. -->
+  <RawNutritionFactor.description>Pengali seberapa bergizi makanan mentah bagi orang ini. Perhatikan bahwa karena makanan biasanya memiliki lebih banyak nutrisi daripada bahan mentahnya, peningkatan stat ini mungkin hanya berarti orang tersebut mendapatkan nutrisi yang sama dari makanan mentah seperti jika dimasak.</RawNutritionFactor.description>
+  <!-- EN: kecepatan pengodean subcore -->
+  <SubcoreEncodingSpeed.label>kecepatan pengodean subcore</SubcoreEncodingSpeed.label>
+  <!-- EN: Pengali seberapa cepat mekanitor dapat membuat subcore. -->
+  <SubcoreEncodingSpeed.description>Pengali seberapa cepat mekanitor dapat membuat subcore.</SubcoreEncodingSpeed.description>
+  <!-- EN: paket limbah per pengisian ulang -->
+  <WastepacksPerRecharge.label>paket limbah per pengisian ulang</WastepacksPerRecharge.label>
+  <!-- EN: Berapa banyak paket limbah beracun yang dihasilkan mekanoid ini di pengisi ulang mek saat beralih dari 0 ke 100% energi. Mekanoid yang lebih besar umumnya menghasilkan lebih banyak paket limbah beracun. -->
+  <WastepacksPerRecharge.description>Berapa banyak paket limbah beracun yang dihasilkan mekanoid ini di pengisi ulang mek saat beralih dari 0 ke 100% energi. Mekanoid yang lebih besar umumnya menghasilkan lebih banyak paket limbah beracun.</WastepacksPerRecharge.description>
+  <!-- EN: Statistik yang relevan -->
+  <WastepacksPerRecharge.statFactorsExplanationHeader>Statistik yang relevan</WastepacksPerRecharge.statFactorsExplanationHeader>
+</LanguageData>

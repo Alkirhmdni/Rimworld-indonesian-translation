@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!-- EN: Menggali -->
+  <AnimalDig.headerTip>Menggali</AnimalDig.headerTip>
+  <!-- EN: Makanan ternak -->
+  <AnimalForage.headerTip>Makanan ternak</AnimalForage.headerTip>
+  <!-- EN: Pelatihan khusus\n\nMencakup perilaku tidak biasa apa pun yang dapat dilatih untuk dilakukan oleh hewan ini. -->
+  <SpecialTrainable.headerTip>Pelatihan khusus\n\nMencakup perilaku tidak biasa apa pun yang dapat dilatih untuk dilakukan oleh hewan ini.</SpecialTrainable.headerTip>
+</LanguageData>

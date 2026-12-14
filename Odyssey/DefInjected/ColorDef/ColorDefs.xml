@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!-- EN: hitam -->
+  <UniqueWeapon_Black.label>hitam</UniqueWeapon_Black.label>
+  <!-- EN: krim -->
+  <UniqueWeapon_Cream.label>krim</UniqueWeapon_Cream.label>
+  <!-- EN: coklat tua -->
+  <UniqueWeapon_DarkBrown.label>coklat tua</UniqueWeapon_DarkBrown.label>
+  <!-- EN: biru elektrik -->
+  <UniqueWeapon_EMP.label>biru elektrik</UniqueWeapon_EMP.label>
+  <!-- EN: oranye api -->
+  <UniqueWeapon_Fire.label>oranye api</UniqueWeapon_Fire.label>
+  <!-- EN: emas -->
+  <UniqueWeapon_Gold.label>emas</UniqueWeapon_Gold.label>
+  <!-- EN: abu-abu -->
+  <UniqueWeapon_Gray.label>abu-abu</UniqueWeapon_Gray.label>
+  <!-- EN: hijau -->
+  <UniqueWeapon_Green.label>hijau</UniqueWeapon_Green.label>
+  <!-- EN: biru es -->
+  <UniqueWeapon_IceBlue.label>biru es</UniqueWeapon_IceBlue.label>
+  <!-- EN: giok -->
+  <UniqueWeapon_Jade.label>giok</UniqueWeapon_Jade.label>
+  <!-- EN: batu kapur -->
+  <UniqueWeapon_Limestone.label>batu kapur</UniqueWeapon_Limestone.label>
+  <!-- EN: biru teredam -->
+  <UniqueWeapon_MutedBlue.label>biru teredam</UniqueWeapon_MutedBlue.label>
+  <!-- EN: hijau teredam -->
+  <UniqueWeapon_MutedGreen.label>hijau teredam</UniqueWeapon_MutedGreen.label>
+  <!-- EN: ungu teredam -->
+  <UniqueWeapon_MutedPurple.label>ungu teredam</UniqueWeapon_MutedPurple.label>
+  <!-- EN: merah teredam -->
+  <UniqueWeapon_MutedRed.label>merah teredam</UniqueWeapon_MutedRed.label>
+  <!-- EN: ungu -->
+  <UniqueWeapon_Purple.label>ungu</UniqueWeapon_Purple.label>
+  <!-- EN: merah -->
+  <UniqueWeapon_Red.label>merah</UniqueWeapon_Red.label>
+  <!-- EN: batu pasir -->
+  <UniqueWeapon_Sandstone.label>batu pasir</UniqueWeapon_Sandstone.label>
+  <!-- EN: hijau beracun -->
+  <UniqueWeapon_Tox.label>hijau beracun</UniqueWeapon_Tox.label>
+  <!-- EN: putih -->
+  <UniqueWeapon_White.label>putih</UniqueWeapon_White.label>
+</LanguageData>

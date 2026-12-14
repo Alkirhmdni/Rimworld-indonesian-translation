@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!-- EN: Merawat bayi atau anak di koloni. -->
+  <Childcare.description>Merawat bayi atau anak di koloni.</Childcare.description>
+  <!-- EN: mengasuh -->
+  <Childcare.gerundLabel>mengasuh</Childcare.gerundLabel>
+  <!-- EN: pengasuhan anak -->
+  <Childcare.labelShort>pengasuhan anak</Childcare.labelShort>
+  <!-- EN: Pengasuh anak -->
+  <Childcare.pawnLabel>Pengasuh anak</Childcare.pawnLabel>
+  <!-- EN: Rawat -->
+  <Childcare.verb>Rawat</Childcare.verb>
+</LanguageData>

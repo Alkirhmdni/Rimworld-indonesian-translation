@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!-- EN: Harus ditempatkan pada substruktur gravship. -->
+  <MessageMustBePlacedOnSubstructure>Harus ditempatkan pada substruktur gravship.</MessageMustBePlacedOnSubstructure>
+  <!-- EN: Harus ditempatkan dalam radius mesin grav atau pemanjang medan grav. -->
+  <MessageMustBePlacedInRangeOfGravEngineOrExtender>Harus ditempatkan dalam radius mesin grav atau pemanjang medan grav.</MessageMustBePlacedInRangeOfGravEngineOrExtender>
+  <!-- EN: Tidak dapat ditempatkan di bawah atap batu atau gunung. -->
+  <MessageCannotPlaceUnderRockRoof>Tidak dapat ditempatkan di bawah atap batu atau gunung.</MessageCannotPlaceUnderRockRoof>
+  <!-- EN: {ACTIVATOR_labelShort} telah selesai meretas {SUBJECT_definite}. -->
+  <MessageStabilizerDeactivated>{ACTIVATOR_labelShort} telah selesai meretas {SUBJECT_definite}.</MessageStabilizerDeactivated>
+  <!-- EN: Tidak dapat ditempatkan pada substruktur gravitasi. -->
+  <MessageCannotPlaceOverSubstructure>Tidak dapat ditempatkan pada substruktur gravitasi.</MessageCannotPlaceOverSubstructure>
+  <!-- EN: Substruktur gravitasi diblokir. -->
+  <MessageSubstructureBlocked>Substruktur gravitasi diblokir.</MessageSubstructureBlocked>
+  <!-- EN: Harus ditempatkan dalam jangkauan mesin grav. -->
+  <MessageMustBePlacedInRangeOfGravEngine>Harus ditempatkan dalam jangkauan mesin grav.</MessageMustBePlacedInRangeOfGravEngine>
+  <!-- EN: {0} telah mati karena paparan vakum. -->
+  <MessagePlantDiedOfRot_ExposedToVacuum>{0} telah mati karena paparan vakum.</MessagePlantDiedOfRot_ExposedToVacuum>
+  <!-- EN: Ventilasi asap kuno menjadi aktif, menggelapkan langit. -->
+  <AncientSmokeVentStartUp>Ventilasi asap kuno menjadi aktif, menggelapkan langit.</AncientSmokeVentStartUp>
+  <!-- EN: Ventilasi asap kuno berhenti. -->
+  <AncientSmokeVentShutdown>Ventilasi asap kuno berhenti.</AncientSmokeVentShutdown>
+  <!-- EN: Ventilasi racun kuno telah menjadi aktif, menyebabkan dampak racun. -->
+  <AncientToxVentStartUp>Ventilasi racun kuno telah menjadi aktif, menyebabkan dampak racun.</AncientToxVentStartUp>
+  <!-- EN: Ventilasi beracun kuno sedang berhenti. -->
+  <AncientToxVentShutdown>Ventilasi beracun kuno sedang berhenti.</AncientToxVentShutdown>
+  <!-- EN: Ventilasi panas kuno telah menjadi aktif sehingga meningkatkan suhu. -->
+  <AncientHeatVentStartUp>Ventilasi panas kuno telah menjadi aktif sehingga meningkatkan suhu.</AncientHeatVentStartUp>
+  <!-- EN: Ventilasi panas kuno berhenti. -->
+  <AncientHeatVentShutdown>Ventilasi panas kuno berhenti.</AncientHeatVentShutdown>
+  <!-- EN: Harus ditempatkan di atas air dangkal yang berisi ikan. -->
+  <CannotPlaceFishingZone>Harus ditempatkan di atas air dangkal yang berisi ikan.</CannotPlaceFishingZone>
+  <!-- EN: {TRAP_indefinite} dipicu. -->
+  <MessageTrapSprung>{TRAP_indefinite} dipicu.</MessageTrapSprung>
+  <!-- EN: {0} siap diluncurkan kembali. -->
+  <GravshipReadyToLaunch>{0} siap diluncurkan kembali.</GravshipReadyToLaunch>
+  <!-- EN: Pemindai orbital telah menemukan sinyal dan menemukan lokasi asalnya -->
+  <MessageOrbitalSignalDetected>Pemindai orbital telah menemukan sinyal dan menemukan lokasi asalnya</MessageOrbitalSignalDetected>
+  <!-- EN: selesai di {0} -->
+  <OrbitalScannerCompletesIn>selesai di {0}</OrbitalScannerCompletesIn>
+  <!-- EN: Saat berbicara dengan {TRADER_nameDef}, {NEGOTIATOR_nameDef} mengetahui misi baru: {0} -->
+  <MessageTraderGaveQuest>Saat berbicara dengan {TRADER_nameDef}, {NEGOTIATOR_nameDef} mengetahui misi baru: {0}</MessageTraderGaveQuest>
+  <!-- EN: Saat membaca {BOOK_labelNoParenthesis}, {READER_nameDef} menemukan sebuah misi: {0} -->
+  <MessageBookGaveQuest>Saat membaca {BOOK_labelNoParenthesis}, {READER_nameDef} menemukan sebuah misi: {0}</MessageBookGaveQuest>
+  <!-- EN: Konfirmasikan zona pendaratan gravitasi untuk melanjutkan. -->
+  <MessageConfirmLandingAreaFirst>Konfirmasikan zona pendaratan gravitasi untuk melanjutkan.</MessageConfirmLandingAreaFirst>
+  <!-- EN: Pilih lokasi pendaratan terlebih dahulu. -->
+  <MessageNoLandingSiteSelected>Pilih lokasi pendaratan terlebih dahulu.</MessageNoLandingSiteSelected>
+  <!-- EN: Tidak dapat menyimpan {THING_labelShort} di {TARGET_indefinite} -->
+  <CannotStoreThingOnTarget>Tidak dapat menyimpan {THING_labelShort} di {TARGET_indefinite}</CannotStoreThingOnTarget>
+</LanguageData>

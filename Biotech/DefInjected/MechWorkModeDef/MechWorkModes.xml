@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!-- EN: mengawal -->
+  <Escort.label>mengawal</Escort.label>
+  <!-- EN: Tetap dekat dengan mekanitor dan lawan musuh di sekitar. Ikuti mekanitor, bahkan keluar dari peta. -->
+  <Escort.description>Tetap dekat dengan mekanitor dan lawan musuh di sekitar. Ikuti mekanitor, bahkan keluar dari peta.</Escort.description>
+  <!-- EN: isi ulang -->
+  <Recharge.label>isi ulang</Recharge.label>
+  <!-- EN: Pergi ke pengisi ulang dan isi ulang, bahkan jika sudah terisi penuh. -->
+  <Recharge.description>Pergi ke pengisi ulang dan isi ulang, bahkan jika sudah terisi penuh.</Recharge.description>
+  <!-- EN: dorman mengisi daya sendiri -->
+  <SelfShutdown.label>dorman mengisi daya sendiri</SelfShutdown.label>
+  <!-- EN: Masuk ke keadaan dorman yang mengisi daya sendiri dan memulihkan energi dengan sangat lambat tanpa pengisi ulang. -->
+  <SelfShutdown.description>Masuk ke keadaan dorman yang mengisi daya sendiri dan memulihkan energi dengan sangat lambat tanpa pengisi ulang.</SelfShutdown.description>
+  <!-- EN: bekerja -->
+  <Work.label>bekerja</Work.label>
+  <!-- EN: Bekerja secara mandiri sesuai jenis mekanoid. Otomatis pergi ke pengisi ulang dan mengisi daya bila perlu. -->
+  <Work.description>Bekerja secara mandiri sesuai jenis mekanoid. Otomatis pergi ke pengisi ulang dan mengisi daya bila perlu.</Work.description>
+</LanguageData>

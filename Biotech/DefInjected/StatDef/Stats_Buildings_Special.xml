@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!-- EN: faktor kecepatan kerja -->
+  <AssemblySpeedFactor.label>faktor kecepatan kerja</AssemblySpeedFactor.label>
+  <!-- EN: Kecepatan orang merakit gen di sini dikalikan dengan nilai ini. -->
+  <AssemblySpeedFactor.description>Kecepatan orang merakit gen di sini dikalikan dengan nilai ini.</AssemblySpeedFactor.description>
+  <!-- EN: Kebersihan ruangan -->
+  <AssemblySpeedFactor.parts.Room_cleanliness.customLabel>Kebersihan ruangan</AssemblySpeedFactor.parts.Room_cleanliness.customLabel>
+  <!-- EN: kekuatan bermain bayi -->
+  <BabyPlayGainFactor.label>kekuatan bermain bayi</BabyPlayGainFactor.label>
+  <!-- EN: Seberapa efektif objek ini dapat digunakan untuk memenuhi kebutuhan bermain bayi. -->
+  <BabyPlayGainFactor.description>Seberapa efektif objek ini dapat digunakan untuk memenuhi kebutuhan bermain bayi.</BabyPlayGainFactor.description>
+  <!-- EN: pengimbang kualitas kelahiran -->
+  <BirthRitualQualityOffset.label>pengimbang kualitas kelahiran</BirthRitualQualityOffset.label>
+  <!-- EN: Ini mengubah kualitas kelahiran saat objek ini digunakan sebagai tempat melahirkan. Kualitas kelahiran memengaruhi peluang bayi lahir sehat. -->
+  <BirthRitualQualityOffset.description>Ini mengubah kualitas kelahiran saat objek ini digunakan sebagai tempat melahirkan. Kualitas kelahiran memengaruhi peluang bayi lahir sehat.</BirthRitualQualityOffset.description>
+  <!-- EN: peningkatan kompleksitas genetik -->
+  <GeneticComplexityIncrease.label>peningkatan kompleksitas genetik</GeneticComplexityIncrease.label>
+  <!-- EN: Saat ditempatkan di dekat perakit gen, bangunan ini meningkatkan kompleksitas genetik maksimum yang dapat dirakit sekaligus. -->
+  <GeneticComplexityIncrease.description>Saat ditempatkan di dekat perakit gen, bangunan ini meningkatkan kompleksitas genetik maksimum yang dapat dirakit sekaligus.</GeneticComplexityIncrease.description>
+</LanguageData>

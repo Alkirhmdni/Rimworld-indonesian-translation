@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!-- EN: Tampilkan hamparan substruktur -->
+  <CommandShowSubstructureOverlay>Tampilkan hamparan substruktur</CommandShowSubstructureOverlay>
+  <!-- EN: Tampilkan substruktur yang valid dengan warna biru dan substruktur yang tidak valid dengan warna merah. -->
+  <CommandShowSubstructureOverlayDesc>Tampilkan substruktur yang valid dengan warna biru dan substruktur yang tidak valid dengan warna merah.</CommandShowSubstructureOverlayDesc>
+  <!-- EN: Periksa {0_labelShort} -->
+  <CommandInspectGravEngine>Periksa {0_labelShort}</CommandInspectGravEngine>
+  <!-- EN: Pilih penjajah untuk memeriksa mesin gravitasi misterius. -->
+  <CommandInspectGravEngineDesc>Pilih penjajah untuk memeriksa mesin gravitasi misterius.</CommandInspectGravEngineDesc>
+  <!-- EN: Pilih navigator -->
+  <CommandChooseNavigator>Pilih navigator</CommandChooseNavigator>
+  <!-- EN: Tidak dapat menavigasi -->
+  <CannotChooseNavigator>Tidak dapat menavigasi</CannotChooseNavigator>
+  <!-- EN: Meluncurkan -->
+  <CommandLaunchGravship>Meluncurkan</CommandLaunchGravship>
+  <!-- EN: Pilih penjajah untuk mengemudikan gravitasi. Apa pun yang ada di substruktur gravitasi akan dipindahkan ke peta baru. Peta kamu saat ini akan ditinggalkan jika kamu tidak memiliki grav jangkar. -->
+  <CommandLaunchGravshipDesc>Pilih penjajah untuk mengemudikan gravitasi. Apa pun yang ada di substruktur gravitasi akan dipindahkan ke peta baru. Peta kamu saat ini akan ditinggalkan jika kamu tidak memiliki grav jangkar.</CommandLaunchGravshipDesc>
+  <!-- EN: Izinkan memancing -->
+  <CommandAllowFish>Izinkan memancing</CommandAllowFish>
+  <!-- EN: Jika dinonaktifkan, penjajah tidak akan pernah memancing di zona ini. -->
+  <CommandAllowFishDesc>Jika dinonaktifkan, penjajah tidak akan pernah memancing di zona ini.</CommandAllowFishDesc>
+  <!-- EN: Izinkan penghapusan item -->
+  <CommandAllowRemovingApparel>Izinkan penghapusan item</CommandAllowRemovingApparel>
+  <!-- EN: Jika dinonaktifkan, pengangkut tidak akan mengeluarkan barang dari tempat penyimpanan dan penjajah tidak akan melengkapi pakaian kecuali diperintahkan untuk melakukannya. -->
+  <CommandAllowRemovingApparelDesc>Jika dinonaktifkan, pengangkut tidak akan mengeluarkan barang dari tempat penyimpanan dan penjajah tidak akan melengkapi pakaian kecuali diperintahkan untuk melakukannya.</CommandAllowRemovingApparelDesc>
+  <!-- EN: Tidak ada penjajah yang mampu mengemudikan pesawat ulang-alik. Membutuhkan kemampuan uji coba minimal 10%. -->
+  <CommandShuttleNoPilot>Tidak ada penjajah yang mampu mengemudikan pesawat ulang-alik. Membutuhkan kemampuan uji coba minimal 10%.</CommandShuttleNoPilot>
+  <!-- EN: Konfirmasikan zona pendaratan -->
+  <ConfirmLandGravship>Konfirmasikan zona pendaratan</ConfirmLandGravship>
+  <!-- EN: Mendaratkan gravship kamu di zona pendaratan. -->
+  <ConfirmLandGravshipDesc>Mendaratkan gravship kamu di zona pendaratan.</ConfirmLandGravshipDesc>
+  <!-- EN: Batalkan pendaratan -->
+  <AbortLandGravship>Batalkan pendaratan</AbortLandGravship>
+  <!-- EN: Batalkan pendaratan di peta ini, dan paksakan gravship untuk mendarat di dekat peta dunia. Berguna jika kamu tidak dapat menemukan tempat pendaratan.\n\nPeringatan: Ini meningkatkan kemungkinan kecelakaan saat mendarat. -->
+  <AbortLandGravshipDesc>Batalkan pendaratan di peta ini, dan paksakan gravship untuk mendarat di dekat peta dunia. Berguna jika kamu tidak dapat menemukan tempat pendaratan.\n\nPeringatan: Ini meningkatkan kemungkinan kecelakaan saat mendarat.</AbortLandGravshipDesc>
+  <!-- EN: Membatalkan pendaratan akan memaksa gravship kamu mendarat di lokasi terdekat secara acak di peta dunia. Hal ini meningkatkan kemungkinan terjadinya kecelakaan saat mendarat.\n\nApakah kamu yakin ingin melanjutkan? -->
+  <AbortLandConfirmation>Membatalkan pendaratan akan memaksa gravship kamu mendarat di lokasi terdekat secara acak di peta dunia. Hal ini meningkatkan kemungkinan terjadinya kecelakaan saat mendarat.\n\nApakah kamu yakin ingin melanjutkan?</AbortLandConfirmation>
+  <!-- EN: Gagal menemukan lokasi kerusakan. -->
+  <FailedToFindCrashSite>Gagal menemukan lokasi kerusakan.</FailedToFindCrashSite>
+  <!-- EN: kamu harus menentukan area pendaratan untuk gravship kamu. -->
+  <GravshipLandingMarkerNotPlaced>kamu harus menentukan area pendaratan untuk gravship kamu.</GravshipLandingMarkerNotPlaced>
+  <!-- EN: Mengisi bahan bakar dari kargo -->
+  <CommandRefuelShuttleFromCargo>Mengisi bahan bakar dari kargo</CommandRefuelShuttleFromCargo>
+  <!-- EN: Isi bahan bakar pesawat ulang-alik penumpang menggunakan bahan bakar kimia yang disimpan di dalamnya. -->
+  <CommandRefuelShuttleFromCargoDesc>Isi bahan bakar pesawat ulang-alik penumpang menggunakan bahan bakar kimia yang disimpan di dalamnya.</CommandRefuelShuttleFromCargoDesc>
+  <!-- EN: Tidak ada bahan bakar di karavan. -->
+  <NoFuelInCaravan>Tidak ada bahan bakar di karavan.</NoFuelInCaravan>
+  <!-- EN: Tidak ada bahan bakar di pesawat ulang-alik. -->
+  <NoFuelInShuttle>Tidak ada bahan bakar di pesawat ulang-alik.</NoFuelInShuttle>
+  <!-- EN: Pesawat ulang-alik sudah terisi penuh -->
+  <ShuttleFullyFueled>Pesawat ulang-alik sudah terisi penuh</ShuttleFullyFueled>
+  <!-- EN: Mengaktifkan -->
+  <GravshipShieldOrderActivation>Mengaktifkan</GravshipShieldOrderActivation>
+  <!-- EN: Menonaktifkan -->
+  <GravshipShieldOrderDeactivation>Menonaktifkan</GravshipShieldOrderDeactivation>
+  <!-- EN: Perintahkan pion untuk mengaktifkan generator gravship shield. -->
+  <GravshipShieldOrderActivationDesc>Perintahkan pion untuk mengaktifkan generator gravship shield.</GravshipShieldOrderActivationDesc>
+  <!-- EN: Perintahkan pion untuk menonaktifkan generator perisai gravitasi. -->
+  <GravshipShieldOrderDeactivationDesc>Perintahkan pion untuk menonaktifkan generator perisai gravitasi.</GravshipShieldOrderDeactivationDesc>
+  <!-- EN: Penggabungan karavan ini akan menyebabkan hilangnya karavan berikut:\n{0}\n\nApakah kamu yakin ingin melanjutkan? -->
+  <ConfirmMergeShuttles>Penggabungan karavan ini akan menyebabkan hilangnya karavan berikut:\n{0}\n\nApakah kamu yakin ingin melanjutkan?</ConfirmMergeShuttles>
+</LanguageData>

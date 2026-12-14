@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!-- EN: Zona memancing -->
+  <Zone_Fishing>Zona memancing</Zone_Fishing>
+  <!-- EN: penangkapan ikan -->
+  <FishingGroup>penangkapan ikan</FishingGroup>
+  <!-- EN: Ciptakan area tempat pemburu kamu akan memancing. Harus ditempatkan di atas air yang mengandung ikan. Perairan yang lebih besar umumnya lebih baik untuk memancing. -->
+  <DesignatorFishingZoneDesc>Ciptakan area tempat pemburu kamu akan memancing. Harus ditempatkan di atas air yang mengandung ikan. Perairan yang lebih besar umumnya lebih baik untuk memancing.</DesignatorFishingZoneDesc>
+  <!-- EN: Area penghilangan salju dan pasir -->
+  <DesignatorAreaSnowOrSandClearExpand>Area penghilangan salju dan pasir</DesignatorAreaSnowOrSandClearExpand>
+  <!-- EN: Ciptakan area di mana penjajah akan berusaha menghindari salju dan pasir. -->
+  <DesignatorAreaSnowOrSandClearExpandDesc>Ciptakan area di mana penjajah akan berusaha menghindari salju dan pasir.</DesignatorAreaSnowOrSandClearExpandDesc>
+  <!-- EN: Bersihkan area penghilangan salju dan pasir -->
+  <DesignatorAreaSnowOrSandClearClear>Bersihkan area penghilangan salju dan pasir</DesignatorAreaSnowOrSandClearClear>
+  <!-- EN: Menghapus area penghilangan salju dan pasir. Penjajah tidak akan lagi berusaha menjaga kawasan ini bersih dari salju dan pasir. -->
+  <DesignatorAreaSnowOrSandClearClearDesc>Menghapus area penghilangan salju dan pasir. Penjajah tidak akan lagi berusaha menjaga kawasan ini bersih dari salju dan pasir.</DesignatorAreaSnowOrSandClearClearDesc>
+  <!-- EN: Hapus fondasi -->
+  <DesignatorRemoveFoundation>Hapus fondasi</DesignatorRemoveFoundation>
+  <!-- EN: Hapus jembatan atau substruktur gravitasi untuk memperlihatkan medan di bawahnya. -->
+  <DesignatorRemoveFoundationDesc>Hapus jembatan atau substruktur gravitasi untuk memperlihatkan medan di bawahnya.</DesignatorRemoveFoundationDesc>
+  <!-- EN: Pindahkan zona pendaratan -->
+  <DesignatorMoveGravship>Pindahkan zona pendaratan</DesignatorMoveGravship>
+  <!-- EN: Ubah posisi tempat pendaratan gravship. -->
+  <DesignatorMoveGravshipDesc>Ubah posisi tempat pendaratan gravship.</DesignatorMoveGravshipDesc>
+</LanguageData>

@@ -1,0 +1,303 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!-- EN: Gravitasi -->
+  <Gravship>Gravitasi</Gravship>
+  <!-- EN: tidak ada mesin gravitasi -->
+  <CannotLaunchNoEngine>tidak ada mesin gravitasi</CannotLaunchNoEngine>
+  <!-- EN: bahan bakar tidak mencukupi -->
+  <CannotLaunchNotEnoughFuel>bahan bakar tidak mencukupi</CannotLaunchNotEnoughFuel>
+  <!-- EN: Tidak dapat mencapai tujuan ini -->
+  <CannotLaunchDestination>Tidak dapat mencapai tujuan ini</CannotLaunchDestination>
+  <!-- EN: Tidak bisa mendarat di ubin yang sama -->
+  <CannotLandOnSameTile>Tidak bisa mendarat di ubin yang sama</CannotLandOnSameTile>
+  <!-- EN: Substruktur yang terhubung -->
+  <ConnectedSubstructure>Substruktur yang terhubung</ConnectedSubstructure>
+  <!-- EN: Cetak biru substruktur ditempatkan -->
+  <SubstructureBlueprintsCount>Cetak biru substruktur ditempatkan</SubstructureBlueprintsCount>
+  <!-- EN: tidak terhubung ke mesin grav -->
+  <CannotLaunchDisconnected>tidak terhubung ke mesin grav</CannotLaunchDisconnected>
+  <!-- EN: tidak ada substruktur -->
+  <CannotLaunchNoSubstructure>tidak ada substruktur</CannotLaunchNoSubstructure>
+  <!-- EN: tidak ada pendorong berfungsi yang tidak diblokir -->
+  <CannotLaunchNoThrusters>tidak ada pendorong berfungsi yang tidak diblokir</CannotLaunchNoThrusters>
+  <!-- EN: cooldown mesin: {0} -->
+  <CannotLaunchOnCooldown>cooldown mesin: {0}</CannotLaunchOnCooldown>
+  <!-- EN: Pilih tempat untuk mendarat -->
+  <ChooseWhereToLand>Pilih tempat untuk mendarat</ChooseWhereToLand>
+  <!-- EN: Kirim penjajah untuk memeriksa ini. -->
+  <GravEngineNotInspected>Kirim penjajah untuk memeriksa ini.</GravEngineNotInspected>
+  <!-- EN: Pilih siapa yang harus memeriksa {0_definite} -->
+  <ChooseWhoShouldInspect>Pilih siapa yang harus memeriksa {0_definite}</ChooseWhoShouldInspect>
+  <!-- EN: Tidak dapat meluncurkan gravship -->
+  <CannotPilotGravship>Tidak dapat meluncurkan gravship</CannotPilotGravship>
+  <!-- EN: Luncurkan gravitasi -->
+  <PilotGravship>Luncurkan gravitasi</PilotGravship>
+  <!-- EN: nama gravitasi -->
+  <GravshipName>nama gravitasi</GravshipName>
+  <!-- EN: rentang gravitasi -->
+  <GravshipRange>rentang gravitasi</GravshipRange>
+  <!-- EN: bahan bakar kimia yang disimpan -->
+  <StoredChemfuel>bahan bakar kimia yang disimpan</StoredChemfuel>
+  <!-- EN: pendorong diblokir -->
+  <ThrusterBlocked>pendorong diblokir</ThrusterBlocked>
+  <!-- EN: konsumsi bahan bakar -->
+  <FuelConsumption>konsumsi bahan bakar</FuelConsumption>
+  <!-- EN: {0} bahan bakar kimia per ubin -->
+  <FuelPerTile>{0} bahan bakar kimia per ubin</FuelPerTile>
+  <!-- EN: Sistem senjata berat: Membutuhkan pengacau sinyal untuk mendekat -->
+  <RequiresSignalJammer>Sistem senjata berat: Membutuhkan pengacau sinyal untuk mendekat</RequiresSignalJammer>
+  <!-- EN: Situs pendaratan {0} -->
+  <GravshipLandingSite>Situs pendaratan {0}</GravshipLandingSite>
+  <!-- EN: Konfirmasikan area pendaratan -->
+  <ConfirmLandingArea>Konfirmasikan area pendaratan</ConfirmLandingArea>
+  <!-- EN: Diblokir oleh {0_label} -->
+  <GravshipBlockedBy>Diblokir oleh {0_label}</GravshipBlockedBy>
+  <!-- EN: Tidak dapat ditempatkan di area yang belum ditemukan -->
+  <GravshipBlockedByFog>Tidak dapat ditempatkan di area yang belum ditemukan</GravshipBlockedByFog>
+  <!-- EN: Terhalang oleh atap -->
+  <GravshipBlockedByRoof>Terhalang oleh atap</GravshipBlockedByRoof>
+  <!-- EN: Tidak dapat ditempatkan di luar batas peta -->
+  <GravshipOutOfBounds>Tidak dapat ditempatkan di luar batas peta</GravshipOutOfBounds>
+  <!-- EN: Tidak dapat ditempatkan di dekat tepi peta -->
+  <GravshipInNoBuildArea>Tidak dapat ditempatkan di dekat tepi peta</GravshipInNoBuildArea>
+  <!-- EN: Tidak dapat ditempatkan di area yang diblokir -->
+  <GravshipInBlockedArea>Tidak dapat ditempatkan di area yang diblokir</GravshipInBlockedArea>
+  <!-- EN: Tidak dapat ditempatkan di {0_label} -->
+  <GravshipBlockedByTerrain>Tidak dapat ditempatkan di {0_label}</GravshipBlockedByTerrain>
+  <!-- EN: Harus terhubung ke tanah yang kokoh -->
+  <GravshipMustBeConnectedToLand>Harus terhubung ke tanah yang kokoh</GravshipMustBeConnectedToLand>
+  <!-- EN: Konfirmasikan zona pendaratan untuk melanjutkan -->
+  <ConfirmLandingToContinue>Konfirmasikan zona pendaratan untuk melanjutkan</ConfirmLandingToContinue>
+  <!-- EN: konsol percontohan yang valid -->
+  <RitualTargetPilotConsole>konsol percontohan yang valid</RitualTargetPilotConsole>
+  <!-- EN: Berdasarkan peluncuran gravship, terdapat kemungkinan hasil negatif {0_percentage}. -->
+  <GravshipOutcomeChanceLetterExtra>Berdasarkan peluncuran gravship, terdapat kemungkinan hasil negatif {0_percentage}.</GravshipOutcomeChanceLetterExtra>
+  <!-- EN: Pendorong berikut terpengaruh -->
+  <ThrustersBrokeDown>Pendorong berikut terpengaruh</ThrustersBrokeDown>
+  <!-- EN: Tidak ada jalan menuju gravitasi -->
+  <NoPathToGravship>Tidak ada jalan menuju gravitasi</NoPathToGravship>
+  <!-- EN: Tidak ada jalur ke konsol percontohan -->
+  <NoPathToPilotConsole>Tidak ada jalur ke konsol percontohan</NoPathToPilotConsole>
+  <!-- EN: Konsol pilot tidak dapat diakses dari gravship -->
+  <PilotConsoleInaccessible>Konsol pilot tidak dapat diakses dari gravship</PilotConsoleInaccessible>
+  <!-- EN: Tanggal peluncuran -->
+  <LaunchDate>Tanggal peluncuran</LaunchDate>
+  <!-- EN: Peringatan: {0} akan diblokir oleh {1}. -->
+  <WarningThrusterBlocked>Peringatan: {0} akan diblokir oleh {1}.</WarningThrusterBlocked>
+  <!-- EN: Peringatan: {0} akan diblokir karena berada di dalam ruangan. -->
+  <WarningThrusterInside>Peringatan: {0} akan diblokir karena berada di dalam ruangan.</WarningThrusterInside>
+  <!-- EN: Maks per gravitasi -->
+  <GravFacilityMaxSimultaneousConnections>Maks per gravitasi</GravFacilityMaxSimultaneousConnections>
+  <!-- EN: Tidak terhubung dengan gravitasi -->
+  <ShieldNotConnectedToGravship>Tidak terhubung dengan gravitasi</ShieldNotConnectedToGravship>
+  <!-- EN: Peluncuran gravitasi dibatalkan -->
+  <GravshipLaunchInterrupted>Peluncuran gravitasi dibatalkan</GravshipLaunchInterrupted>
+  <!-- EN: Tidak terhubung ke mesin grav. -->
+  <NotConnectedToGravEngine>Tidak terhubung ke mesin grav.</NotConnectedToGravEngine>
+  <!-- EN: Tidak berfungsi -->
+  <ThrusterNotFunctional>Tidak berfungsi</ThrusterNotFunctional>
+  <!-- EN: tidak terhubung ke mesin grav -->
+  <ThrusterNotConnected>tidak terhubung ke mesin grav</ThrusterNotConnected>
+  <!-- EN: diblokir oleh {0_label} -->
+  <ThrusterBlockedBy>diblokir oleh {0_label}</ThrusterBlockedBy>
+  <!-- EN: harus berada di luar -->
+  <MustBeOutside>harus berada di luar</MustBeOutside>
+  <!-- EN: terhalang oleh substruktur -->
+  <BlockedBySubstructure>terhalang oleh substruktur</BlockedBySubstructure>
+  <!-- EN: {PAWN_nameDef} tidak dapat menaiki {1} -->
+  <FailedToBoardGravship>{PAWN_nameDef} tidak dapat menaiki {1}</FailedToBoardGravship>
+  <!-- EN: {PAWN_nameDef} tidak dapat keluar dari {1} -->
+  <FailedToLeaveGravship>{PAWN_nameDef} tidak dapat keluar dari {1}</FailedToLeaveGravship>
+  <!-- EN: Rentang tampilan -->
+  <ViewRange>Rentang tampilan</ViewRange>
+  <!-- EN: Lihat jangkauan gravitasi saat ini di peta dunia. -->
+  <ViewRangeDesc>Lihat jangkauan gravitasi saat ini di peta dunia.</ViewRangeDesc>
+  <!-- EN: Tengara -->
+  <Landmark>Tengara</Landmark>
+  <!-- EN: Habitat {ANIMALKIND_label} -->
+  <AnimalHabitat>Habitat {ANIMALKIND_label}</AnimalHabitat>
+  <!-- EN: hutan {0} -->
+  <PlantGrove>hutan {0}</PlantGrove>
+  <!-- EN: {MINERAL_label} kaya -->
+  <MineralRich>{MINERAL_label} kaya</MineralRich>
+  <!-- EN: Area ini memiliki deposit {MINERAL_label} lebih banyak dari biasanya. -->
+  <MineralRichDescription>Area ini memiliki deposit {MINERAL_label} lebih banyak dari biasanya.</MineralRichDescription>
+  <!-- EN: Pintu masuk gua -->
+  <CaveEntranceLetter>Pintu masuk gua</CaveEntranceLetter>
+  <!-- EN: Tanda energi gravcore berasal dari jaringan gua terdekat. Pintu masuknya dijaga oleh sarang serangga.\n\nJelajahi jaringan gua untuk menemukan gravcore. -->
+  <CaveEntranceLetterText>Tanda energi gravcore berasal dari jaringan gua terdekat. Pintu masuknya dijaga oleh sarang serangga.\n\nJelajahi jaringan gua untuk menemukan gravcore.</CaveEntranceLetterText>
+  <!-- EN: Penyergapan serangga -->
+  <InsectAmbushLetter>Penyergapan serangga</InsectAmbushLetter>
+  <!-- EN: Serangga membuat terowongan dari bawah tanah. Dipersiapkan! -->
+  <InsectAmbushLetterText>Serangga membuat terowongan dari bawah tanah. Dipersiapkan!</InsectAmbushLetterText>
+  <!-- EN: Obrolan teredam -->
+  <LetterLabelInsectQueenWarning>Obrolan teredam</LetterLabelInsectQueenWarning>
+  <!-- EN: Di balik dinding di dekatnya, {PAWN_nameDef} dapat mendengar denyut teredam disertai suara kicauan pelan. Sesuatu yang besar terletak di balik tembok. -->
+  <LetterInsectQueenWarning>Di balik dinding di dekatnya, {PAWN_nameDef} dapat mendengar denyut teredam disertai suara kicauan pelan. Sesuatu yang besar terletak di balik tembok.</LetterInsectQueenWarning>
+  <!-- EN: Alihkan hamparan vakum. Ini menampilkan area mana saja yang memiliki ruang hampa dan mengidentifikasi kebocoran.\n\nTanpa peralatan yang tepat, paparan ruang hampa dapat berakibat fatal. -->
+  <ShowVacuumOverlayToggleButton>Alihkan hamparan vakum. Ini menampilkan area mana saja yang memiliki ruang hampa dan mengidentifikasi kebocoran.\n\nTanpa peralatan yang tepat, paparan ruang hampa dapat berakibat fatal.</ShowVacuumOverlayToggleButton>
+  <!-- EN: kekosongan -->
+  <Vacuum>kekosongan</Vacuum>
+  <!-- EN: Tidak ada lokasi orbit yang ditemukan. -->
+  <CannotSelectOrbitReason>Tidak ada lokasi orbit yang ditemukan.</CannotSelectOrbitReason>
+  <!-- EN: Mati karena paparan vakum -->
+  <DyingBecauseExposedToVacuum>Mati karena paparan vakum</DyingBecauseExposedToVacuum>
+  <!-- EN: Vacstone dengan jejak {RESOURCE_label} -->
+  <TracesOfPreciousResource>Vacstone dengan jejak {RESOURCE_label}</TracesOfPreciousResource>
+  <!-- EN: Memerlukan pengacau sinyal -->
+  <TransportPodDestinationRequiresSignalJammer>Memerlukan pengacau sinyal</TransportPodDestinationRequiresSignalJammer>
+  <!-- EN: tidak dapat berfungsi dalam ruang hampa. -->
+  <CannotFunctionInVacuum>tidak dapat berfungsi dalam ruang hampa.</CannotFunctionInVacuum>
+  <!-- EN: Gravitasi -->
+  <GravshipOnTileInspectString>Gravitasi</GravshipOnTileInspectString>
+  <!-- EN: Retas untuk membuka. -->
+  <HackableDoorLocked>Retas untuk membuka.</HackableDoorLocked>
+  <!-- EN: Ikan -->
+  <Fish>Ikan</Fish>
+  <!-- EN: penangkapan ikan -->
+  <Fishing>penangkapan ikan</Fishing>
+  <!-- EN: Tidak bisa memancing -->
+  <CannotFish>Tidak bisa memancing</CannotFish>
+  <!-- EN: diblokir -->
+  <FishingSpotBlocked>diblokir</FishingSpotBlocked>
+  <!-- EN: beku -->
+  <FishingSpotFrozen>beku</FishingSpotFrozen>
+  <!-- EN: di bawah populasi ikan minimum -->
+  <FishingSpotUnderTargetPopulation>di bawah populasi ikan minimum</FishingSpotUnderTargetPopulation>
+  <!-- EN: ikan yang disimpan melebihi pengaturan zona penangkapan ikan -->
+  <FishingSpotOverTargetResourceCount>ikan yang disimpan melebihi pengaturan zona penangkapan ikan</FishingSpotOverTargetResourceCount>
+  <!-- EN: Penangkapan ikan -->
+  <TabFishing>Penangkapan ikan</TabFishing>
+  <!-- EN: Populasi menurun -->
+  <FishPopulationDecline>Populasi menurun</FishPopulationDecline>
+  <!-- EN: sangat rendah -->
+  <FishPopulation_VeryLow>sangat rendah</FishPopulation_VeryLow>
+  <!-- EN: rendah -->
+  <FishPopulation_Low>rendah</FishPopulation_Low>
+  <!-- EN: sedang -->
+  <FishPopulation_Moderate>sedang</FishPopulation_Moderate>
+  <!-- EN: sehat -->
+  <FishPopulation_Healthy>sehat</FishPopulation_Healthy>
+  <!-- EN: Pasir yang berangin -->
+  <Sand>Pasir yang berangin</Sand>
+  <!-- EN: Tidak ada pasir -->
+  <SandNone>Tidak ada pasir</SandNone>
+  <!-- EN: debu -->
+  <SandDusting>debu</SandDusting>
+  <!-- EN: tipis -->
+  <SandThin>tipis</SandThin>
+  <!-- EN: sedang -->
+  <SandMedium>sedang</SandMedium>
+  <!-- EN: tebal -->
+  <SandThick>tebal</SandThick>
+  <!-- EN: Pasir yang berangin -->
+  <Sand_Label>Pasir yang berangin</Sand_Label>
+  <!-- EN: membersihkan pasir. -->
+  <JobClearingSand>membersihkan pasir.</JobClearingSand>
+  <!-- EN: membersihkan pasir -->
+  <ClearingSandGerund>membersihkan pasir</ClearingSandGerund>
+  <!-- EN: timbunan obat -->
+  <StockpileMedicine>timbunan obat</StockpileMedicine>
+  <!-- EN: timbunan bahan bakar kimia -->
+  <StockpileChemfuel>timbunan bahan bakar kimia</StockpileChemfuel>
+  <!-- EN: penimbunan komponen -->
+  <StockpileComponent>penimbunan komponen</StockpileComponent>
+  <!-- EN: timbunan senjata -->
+  <StockpileWeapons>timbunan senjata</StockpileWeapons>
+  <!-- EN: penimbunan obat -->
+  <StockpileDrugs>penimbunan obat</StockpileDrugs>
+  <!-- EN: melengkapi pakaian -->
+  <SwapOutfit>melengkapi pakaian</SwapOutfit>
+  <!-- EN: melengkapi pakaian... -->
+  <SwapOutfitGizmo>melengkapi pakaian...</SwapOutfitGizmo>
+  <!-- EN: Perintahkan penjajah untuk mengenakan semua pakaian di mimbar. Penjajah akan mengembalikan pakaian yang tidak dilengkapi perlengkapan ke mimbar. -->
+  <SwapOutfitDesc>Perintahkan penjajah untuk mengenakan semua pakaian di mimbar. Penjajah akan mengembalikan pakaian yang tidak dilengkapi perlengkapan ke mimbar.</SwapOutfitDesc>
+  <!-- EN: tidak dapat melengkapi pakaian -->
+  <CannotSwapOutfit>tidak dapat melengkapi pakaian</CannotSwapOutfit>
+  <!-- EN: stand pakaian kosong -->
+  <OutfitStandEmpty>stand pakaian kosong</OutfitStandEmpty>
+  <!-- EN: Hapus ini dari tempat pakaian. -->
+  <EjectApparelTooltip>Hapus ini dari tempat pakaian.</EjectApparelTooltip>
+  <!-- EN: Mesin gravitasi kuno -->
+  <LetterAncientGravEngineDiscoveredLabel>Mesin gravitasi kuno</LetterAncientGravEngineDiscoveredLabel>
+  <!-- EN: kamu telah menemukan mesin gravitasi kuno. Hancurkan untuk mendapatkan gravcore. -->
+  <LetterAncientGravEngineDiscovered>kamu telah menemukan mesin gravitasi kuno. Hancurkan untuk mendapatkan gravcore.</LetterAncientGravEngineDiscovered>
+  <!-- EN: Gravitasi -->
+  <PlayerPawnsArriveMethod_Gravship>Gravitasi</PlayerPawnsArriveMethod_Gravship>
+  <!-- EN: Beralih menampilkan ikon perluasan untuk landmark. -->
+  <ShowExpandingLandmarksToggleButton>Beralih menampilkan ikon perluasan untuk landmark.</ShowExpandingLandmarksToggleButton>
+  <!-- EN: Sebelum {PAWN_nameDef} berdiri inti cerebrex - jaringan saraf besar mirip otak yang memerintahkan mekanoid di seluruh planet. \n\nDengan stabilisatornya yang hancur, {PAWN_nameDef} sekarang dapat mengaksesnya secara langsung... tapi apa yang harus dilakukan {PAWN_pronoun} dengan kekuatan itu? -->
+  <CerebrexCoreDialog>Sebelum {PAWN_nameDef} berdiri inti cerebrex - jaringan saraf besar mirip otak yang memerintahkan mekanoid di seluruh planet. \n\nDengan stabilisatornya yang hancur, {PAWN_nameDef} sekarang dapat mengaksesnya secara langsung... tapi apa yang harus dilakukan {PAWN_pronoun} dengan kekuatan itu?</CerebrexCoreDialog>
+  <!-- EN: Hancurkan intinya -->
+  <CerebrexCoreOption_Destroy>Hancurkan intinya</CerebrexCoreOption_Destroy>
+  <!-- EN: Teknologi mengais -->
+  <CerebrexCoreOption_Scavenge>Teknologi mengais</CerebrexCoreOption_Scavenge>
+  <!-- EN: Menunda -->
+  <CerebrexCoreOption_Postpone>Menunda</CerebrexCoreOption_Postpone>
+  <!-- EN: Stabilisator tersisa -->
+  <StabilizersRemaining>Stabilisator tersisa</StabilizersRemaining>
+  <!-- EN: mekanoid yang sedang hamil. -->
+  <ProducingMechanoids>mekanoid yang sedang hamil.</ProducingMechanoids>
+  <!-- EN: {PAWN_nameDef} mulai merobek jaring otak setipis rambut di dalam inti otak kecil. Jaringnya berputar dan mengerang, seolah hidup. Listrik menyala di antara kerangka kisi-kisi - lalu dalam sekejap, semuanya menjadi gelap dan tak bernyawa. \n\nDesir mekanik berhenti. Di sini, dan di seluruh planet ini, mekanoid mulai dinonaktifkan secara permanen, tidak lagi berada di bawah kendali mechhive.\n\nAncaman mekanoid telah berakhir. Tapi ceritamu berlanjut... -->
+  <OdysseyDestroyedCredits>{PAWN_nameDef} mulai merobek jaring otak setipis rambut di dalam inti otak kecil. Jaringnya berputar dan mengerang, seolah hidup. Listrik menyala di antara kerangka kisi-kisi - lalu dalam sekejap, semuanya menjadi gelap dan tak bernyawa. \n\nDesir mekanik berhenti. Di sini, dan di seluruh planet ini, mekanoid mulai dinonaktifkan secara permanen, tidak lagi berada di bawah kendali mechhive.\n\nAncaman mekanoid telah berakhir. Tapi ceritamu berlanjut...</OdysseyDestroyedCredits>
+  <!-- EN: {PAWN_nameDef} mulai bekerja untuk membebaskan node pemrosesan yang terkubur di dalam inti. Kerangka kisi-kisi itu mengejang seolah kesakitan. Saat {PAWN_nameDef} menarik simpul hingga bebas, jaring mulai membaik, memperbaiki kerusakan. Inti membangun kembali pertahanannya dan menutup.\n\nMembalikkan node, {PAWN_nameDef} mundur saat ia menyala, berdenyut seiring waktu dengan inti. Di tangan {PAWN_possessive}, {PAWN_nameDef} memegang senjata dengan kekuatan yang tak terhitung.\n\nCerita berlanjut... -->
+  <OdysseyScavengedCredits>{PAWN_nameDef} mulai bekerja untuk membebaskan node pemrosesan yang terkubur di dalam inti. Kerangka kisi-kisi itu mengejang seolah kesakitan. Saat {PAWN_nameDef} menarik simpul hingga bebas, jaring mulai membaik, memperbaiki kerusakan. Inti membangun kembali pertahanannya dan menutup.\n\nMembalikkan node, {PAWN_nameDef} mundur saat ia menyala, berdenyut seiring waktu dengan inti. Di tangan {PAWN_possessive}, {PAWN_nameDef} memegang senjata dengan kekuatan yang tak terhitung.\n\nCerita berlanjut...</OdysseyScavengedCredits>
+  <!-- EN: Stabilisator {0} tersisa -->
+  <CoreNotInteractableStabilizersRemaining>Stabilisator {0} tersisa</CoreNotInteractableStabilizersRemaining>
+  <!-- EN: Dinonaktifkan -->
+  <CoreNotInteractableDeactivated>Dinonaktifkan</CoreNotInteractableDeactivated>
+  <!-- EN: Bahan bakar antar-jemput -->
+  <CaravanShuttleFuel>Bahan bakar antar-jemput</CaravanShuttleFuel>
+  <!-- EN: Memindai sinyal orbital secara pasif. -->
+  <OrbitalScannerScanning>Memindai sinyal orbital secara pasif.</OrbitalScannerScanning>
+  <!-- EN: Menemukan sinyal orbital -->
+  <OrbitalScannerLocating>Menemukan sinyal orbital</OrbitalScannerLocating>
+  <!-- EN: Sifat-sifat -->
+  <WeaponTraits>Sifat-sifat</WeaponTraits>
+  <!-- EN: Senjata unik -->
+  <UniqueWeapon>Senjata unik</UniqueWeapon>
+  <!-- EN: Mereformasi karavan akan meninggalkan gravitasi kamu. Apakah kamu yakin ingin melanjutkan?\n\nUntuk keluar dengan gravship kamu, pilih konsol pilot gravship, lalu pilih 'launch'. -->
+  <ConfirmLoseGravship>Mereformasi karavan akan meninggalkan gravitasi kamu. Apakah kamu yakin ingin melanjutkan?\n\nUntuk keluar dengan gravship kamu, pilih konsol pilot gravship, lalu pilih 'launch'.</ConfirmLoseGravship>
+  <!-- EN: Mereformasi karavan akan meninggalkan pesawat ulang-alik kamu. kamu yakin ingin melanjutkan?\n\nUntuk berangkat dengan antar-jemput kamu, pilih antar-jemput, lalu pilih 'luncurkan'. -->
+  <ConfirmLoseShuttle>Mereformasi karavan akan meninggalkan pesawat ulang-alik kamu. kamu yakin ingin melanjutkan?\n\nUntuk berangkat dengan antar-jemput kamu, pilih antar-jemput, lalu pilih 'luncurkan'.</ConfirmLoseShuttle>
+  <!-- EN: Temukan sebuah pencarian -->
+  <BookHasQuest>Temukan sebuah pencarian</BookHasQuest>
+  <!-- EN: telah menemukan -->
+  <DiscoveredQuest>telah menemukan</DiscoveredQuest>
+  <!-- EN: Pemindai orbital kamu telah mendeteksi -->
+  <QuestDiscoveredFromOrbitalScanner>Pemindai orbital kamu telah mendeteksi</QuestDiscoveredFromOrbitalScanner>
+  <!-- EN: {HACKER_nameDef} meretas uplink dan menemukannya -->
+  <QuestDiscoveredFromUplink>{HACKER_nameDef} meretas uplink dan menemukannya</QuestDiscoveredFromUplink>
+  <!-- EN: Menyerang -->
+  <AnimalAttackTarget>Menyerang</AnimalAttackTarget>
+  <!-- EN: Perintahkan hewan ini untuk menyerang sasaran tertentu. -->
+  <AnimalAttackTargetDesc>Perintahkan hewan ini untuk menyerang sasaran tertentu.</AnimalAttackTargetDesc>
+  <!-- EN: Target serangan hewan -->
+  <AnimalsAttackTarget>Target serangan hewan</AnimalsAttackTarget>
+  <!-- EN: Arahkan semua hewan yang dikuasai untuk menyerang target tertentu. -->
+  <AnimalsAttackTargetDesc>Arahkan semua hewan yang dikuasai untuk menyerang target tertentu.</AnimalsAttackTargetDesc>
+  <!-- EN: Batalkan serangan -->
+  <CancelAttack>Batalkan serangan</CancelAttack>
+  <!-- EN: Selesaikan target hewan ini saat ini. -->
+  <CancelAttackDesc>Selesaikan target hewan ini saat ini.</CancelAttackDesc>
+  <!-- EN: Hewan ini tidak mempunyai tuan -->
+  <NoMaster>Hewan ini tidak mempunyai tuan</NoMaster>
+  <!-- EN: Tuan hewan ini tidak ada di peta ini -->
+  <MasterNotSpawned>Tuan hewan ini tidak ada di peta ini</MasterNotSpawned>
+  <!-- EN: Tidak dalam jangkauan master. -->
+  <MessageNotInRangeOfMaster>Tidak dalam jangkauan master.</MessageNotInRangeOfMaster>
+  <!-- EN: {ANIMAL_nameDef} menemukan {FOOD_label} saat mencari makan. -->
+  <MessageAnimalForagedFood>{ANIMAL_nameDef} menemukan {FOOD_label} saat mencari makan.</MessageAnimalForagedFood>
+  <!-- EN: Terlatih mencari makan -->
+  <ForageTrained>Terlatih mencari makan</ForageTrained>
+  <!-- EN: Izinkan mencari makan -->
+  <ForageEnabled>Izinkan mencari makan</ForageEnabled>
+  <!-- EN: Izinkan penggalian -->
+  <DigEnabled>Izinkan penggalian</DigEnabled>
+  <!-- EN: Tidak terkunci. -->
+  <HatchUnlocked>Tidak terkunci.</HatchUnlocked>
+  <!-- EN: Permukaan repulsor momentum berumur pendek yang menghalangi proyektil. Ia bekerja melawan tembakan dan mortir normal. Ini mati seketika jika terkena EMP. -->
+  <GravshipShieldTip>Permukaan repulsor momentum berumur pendek yang menghalangi proyektil. Ia bekerja melawan tembakan dan mortir normal. Ini mati seketika jika terkena EMP.</GravshipShieldTip>
+  <FuelAmount>{0} {1_label}</FuelAmount>
+  <WildPlants>{0}</WildPlants>
+</LanguageData>

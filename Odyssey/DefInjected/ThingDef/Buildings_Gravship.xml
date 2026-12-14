@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!-- EN: tangki bahan bakar kimia kecil -->
+  <ChemfuelTank.label>tangki bahan bakar kimia kecil</ChemfuelTank.label>
+  <!-- EN: Tangki penyimpanan bahan bakar kimia yang memasok bahan bakar untuk pendorong di kapal gravitasi. -->
+  <ChemfuelTank.description>Tangki penyimpanan bahan bakar kimia yang memasok bahan bakar untuk pendorong di kapal gravitasi.</ChemfuelTank.description>
+  <!-- EN: bahan bakar kimia -->
+  <ChemfuelTank.comps.CompRefuelable.fuelGizmoLabel>bahan bakar kimia</ChemfuelTank.comps.CompRefuelable.fuelGizmoLabel>
+  <!-- EN: bahan bakar kimia -->
+  <ChemfuelTank.comps.CompRefuelable.fuelLabel>bahan bakar kimia</ChemfuelTank.comps.CompRefuelable.fuelLabel>
+  <!-- EN: pengoptimal bahan bakar -->
+  <FuelOptimizer.label>pengoptimal bahan bakar</FuelOptimizer.label>
+  <!-- EN: Unit gravtech yang memungkinkan pengangkatan mesin grav berkoordinasi lebih efisien dengan pendorong tradisional. Ini mengurangi bahan bakar yang dibutuhkan untuk penerbangan kapal gravitasi. Kapal gravitasi \n\nA dapat mendukung dua pengoptimal bahan bakar. -->
+  <FuelOptimizer.description>Unit gravtech yang memungkinkan pengangkatan mesin grav berkoordinasi lebih efisien dengan pendorong tradisional. Ini mengurangi bahan bakar yang dibutuhkan untuk penerbangan kapal gravitasi. Kapal gravitasi \n\nA dapat mendukung dua pengoptimal bahan bakar.</FuelOptimizer.description>
+  <!-- EN: jangkar gravitasi -->
+  <GravAnchor.label>jangkar gravitasi</GravAnchor.label>
+  <!-- EN: Mencegah peta lokal agar tidak hancur selama peluncuran kapal gravitasi. \n\n Jangkar gravitasi secara pasif mengurangi geseran gravitasi yang tidak stabil di area yang luas, sehingga mencegah dampak merusak dari peluncuran kapal gravitasi. Itu tidak dapat dibangun di atas gravship itu sendiri karena akan menghalangi penerbangan sepenuhnya. -->
+  <GravAnchor.description>Mencegah peta lokal agar tidak hancur selama peluncuran kapal gravitasi. \n\n Jangkar gravitasi secara pasif mengurangi geseran gravitasi yang tidak stabil di area yang luas, sehingga mencegah dampak merusak dari peluncuran kapal gravitasi. Itu tidak dapat dibangun di atas gravship itu sendiri karena akan menghalangi penerbangan sepenuhnya.</GravAnchor.description>
+  <!-- EN: sel daya gravcore -->
+  <GravcorePowerCell.label>sel daya gravcore</GravcorePowerCell.label>
+  <!-- EN: Pembangkit listrik yang secara pasif menarik sejumlah kecil energi dari gelombang gravitasi yang melewati gravitasi. -->
+  <GravcorePowerCell.description>Pembangkit listrik yang secara pasif menarik sejumlah kecil energi dari gelombang gravitasi yang melewati gravitasi.</GravcorePowerCell.description>
+  <!-- EN: mesin gravitasi -->
+  <GravEngine.label>mesin gravitasi</GravEngine.label>
+  <!-- EN: Inti dari sebuah gravitasi ultratech. Mesin grav menghasilkan gaya angkat dengan membalikkan dan mengintensifkan efek gravitasi pada medan di sekitarnya. Mesin ini dapat mengangkat ke atas, namun tidak menghasilkan gaya dorong ke depan. Ia tidak dapat berfungsi jauh dari gravitasi besar seperti planet, sehingga tidak berguna untuk perjalanan antarplanet. \n\nSaat diluncurkan, apa pun di substruktur yang terhubung ke mesin grav akan dipindahkan ke peta baru. Tanpa jangkar grav, meluncurkan gravship akan meninggalkan peta kamu saat ini. \n\nInsinyur Glitterworld menggunakan gravship untuk meluncurkan platform orbital dan membangun skyripper. Mereka membutuhkan fasilitas yang sangat besar dan sangat terspesialisasi untuk memproduksinya, menjadikannya pemandangan langka di luar dunia gemerlap. -->
+  <GravEngine.description>Inti dari sebuah gravitasi ultratech. Mesin grav menghasilkan gaya angkat dengan membalikkan dan mengintensifkan efek gravitasi pada medan di sekitarnya. Mesin ini dapat mengangkat ke atas, namun tidak menghasilkan gaya dorong ke depan. Ia tidak dapat berfungsi jauh dari gravitasi besar seperti planet, sehingga tidak berguna untuk perjalanan antarplanet. \n\nSaat diluncurkan, apa pun di substruktur yang terhubung ke mesin grav akan dipindahkan ke peta baru. Tanpa jangkar grav, meluncurkan gravship akan meninggalkan peta kamu saat ini. \n\nInsinyur Glitterworld menggunakan gravship untuk meluncurkan platform orbital dan membangun skyripper. Mereka membutuhkan fasilitas yang sangat besar dan sangat terspesialisasi untuk memproduksinya, menjadikannya pemandangan langka di luar dunia gemerlap.</GravEngine.description>
+  <!-- EN: pemanjang bidang grav -->
+  <GravFieldExtender.label>pemanjang bidang grav</GravFieldExtender.label>
+  <!-- EN: Perangkat ultrateknologi yang digunakan untuk memperbesar ukuran gravitasi. Ini memperluas area di mana substruktur dapat dibangun, dan meningkatkan jumlah substruktur yang dapat didukung oleh kapal gravitasi. Harus dibuat di dekat mesin grav. Kapal grav \n\nA dapat mendukung hingga enam ekstender medan grav. -->
+  <GravFieldExtender.description>Perangkat ultrateknologi yang digunakan untuk memperbesar ukuran gravitasi. Ini memperluas area di mana substruktur dapat dibangun, dan meningkatkan jumlah substruktur yang dapat didukung oleh kapal gravitasi. Harus dibuat di dekat mesin grav. Kapal grav \n\nA dapat mendukung hingga enam ekstender medan grav.</GravFieldExtender.description>
+  <!-- EN: lambung kapal gravitasi -->
+  <GravshipHull.label>lambung kapal gravitasi</GravshipHull.label>
+  <!-- EN: Dinding kedap udara yang kuat mencegah kebocoran oksigen di ruang hampa. Dinding tersebut terhubung langsung ke substruktur di bawahnya, artinya dinding tersebut hanya dapat dibangun di atas sebuah gravitasi. -->
+  <GravshipHull.description>Dinding kedap udara yang kuat mencegah kebocoran oksigen di ruang hampa. Dinding tersebut terhubung langsung ke substruktur di bawahnya, artinya dinding tersebut hanya dapat dibangun di atas sebuah gravitasi.</GravshipHull.description>
+  <!-- EN: generator perisai gravitasi -->
+  <GravshipShieldGenerator.label>generator perisai gravitasi</GravshipShieldGenerator.label>
+  <!-- EN: Perangkat pelindung yang dapat melindungi gravitasi. Ini memodulasi medan gravitasi untuk menciptakan permukaan repulsor momentum berumur pendek yang menghalangi proyektil. Ia bekerja melawan tembakan dan mortir normal. Yang di dalam masih bisa menembak.\n\nHarus diisi dayanya sebelum digunakan. Satu gravship dapat mendukung dua generator gravship shield. -->
+  <GravshipShieldGenerator.description>Perangkat pelindung yang dapat melindungi gravitasi. Ini memodulasi medan gravitasi untuk menciptakan permukaan repulsor momentum berumur pendek yang menghalangi proyektil. Ia bekerja melawan tembakan dan mortir normal. Yang di dalam masih bisa menembak.\n\nHarus diisi dayanya sebelum digunakan. Satu gravship dapat mendukung dua generator gravship shield.</GravshipShieldGenerator.description>
+  <!-- EN: mengaktifkan -->
+  <GravshipShieldGenerator.comps.CompInteractable_GravshipShieldGenerator.jobString>mengaktifkan</GravshipShieldGenerator.comps.CompInteractable_GravshipShieldGenerator.jobString>
+  <!-- EN: tangki bahan bakar kimia yang besar -->
+  <LargeChemfuelTank.label>tangki bahan bakar kimia yang besar</LargeChemfuelTank.label>
+  <!-- EN: Tangki penyimpanan bahan bakar kimia besar yang memasok bahan bakar untuk pendorong di kapal gravitasi. -->
+  <LargeChemfuelTank.description>Tangki penyimpanan bahan bakar kimia besar yang memasok bahan bakar untuk pendorong di kapal gravitasi.</LargeChemfuelTank.description>
+  <!-- EN: bahan bakar kimia -->
+  <LargeChemfuelTank.comps.CompRefuelable.fuelGizmoLabel>bahan bakar kimia</LargeChemfuelTank.comps.CompRefuelable.fuelGizmoLabel>
+  <!-- EN: bahan bakar kimia -->
+  <LargeChemfuelTank.comps.CompRefuelable.fuelLabel>bahan bakar kimia</LargeChemfuelTank.comps.CompRefuelable.fuelLabel>
+  <!-- EN: pendorong besar -->
+  <LargeThruster.label>pendorong besar</LargeThruster.label>
+  <!-- EN: Pendorong bahan bakar kimia canggih dengan lapisan vacstone tahan panas. Ini sangat meningkatkan jangkauan gravitasi. Pendorong memerlukan area yang tidak terhalang, bebas dari bangunan besar dan substruktur kapal gravitasi. \n\nMembutuhkan blok batu vakum, yang dapat diperoleh dari asteroid orbital. \n\nA kapal gravitasi dapat mendukung hingga enam pendorong besar. -->
+  <LargeThruster.description>Pendorong bahan bakar kimia canggih dengan lapisan vacstone tahan panas. Ini sangat meningkatkan jangkauan gravitasi. Pendorong memerlukan area yang tidak terhalang, bebas dari bangunan besar dan substruktur kapal gravitasi. \n\nMembutuhkan blok batu vakum, yang dapat diperoleh dari asteroid orbital. \n\nA kapal gravitasi dapat mendukung hingga enam pendorong besar.</LargeThruster.description>
+  <!-- EN: hal yang diperkecil -->
+  <MinifiedGravEngine.label>hal yang diperkecil</MinifiedGravEngine.label>
+  <!-- EN: konsol percontohan -->
+  <PilotConsole.label>konsol percontohan</PilotConsole.label>
+  <!-- EN: Antarmuka yang memungkinkan peluncuran dan uji coba gravship. Ini mengambil tenaga langsung dari mesin grav. -->
+  <PilotConsole.description>Antarmuka yang memungkinkan peluncuran dan uji coba gravship. Ini mengambil tenaga langsung dari mesin grav.</PilotConsole.description>
+  <!-- EN: inti subpersona percontohan -->
+  <PilotSubpersonaCore.label>inti subpersona percontohan</PilotSubpersonaCore.label>
+  <!-- EN: Subpersona tingkat rendah yang berspesialisasi dalam penerbangan gravitasi. Ini mengurangi kemungkinan kecelakaan saat menerbangkan kapal gravitasi, meskipun tidak dapat sepenuhnya memperhitungkan kesalahan manusia. Gravship \n\nA dapat mendukung hingga dua inti subpersona pilot. -->
+  <PilotSubpersonaCore.description>Subpersona tingkat rendah yang berspesialisasi dalam penerbangan gravitasi. Ini mengurangi kemungkinan kecelakaan saat menerbangkan kapal gravitasi, meskipun tidak dapat sepenuhnya memperhitungkan kesalahan manusia. Gravship \n\nA dapat mendukung hingga dua inti subpersona pilot.</PilotSubpersonaCore.description>
+  <!-- EN: bongkahan kapal mekanisoid -->
+  <ShipChunk_Mech.label>bongkahan kapal mekanisoid</ShipChunk_Mech.label>
+  <!-- EN: Sepotong pesawat ruang angkasa mekanoid yang terbuat dari baja dan panel gravlite. Tampaknya telah terkoyak oleh kekuatan masuk kembali yang tidak terkendali atau semacam senjata. \n\nDekonstruksi untuk mendapatkan sumber daya yang berharga. -->
+  <ShipChunk_Mech.description>Sepotong pesawat ruang angkasa mekanoid yang terbuat dari baja dan panel gravlite. Tampaknya telah terkoyak oleh kekuatan masuk kembali yang tidak terkendali atau semacam senjata. \n\nDekonstruksi untuk mendapatkan sumber daya yang berharga.</ShipChunk_Mech.description>
+  <!-- EN: dekonstruksi untuk sumber daya yang berharga -->
+  <ShipChunk_Mech.comps.CompInspectString.inspectString>dekonstruksi untuk sumber daya yang berharga</ShipChunk_Mech.comps.CompInspectString.inspectString>
+  <!-- EN: pengacau sinyal -->
+  <SignalJammer.label>pengacau sinyal</SignalJammer.label>
+  <!-- EN: Pemancar sinyal yang menyamarkan tanda elektromagnetik gravitasi kamu, memungkinkannya mendekati lokasi pendaratan yang dijaga ketat. -->
+  <SignalJammer.description>Pemancar sinyal yang menyamarkan tanda elektromagnetik gravitasi kamu, memungkinkannya mendekati lokasi pendaratan yang dijaga ketat.</SignalJammer.description>
+  <!-- EN: pendorong kecil -->
+  <SmallThruster.label>pendorong kecil</SmallThruster.label>
+  <!-- EN: Pendorong bahan bakar kimia yang meningkatkan jangkauan gravitasi. Pendorong memerlukan area yang tidak terhalang, bebas dari bangunan besar dan substruktur kapal gravitasi. Kapal gravitasi \n\nA dapat mendukung hingga empat pendorong kecil. -->
+  <SmallThruster.description>Pendorong bahan bakar kimia yang meningkatkan jangkauan gravitasi. Pendorong memerlukan area yang tidak terhalang, bebas dari bangunan besar dan substruktur kapal gravitasi. Kapal gravitasi \n\nA dapat mendukung hingga empat pendorong kecil.</SmallThruster.description>
+</LanguageData>

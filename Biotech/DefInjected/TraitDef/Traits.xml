@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!-- EN: rapuh -->
+  <Delicate.degreeDatas.delicate.label>rapuh</Delicate.degreeDatas.delicate.label>
+  <!-- EN: Kulit dan tulang {PAWN_nameDef} rapuh. {PAWN_pronoun} menerima lebih banyak kerusakan daripada orang lain dari serangan yang sama. -->
+  <Delicate.degreeDatas.delicate.description>Kulit dan tulang {PAWN_nameDef} rapuh. {PAWN_pronoun} menerima lebih banyak kerusakan daripada orang lain dari serangan yang sama.</Delicate.degreeDatas.delicate.description>
+  <!-- EN: rapuh -->
+  <Delicate.degreeDatas.delicate.labelFemale>rapuh</Delicate.degreeDatas.delicate.labelFemale>
+  <!-- EN: penyendiri -->
+  <Recluse.degreeDatas.recluse.label>penyendiri</Recluse.degreeDatas.recluse.label>
+  <!-- EN: Semakin sedikit orang di faksi {PAWN_nameDef}, semakin bahagia {PAWN_pronoun}. Paling baik jika sendirian. -->
+  <Recluse.degreeDatas.recluse.description>Semakin sedikit orang di faksi {PAWN_nameDef}, semakin bahagia {PAWN_pronoun}. Paling baik jika sendirian.</Recluse.degreeDatas.recluse.description>
+  <!-- EN: penyendiri -->
+  <Recluse.degreeDatas.recluse.labelFemale>penyendiri</Recluse.degreeDatas.recluse.labelFemale>
+</LanguageData>

@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!-- EN: koloni yang ditinggalkan -->
+  <AbandonedColonyOutlander.label>koloni yang ditinggalkan</AbandonedColonyOutlander.label>
+  <!-- EN: Koloni yang baru saja ditinggalkan. -->
+  <AbandonedColonyOutlander.description>Koloni yang baru saja ditinggalkan.</AbandonedColonyOutlander.description>
+  <!-- EN: koloni yang ditinggalkan -->
+  <AbandonedColonyTribal.label>koloni yang ditinggalkan</AbandonedColonyTribal.label>
+  <!-- EN: Koloni yang baru saja ditinggalkan. -->
+  <AbandonedColonyTribal.description>Koloni yang baru saja ditinggalkan.</AbandonedColonyTribal.description>
+  <!-- EN: ventilasi panas kuno -->
+  <AncientHeatVent.label>ventilasi panas kuno</AncientHeatVent.label>
+  <!-- EN: Saluran-saluran kuno secara teratur akan mengeluarkan panas dari megastruktur bawah tanah, sehingga secara dramatis meningkatkan suhu daerah sekitarnya. -->
+  <AncientHeatVent.description>Saluran-saluran kuno secara teratur akan mengeluarkan panas dari megastruktur bawah tanah, sehingga secara dramatis meningkatkan suhu daerah sekitarnya.</AncientHeatVent.description>
+  <!-- EN: tambang kuno -->
+  <AncientQuarry.label>tambang kuno</AncientQuarry.label>
+  <!-- EN: Kawasan ini pernah ditambang untuk diambil sumber daya alamnya, dan sisa-sisa tambang kuno masih ada di sini. -->
+  <AncientQuarry.description>Kawasan ini pernah ditambang untuk diambil sumber daya alamnya, dan sisa-sisa tambang kuno masih ada di sini.</AncientQuarry.description>
+  <!-- EN: reruntuhan -->
+  <AncientRuins.label>reruntuhan</AncientRuins.label>
+  <!-- EN: Sisa-sisa pemukiman kuno. Reruntuhan ini mungkin mengandung berbagai kemungkinan ancaman. -->
+  <AncientRuins.description>Sisa-sisa pemukiman kuno. Reruntuhan ini mungkin mengandung berbagai kemungkinan ancaman.</AncientRuins.description>
+  <!-- EN: reruntuhan beku -->
+  <AncientRuins_Frozen.label>reruntuhan beku</AncientRuins_Frozen.label>
+  <!-- EN: Reruntuhan pemukiman kuno, kini terbungkus es padat. Reruntuhan ini mungkin mengandung bahaya yang tak terkira. -->
+  <AncientRuins_Frozen.description>Reruntuhan pemukiman kuno, kini terbungkus es padat. Reruntuhan ini mungkin mengandung bahaya yang tak terkira.</AncientRuins_Frozen.description>
+  <!-- EN: lubang asap kuno -->
+  <AncientSmokeVent.label>lubang asap kuno</AncientSmokeVent.label>
+  <!-- EN: Daerah ini memiliki sejumlah ventilasi pembuangan yang besar. Mekanisme kuno yang terkubur jauh di bawah bumi terkadang mengeluarkan asap dalam jumlah besar, menghalangi sinar matahari selama berhari-hari. -->
+  <AncientSmokeVent.description>Daerah ini memiliki sejumlah ventilasi pembuangan yang besar. Mekanisme kuno yang terkubur jauh di bawah bumi terkadang mengeluarkan asap dalam jumlah besar, menghalangi sinar matahari selama berhari-hari.</AncientSmokeVent.description>
+  <!-- EN: lubang racun kuno -->
+  <AncientToxVent.label>lubang racun kuno</AncientToxVent.label>
+  <!-- EN: Ventilasi beracun yang besar akan secara teratur memuntahkan racun ke udara. Ventilasi tersebut terhubung ke substruktur kuno yang terkubur jauh di bawah bumi. -->
+  <AncientToxVent.description>Ventilasi beracun yang besar akan secara teratur memuntahkan racun ke udara. Ventilasi tersebut terhubung ke substruktur kuno yang terkubur jauh di bawah bumi.</AncientToxVent.description>
+  <!-- EN: tautan naik kuno -->
+  <AncientUplink.label>tautan naik kuno</AncientUplink.label>
+  <!-- EN: Area ini berisi uplink yang digunakan untuk komunikasi dengan satelit orbit rendah. Meretas uplink akan mengungkap lokasi tersembunyi di orbit. -->
+  <AncientUplink.description>Area ini berisi uplink yang digunakan untuk komunikasi dengan satelit orbit rendah. Meretas uplink akan mengungkap lokasi tersembunyi di orbit.</AncientUplink.description>
+  <!-- EN: pelabuhan -->
+  <Harbor.label>pelabuhan</Harbor.label>
+  <!-- EN: Pemukiman pesisir yang ditinggalkan. -->
+  <Harbor.description>Pemukiman pesisir yang ditinggalkan.</Harbor.description>
+  <!-- EN: persediaan -->
+  <Stockpile.label>persediaan</Stockpile.label>
+  <!-- EN: Daerah ini berisi timbunan sumber daya bawah tanah. Hati-hati, beberapa sistem pertahanan kuno mungkin masih aktif. -->
+  <Stockpile.description>Daerah ini berisi timbunan sumber daya bawah tanah. Hati-hati, beberapa sistem pertahanan kuno mungkin masih aktif.</Stockpile.description>
+</LanguageData>

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!-- EN: pengembara -->
+  <Drifter_Yttakin.label>pengembara</Drifter_Yttakin.label>
+  <!-- EN: tentara bayaran elit -->
+  <Mercenary_Elite_Yttakin.label>tentara bayaran elit</Mercenary_Elite_Yttakin.label>
+  <!-- EN: tentara bayaran elit -->
+  <Mercenary_Elite_Yttakin.labelPlural>tentara bayaran elit</Mercenary_Elite_Yttakin.labelPlural>
+  <!-- EN: penembak bayaran -->
+  <Mercenary_Gunner_Yttakin.label>penembak bayaran</Mercenary_Gunner_Yttakin.label>
+  <!-- EN: tentara bayaran berat -->
+  <Mercenary_Heavy_Yttakin.label>tentara bayaran berat</Mercenary_Heavy_Yttakin.label>
+  <!-- EN: tentara bayaran berat -->
+  <Mercenary_Heavy_Yttakin.labelPlural>tentara bayaran berat</Mercenary_Heavy_Yttakin.labelPlural>
+  <!-- EN: penebas bayaran -->
+  <Mercenary_Slasher_Yttakin.label>penebas bayaran</Mercenary_Slasher_Yttakin.label>
+  <!-- EN: penembak jitu bayaran -->
+  <Mercenary_Sniper_Yttakin.label>penembak jitu bayaran</Mercenary_Sniper_Yttakin.label>
+  <!-- EN: penembak bajak laut -->
+  <Pirate_Yttakin.label>penembak bajak laut</Pirate_Yttakin.label>
+  <!-- EN: penembak pengais -->
+  <Scavenger_Yttakin.label>penembak pengais</Scavenger_Yttakin.label>
+  <!-- EN: penebas pengais -->
+  <Thrasher_Yttakin.label>penebas pengais</Thrasher_Yttakin.label>
+</LanguageData>

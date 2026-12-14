@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!-- EN: selongsong peluncur bom toksik -->
+  <Bullet_ToxbombLauncher.label>selongsong peluncur bom toksik</Bullet_ToxbombLauncher.label>
+  <!-- EN: busur api -->
+  <Flamebow.label>busur api</Flamebow.label>
+  <!-- EN: Busur pendek sederhana yang dilengkapi panah pembakar. Panah ini membawa bahan bakar dan pemantik. Saat mengenai sasaran, panah menyebarkan bahan bakar di sekitarnya lalu menyalakannya. -->
+  <Flamebow.description>Busur pendek sederhana yang dilengkapi panah pembakar. Panah ini membawa bahan bakar dan pemantik. Saat mengenai sasaran, panah menyebarkan bahan bakar di sekitarnya lalu menyalakannya.</Flamebow.description>
+  <!-- EN: lengan busur -->
+  <Flamebow.tools.limb.label>lengan busur</Flamebow.tools.limb.label>
+  <!-- EN: busur api -->
+  <Flamebow.verbs.Verb_Shoot.label>busur api</Flamebow.verbs.Verb_Shoot.label>
+  <!-- EN: peluncur bom toksik -->
+  <Gun_ToxbombLauncher.label>peluncur bom toksik</Gun_ToxbombLauncher.label>
+  <!-- EN: Peluncur tabung bertekanan rendah yang memuat ulang sendiri dan menggunakan bom toksik. Saat mengenai sasaran, bom akan menempel di tanah dan melepaskan gas toksik selama beberapa detik.\n\nGas toksik membakar paru-paru dan mata, menyebabkan sesak napas sementara dan penglihatan berkurang. Paparan berkelanjutan menyebabkan penumpukan toksin yang dapat mematikan. -->
+  <Gun_ToxbombLauncher.description>Peluncur tabung bertekanan rendah yang memuat ulang sendiri dan menggunakan bom toksik. Saat mengenai sasaran, bom akan menempel di tanah dan melepaskan gas toksik selama beberapa detik.\n\nGas toksik membakar paru-paru dan mata, menyebabkan sesak napas sementara dan penglihatan berkurang. Paparan berkelanjutan menyebabkan penumpukan toksin yang dapat mematikan.</Gun_ToxbombLauncher.description>
+  <!-- EN: popor -->
+  <Gun_ToxbombLauncher.tools.stock.label>popor</Gun_ToxbombLauncher.tools.stock.label>
+  <!-- EN: laras -->
+  <Gun_ToxbombLauncher.tools.barrel.label>laras</Gun_ToxbombLauncher.tools.barrel.label>
+  <!-- EN: peluncur bom toksik -->
+  <Gun_ToxbombLauncher.verbs.Verb_Shoot.label>peluncur bom toksik</Gun_ToxbombLauncher.verbs.Verb_Shoot.label>
+  <!-- EN: panah api -->
+  <Proj_FireArrow.label>panah api</Proj_FireArrow.label>
+  <!-- EN: granat gas toksik -->
+  <Proj_GrenadeTox.label>granat gas toksik</Proj_GrenadeTox.label>
+  <!-- EN: granat gas toksik -->
+  <Weapon_GrenadeTox.label>granat gas toksik</Weapon_GrenadeTox.label>
+  <!-- EN: Granat berisi gas toksik cair. Saat mendarat, granat menempel di tanah dan melepaskan gas toksik selama beberapa detik.\n\nGas toksik membakar paru-paru dan mata, menyebabkan sesak napas sementara dan penglihatan berkurang. Paparan berkelanjutan menyebabkan penumpukan toksin yang dapat mematikan. -->
+  <Weapon_GrenadeTox.description>Granat berisi gas toksik cair. Saat mendarat, granat menempel di tanah dan melepaskan gas toksik selama beberapa detik.\n\nGas toksik membakar paru-paru dan mata, menyebabkan sesak napas sementara dan penglihatan berkurang. Paparan berkelanjutan menyebabkan penumpukan toksin yang dapat mematikan.</Weapon_GrenadeTox.description>
+  <!-- EN: lempar granat gas toksik -->
+  <Weapon_GrenadeTox.verbs.throw_tox_grenade.label>lempar granat gas toksik</Weapon_GrenadeTox.verbs.throw_tox_grenade.label>
+</LanguageData>

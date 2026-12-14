@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!-- EN: perangkap pemburu -->
+  <HunterDroneTrap.label>perangkap pemburu</HunterDroneTrap.label>
+  <!-- EN: Drone pemburu tidak aktif yang aktif saat mendeteksi ancaman. Drone pemburu mendekati target dan meledak. Karena tersembunyi di daerah sekitar, maka tidak dapat ditempatkan berdekatan dengan jebakan lain. -->
+  <HunterDroneTrap.description>Drone pemburu tidak aktif yang aktif saat mendeteksi ancaman. Drone pemburu mendekati target dan meledak. Karena tersembunyi di daerah sekitar, maka tidak dapat ditempatkan berdekatan dengan jebakan lain.</HunterDroneTrap.description>
+  <!-- EN: perangkap tawon -->
+  <WaspDroneTrap.label>perangkap tawon</WaspDroneTrap.label>
+  <!-- EN: Beberapa drone tawon yang tidak aktif. Mereka aktif ketika mendeteksi ancaman, menyuntikkan target mereka dengan biotoksin yang melumpuhkan. -->
+  <WaspDroneTrap.description>Beberapa drone tawon yang tidak aktif. Mereka aktif ketika mendeteksi ancaman, menyuntikkan target mereka dengan biotoksin yang melumpuhkan.</WaspDroneTrap.description>
+</LanguageData>

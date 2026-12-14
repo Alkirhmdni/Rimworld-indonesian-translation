@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!-- EN: Paparan vakum -->
+  <AlertVacuumExposure>Paparan vakum</AlertVacuumExposure>
+  <!-- EN: Orang-orang dan hewan-hewan ini menderita akibat paparan ruang hampa udara:\n{0}\n\nBawa mereka ke area bertekanan sebelum mereka mati. -->
+  <AlertVacuumExposureDesc>Orang-orang dan hewan-hewan ini menderita akibat paparan ruang hampa udara:\n{0}\n\nBawa mereka ke area bertekanan sebelum mereka mati.</AlertVacuumExposureDesc>
+  <!-- EN: Ancaman mekanis -->
+  <AlertMechanoidThreat>Ancaman mekanis</AlertMechanoidThreat>
+  <!-- EN: Sebuah mechhive sedang melakukan pemindaian untuk menentukan lokasi kamu. Ini akan mengirimkan serangan besar-besaran dari mekanoid musuh ketika ia menemukan kamu.\n\nLarilah dari peta sebelum mekanoid tiba! -->
+  <AlertMechanoidThreatDesc>Sebuah mechhive sedang melakukan pemindaian untuk menentukan lokasi kamu. Ini akan mengirimkan serangan besar-besaran dari mekanoid musuh ketika ia menemukan kamu.\n\nLarilah dari peta sebelum mekanoid tiba!</AlertMechanoidThreatDesc>
+  <!-- EN: Mekanoid masuk -->
+  <AlertMechanoidThreatCritical>Mekanoid masuk</AlertMechanoidThreatCritical>
+  <!-- EN: Sebuah mechhive telah menemukan lokasi kamu. Ini akan mengirimkan beberapa gelombang mekanoid yang bermusuhan. \n\nLari dari peta sebelum mekanoid tiba! -->
+  <AlertMechanoidThreatCriticalDesc>Sebuah mechhive telah menemukan lokasi kamu. Ini akan mengirimkan beberapa gelombang mekanoid yang bermusuhan. \n\nLari dari peta sebelum mekanoid tiba!</AlertMechanoidThreatCriticalDesc>
+  <!-- EN: Stabilisator tersisa -->
+  <StabilizersRemainingAlertLabel>Stabilisator tersisa</StabilizersRemainingAlertLabel>
+  <!-- EN: Inti cerebrex saat ini kebal. Temukan dan hancurkan stabilisatornya untuk mendapatkan akses ke intinya. -->
+  <StabilizersRemainingAlertDescription>Inti cerebrex saat ini kebal. Temukan dan hancurkan stabilisatornya untuk mendapatkan akses ke intinya.</StabilizersRemainingAlertDescription>
+  <!-- EN: Stabilisator tersisa -->
+  <RelayStabilizersRemainingAlertLabel>Stabilisator tersisa</RelayStabilizersRemainingAlertLabel>
+  <!-- EN: Relai saat ini dilindungi oleh stabilisator terdekat. Hancurkan atau retas mereka untuk mengacaukannya. -->
+  <RelayStabilizersRemainingAlertDescription>Relai saat ini dilindungi oleh stabilisator terdekat. Hancurkan atau retas mereka untuk mengacaukannya.</RelayStabilizersRemainingAlertDescription>
+  <!-- EN: Lindungi pemindai -->
+  <SurveyScannerAlertLabel>Lindungi pemindai</SurveyScannerAlertLabel>
+  <!-- EN: Lindungi pemindai hingga operasi survei selesai. -->
+  <SurveyScannerAlertDescription>Lindungi pemindai hingga operasi survei selesai.</SurveyScannerAlertDescription>
+</LanguageData>

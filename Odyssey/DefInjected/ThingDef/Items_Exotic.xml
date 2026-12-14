@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!-- EN: klakson alpha thrumbo -->
+  <AlphaThrumboHorn.label>klakson alpha thrumbo</AlphaThrumboHorn.label>
+  <!-- EN: Klakson alpha thrumbo. Ini sangat tajam dan tak ternilai harganya di sebagian besar pasar. Ini adalah piala sejati, sekaligus senjata jarak dekat yang mematikan. \n\nKlakson alfa jauh lebih ringan daripada klakson thrumbo biasa, membuatnya lebih cepat untuk digunakan. -->
+  <AlphaThrumboHorn.description>Klakson alpha thrumbo. Ini sangat tajam dan tak ternilai harganya di sebagian besar pasar. Ini adalah piala sejati, sekaligus senjata jarak dekat yang mematikan. \n\nKlakson alfa jauh lebih ringan daripada klakson thrumbo biasa, membuatnya lebih cepat untuk digunakan.</AlphaThrumboHorn.description>
+  <!-- EN: titik -->
+  <AlphaThrumboHorn.tools.point.label>titik</AlphaThrumboHorn.tools.point.label>
+  <!-- EN: basis -->
+  <AlphaThrumboHorn.tools.base.label>basis</AlphaThrumboHorn.tools.base.label>
+  <!-- EN: gading mastodon -->
+  <MastodonTusk.label>gading mastodon</MastodonTusk.label>
+  <!-- EN: Gading mastodon. Pedagang membayar mahal untuk sampel seperti ini. Meskipun agak berat sebagai senjata jarak dekat, pukulannya masih cukup keras. -->
+  <MastodonTusk.description>Gading mastodon. Pedagang membayar mahal untuk sampel seperti ini. Meskipun agak berat sebagai senjata jarak dekat, pukulannya masih cukup keras.</MastodonTusk.description>
+  <!-- EN: titik -->
+  <MastodonTusk.tools.point.label>titik</MastodonTusk.tools.point.label>
+  <!-- EN: basis -->
+  <MastodonTusk.tools.base.label>basis</MastodonTusk.tools.base.label>
+  <!-- EN: katalis perasaan -->
+  <SentienceCatalyst.label>katalis perasaan</SentienceCatalyst.label>
+  <!-- EN: Mekanit dosis sekali pakai yang digunakan untuk meningkatkan jalur saraf pada hewan, meningkatkan kemampuan melatihnya secara permanen, dan mengurangi keliarannya. \n\nEfeknya tidak menumpuk. -->
+  <SentienceCatalyst.description>Mekanit dosis sekali pakai yang digunakan untuk meningkatkan jalur saraf pada hewan, meningkatkan kemampuan melatihnya secara permanen, dan mengurangi keliarannya. \n\nEfeknya tidak menumpuk.</SentienceCatalyst.description>
+  <!-- EN: gunakan {0_label} -->
+  <SentienceCatalyst.comps.CompUsable.useLabel>gunakan {0_label}</SentienceCatalyst.comps.CompUsable.useLabel>
+</LanguageData>

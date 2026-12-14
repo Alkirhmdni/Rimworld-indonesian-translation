@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!-- EN: drone pemburu -->
+  <Drone_Hunter.label>drone pemburu</Drone_Hunter.label>
+  <!-- EN: Drone pembunuh otomatis. Drone pemburu mengejar targetnya dan meledak ketika sudah dekat. -->
+  <Drone_Hunter.description>Drone pembunuh otomatis. Drone pemburu mengejar targetnya dan meledak ketika sudah dekat.</Drone_Hunter.description>
+  <!-- EN: Daya baterai -->
+  <Drone_Hunter.comps.CompMechPowerCell.labelOverride>Daya baterai</Drone_Hunter.comps.CompMechPowerCell.labelOverride>
+  <!-- EN: Drone memiliki daya tahan baterai yang terbatas. Saat baterai habis, drone mati. -->
+  <Drone_Hunter.comps.CompMechPowerCell.tooltipOverride>Drone memiliki daya tahan baterai yang terbatas. Saat baterai habis, drone mati.</Drone_Hunter.comps.CompMechPowerCell.tooltipOverride>
+  <!-- EN: paku cangkang -->
+  <Drone_Hunter.tools.shell_spike.label>paku cangkang</Drone_Hunter.tools.shell_spike.label>
+  <!-- EN: drone penjaga -->
+  <Drone_Sentry.label>drone penjaga</Drone_Sentry.label>
+  <!-- EN: Drone keamanan otomatis. Ia terus berpatroli di suatu daerah, mencari penyusup. Begitu penyusup ditemukan, ia akan menyerang tanpa henti dengan senjata pencar jarak pendek. Baterainya yang tahan lama mampu bertahan selama berabad-abad. -->
+  <Drone_Sentry.description>Drone keamanan otomatis. Ia terus berpatroli di suatu daerah, mencari penyusup. Begitu penyusup ditemukan, ia akan menyerang tanpa henti dengan senjata pencar jarak pendek. Baterainya yang tahan lama mampu bertahan selama berabad-abad.</Drone_Sentry.description>
+  <!-- EN: paku cangkang -->
+  <Drone_Sentry.tools.shell_spike.label>paku cangkang</Drone_Sentry.tools.shell_spike.label>
+  <!-- EN: tawon -->
+  <Drone_Wasp.label>tawon</Drone_Wasp.label>
+  <!-- EN: Drone kecil yang digunakan untuk pertahanan dan pengendalian situasi. Drone tersebut menyuntikkan sejumlah kecil biotoksin paralitik, yang merupakan target organik yang menakjubkan. Meskipun dirancang tidak mematikan, tawon terkadang membunuh targetnya secara tidak sengaja. Tawon ditenagai oleh baterai yang tahan lama. -->
+  <Drone_Wasp.description>Drone kecil yang digunakan untuk pertahanan dan pengendalian situasi. Drone tersebut menyuntikkan sejumlah kecil biotoksin paralitik, yang merupakan target organik yang menakjubkan. Meskipun dirancang tidak mematikan, tawon terkadang membunuh targetnya secara tidak sengaja. Tawon ditenagai oleh baterai yang tahan lama.</Drone_Wasp.description>
+  <!-- EN: alat penyengat -->
+  <Drone_Wasp.tools.stinger.label>alat penyengat</Drone_Wasp.tools.stinger.label>
+</LanguageData>

@@ -1,0 +1,189 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!-- EN: Mek menjadi liar -->
+  <LetterLabelMechsFeral>Mek menjadi liar</LetterLabelMechsFeral>
+  <!-- EN: Beberapa mek yang berkeliaran tanpa pengawas telah terhubung dengan sinyal kendali mek kuno yang mencakup seluruh planet. Mereka bergabung dengan {0} dan menjadi bermusuhan, serta tampaknya berusaha bertarung untuk keluar dari peta.\n\nMekanoid liar tidak dapat dihidupkan kembali di gestator setelah mati.\n\nMek berikut terlibat:\n\n{1} -->
+  <LetterMechsFeral>Beberapa mek yang berkeliaran tanpa pengawas telah terhubung dengan sinyal kendali mek kuno yang mencakup seluruh planet. Mereka bergabung dengan {0} dan menjadi bermusuhan, serta tampaknya berusaha bertarung untuk keluar dari peta.\n\nMekanoid liar tidak dapat dihidupkan kembali di gestator setelah mati.\n\nMek berikut terlibat:\n\n{1}</LetterMechsFeral>
+  <!-- EN: Mechlink terpasang -->
+  <LetterLabelMechlinkInstalled>Mechlink terpasang</LetterLabelMechlinkInstalled>
+  <!-- EN: {PAWN_labelShort} telah memasang mechlink! {PAWN_pronoun} sekarang adalah seorang mekanitor dan dapat membuat serta mengendalikan mekanoid.\n\nTeliti mechtech dasar untuk memulai.\n\n(*SectionTitle)Membuat mek:(/SectionTitle) Mekanitormu dapat membuat mek di bangunan produksi bernama gestator mek.\n\n(*SectionTitle)Tentang bandwidth:(/SectionTitle) Mekanitor dapat mengendalikan mek sebanyak total bandwidth mereka. Pilih {PAWN_labelShort} dan lihat angka 'Bandwidth' {PAWN_possessive} untuk melihat berapa banyak bandwidth yang sedang {PAWN_pronoun} gunakan dan berapa yang {PAWN_pronoun} miliki. Bandwidth dapat ditingkatkan dengan pakaian tertentu dan dengan membangun bangunan node bandwidth.\n\n(*SectionTitle)Tentang grup kendali:(/SectionTitle) Mekanitor mengendalikan mek dalam grup. Setiap grup kendali dapat diatur ke salah satu mode berikut:\n\n- Bekerja\n- Mengawal\n- Isi ulang\n- Dorman mengisi daya sendiri\n\nUntuk mempelajari lebih lanjut tentang setiap mode, pilih ikon mode kerja pada salah satu grup kendali {PAWN_labelShort} dan arahkan kursor ke berbagai perintah kerja. Jumlah maksimum grup kendali dapat ditingkatkan dengan pakaian dan implan.\n\n(*SectionTitle)Tentang pemanggilan ancaman:(/SectionTitle) Mekanitor dapat memberi sinyal kepada mek pemimpin kuno untuk menyerang demi mendapatkan benda langka dari mereka. Kamu harus melakukan ini untuk meningkatkan mekanitormu melewati batas tertentu, tetapi waspadai bahayanya. -->
+  <LetterMechlinkInstalled>{PAWN_labelShort} telah memasang mechlink! {PAWN_pronoun} sekarang adalah seorang mekanitor dan dapat membuat serta mengendalikan mekanoid.\n\nTeliti mechtech dasar untuk memulai.\n\n(*SectionTitle)Membuat mek:(/SectionTitle) Mekanitormu dapat membuat mek di bangunan produksi bernama gestator mek.\n\n(*SectionTitle)Tentang bandwidth:(/SectionTitle) Mekanitor dapat mengendalikan mek sebanyak total bandwidth mereka. Pilih {PAWN_labelShort} dan lihat angka 'Bandwidth' {PAWN_possessive} untuk melihat berapa banyak bandwidth yang sedang {PAWN_pronoun} gunakan dan berapa yang {PAWN_pronoun} miliki. Bandwidth dapat ditingkatkan dengan pakaian tertentu dan dengan membangun bangunan node bandwidth.\n\n(*SectionTitle)Tentang grup kendali:(/SectionTitle) Mekanitor mengendalikan mek dalam grup. Setiap grup kendali dapat diatur ke salah satu mode berikut:\n\n- Bekerja\n- Mengawal\n- Isi ulang\n- Dorman mengisi daya sendiri\n\nUntuk mempelajari lebih lanjut tentang setiap mode, pilih ikon mode kerja pada salah satu grup kendali {PAWN_labelShort} dan arahkan kursor ke berbagai perintah kerja. Jumlah maksimum grup kendali dapat ditingkatkan dengan pakaian dan implan.\n\n(*SectionTitle)Tentang pemanggilan ancaman:(/SectionTitle) Mekanitor dapat memberi sinyal kepada mek pemimpin kuno untuk menyerang demi mendapatkan benda langka dari mereka. Kamu harus melakukan ini untuk meningkatkan mekanitormu melewati batas tertentu, tetapi waspadai bahayanya.</LetterMechlinkInstalled>
+  <!-- EN: Ini terjadi karena -->
+  <MentalStateReason_Gene>Ini terjadi karena</MentalStateReason_Gene>
+  <!-- EN: {0} dipanggil -->
+  <LetterLabelBossgroupSummoned>{0} dipanggil</LetterLabelBossgroupSummoned>
+  <!-- EN: Tertarik oleh sinyal bandwidth mekmu, sebuah mek ultraberat dari {0} akan segera tiba. Bersiaplah. -->
+  <LetterBossgroupSummoned>Tertarik oleh sinyal bandwidth mekmu, sebuah mek ultraberat dari {0} akan segera tiba. Bersiaplah.</LetterBossgroupSummoned>
+  <!-- EN: {0} tiba -->
+  <LetterLabelBossgroupArrived>{0} tiba</LetterLabelBossgroupArrived>
+  <!-- EN: Sebuah mek ultraberat dari {0} datang untuk memusnahkanmu, bersama para pengawalnya.\n\n{1}\n\nKelompok penyerang terdiri dari {3} berikut:\n\n{4}\n\nMereka akan bersiap selama beberapa waktu sebelum menyerang. -->
+  <LetterBossgroupArrived>Sebuah mek ultraberat dari {0} datang untuk memusnahkanmu, bersama para pengawalnya.\n\n{1}\n\nKelompok penyerang terdiri dari {3} berikut:\n\n{4}\n\nMereka akan bersiap selama beberapa waktu sebelum menyerang.</LetterBossgroupArrived>
+  <!-- EN: Panggil {LEADER_label} tersedia -->
+  <LetterLabelCommsConsoleSpawned>Panggil {LEADER_label} tersedia</LetterLabelCommsConsoleSpawned>
+  <!-- EN: Seorang mekanitor dapat menggunakan {PARENT_label} untuk memanggil mekanoid {LEADER_label} yang berbahaya dan bermusuhan. Bersiaplah, mekanoid {LEADER_label} sangat kuat.\n\nJika kamu mengalahkan {LEADER_label}, ia akan menjatuhkan benda-benda berikut:\n\n{REWARDSLIST} -->
+  <LetterCommsConsoleSpawned>Seorang mekanitor dapat menggunakan {PARENT_label} untuk memanggil mekanoid {LEADER_label} yang berbahaya dan bermusuhan. Bersiaplah, mekanoid {LEADER_label} sangat kuat.\n\nJika kamu mengalahkan {LEADER_label}, ia akan menjatuhkan benda-benda berikut:\n\n{REWARDSLIST}</LetterCommsConsoleSpawned>
+  <!-- EN: Panggil {LEADER_label} memungkinkan -->
+  <LetterLabelBossgroupCallerUnlocked>Panggil {LEADER_label} memungkinkan</LetterLabelBossgroupCallerUnlocked>
+  <!-- EN: Kamu sekarang dapat membangun {PARENT_label} yang dapat digunakan mekanitor untuk memanggil {LEADER_label}. Jika kamu mengalahkan {LEADER_label}, ia akan menjatuhkan benda-benda berikut:\n\n{REWARDSLIST} -->
+  <LetterBossgroupCallerUnlocked>Kamu sekarang dapat membangun {PARENT_label} yang dapat digunakan mekanitor untuk memanggil {LEADER_label}. Jika kamu mengalahkan {LEADER_label}, ia akan menjatuhkan benda-benda berikut:\n\n{REWARDSLIST}</LetterBossgroupCallerUnlocked>
+  <!-- EN: Mechlink {PAWN_nameDef} tersedia -->
+  <LetterLabelMechanitorCasketOpened>Mechlink {PAWN_nameDef} tersedia</LetterLabelMechanitorCasketOpened>
+  <!-- EN: Kamu telah menemukan mayat seorang mekanitor kuno!\n\nEkstrak mechlink {PAWN_possessive} dengan memilih seorang kolonis dan klik kanan mayat itu. -->
+  <LetterMechanitorCasketOpened>Kamu telah menemukan mayat seorang mekanitor kuno!\n\nEkstrak mechlink {PAWN_possessive} dengan memilih seorang kolonis dan klik kanan mayat itu.</LetterMechanitorCasketOpened>
+  <!-- EN: Peti mekanitor ditemukan -->
+  <LetterLabelMechanitorCasketFound>Peti mekanitor ditemukan</LetterLabelMechanitorCasketFound>
+  <!-- EN: Kamu telah menemukan peti kriptosleep seorang mekanitor!\n\nBuka untuk menemukan mereka di dalam. -->
+  <LetterMechanitorCasketFound>Kamu telah menemukan peti kriptosleep seorang mekanitor!\n\nBuka untuk menemukan mereka di dalam.</LetterMechanitorCasketFound>
+  <!-- EN: Kafilahmu telah hilang. Orang, hewan, dan mekanoid berikut hilang bersamanya -->
+  <LetterPawnsLostIncMechsBecauseMapClosed_Caravan>Kafilahmu telah hilang. Orang, hewan, dan mekanoid berikut hilang bersamanya</LetterPawnsLostIncMechsBecauseMapClosed_Caravan>
+  <!-- EN: Orang, hewan, dan mekanoid berikut telah ditinggalkan -->
+  <LetterPawnsLostIncMechsBecauseMapClosed_Home>Orang, hewan, dan mekanoid berikut telah ditinggalkan</LetterPawnsLostIncMechsBecauseMapClosed_Home>
+  <!-- EN: {0_nameDef} menjadi anak -->
+  <LetterLabelBecameChild>{0_nameDef} menjadi anak</LetterLabelBecameChild>
+  <!-- EN: {0_nameDef} menjadi dewasa -->
+  <LetterLabelBecameAdult>{0_nameDef} menjadi dewasa</LetterLabelBecameAdult>
+  <!-- EN: Bayi {0_nameDef} telah tumbuh menjadi anak! {0_pronoun} sekarang cukup besar untuk melakukan pekerjaan berikut: -->
+  <LetterBecameChild>Bayi {0_nameDef} telah tumbuh menjadi anak! {0_pronoun} sekarang cukup besar untuk melakukan pekerjaan berikut:</LetterBecameChild>
+  <!-- EN: Anak-anak dapat melakukan berbagai jenis pekerjaan. Seiring bertambahnya usia, mereka mampu melakukan lebih banyak jenis pekerjaan.\n\nMereka juga melakukan berbagai aktivitas rekreasi khusus anak.\n\nAnak-anak perlu memakai pakaian khusus berukuran anak. -->
+  <LetterBecameChildChanges>Anak-anak dapat melakukan berbagai jenis pekerjaan. Seiring bertambahnya usia, mereka mampu melakukan lebih banyak jenis pekerjaan.\n\nMereka juga melakukan berbagai aktivitas rekreasi khusus anak.\n\nAnak-anak perlu memakai pakaian khusus berukuran anak.</LetterBecameChildChanges>
+  <!-- EN: Menurut tradisi, {0_nameDef}, {0_parentage}, adalah seorang {0_legalStatus}, tetapi pengecualian dapat dibuat.... Haruskah {0_nameDef} tetap menjadi {0_legalStatus}? -->
+  <LetterChildLegalStatus>Menurut tradisi, {0_nameDef}, {0_parentage}, adalah seorang {0_legalStatus}, tetapi pengecualian dapat dibuat.... Haruskah {0_nameDef} tetap menjadi {0_legalStatus}?</LetterChildLegalStatus>
+  <!-- EN: {0_labelShort} telah memutuskan untuk menjadi penganut ideologi {1_name}. -->
+  <LetterChildFollowIdeo>{0_labelShort} telah memutuskan untuk menjadi penganut ideologi {1_name}.</LetterChildFollowIdeo>
+  <!-- EN: Status budak {0_nameDef} sudah berubah sejak ulang tahun {0_possessive}. -->
+  <CannotChangeChildStatusReason>Status budak {0_nameDef} sudah berubah sejak ulang tahun {0_possessive}.</CannotChangeChildStatusReason>
+  <!-- EN: perbudak -->
+  <Enslave>perbudak</Enslave>
+  <!-- EN: bebaskan -->
+  <Emancipate>bebaskan</Emancipate>
+  <!-- EN: tetap {0} -->
+  <RemainX>tetap {0}</RemainX>
+  <!-- EN: {BABY_nameDef} diadopsi -->
+  <LetterLabelAdopted>{BABY_nameDef} diadopsi</LetterLabelAdopted>
+  <!-- EN: Bayi {BABY_nameDef} telah diadopsi oleh kolonimu. Kamu mungkin ingin menugaskan kolonis ke jenis pekerjaan 'pengasuhan anak' untuk merawat {BABY_objective}. -->
+  <LetterTextAdopted>Bayi {BABY_nameDef} telah diadopsi oleh kolonimu. Kamu mungkin ingin menugaskan kolonis ke jenis pekerjaan 'pengasuhan anak' untuk merawat {BABY_objective}.</LetterTextAdopted>
+  <!-- EN: Persiapan bayi {0_nameDef} -->
+  <LetterLabelThirdTrimester>Persiapan bayi {0_nameDef}</LetterLabelThirdTrimester>
+  <!-- EN: {0_nameDef} akan melahirkan dalam kurang dari 6 hari. Kamu dapat mempersiapkan bayi:\n\n- Bangun ruang persalinan dengan lantai bersih dan tempat tidur yang baik.\n- Siapkan dokter yang terampil.\n- Di tab pekerjaan, tugaskan setidaknya satu orang untuk pengasuhan anak\n- Siapkan sumber makanan untuk bayi. {0_nameDef} dapat menyusui bayi, atau kamu dapat memberi mereka makanan bayi, susu, atau jeli serangga.\n- Bangun tempat tidur bayi. Tempat tidur bayi berkualitas tinggi akan membuat bayi senang.\n\nKamu dapat membuat makanan bayi di kompor atau api unggun. -->
+  <LetterTextThirdTrimester>{0_nameDef} akan melahirkan dalam kurang dari 6 hari. Kamu dapat mempersiapkan bayi:\n\n- Bangun ruang persalinan dengan lantai bersih dan tempat tidur yang baik.\n- Siapkan dokter yang terampil.\n- Di tab pekerjaan, tugaskan setidaknya satu orang untuk pengasuhan anak\n- Siapkan sumber makanan untuk bayi. {0_nameDef} dapat menyusui bayi, atau kamu dapat memberi mereka makanan bayi, susu, atau jeli serangga.\n- Bangun tempat tidur bayi. Tempat tidur bayi berkualitas tinggi akan membuat bayi senang.\n\nKamu dapat membuat makanan bayi di kompor atau api unggun.</LetterTextThirdTrimester>
+  <!-- EN: {0} kelahiran dari tabung -->
+  <LetterVatBirth>{0} kelahiran dari tabung</LetterVatBirth>
+  <!-- EN: Embrio {0_nameDef} dan {1_nameDef} telah selesai digesta di tabung pertumbuhan dan menjadi bayi yang sehat! -->
+  <LetterVatHealthyBaby>Embrio {0_nameDef} dan {1_nameDef} telah selesai digesta di tabung pertumbuhan dan menjadi bayi yang sehat!</LetterVatHealthyBaby>
+  <!-- EN: Sebuah embrio telah selesai digesta di tabung pertumbuhan dan menjadi bayi yang sehat! -->
+  <LetterVatHealthyBabyNoParents>Sebuah embrio telah selesai digesta di tabung pertumbuhan dan menjadi bayi yang sehat!</LetterVatHealthyBabyNoParents>
+  <!-- EN: Embrio {0_nameDef} dan {1_nameDef} telah selesai digesta di tabung pertumbuhan dan menjadi bayi. Sayangnya, bayi itu sakit. -->
+  <LetterVatInfantIllness>Embrio {0_nameDef} dan {1_nameDef} telah selesai digesta di tabung pertumbuhan dan menjadi bayi. Sayangnya, bayi itu sakit.</LetterVatInfantIllness>
+  <!-- EN: Sebuah embrio telah selesai digesta di tabung pertumbuhan dan menjadi bayi. Sayangnya, bayi itu sakit. -->
+  <LetterVatInfantIllnessNoParents>Sebuah embrio telah selesai digesta di tabung pertumbuhan dan menjadi bayi. Sayangnya, bayi itu sakit.</LetterVatInfantIllnessNoParents>
+  <!-- EN: Bayi yang terbentuk di tabung pertumbuhan dari embrio {0_nameDef} dan {1_nameDef} lahir mati. -->
+  <LetterVatStillborn>Bayi yang terbentuk di tabung pertumbuhan dari embrio {0_nameDef} dan {1_nameDef} lahir mati.</LetterVatStillborn>
+  <!-- EN: Bayi yang terbentuk di tabung pertumbuhan lahir mati. -->
+  <LetterVatSillbornNoParents>Bayi yang terbentuk di tabung pertumbuhan lahir mati.</LetterVatSillbornNoParents>
+  <!-- EN: {0_labelShort} sedang bersalin! -->
+  <LetterColonistPregnancyLaborLabel>{0_labelShort} sedang bersalin!</LetterColonistPregnancyLaborLabel>
+  <!-- EN: {0_labelShort} akan segera melahirkan! Ia akan mengalami kontraksi selama beberapa jam sebelum melahirkan. Persalinan dapat melewati beberapa tahap dengan tingkat kesulitan dan bahaya yang berbeda.\n\nUntuk meningkatkan peluang bayi, kumpulkan dokter dan orang lain untuk membantu persalinan. Pilih {0_labelShort} dan tekan 'Kumpulkan untuk bersalin' untuk memulai prosedur. -->
+  <LetterColonistPregnancyLabor>{0_labelShort} akan segera melahirkan! Ia akan mengalami kontraksi selama beberapa jam sebelum melahirkan. Persalinan dapat melewati beberapa tahap dengan tingkat kesulitan dan bahaya yang berbeda.\n\nUntuk meningkatkan peluang bayi, kumpulkan dokter dan orang lain untuk membantu persalinan. Pilih {0_labelShort} dan tekan 'Kumpulkan untuk bersalin' untuk memulai prosedur.</LetterColonistPregnancyLabor>
+  <!-- EN: {0_labelShort} meninggal karena komplikasi setelah melahirkan. -->
+  <LetterPartColonistDiedAfterChildbirth>{0_labelShort} meninggal karena komplikasi setelah melahirkan.</LetterPartColonistDiedAfterChildbirth>
+  <!-- EN: Bayi itu dibuat melalui fertilisasi in vitro dan memiliki susunan genetik {0_labelShort} dan {1_labelShort}. -->
+  <LetterPartSurrogacy>Bayi itu dibuat melalui fertilisasi in vitro dan memiliki susunan genetik {0_labelShort} dan {1_labelShort}.</LetterPartSurrogacy>
+  <!-- EN: Bayi menunjukkan tanda-tanda kelainan genetik akibat perkawinan sedarah. -->
+  <InbredBabyBorn>Bayi menunjukkan tanda-tanda kelainan genetik akibat perkawinan sedarah.</InbredBabyBorn>
+  <!-- EN: {0_nameDef} sudah diberi nama. -->
+  <BabyAlreadyNamed>{0_nameDef} sudah diberi nama.</BabyAlreadyNamed>
+  <!-- EN: beri nama bayi -->
+  <NameBaby>beri nama bayi</NameBaby>
+  <!-- EN: segera -->
+  <Immediately>segera</Immediately>
+  <!-- EN: dalam -->
+  <Within>dalam</Within>
+  <!-- EN: Bayi telah diberi nama sementara {0_nameFull}. -->
+  <LetterPartTempBabyName>Bayi telah diberi nama sementara {0_nameFull}.</LetterPartTempBabyName>
+  <!-- EN: Kamu dapat mengubahnya hingga {0} setelah kelahiran. -->
+  <LetterPartLiveBirthNameDeadline>Kamu dapat mengubahnya hingga {0} setelah kelahiran.</LetterPartLiveBirthNameDeadline>
+  <!-- EN: Apakah kamu ingin memberi bayi itu nama lain? -->
+  <LetterPartStillbirthNameDeadline>Apakah kamu ingin memberi bayi itu nama lain?</LetterPartStillbirthNameDeadline>
+  <!-- EN: Bayi telah diberi nama sementara {0_nameFull}. Kamu dapat mengubahnya selama bayi berusia kurang dari {1}. -->
+  <LetterPartNameBabyAdopt>Bayi telah diberi nama sementara {0_nameFull}. Kamu dapat mengubahnya selama bayi berusia kurang dari {1}.</LetterPartNameBabyAdopt>
+  <!-- EN: Momen pertumbuhan untuk {PAWNNAME} -->
+  <BirthdayGrowthMoment>Momen pertumbuhan untuk {PAWNNAME}</BirthdayGrowthMoment>
+  <!-- EN: {0_nameFull} telah mencapai usia biologis {1} dan mengalami momen pertumbuhan! -->
+  <BirthdayBiologicalGrowthMoment>{0_nameFull} telah mencapai usia biologis {1} dan mengalami momen pertumbuhan!</BirthdayBiologicalGrowthMoment>
+  <!-- EN: {0_nameDef} sekarang cukup besar untuk melakukan pekerjaan berikut -->
+  <BirthdayBiologicalAgeWorkTypes>{0_nameDef} sekarang cukup besar untuk melakukan pekerjaan berikut</BirthdayBiologicalAgeWorkTypes>
+  <!-- EN: Pilih 1 keterampilan untuk {0_nameDef} guna meningkatkan minat {0_possessive} -->
+  <BirthdayPickPassion>Pilih 1 keterampilan untuk {0_nameDef} guna meningkatkan minat {0_possessive}</BirthdayPickPassion>
+  <!-- EN: Pilih {1} keterampilan untuk {0_nameDef} guna meningkatkan minat {0_possessive} -->
+  <BirthdayPickPassions>Pilih {1} keterampilan untuk {0_nameDef} guna meningkatkan minat {0_possessive}</BirthdayPickPassions>
+  <!-- EN: Pilih sifat yang akan diperoleh {0_nameDef} -->
+  <BirthdayPickTrait>Pilih sifat yang akan diperoleh {0_nameDef}</BirthdayPickTrait>
+  <!-- EN: Saat momen pertumbuhan ini terjadi, {0_nameDef} berada di tingkat pertumbuhan {1}. Anak-anak pada tingkat pertumbuhan yang lebih tinggi mendapatkan lebih banyak pilihan sifat dan minat, serta lebih banyak minat secara keseluruhan. Memenuhi kebutuhan belajar membantu anak mendapatkan tingkat pertumbuhan lebih cepat. Tingkat pertumbuhan diatur ulang setelah setiap momen pertumbuhan. -->
+  <BirthdayGrowthTier>Saat momen pertumbuhan ini terjadi, {0_nameDef} berada di tingkat pertumbuhan {1}. Anak-anak pada tingkat pertumbuhan yang lebih tinggi mendapatkan lebih banyak pilihan sifat dan minat, serta lebih banyak minat secara keseluruhan. Memenuhi kebutuhan belajar membantu anak mendapatkan tingkat pertumbuhan lebih cepat. Tingkat pertumbuhan diatur ulang setelah setiap momen pertumbuhan.</BirthdayGrowthTier>
+  <!-- EN: Buka surat ini untuk memilih bagaimana {0_nameDef} akan tumbuh. -->
+  <BirthdayChooseHowPawnWillGrow>Buka surat ini untuk memilih bagaimana {0_nameDef} akan tumbuh.</BirthdayChooseHowPawnWillGrow>
+  <!-- EN: Minat untuk {0} telah ditingkatkan. -->
+  <BirthdayPassionArchive>Minat untuk {0} telah ditingkatkan.</BirthdayPassionArchive>
+  <!-- EN: Sifat {0} telah diperoleh. -->
+  <BirthdayTraitArchive>Sifat {0} telah diperoleh.</BirthdayTraitArchive>
+  <!-- EN: Tanpa sifat -->
+  <BirthdayNoTraitChoice>Tanpa sifat</BirthdayNoTraitChoice>
+  <!-- EN: {0} tidak memperoleh sifat. -->
+  <BirthdayNoTraitChoiceTooltip>{0} tidak memperoleh sifat.</BirthdayNoTraitChoiceTooltip>
+  <!-- EN: Buat pilihan untuk menutup -->
+  <BirthdayMakeChoices>Buat pilihan untuk menutup</BirthdayMakeChoices>
+  <!-- EN: {0} telah mendapatkan julukan {1}. -->
+  <BirthdayNickname>{0} telah mendapatkan julukan {1}.</BirthdayNickname>
+  <!-- EN: Pilih sebuah sifat. -->
+  <SelectATrait>Pilih sebuah sifat.</SelectATrait>
+  <!-- EN: Pilih sebuah minat. -->
+  <SelectPassionSingular>Pilih sebuah minat.</SelectPassionSingular>
+  <!-- EN: Pilih {0} minat. -->
+  <SelectPassionsPlural>Pilih {0} minat.</SelectPassionsPlural>
+  <!-- EN: Nanti -->
+  <Later>Nanti</Later>
+  <!-- EN: Mechlink tersedia -->
+  <LetterLabelMechlinkAvailable>Mechlink tersedia</LetterLabelMechlinkAvailable>
+  <!-- EN: Kesempatan untuk memperoleh implan mechlink unik telah tersedia melalui misi '{0}'.\n\nMemasang mechlink akan mengubah seorang kolonis menjadi mekanitor. Mekanitor dapat membuat, mengendalikan, dan memanipulasi mekanoid untuk digunakan dalam pekerjaan dan pertempuran. -->
+  <LetterMechlinkAvailable>Kesempatan untuk memperoleh implan mechlink unik telah tersedia melalui misi '{0}'.\n\nMemasang mechlink akan mengubah seorang kolonis menjadi mekanitor. Mekanitor dapat membuat, mengendalikan, dan memanipulasi mekanoid untuk digunakan dalam pekerjaan dan pertempuran.</LetterMechlinkAvailable>
+  <!-- EN: Penanaman xenogerm diperintahkan -->
+  <LetterLabelXenogermOrderedImplanted>Penanaman xenogerm diperintahkan</LetterLabelXenogermOrderedImplanted>
+  <!-- EN: Kamu telah memerintahkan xenogerm ditanamkan pada {PAWN_nameDef}. Prosedur ini membutuhkan tempat tidur medis dan {MEDICINENEEDED} obat.{BEDINFO}{MEDICINEINFO}\n\nKamu dapat membatalkan prosedur ini dengan membuka kesehatan {PAWN_nameDef} -> tab operasi. -->
+  <LetterXenogermOrderedImplanted>Kamu telah memerintahkan xenogerm ditanamkan pada {PAWN_nameDef}. Prosedur ini membutuhkan tempat tidur medis dan {MEDICINENEEDED} obat.{BEDINFO}{MEDICINEINFO}\n\nKamu dapat membatalkan prosedur ini dengan membuka kesehatan {PAWN_nameDef} -&gt; tab operasi.</LetterXenogermOrderedImplanted>
+  <!-- EN: \n\nKamu tidak memiliki tempat tidur medis yang tersedia untuk {PAWN_nameDef}. Pertimbangkan menandai tempat tidur sebagai medis. -->
+  <XenogermOrderedImplantedBedNeeded>\n\nKamu tidak memiliki tempat tidur medis yang tersedia untuk {PAWN_nameDef}. Pertimbangkan menandai tempat tidur sebagai medis.</XenogermOrderedImplantedBedNeeded>
+  <!-- EN: \n\nKamu tidak memiliki cukup obat untuk menanamkan xenogerm. Penanaman tidak dapat dimulai sampai kamu mendapatkan {MEDICINENEEDED} obat. -->
+  <XenogermOrderedImplantedMedicineNeeded>\n\nKamu tidak memiliki cukup obat untuk menanamkan xenogerm. Penanaman tidak dapat dimulai sampai kamu mendapatkan {MEDICINENEEDED} obat.</XenogermOrderedImplantedMedicineNeeded>
+  <!-- EN: Deathrest tanpa kehendak -->
+  <LetterLabelInvoluntaryDeathrest>Deathrest tanpa kehendak</LetterLabelInvoluntaryDeathrest>
+  <!-- EN: Koma regenerasi -->
+  <LetterLabelRegenerationComa>Koma regenerasi</LetterLabelRegenerationComa>
+  <!-- EN: Gen tanpa kematian {PAWN_nameDef} telah mencegah {PAWN_objective} mati. {HEDIFFINFO} -->
+  <LetterTextInvoluntaryDeathrestOrComa>Gen tanpa kematian {PAWN_nameDef} telah mencegah {PAWN_objective} mati. {HEDIFFINFO}</LetterTextInvoluntaryDeathrestOrComa>
+  <!-- EN: Sebagai gantinya, {PAWN_pronoun} jatuh ke dalam deathrest. -->
+  <LetterTextDeathrest>Sebagai gantinya, {PAWN_pronoun} jatuh ke dalam deathrest.</LetterTextDeathrest>
+  <!-- EN: Sebagai gantinya, {PAWN_pronoun} jatuh ke dalam koma regenerasi. -->
+  <LetterTextRegenerationComa>Sebagai gantinya, {PAWN_pronoun} jatuh ke dalam koma regenerasi.</LetterTextRegenerationComa>
+  <!-- EN: Karena syok saraf dari deathrest traumatis, {PAWN_nameDef} kehilangan {XPLOSS} XP dalam keterampilan {SKILL} {PAWN_possessive}. -->
+  <DeathrestLostSkill>Karena syok saraf dari deathrest traumatis, {PAWN_nameDef} kehilangan {XPLOSS} XP dalam keterampilan {SKILL} {PAWN_possessive}.</DeathrestLostSkill>
+  <!-- EN: Mengalami kerusakan mematikan. -->
+  <DeathrestLethalDamage>Mengalami kerusakan mematikan.</DeathrestLethalDamage>
+  <!-- EN: Penanaman xenogerm -->
+  <LetterLabelSanguophageWaitingToReimplant>Penanaman xenogerm</LetterLabelSanguophageWaitingToReimplant>
+  <!-- EN: Sebagai terima kasih karena telah mengizinkan {PAWN_objective} dan sesama sanguofag {PAWN_possessive} bertemu di sini, {PAWN_nameDef} bersedia membagikan salinan xenogerm {PAWN_possessive} kepada salah satu kolonismu. Ini akan mengubah kolonismu menjadi sanguofag.\n\nUntuk menerima, pilih seorang kolonis dan klik kanan pada {PAWN_nameDef}.\n\nJika tidak ada kolonis yang mengambil hadiah ini dalam {DURATION}, para sanguofag akan pergi. -->
+  <LetterTextSanguophageWaitingToReimplant>Sebagai terima kasih karena telah mengizinkan {PAWN_objective} dan sesama sanguofag {PAWN_possessive} bertemu di sini, {PAWN_nameDef} bersedia membagikan salinan xenogerm {PAWN_possessive} kepada salah satu kolonismu. Ini akan mengubah kolonismu menjadi sanguofag.\n\nUntuk menerima, pilih seorang kolonis dan klik kanan pada {PAWN_nameDef}.\n\nJika tidak ada kolonis yang mengambil hadiah ini dalam {DURATION}, para sanguofag akan pergi.</LetterTextSanguophageWaitingToReimplant>
+  <!-- EN: Gen ditanamkan kembali -->
+  <LetterLabelGenesImplanted>Gen ditanamkan kembali</LetterLabelGenesImplanted>
+  <!-- EN: {CASTER_nameDef} telah menanamkan salinan xenogerm {CASTER_possessive} ke {TARGET_nameDef}, meneruskan semua xenogen kepada {TARGET_objective}.\n\n{TARGET_nameDef} akan berada dalam koma xenogerminasi selama {COMADURATION} berikutnya saat tubuh {TARGET_possessive} menyesuaikan diri dengan perubahan.\n\n{CASTER_nameDef} akan menderita syok kehilangan gen selama {SHOCKDURATION} berikutnya. Gen {CASTER_possessive} juga perlu tumbuh kembali. Proses ini membutuhkan waktu. Jika {CASTER_nameDef} menanamkan xenogerm {CASTER_possessive} lagi sebelum gen {CASTER_possessive} tumbuh kembali, {CASTER_pronoun} akan mati. -->
+  <LetterTextGenesImplanted>{CASTER_nameDef} telah menanamkan salinan xenogerm {CASTER_possessive} ke {TARGET_nameDef}, meneruskan semua xenogen kepada {TARGET_objective}.\n\n{TARGET_nameDef} akan berada dalam koma xenogerminasi selama {COMADURATION} berikutnya saat tubuh {TARGET_possessive} menyesuaikan diri dengan perubahan.\n\n{CASTER_nameDef} akan menderita syok kehilangan gen selama {SHOCKDURATION} berikutnya. Gen {CASTER_possessive} juga perlu tumbuh kembali. Proses ini membutuhkan waktu. Jika {CASTER_nameDef} menanamkan xenogerm {CASTER_possessive} lagi sebelum gen {CASTER_possessive} tumbuh kembali, {CASTER_pronoun} akan mati.</LetterTextGenesImplanted>
+  <!-- EN: Seorang bayi bernama {PAWN_nameDef} dari {PAWN_factionName} jatuh di dalam kapsul transportasi di dekat sini.\n\nKamu dapat memilih untuk mengadopsi {PAWN_objective} dengan perintah 'adopsi' atau mengabaikan {PAWN_objective}. -->
+  <RefugeePodCrashBaby>Seorang bayi bernama {PAWN_nameDef} dari {PAWN_factionName} jatuh di dalam kapsul transportasi di dekat sini.\n\nKamu dapat memilih untuk mengadopsi {PAWN_objective} dengan perintah 'adopsi' atau mengabaikan {PAWN_objective}.</RefugeePodCrashBaby>
+  <!-- EN: Mayat orang tua {PAWN_nameDef} yang telah meninggal juga berada di dalam kapsul transportasi itu. -->
+  <RefugeePodCrashBabyHasParent>Mayat orang tua {PAWN_nameDef} yang telah meninggal juga berada di dalam kapsul transportasi itu.</RefugeePodCrashBabyHasParent>
+  <!-- EN: Secara naluriah mencari pasangan, {BONDPAWN_nameDef} telah membentuk hubungan asmara dengan ikatan psikis dengan {OTHERPAWN_nameDef}. {OTHERPAWN_nameDef} akan mendapat manfaat psikologis dari hubungan dengan {BONDPAWN_nameDef}, tetapi jika mereka dipisahkan ke petak dunia yang berbeda, keduanya akan menderita stres psikis. Jika salah satu meninggal, yang lain akan terdorong menjadi gila. -->
+  <LetterPsychicBondCreated>Secara naluriah mencari pasangan, {BONDPAWN_nameDef} telah membentuk hubungan asmara dengan ikatan psikis dengan {OTHERPAWN_nameDef}. {OTHERPAWN_nameDef} akan mendapat manfaat psikologis dari hubungan dengan {BONDPAWN_nameDef}, tetapi jika mereka dipisahkan ke petak dunia yang berbeda, keduanya akan menderita stres psikis. Jika salah satu meninggal, yang lain akan terdorong menjadi gila.</LetterPsychicBondCreated>
+  <!-- EN: Ikatan psikis -->
+  <LetterPsychicBondCreatedLovinLabel>Ikatan psikis</LetterPsychicBondCreatedLovinLabel>
+  <!-- EN: {BONDPAWN_nameDef} telah membentuk hubungan asmara dengan ikatan psikis dengan {OTHERPAWN_nameDef}. {OTHERPAWN_nameDef} akan mendapat manfaat psikologis dari hubungan dengan {BONDPAWN_nameDef}, tetapi jika mereka dipisahkan ke petak dunia yang berbeda, keduanya akan menderita stres psikis. Jika salah satu meninggal, yang lain akan terdorong menjadi gila. -->
+  <LetterPsychicBondCreatedLovinText>{BONDPAWN_nameDef} telah membentuk hubungan asmara dengan ikatan psikis dengan {OTHERPAWN_nameDef}. {OTHERPAWN_nameDef} akan mendapat manfaat psikologis dari hubungan dengan {BONDPAWN_nameDef}, tetapi jika mereka dipisahkan ke petak dunia yang berbeda, keduanya akan menderita stres psikis. Jika salah satu meninggal, yang lain akan terdorong menjadi gila.</LetterPsychicBondCreatedLovinText>
+</LanguageData>

@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!-- EN: kapsul arkite -->
+  <ArchiteCapsule.label>kapsul arkite</ArchiteCapsule.label>
+  <!-- EN: Kapsul kecil berisi arkite—mesin mikroskopis yang dibuat oleh arkotek supercerdas. Perangkat ini mampu melakukan hal fisik dan psikis yang tampak mustahil bagi ilmuwan manusia. Seperti semua teknologi arkotek, manusia tidak dapat membuatnya. Kita hanya bisa berusaha mengumpulkan kapsul yang dibuat arkotek dengan alasan yang tak dapat kita pahami.\n\nKapsul ini tidak berguna jika berdiri sendiri, tetapi bisa digunakan di perakit gen untuk membuat xenogerm baru bertenaga arkite. Kamu perlu meneliti arkogenetika dan memiliki paket gen yang memuat gen arkite. Paket gen arkite bisa diperoleh dari pedagang. -->
+  <ArchiteCapsule.description>Kapsul kecil berisi arkite—mesin mikroskopis yang dibuat oleh arkotek supercerdas. Perangkat ini mampu melakukan hal fisik dan psikis yang tampak mustahil bagi ilmuwan manusia. Seperti semua teknologi arkotek, manusia tidak dapat membuatnya. Kita hanya bisa berusaha mengumpulkan kapsul yang dibuat arkotek dengan alasan yang tak dapat kita pahami.\n\nKapsul ini tidak berguna jika berdiri sendiri, tetapi bisa digunakan di perakit gen untuk membuat xenogerm baru bertenaga arkite. Kamu perlu meneliti arkogenetika dan memiliki paket gen yang memuat gen arkite. Paket gen arkite bisa diperoleh dari pedagang.</ArchiteCapsule.description>
+  <!-- EN: paket gen -->
+  <Genepack.label>paket gen</Genepack.label>
+  <!-- EN: Kapsul kecil yang berisi paket informasi genetik. Untuk menggunakan paket gen, letakkan di bank gen dekat perakit gen lalu gabungkan menjadi xenogerm yang dapat ditanamkan.\n\nJika tidak disimpan di bank gen bertenaga, paket gen ini perlahan akan rusak. -->
+  <Genepack.description>Kapsul kecil yang berisi paket informasi genetik. Untuk menggunakan paket gen, letakkan di bank gen dekat perakit gen lalu gabungkan menjadi xenogerm yang dapat ditanamkan.\n\nJika tidak disimpan di bank gen bertenaga, paket gen ini perlahan akan rusak.</Genepack.description>
+  <!-- EN: embrio -->
+  <HumanEmbryo.label>embrio</HumanEmbryo.label>
+  <!-- EN: Embrio manusia yang dapat ditanamkan pada ibu untuk memulai kehamilan. -->
+  <HumanEmbryo.description>Embrio manusia yang dapat ditanamkan pada ibu untuk memulai kehamilan.</HumanEmbryo.description>
+  <!-- EN: Sel ovum manusia yang telah diekstrak dan belum dibuahi, disimpan dalam kapsul pelindung. Setelah dibuahi oleh pria, sel ini menjadi embrio yang dapat ditanamkan pada ibu manusia atau di tabung pertumbuhan. -->
+  <HumanOvum.description>Sel ovum manusia yang telah diekstrak dan belum dibuahi, disimpan dalam kapsul pelindung. Setelah dibuahi oleh pria, sel ini menjadi embrio yang dapat ditanamkan pada ibu manusia atau di tabung pertumbuhan.</HumanOvum.description>
+  <!-- EN: transponder mekanoid -->
+  <MechanoidTransponder.label>transponder mekanoid</MechanoidTransponder.label>
+  <!-- EN: Organ mikro transponder yang menghubungkan mekanitor dengan mekanoid, bahkan dari jarak jauh. Mekanitor dapat mengendalikan banyak mekanoid menggunakan gabungan sinyal psikis dan elektromagnetik.\n\nDengan mendekripsi transponder, kamu dapat mengetahui lokasi mekanitor terakhir yang mengendalikan mekanoid tersebut. -->
+  <MechanoidTransponder.description>Organ mikro transponder yang menghubungkan mekanitor dengan mekanoid, bahkan dari jarak jauh. Mekanitor dapat mengendalikan banyak mekanoid menggunakan gabungan sinyal psikis dan elektromagnetik.\n\nDengan mendekripsi transponder, kamu dapat mengetahui lokasi mekanitor terakhir yang mengendalikan mekanoid tersebut.</MechanoidTransponder.description>
+  <!-- EN: dekripsi transponder -->
+  <MechanoidTransponder.comps.CompUseableDatacore.useLabel>dekripsi transponder</MechanoidTransponder.comps.CompUseableDatacore.useLabel>
+  <!-- EN: Dapat didekripsi di meja penelitian.\nPilih seorang kolonis, lalu klik kanan benda ini untuk mendekripsinya. -->
+  <MechanoidTransponder.comps.CompInspectString.inspectString>Dapat didekripsi di meja penelitian.\nPilih seorang kolonis, lalu klik kanan benda ini untuk mendekripsinya.</MechanoidTransponder.comps.CompInspectString.inspectString>
+  <!-- EN: Organ biologis mandiri yang berisi satu atau beberapa xenogen yang dapat ditanamkan.\n\nSetelah ditanamkan ke dalam tubuh inang, xenogerm mengubah gen, ekspresi gen, dan perkembangan fenotipe inang menggunakan virus, hormon, obat hasil biosintesis, dan mungkin juga mekanit. Bergantung pada xenogermnya, inang akan mengembangkan berbagai macam sifat dan kemampuan eksotis yang mengubahnya menjadi xenotipe manusia lain.\n\nPenanaman xenogerm adalah proses traumatis. Setelah menerima xenogerm, seseorang akan terbaring di ranjang selama berhari-hari saat perubahan mulai terjadi.\n\nSelama disimpan dan diangkut, xenogerm dijaga dalam wadah tertutup rapat. -->
+  <Xenogerm.description>Organ biologis mandiri yang berisi satu atau beberapa xenogen yang dapat ditanamkan.\n\nSetelah ditanamkan ke dalam tubuh inang, xenogerm mengubah gen, ekspresi gen, dan perkembangan fenotipe inang menggunakan virus, hormon, obat hasil biosintesis, dan mungkin juga mekanit. Bergantung pada xenogermnya, inang akan mengembangkan berbagai macam sifat dan kemampuan eksotis yang mengubahnya menjadi xenotipe manusia lain.\n\nPenanaman xenogerm adalah proses traumatis. Setelah menerima xenogerm, seseorang akan terbaring di ranjang selama berhari-hari saat perubahan mulai terjadi.\n\nSelama disimpan dan diangkut, xenogerm dijaga dalam wadah tertutup rapat.</Xenogerm.description>
+  <Xenogerm.label>xenogerm</Xenogerm.label>
+  <HumanOvum.label>telur</HumanOvum.label>
+</LanguageData>

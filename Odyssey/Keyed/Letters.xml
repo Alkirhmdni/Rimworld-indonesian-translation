@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!-- EN: {FACTION_pawnsPlural} dari {FACTION_name} menyerang! Mereka telah menggunakan gravcore untuk memancingmu melakukan penyergapan. -->
+  <GravcoreAbandonedSettlementRaid>{FACTION_pawnsPlural} dari {FACTION_name} menyerang! Mereka telah menggunakan gravcore untuk memancingmu melakukan penyergapan.</GravcoreAbandonedSettlementRaid>
+  <!-- EN: Lebih banyak bala bantuan sedang dikirim, dan akan tiba dalam beberapa hari mendatang. Bersiaplah untuk serangan mereka, atau melarikan diri sebelum mereka tiba. -->
+  <GravcoreAbandonedSettlementRaid_Reinforcements>Lebih banyak bala bantuan sedang dikirim, dan akan tiba dalam beberapa hari mendatang. Bersiaplah untuk serangan mereka, atau melarikan diri sebelum mereka tiba.</GravcoreAbandonedSettlementRaid_Reinforcements>
+  <!-- EN: Respon pertahanan relai -->
+  <GravcoreMechRelayRaidLetterLabel>Respon pertahanan relai</GravcoreMechRelayRaidLetterLabel>
+  <!-- EN: mekanoid datang untuk mempertahankan relay!\n\nMereka tiba dengan transport pod dan akan segera menyerang. -->
+  <GravcoreMechRelayRaidLetterText>mekanoid datang untuk mempertahankan relay!\n\nMereka tiba dengan transport pod dan akan segera menyerang.</GravcoreMechRelayRaidLetterText>
+  <!-- EN: Di antara sisa-sisa platform mekanoid yang jatuh, mesin gravitasi yang masih utuh bersenandung dengan energi.\n\nkamu dapat membangun substruktur gravitasi di sekitar mesin untuk membuat gravitasi baru. Mesinnya mendorong melawan gravitasi, mengangkat kapal dan memungkinkan perjalanan jarak jauh.\n\nLMeluncurkan kapal gravitasi dengan meneliti teknologi gravitasi dasar, lalu membuat tangki bahan bakar, pendorong, dan konsol pilot.\n\nLMeluncurkan kapal gravitasi akan meninggalkan peta kamu saat ini kecuali kamu membuat jangkar gravitasi first.\n\n - Penelitian tidak terkunci: Gravtech dasar\n - Lantai tidak terkunci: Substruktur gravitasi -->
+  <GravEngineInspectedLetterContents>Di antara sisa-sisa platform mekanoid yang jatuh, mesin gravitasi yang masih utuh bersenandung dengan energi.\n\nkamu dapat membangun substruktur gravitasi di sekitar mesin untuk membuat gravitasi baru. Mesinnya mendorong melawan gravitasi, mengangkat kapal dan memungkinkan perjalanan jarak jauh.\n\nLMeluncurkan kapal gravitasi dengan meneliti teknologi gravitasi dasar, lalu membuat tangki bahan bakar, pendorong, dan konsol pilot.\n\nLMeluncurkan kapal gravitasi akan meninggalkan peta kamu saat ini kecuali kamu membuat jangkar gravitasi first.\n\n - Penelitian tidak terkunci: Gravtech dasar\n - Lantai tidak terkunci: Substruktur gravitasi</GravEngineInspectedLetterContents>
+  <!-- EN: Asteroid {RESOURCE} -->
+  <AsteroidLetter>Asteroid {RESOURCE}</AsteroidLetter>
+  <!-- EN: kamu telah menemukan lokasi asteroid yang mengorbit planet ini. Ini mengandung sejumlah besar {RESOURCE}, dan kemungkinan sumber daya lainnya. \n\nPenambang orbital mengarahkan asteroid berharga ke orbit planet sehingga mereka dapat dengan mudah ditambang dan dijual kepada pedagang orbital. kamu tidak mendeteksi tanda-tanda kehidupan apa pun dari asteroid ini.\n\nkamu dapat mencapai asteroid dengan transport pod, pesawat ulang-alik, atau gravship. -->
+  <AsteroidLetterText>kamu telah menemukan lokasi asteroid yang mengorbit planet ini. Ini mengandung sejumlah besar {RESOURCE}, dan kemungkinan sumber daya lainnya. \n\nPenambang orbital mengarahkan asteroid berharga ke orbit planet sehingga mereka dapat dengan mudah ditambang dan dijual kepada pedagang orbital. kamu tidak mendeteksi tanda-tanda kehidupan apa pun dari asteroid ini.\n\nkamu dapat mencapai asteroid dengan transport pod, pesawat ulang-alik, atau gravship.</AsteroidLetterText>
+  <!-- EN: Asteroid {RESOURCE} -->
+  <AsteroidName>Asteroid {RESOURCE}</AsteroidName>
+  <!-- EN: Reaktor kuno -->
+  <AncientReactorArrivedLetter>Reaktor kuno</AncientReactorArrivedLetter>
+  <!-- EN: Sebuah reaktor kuno tersembunyi di dalam reruntuhan di dekatnya. Reaktornya rusak dan bocor, menyebabkan wilayah tersebut terkena dampak beracun. Temukan dan nonaktifkan reaktor untuk mendapatkan gravcore dan hentikan dampaknya. -->
+  <AncientReactorArrivedLetterText>Sebuah reaktor kuno tersembunyi di dalam reruntuhan di dekatnya. Reaktornya rusak dan bocor, menyebabkan wilayah tersebut terkena dampak beracun. Temukan dan nonaktifkan reaktor untuk mendapatkan gravcore dan hentikan dampaknya.</AncientReactorArrivedLetterText>
+  <!-- EN: Terraformer kuno -->
+  <FrozenTerraformerArrivedLetter>Terraformer kuno</FrozenTerraformerArrivedLetter>
+  <!-- EN: Terraformer yang tidak berfungsi telah terbungkus dalam es padat. Sinyal energi gravcore datang dari suatu tempat di dalam. Temukan dan hancurkan terraformer untuk mendapatkan gravcore. -->
+  <FrozenTerraformerArrivedLetterText>Terraformer yang tidak berfungsi telah terbungkus dalam es padat. Sinyal energi gravcore datang dari suatu tempat di dalam. Temukan dan hancurkan terraformer untuk mendapatkan gravcore.</FrozenTerraformerArrivedLetterText>
+  <!-- EN: Timbunan kuno -->
+  <AncientStockpileArrivedLetter>Timbunan kuno</AncientStockpileArrivedLetter>
+  <!-- EN: Sinyal energi gravcore berasal dari salah satu timbunan bawah tanah terdekat. Retas pintu masuk dan cari stok untuk menemukan gravcore.\n\nHati-hati, beberapa sistem pertahanan mungkin masih aktif. -->
+  <AncientStockpileArrivedLetterText>Sinyal energi gravcore berasal dari salah satu timbunan bawah tanah terdekat. Retas pintu masuk dan cari stok untuk menemukan gravcore.\n\nHati-hati, beberapa sistem pertahanan mungkin masih aktif.</AncientStockpileArrivedLetterText>
+  <!-- EN: Platform mekanisoid -->
+  <OrbitalMechanoidPlatformLetterArrived>Platform mekanisoid</OrbitalMechanoidPlatformLetterArrived>
+  <!-- EN: Platform orbital ini dibangun untuk melayani dan mengerahkan mekanisme tempur, kemungkinan besar sebagai bagian dari mesin perang kuno yang mencakup planet. \n\nSinyal gravcore datang dari suatu tempat di dalam. -->
+  <OrbitalMechanoidPlatformLetterArrivedText>Platform orbital ini dibangun untuk melayani dan mengerahkan mekanisme tempur, kemungkinan besar sebagai bagian dari mesin perang kuno yang mencakup planet. \n\nSinyal gravcore datang dari suatu tempat di dalam.</OrbitalMechanoidPlatformLetterArrivedText>
+  <!-- EN: Platform kuno -->
+  <OrbitalAncientPlatformLetterArrived>Platform kuno</OrbitalAncientPlatformLetterArrived>
+  <!-- EN: Orang-orang yang pernah menghuni platform orbital ini telah lama tiada dan tujuan aslinya telah lama terlupakan. \n\nSinyal gravcore datang dari suatu tempat di dalam. -->
+  <OrbitalAncientPlatformLetterArrivedText>Orang-orang yang pernah menghuni platform orbital ini telah lama tiada dan tujuan aslinya telah lama terlupakan. \n\nSinyal gravcore datang dari suatu tempat di dalam.</OrbitalAncientPlatformLetterArrivedText>
+  <!-- EN: Platform mekanoid rusak -->
+  <CrashedPlatformArrivedLetter>Platform mekanoid rusak</CrashedPlatformArrivedLetter>
+  <!-- EN: Sisa-sisa platform orbital berserakan di dekatnya. Hati-hati, puing-puing berisi mekanoid yang bermusuhan. \n\nSinyal gravcore datang dari suatu tempat di dalam lokasi kecelakaan. -->
+  <CrashedPlatformArrivedLetterText>Sisa-sisa platform orbital berserakan di dekatnya. Hati-hati, puing-puing berisi mekanoid yang bermusuhan. \n\nSinyal gravcore datang dari suatu tempat di dalam lokasi kecelakaan.</CrashedPlatformArrivedLetterText>
+  <!-- EN: Kemunculan lahar -->
+  <LetterLabelLavaEmergence>Kemunculan lahar</LetterLabelLavaEmergence>
+  <!-- EN: Lava muncul dari retakan di tanah! Ini akan terus menggenang hingga menciptakan sebuah danau kecil. Diperlukan waktu beberapa hari untuk mendinginkannya, setelah itu dapat dikeluarkan. -->
+  <LetterLavaEmergence>Lava muncul dari retakan di tanah! Ini akan terus menggenang hingga menciptakan sebuah danau kecil. Diperlukan waktu beberapa hari untuk mendinginkannya, setelah itu dapat dikeluarkan.</LetterLavaEmergence>
+  <!-- EN: Aliran lahar -->
+  <LetterLabelLavaFlow>Aliran lahar</LetterLabelLavaFlow>
+  <!-- EN: Lava mulai mengalir ke wilayah tersebut, membanjiri batuan vulkanik dataran rendah. Jauhkan penjajah kamu dari bahaya! -->
+  <LetterLavaFlow>Lava mulai mengalir ke wilayah tersebut, membanjiri batuan vulkanik dataran rendah. Jauhkan penjajah kamu dari bahaya!</LetterLavaFlow>
+  <!-- EN: Banjir musiman -->
+  <LetterLabelSeasonalFlooding>Banjir musiman</LetterLabelSeasonalFlooding>
+  <!-- EN: Curah hujan di hulu menyebabkan sungai meluap. Banjir akan mereda setelah beberapa hari. -->
+  <LetterSeasonalFlooding>Curah hujan di hulu menyebabkan sungai meluap. Banjir akan mereda setelah beberapa hari.</LetterSeasonalFlooding>
+  <!-- EN: Suhu rendah mulai membekukan sungai. Banjir mulai mereda. -->
+  <MessageSeasonalFloodingFrozen>Suhu rendah mulai membekukan sungai. Banjir mulai mereda.</MessageSeasonalFloodingFrozen>
+  <!-- EN: Banjir mulai mereda. -->
+  <MessageFloodingSubsiding>Banjir mulai mereda.</MessageFloodingSubsiding>
+  <!-- EN: Tangkapan langka -->
+  <LetterLabelRareCatch>Tangkapan langka</LetterLabelRareCatch>
+  <!-- EN: Saat memancing, {PAWN_nameDef} mendapatkan tangkapan yang tidak biasa -->
+  <LetterTextRareCatch>Saat memancing, {PAWN_nameDef} mendapatkan tangkapan yang tidak biasa</LetterTextRareCatch>
+  <!-- EN: Mekanoid masuk -->
+  <LetterLabelMechanoidThreat>Mekanoid masuk</LetterLabelMechanoidThreat>
+  <!-- EN: Proses pemindaian mechhive hampir menentukan lokasi kamu. Ketika ia menemukan gravitasi kamu, ia akan mengirimkan kekuatan mekanoid besar-besaran untuk membunuh kamu. \n\nKumpulkan persediaan kamu, lalu tinggalkan peta dengan memilih konsol pilot, dan memilih peluncuran. -->
+  <LetterTextMechanoidThreat>Proses pemindaian mechhive hampir menentukan lokasi kamu. Ketika ia menemukan gravitasi kamu, ia akan mengirimkan kekuatan mekanoid besar-besaran untuk membunuh kamu. \n\nKumpulkan persediaan kamu, lalu tinggalkan peta dengan memilih konsol pilot, dan memilih peluncuran.</LetterTextMechanoidThreat>
+  <!-- EN: Sinyal mekanis -->
+  <LetterLabelMechhiveWarning>Sinyal mekanis</LetterLabelMechhiveWarning>
+  <!-- EN: kamu telah mendeteksi pembacaan energi gravtech besar-besaran yang menunjukkan bahwa sarang tersebut tersembunyi di suatu tempat di orbit. Jika kamu dapat menemukannya, kamu dapat mematikannya - atau memanfaatkan kekuatannya. \n\nMechhives adalah platform produksi dan kontrol yang melahirkan mekanoid dan mengoordinasikan tindakan mereka di seluruh planet. Mereka didukung oleh inti persona.\n\nKumpulkan lebih banyak teknologi gravitasi untuk melacak lokasi mechhive. -->
+  <LetterTextMechhiveWarning>kamu telah mendeteksi pembacaan energi gravtech besar-besaran yang menunjukkan bahwa sarang tersebut tersembunyi di suatu tempat di orbit. Jika kamu dapat menemukannya, kamu dapat mematikannya - atau memanfaatkan kekuatannya. \n\nMechhives adalah platform produksi dan kontrol yang melahirkan mekanoid dan mengoordinasikan tindakan mereka di seluruh planet. Mereka didukung oleh inti persona.\n\nKumpulkan lebih banyak teknologi gravitasi untuk melacak lokasi mechhive.</LetterTextMechhiveWarning>
+  <!-- EN: Inti cerebrex -->
+  <OrbitalMechhiveLetterArrived>Inti cerebrex</OrbitalMechhiveLetterArrived>
+  <!-- EN: Di tengah platform orbital terdapat struktur mekanoid besar yang terbuat dari filamen ultrateknologi halus yang mendukung inti persona AI. Ini adalah inti intelijen dari mechhive yang mengarahkan mekanoid ke seluruh planet. \n\nStruktur dilindungi oleh stabilisator di dekatnya, membuatnya hampir kebal. Temukan dan hancurkan penstabil otak kecil untuk menurunkan pertahanan inti. -->
+  <OrbitalMechhiveLetterArrivedText>Di tengah platform orbital terdapat struktur mekanoid besar yang terbuat dari filamen ultrateknologi halus yang mendukung inti persona AI. Ini adalah inti intelijen dari mechhive yang mengarahkan mekanoid ke seluruh planet. \n\nStruktur dilindungi oleh stabilisator di dekatnya, membuatnya hampir kebal. Temukan dan hancurkan penstabil otak kecil untuk menurunkan pertahanan inti.</OrbitalMechhiveLetterArrivedText>
+  <!-- EN: Serangan mekanis -->
+  <MechhiveRaidLetterLabel>Serangan mekanis</MechhiveRaidLetterLabel>
+  <!-- EN: Inti cerebrex mengirimkan mekanoid untuk menyerang kamu. Bersiap! -->
+  <MechhiveRaidLetterText>Inti cerebrex mengirimkan mekanoid untuk menyerang kamu. Bersiap!</MechhiveRaidLetterText>
+  <!-- EN: Respon pertahanan -->
+  <MechhiveDefenseResponseLetterLabel>Respon pertahanan</MechhiveDefenseResponseLetterLabel>
+  <!-- EN: Sarang mekanoid telah memanggil bala bantuan mekanoid untuk mempertahankan diri. Mereka tiba dengan transport pod dan akan segera menyerang! -->
+  <MechhiveDefenseResponseLetterText>Sarang mekanoid telah memanggil bala bantuan mekanoid untuk mempertahankan diri. Mereka tiba dengan transport pod dan akan segera menyerang!</MechhiveDefenseResponseLetterText>
+  <!-- EN: Inti cerebrex -->
+  <CerebrexCoreLoweredLetterLabel>Inti cerebrex</CerebrexCoreLoweredLetterLabel>
+  <!-- EN: Dengan menghancurkan stabilisator, kamu telah menurunkan pertahanan inti otak kecil. Kirim penjajah untuk memeriksa intinya. -->
+  <CerebrexCoreLoweredLetterText>Dengan menghancurkan stabilisator, kamu telah menurunkan pertahanan inti otak kecil. Kirim penjajah untuk memeriksa intinya.</CerebrexCoreLoweredLetterText>
+  <!-- EN: Mekanoid dinonaktifkan -->
+  <CerebrexCoreDestroyedLetterLabel>Mekanoid dinonaktifkan</CerebrexCoreDestroyedLetterLabel>
+  <!-- EN: Dengan menghancurkan inti otak kecil, {PAWN_nameDef} telah menonaktifkan mekanoid di seluruh planet. \n\nAncaman mekanoid telah berakhir. -->
+  <CerebrexCoreDestroyedLetterText>Dengan menghancurkan inti otak kecil, {PAWN_nameDef} telah menonaktifkan mekanoid di seluruh planet. \n\nAncaman mekanoid telah berakhir.</CerebrexCoreDestroyedLetterText>
+  <!-- EN: Nodus serebrex -->
+  <CerebrexCoreScavengedLetterLabel>Nodus serebrex</CerebrexCoreScavengedLetterLabel>
+  <!-- EN: Node pemulung dari inti cerebrex terletak di dekatnya. Ia merespons dengan kuat terhadap inti, jelas masih terhubung dengannya. \n\nLengkapi node ke kolonis untuk memanfaatkannya. -->
+  <CerebrexCoreScavengedLetterText>Node pemulung dari inti cerebrex terletak di dekatnya. Ia merespons dengan kuat terhadap inti, jelas masih terhubung dengannya. \n\nLengkapi node ke kolonis untuk memanfaatkannya.</CerebrexCoreScavengedLetterText>
+  <!-- EN: Serangan dimulai -->
+  <LetterLabelGravshipEnteredEnemyBase>Serangan dimulai</LetterLabelGravshipEnteredEnemyBase>
+  <!-- EN: Gravship kamu telah mendarat di {0} dan siap memulai serangan. -->
+  <LetterGravshipEnteredEnemyBase>Gravship kamu telah mendarat di {0} dan siap memulai serangan.</LetterGravshipEnteredEnemyBase>
+  <!-- EN: Pemindai survei -->
+  <LetterLabelSurveyScannerArrived>Pemindai survei</LetterLabelSurveyScannerArrived>
+  <!-- EN: Lindungi pemindai hingga selesai mensurvei area tersebut. Ini akan membutuhkan {DURATION}. -->
+  <LetterSurveyScannerArrived>Lindungi pemindai hingga selesai mensurvei area tersebut. Ini akan membutuhkan {DURATION}.</LetterSurveyScannerArrived>
+  <!-- EN: Karena menelan psilocaps, [PAWN_nameIndef] mendapat inspirasi! -->
+  <LetterInspirationBeginPsilocap>Karena menelan psilocaps, [PAWN_nameIndef] mendapat inspirasi!</LetterInspirationBeginPsilocap>
+  <!-- EN: Ini terjadi karena menelan psilocaps. -->
+  <MentalBreakReason_Psilocap>Ini terjadi karena menelan psilocaps.</MentalBreakReason_Psilocap>
+  <!-- EN: Sarang serangga -->
+  <EnteredMegahiveLabel>Sarang serangga</EnteredMegahiveLabel>
+  <!-- EN: {PAWN_nameDef} telah tiba di kedalaman sarang serangga bawah tanah yang besar. Udara dipenuhi bau kotoran serangga. -->
+  <EnteredMegahiveText>{PAWN_nameDef} telah tiba di kedalaman sarang serangga bawah tanah yang besar. Udara dipenuhi bau kotoran serangga.</EnteredMegahiveText>
+  <!-- EN: Sinyal gravcore datang dari suatu tempat di balik dinding liang. Serang dinding liang untuk menjelajah lebih jauh. -->
+  <EnteredMegahiveGravcoreExtra>Sinyal gravcore datang dari suatu tempat di balik dinding liang. Serang dinding liang untuk menjelajah lebih jauh.</EnteredMegahiveGravcoreExtra>
+</LanguageData>

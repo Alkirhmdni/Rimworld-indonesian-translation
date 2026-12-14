@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!-- EN: bidang lava -->
+  <LavaField.label>bidang lava</LavaField.label>
+  <!-- EN: Sampah tandus dibakar hingga bersih oleh panas vulkanik. Letusan lava secara berkala dapat membakar manusia dan bangunan, namun juga memperkaya tanah dengan endapan mineral. -->
+  <LavaField.description>Sampah tandus dibakar hingga bersih oleh panas vulkanik. Letusan lava secara berkala dapat membakar manusia dan bangunan, namun juga memperkaya tanah dengan endapan mineral.</LavaField.description>
+  <!-- EN: Kawasan ini memiliki aktivitas vulkanik yang tinggi. Terancam oleh awan abu vulkanik, serta letusan lava berkala. -->
+  <LavaField.settleWarning>Kawasan ini memiliki aktivitas vulkanik yang tinggi. Terancam oleh awan abu vulkanik, serta letusan lava berkala.</LavaField.settleWarning>
+</LanguageData>

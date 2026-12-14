@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!-- EN: Tetapkan ke grup -->
+  <DesignatorMechControlGroup>Tetapkan ke grup</DesignatorMechControlGroup>
+  <!-- EN: Tetapkan mek yang dipilih ke grup kendali lain di bawah pengawas mekanitor mereka saat ini. -->
+  <DesignatorMechControlGroupDesc>Tetapkan mek yang dipilih ke grup kendali lain di bawah pengawas mekanitor mereka saat ini.</DesignatorMechControlGroupDesc>
+  <!-- EN: Namun, {0} dapat membangun ini. -->
+  <MechCanBuildThis>Namun, {0} dapat membangun ini.</MechCanBuildThis>
+  <!-- EN: Adopsi -->
+  <DesignatorAdopt>Adopsi</DesignatorAdopt>
+  <!-- EN: Adopsi bayi ini sebagai kolonis. Bayi akan langsung menjadi milikmu. -->
+  <DesignatorAdoptDesc>Adopsi bayi ini sebagai kolonis. Bayi akan langsung menjadi milikmu.</DesignatorAdoptDesc>
+  <!-- EN: Pilih warna mek... -->
+  <ChooseMechColor>Pilih warna mek...</ChooseMechColor>
+  <!-- EN: Area pembersihan polusi -->
+  <DesignatorAreaPollutionClearExpand>Area pembersihan polusi</DesignatorAreaPollutionClearExpand>
+  <!-- EN: Tandai area tempat kolonis akan membersihkan tanah terpolusi secara manual. Membersihkan tanah menghilangkan polusi dari tanah dan mengemasnya menjadi paket limbah beracun yang dapat diangkut. -->
+  <DesignatorAreaPollutionClearExpandDesc>Tandai area tempat kolonis akan membersihkan tanah terpolusi secara manual. Membersihkan tanah menghilangkan polusi dari tanah dan mengemasnya menjadi paket limbah beracun yang dapat diangkut.</DesignatorAreaPollutionClearExpandDesc>
+  <!-- EN: Hapus area pembersihan polusi -->
+  <DesignatorAreaPollutionClearClear>Hapus area pembersihan polusi</DesignatorAreaPollutionClearClear>
+  <!-- EN: Menghapus area pembersihan polusi. Kolonis tidak akan lagi mengekstrak polusi dari tanah di area ini secara manual. -->
+  <DesignatorAreaPollutionClearClearDesc>Menghapus area pembersihan polusi. Kolonis tidak akan lagi mengekstrak polusi dari tanah di area ini secara manual.</DesignatorAreaPollutionClearClearDesc>
+</LanguageData>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!-- EN: menghilangkan duri landak -->
+  <RemovePorcupineQuill.label>menghilangkan duri landak</RemovePorcupineQuill.label>
+  <!-- EN: Hapus duri landak. -->
+  <RemovePorcupineQuill.description>Hapus duri landak.</RemovePorcupineQuill.description>
+  <!-- EN: menghapus duri -->
+  <RemovePorcupineQuill.jobString>menghapus duri</RemovePorcupineQuill.jobString>
+</LanguageData>

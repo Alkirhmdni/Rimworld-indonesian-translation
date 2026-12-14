@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!-- EN: tumbuhkan tangan tani -->
+  <Agrihand.label>tumbuhkan tangan tani</Agrihand.label>
+  <!-- EN: Tumbuhkan mekanoid tangan tani. -->
+  <Agrihand.description>Tumbuhkan mekanoid tangan tani.</Agrihand.description>
+  <!-- EN: Menumbuhkan mek. -->
+  <Agrihand.jobString>Menumbuhkan mek.</Agrihand.jobString>
+  <!-- EN: tumbuhkan penyapu -->
+  <Cleansweeper.label>tumbuhkan penyapu</Cleansweeper.label>
+  <!-- EN: Tumbuhkan mekanoid penyapu. -->
+  <Cleansweeper.description>Tumbuhkan mekanoid penyapu.</Cleansweeper.description>
+  <!-- EN: Menumbuhkan mek. -->
+  <Cleansweeper.jobString>Menumbuhkan mek.</Cleansweeper.jobString>
+  <!-- EN: tumbuhkan konstruktor -->
+  <Constructoid.label>tumbuhkan konstruktor</Constructoid.label>
+  <!-- EN: Tumbuhkan mekanoid konstruktor. -->
+  <Constructoid.description>Tumbuhkan mekanoid konstruktor.</Constructoid.description>
+  <!-- EN: Menumbuhkan mek. -->
+  <Constructoid.jobString>Menumbuhkan mek.</Constructoid.jobString>
+  <!-- EN: tumbuhkan fabrikator -->
+  <Fabricor.label>tumbuhkan fabrikator</Fabricor.label>
+  <!-- EN: Tumbuhkan mekanoid fabrikator. -->
+  <Fabricor.description>Tumbuhkan mekanoid fabrikator.</Fabricor.description>
+  <!-- EN: Menumbuhkan mek. -->
+  <Fabricor.jobString>Menumbuhkan mek.</Fabricor.jobString>
+  <!-- EN: tumbuhkan pengangkat -->
+  <Lifter.label>tumbuhkan pengangkat</Lifter.label>
+  <!-- EN: Tumbuhkan mekanoid pengangkat. -->
+  <Lifter.description>Tumbuhkan mekanoid pengangkat.</Lifter.description>
+  <!-- EN: Menumbuhkan mek. -->
+  <Lifter.jobString>Menumbuhkan mek.</Lifter.jobString>
+  <!-- EN: tumbuhkan militor -->
+  <Militor.label>tumbuhkan militor</Militor.label>
+  <!-- EN: Tumbuhkan mekanoid militor. -->
+  <Militor.description>Tumbuhkan mekanoid militor.</Militor.description>
+  <!-- EN: Menumbuhkan mek. -->
+  <Militor.jobString>Menumbuhkan mek.</Militor.jobString>
+  <!-- EN: tumbuhkan paramedis -->
+  <Paramedic.label>tumbuhkan paramedis</Paramedic.label>
+  <!-- EN: Tumbuhkan mekanoid paramedis. -->
+  <Paramedic.description>Tumbuhkan mekanoid paramedis.</Paramedic.description>
+  <!-- EN: Menumbuhkan mek. -->
+  <Paramedic.jobString>Menumbuhkan mek.</Paramedic.jobString>
+</LanguageData>

@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!-- EN: bas -->
+  <Fish_Bass.label>bas</Fish_Bass.label>
+  <!-- EN: Ikan air tawar yang umum dikenal karena agresi dan rasanya yang ringan. -->
+  <Fish_Bass.description>Ikan air tawar yang umum dikenal karena agresi dan rasanya yang ringan.</Fish_Bass.description>
+  <!-- EN: ikan biru -->
+  <Fish_Bluefish.label>ikan biru</Fish_Bluefish.label>
+  <!-- EN: Ikan biasa yang dapat dikenali dari ekornya yang bercabang. Bluefish dibudidayakan secara luas di beberapa dunia perkotaan. -->
+  <Fish_Bluefish.description>Ikan biasa yang dapat dikenali dari ekornya yang bercabang. Bluefish dibudidayakan secara luas di beberapa dunia perkotaan.</Fish_Bluefish.description>
+  <!-- EN: ikan lele -->
+  <Fish_Catfish.label>ikan lele</Fish_Catfish.label>
+  <!-- EN: Ikan air tawar berukuran besar dengan organ mirip kumis yang berbeda. Ukurannya yang besar berarti mereka memberikan lebih banyak nutrisi dibandingkan kebanyakan ikan. -->
+  <Fish_Catfish.description>Ikan air tawar berukuran besar dengan organ mirip kumis yang berbeda. Ukurannya yang besar berarti mereka memberikan lebih banyak nutrisi dibandingkan kebanyakan ikan.</Fish_Catfish.description>
+  <!-- EN: ikan kod -->
+  <Fish_Cod.label>ikan kod</Fish_Cod.label>
+  <!-- EN: Ikan air dingin yang dikenali karena organnya yang mirip kumis di rahang bawah. -->
+  <Fish_Cod.description>Ikan air dingin yang dikenali karena organnya yang mirip kumis di rahang bawah.</Fish_Cod.description>
+  <!-- EN: ikan anjing -->
+  <Fish_Dogfish.label>ikan anjing</Fish_Dogfish.label>
+  <!-- EN: Spesies hiu kecil. Ukurannya yang besar berarti mereka memberikan lebih banyak nutrisi dibandingkan kebanyakan ikan. Namun, ada juga yang mengeluhkan sisa rasa yang tidak enak. -->
+  <Fish_Dogfish.description>Spesies hiu kecil. Ukurannya yang besar berarti mereka memberikan lebih banyak nutrisi dibandingkan kebanyakan ikan. Namun, ada juga yang mengeluhkan sisa rasa yang tidak enak.</Fish_Dogfish.description>
+  <!-- EN: menggelepar -->
+  <Fish_Flounder.label>menggelepar</Fish_Flounder.label>
+  <!-- EN: Ikan pipih berukuran besar yang banyak ditemukan di perairan pantai. Mereka mencari makan di daerah berlumpur di dasar laut. -->
+  <Fish_Flounder.description>Ikan pipih berukuran besar yang banyak ditemukan di perairan pantai. Mereka mencari makan di daerah berlumpur di dasar laut.</Fish_Flounder.description>
+  <!-- EN: ikan beku -->
+  <Fish_Frostfish.label>ikan beku</Fish_Frostfish.label>
+  <!-- EN: Ikan besar yang direkayasa secara biologis diciptakan untuk pengiriman jarak jauh. Rasanya enak bahkan setelah dibekukan selama bertahun-tahun. Ukurannya yang besar berarti mereka memberikan lebih banyak nutrisi dibandingkan kebanyakan ikan. -->
+  <Fish_Frostfish.description>Ikan besar yang direkayasa secara biologis diciptakan untuk pengiriman jarak jauh. Rasanya enak bahkan setelah dibekukan selama bertahun-tahun. Ukurannya yang besar berarti mereka memberikan lebih banyak nutrisi dibandingkan kebanyakan ikan.</Fish_Frostfish.description>
+  <!-- EN: Ikan air tawar kecil berwarna-warni. Meskipun dapat dimakan, ikan guppy jarang dimakan karena ukurannya yang kecil dan nilai gizinya yang rendah. Sebaliknya, ikan guppy biasanya dijual karena sisiknya yang cerah. -->
+  <Fish_Guppy.description>Ikan air tawar kecil berwarna-warni. Meskipun dapat dimakan, ikan guppy jarang dimakan karena ukurannya yang kecil dan nilai gizinya yang rendah. Sebaliknya, ikan guppy biasanya dijual karena sisiknya yang cerah.</Fish_Guppy.description>
+  <!-- EN: ikan marlin -->
+  <Fish_Marlin.label>ikan marlin</Fish_Marlin.label>
+  <!-- EN: Ikan laut berukuran besar dengan moncong seperti tombak biasanya ditemukan di perairan beriklim sedang dan tropis. Ukurannya yang besar berarti mereka memberikan lebih banyak nutrisi dibandingkan kebanyakan ikan. -->
+  <Fish_Marlin.description>Ikan laut berukuran besar dengan moncong seperti tombak biasanya ditemukan di perairan beriklim sedang dan tropis. Ukurannya yang besar berarti mereka memberikan lebih banyak nutrisi dibandingkan kebanyakan ikan.</Fish_Marlin.description>
+  <!-- EN: Ikan air tawar dengan gigi tajam dan rahang kuat. Meskipun agresif, mereka tidak menimbulkan bahaya nyata bagi manusia. Mereka biasanya dicari oleh para pemburu trofi, yang berarti mereka bisa mendapatkan harga yang pantas. -->
+  <Fish_Piranha.description>Ikan air tawar dengan gigi tajam dan rahang kuat. Meskipun agresif, mereka tidak menimbulkan bahaya nyata bagi manusia. Mereka biasanya dicari oleh para pemburu trofi, yang berarti mereka bisa mendapatkan harga yang pantas.</Fish_Piranha.description>
+  <!-- EN: ikan salmon -->
+  <Fish_Salmon.label>ikan salmon</Fish_Salmon.label>
+  <!-- EN: Seekor ikan yang terkenal dengan dagingnya yang berwarna merah muda kaya. Salmon menghabiskan sebagian hidupnya di air tawar dan air asin. -->
+  <Fish_Salmon.description>Seekor ikan yang terkenal dengan dagingnya yang berwarna merah muda kaya. Salmon menghabiskan sebagian hidupnya di air tawar dan air asin.</Fish_Salmon.description>
+  <!-- EN: ikan nila -->
+  <Fish_Tilapia.label>ikan nila</Fish_Tilapia.label>
+  <!-- EN: Ikan air tawar yang kuat, umum ditemukan di sungai dan danau hangat. -->
+  <Fish_Tilapia.description>Ikan air tawar yang kuat, umum ditemukan di sungai dan danau hangat.</Fish_Tilapia.description>
+  <!-- EN: ikan beracun -->
+  <Fish_Toxfish.label>ikan beracun</Fish_Toxfish.label>
+  <!-- EN: Seekor ikan yang telah bermutasi karena air yang tercemar. Jika dimakan mentah, kemungkinan besar terjadi keracunan makanan. Ini dapat digunakan dengan aman untuk memasak makanan tetapi memberikan sedikit nutrisi. -->
+  <Fish_Toxfish.description>Seekor ikan yang telah bermutasi karena air yang tercemar. Jika dimakan mentah, kemungkinan besar terjadi keracunan makanan. Ini dapat digunakan dengan aman untuk memasak makanan tetapi memberikan sedikit nutrisi.</Fish_Toxfish.description>
+  <!-- EN: ikan tuna -->
+  <Fish_Tuna.label>ikan tuna</Fish_Tuna.label>
+  <!-- EN: Ikan migrasi besar yang menghuni laut hangat. Ukurannya yang besar berarti mereka memberikan lebih banyak nutrisi dibandingkan kebanyakan ikan. -->
+  <Fish_Tuna.description>Ikan migrasi besar yang menghuni laut hangat. Ukurannya yang besar berarti mereka memberikan lebih banyak nutrisi dibandingkan kebanyakan ikan.</Fish_Tuna.description>
+  <Fish_Guppy.label>guppy</Fish_Guppy.label>
+  <Fish_Piranha.label>piranha</Fish_Piranha.label>
+</LanguageData>

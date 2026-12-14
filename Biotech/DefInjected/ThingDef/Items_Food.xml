@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!-- EN: makanan bayi -->
+  <BabyFood.label>makanan bayi</BabyFood.label>
+  <!-- EN: Bubur nabati tanpa rasa. Bayi menyukainya, tetapi anak-anak dan orang dewasa akan kesal jika dipaksa memakannya. -->
+  <BabyFood.description>Bubur nabati tanpa rasa. Bayi menyukainya, tetapi anak-anak dan orang dewasa akan kesal jika dipaksa memakannya.</BabyFood.description>
+  <!-- EN: paket hemogen -->
+  <HemogenPack.label>paket hemogen</HemogenPack.label>
+  <!-- EN: Paket berisi hemogen murni dalam wadah khusus yang mencegah pembusukan. Manusia hemogenik dapat memakannya untuk memulihkan cadangan hemogen tubuh. Paket ini juga dapat diberikan melalui operasi untuk memulihkan kehilangan darah. -->
+  <HemogenPack.description>Paket berisi hemogen murni dalam wadah khusus yang mencegah pembusukan. Manusia hemogenik dapat memakannya untuk memulihkan cadangan hemogen tubuh. Paket ini juga dapat diberikan melalui operasi untuk memulihkan kehilangan darah.</HemogenPack.description>
+</LanguageData>

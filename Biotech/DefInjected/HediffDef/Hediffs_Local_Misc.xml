@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!-- EN: bekas gigitan sanguofag -->
+  <BloodfeederMark.label>bekas gigitan sanguofag</BloodfeederMark.label>
+  <!-- EN: Dua luka tusukan kecil. -->
+  <BloodfeederMark.description>Dua luka tusukan kecil.</BloodfeederMark.description>
+  <!-- EN: bekas gigitan sanguofag -->
+  <BloodfeederMark.labelNoun>bekas gigitan sanguofag</BloodfeederMark.labelNoun>
+  <!-- EN: IUD tertanam -->
+  <ImplantedIUD.label>IUD tertanam</ImplantedIUD.label>
+  <!-- EN: Alat logam kecil telah ditanamkan di rahim orang ini untuk mencegah kehamilan. Dalam kebanyakan kasus, prosedur bedah dapat membalikkan efeknya, tetapi ada kemungkinan kemandulan permanen. -->
+  <ImplantedIUD.description>Alat logam kecil telah ditanamkan di rahim orang ini untuk mencegah kehamilan. Dalam kebanyakan kasus, prosedur bedah dapat membalikkan efeknya, tetapi ada kemungkinan kemandulan permanen.</ImplantedIUD.description>
+  <!-- EN: gas toksik -->
+  <ToxGasExposure.label>gas toksik</ToxGasExposure.label>
+  <!-- EN: Dampak paparan gas toksik, yaitu gas kimia beracun. Gas ini membakar paru-paru dan mata, menyebabkan sesak napas sementara dan penglihatan berkurang. Paparan berkelanjutan menyebabkan penumpukan toksin dan akhirnya kematian. -->
+  <ToxGasExposure.description>Dampak paparan gas toksik, yaitu gas kimia beracun. Gas ini membakar paru-paru dan mata, menyebabkan sesak napas sementara dan penglihatan berkurang. Paparan berkelanjutan menyebabkan penumpukan toksin dan akhirnya kematian.</ToxGasExposure.description>
+  <!-- EN: ringan -->
+  <ToxGasExposure.stages.mild.label>ringan</ToxGasExposure.stages.mild.label>
+  <!-- EN: sedang -->
+  <ToxGasExposure.stages.moderate.label>sedang</ToxGasExposure.stages.moderate.label>
+  <!-- EN: parah -->
+  <ToxGasExposure.stages.severe.label>parah</ToxGasExposure.stages.severe.label>
+  <!-- EN: ligasi tuba -->
+  <TubalLigation.label>ligasi tuba</TubalLigation.label>
+  <!-- EN: Organ reproduksi orang ini dinonaktifkan dengan menutup tuba falopi, sehingga ovum tidak dapat bergerak dari ovarium ke rahim. -->
+  <TubalLigation.description>Organ reproduksi orang ini dinonaktifkan dengan menutup tuba falopi, sehingga ovum tidak dapat bergerak dari ovarium ke rahim.</TubalLigation.description>
+  <!-- EN: vasektomi -->
+  <Vasectomy.label>vasektomi</Vasectomy.label>
+  <!-- EN: Organ reproduksi makhluk ini dinonaktifkan dengan memotong dan menutup vas deferens, saluran yang membawa sperma ke uretra. Dalam kebanyakan kasus, prosedur bedah dapat membalikkan efeknya, tetapi ada kemungkinan kemandulan permanen. -->
+  <Vasectomy.description>Organ reproduksi makhluk ini dinonaktifkan dengan memotong dan menutup vas deferens, saluran yang membawa sperma ke uretra. Dalam kebanyakan kasus, prosedur bedah dapat membalikkan efeknya, tetapi ada kemungkinan kemandulan permanen.</Vasectomy.description>
+</LanguageData>

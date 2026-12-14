@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!-- EN: transfusi darah -->
+  <BloodTransfusion.label>transfusi darah</BloodTransfusion.label>
+  <!-- EN: Gunakan paket hemogen untuk mengurangi dampak kehilangan darah. Setiap paket hemogen memulihkan 35% darah. Operasi ini juga memulihkan hemogen pada individu hemogenik. -->
+  <BloodTransfusion.description>Gunakan paket hemogen untuk mengurangi dampak kehilangan darah. Setiap paket hemogen memulihkan 35% darah. Operasi ini juga memulihkan hemogen pada individu hemogenik.</BloodTransfusion.description>
+  <!-- EN: Melakukan transfusi darah pada TargetA. -->
+  <BloodTransfusion.jobString>Melakukan transfusi darah pada TargetA.</BloodTransfusion.jobString>
+  <!-- EN: ekstrak paket hemogen -->
+  <ExtractHemogenPack.label>ekstrak paket hemogen</ExtractHemogenPack.label>
+  <!-- EN: Ekstrak paket hemogen dari target. Operasi ini gagal menghasilkan paket hemogen jika darah target tidak cukup.\n\nPaket hemogen dapat diberikan kepada orang lain untuk mengurangi kehilangan darah atau memuaskan mereka yang meminum darah. -->
+  <ExtractHemogenPack.description>Ekstrak paket hemogen dari target. Operasi ini gagal menghasilkan paket hemogen jika darah target tidak cukup.\n\nPaket hemogen dapat diberikan kepada orang lain untuk mengurangi kehilangan darah atau memuaskan mereka yang meminum darah.</ExtractHemogenPack.description>
+  <!-- EN: Mengekstrak paket hemogen. -->
+  <ExtractHemogenPack.jobString>Mengekstrak paket hemogen.</ExtractHemogenPack.jobString>
+  <!-- EN: ekstrak ovum untuk IVF -->
+  <ExtractOvum.label>ekstrak ovum untuk IVF</ExtractOvum.label>
+  <!-- EN: Ekstrak ovum ke dalam kapsul penyimpanan. Ovum tersebut dapat dibuahi oleh pria, lalu ditanamkan pada ibu untuk memulai kehamilan. -->
+  <ExtractOvum.description>Ekstrak ovum ke dalam kapsul penyimpanan. Ovum tersebut dapat dibuahi oleh pria, lalu ditanamkan pada ibu untuk memulai kehamilan.</ExtractOvum.description>
+  <!-- EN: Mengekstrak ovum dari TargetA. -->
+  <ExtractOvum.jobString>Mengekstrak ovum dari TargetA.</ExtractOvum.jobString>
+  <!-- EN: tanamkan embrio -->
+  <ImplantEmbryo.label>tanamkan embrio</ImplantEmbryo.label>
+  <!-- EN: Tanamkan embrio pada ibu pengganti untuk memulai kehamilan. -->
+  <ImplantEmbryo.description>Tanamkan embrio pada ibu pengganti untuk memulai kehamilan.</ImplantEmbryo.description>
+  <!-- EN: Menanamkan embrio pada TargetA. -->
+  <ImplantEmbryo.jobString>Menanamkan embrio pada TargetA.</ImplantEmbryo.jobString>
+  <!-- EN: pasang IUD -->
+  <ImplantIUD.label>pasang IUD</ImplantIUD.label>
+  <!-- EN: Tanamkan alat logam kecil di rahim untuk mencegah kehamilan. Alat ini dapat dilepas nanti, tetapi ada sedikit kemungkinan pasien menjadi mandul permanen. Operasi ini menghentikan kehamilan pada trimester pertama. -->
+  <ImplantIUD.description>Tanamkan alat logam kecil di rahim untuk mencegah kehamilan. Alat ini dapat dilepas nanti, tetapi ada sedikit kemungkinan pasien menjadi mandul permanen. Operasi ini menghentikan kehamilan pada trimester pertama.</ImplantIUD.description>
+  <!-- EN: Memasang IUD pada TargetA. -->
+  <ImplantIUD.jobString>Memasang IUD pada TargetA.</ImplantIUD.jobString>
+  <!-- EN: {0} berhasil memasang IUD pada {1}. -->
+  <ImplantIUD.successfullyRemovedHediffMessage>{0} berhasil memasang IUD pada {1}.</ImplantIUD.successfullyRemovedHediffMessage>
+  <!-- EN: tanamkan xenogerm -->
+  <ImplantXenogerm.label>tanamkan xenogerm</ImplantXenogerm.label>
+  <!-- EN: Tanamkan xenogerm pada pasien. Xenogerm ini menggantikan xenogerm lama yang mungkin dimilikinya. -->
+  <ImplantXenogerm.description>Tanamkan xenogerm pada pasien. Xenogerm ini menggantikan xenogerm lama yang mungkin dimilikinya.</ImplantXenogerm.description>
+  <!-- EN: Menanamkan xenogerm. -->
+  <ImplantXenogerm.jobString>Menanamkan xenogerm.</ImplantXenogerm.jobString>
+  <!-- EN: lepaskan IUD -->
+  <RemoveIUD.label>lepaskan IUD</RemoveIUD.label>
+  <!-- EN: Lepaskan alat kontrasepsi dalam rahim agar kehamilan dapat berlangsung normal. Jika operasi gagal, pasien akan menjadi mandul permanen. -->
+  <RemoveIUD.description>Lepaskan alat kontrasepsi dalam rahim agar kehamilan dapat berlangsung normal. Jika operasi gagal, pasien akan menjadi mandul permanen.</RemoveIUD.description>
+  <!-- EN: Melepaskan IUD dari TargetA. -->
+  <RemoveIUD.jobString>Melepaskan IUD dari TargetA.</RemoveIUD.jobString>
+  <!-- EN: {0} berhasil melepaskan IUD milik {1}. -->
+  <RemoveIUD.successfullyRemovedHediffMessage>{0} berhasil melepaskan IUD milik {1}.</RemoveIUD.successfullyRemovedHediffMessage>
+  <!-- EN: balikkan vasektomi -->
+  <ReverseVasectomy.label>balikkan vasektomi</ReverseVasectomy.label>
+  <!-- EN: Coba balikkan vasektomi agar pria dapat memiliki anak lagi. Sebagian besar operasi pembalikan vasektomi berhasil, tetapi jika operasinya gagal, pria itu akan mandul permanen. -->
+  <ReverseVasectomy.description>Coba balikkan vasektomi agar pria dapat memiliki anak lagi. Sebagian besar operasi pembalikan vasektomi berhasil, tetapi jika operasinya gagal, pria itu akan mandul permanen.</ReverseVasectomy.description>
+  <!-- EN: Melakukan pembalikan vasektomi pada TargetA. -->
+  <ReverseVasectomy.jobString>Melakukan pembalikan vasektomi pada TargetA.</ReverseVasectomy.jobString>
+  <!-- EN: {0} berhasil membalikkan vasektomi pada {1}. -->
+  <ReverseVasectomy.successfullyRemovedHediffMessage>{0} berhasil membalikkan vasektomi pada {1}.</ReverseVasectomy.successfullyRemovedHediffMessage>
+  <!-- EN: hentikan kehamilan -->
+  <TerminatePregnancy.label>hentikan kehamilan</TerminatePregnancy.label>
+  <!-- EN: Hentikan kehamilan pada hewan atau manusia. -->
+  <TerminatePregnancy.description>Hentikan kehamilan pada hewan atau manusia.</TerminatePregnancy.description>
+  <!-- EN: Menghentikan kehamilan TargetA. -->
+  <TerminatePregnancy.jobString>Menghentikan kehamilan TargetA.</TerminatePregnancy.jobString>
+  <!-- EN: lakukan ligasi tuba -->
+  <TubalLigation.label>lakukan ligasi tuba</TubalLigation.label>
+  <!-- EN: Jadikan pasien mandul secara permanen sehingga tidak dapat bereproduksi. -->
+  <TubalLigation.description>Jadikan pasien mandul secara permanen sehingga tidak dapat bereproduksi.</TubalLigation.description>
+  <!-- EN: Melakukan ligasi tuba pada TargetA. -->
+  <TubalLigation.jobString>Melakukan ligasi tuba pada TargetA.</TubalLigation.jobString>
+  <!-- EN: {0} berhasil melakukan ligasi tuba pada {1}. -->
+  <TubalLigation.successfullyRemovedHediffMessage>{0} berhasil melakukan ligasi tuba pada {1}.</TubalLigation.successfullyRemovedHediffMessage>
+  <!-- EN: lakukan vasektomi -->
+  <Vasectomy.label>lakukan vasektomi</Vasectomy.label>
+  <!-- EN: Potong vas deferens agar pasien tidak dapat bereproduksi. Jika operasi gagal, pasien akan mandul permanen. -->
+  <Vasectomy.description>Potong vas deferens agar pasien tidak dapat bereproduksi. Jika operasi gagal, pasien akan mandul permanen.</Vasectomy.description>
+  <!-- EN: Melakukan vasektomi pada TargetA. -->
+  <Vasectomy.jobString>Melakukan vasektomi pada TargetA.</Vasectomy.jobString>
+  <!-- EN: {0} berhasil melakukan vasektomi pada {1}. -->
+  <Vasectomy.successfullyRemovedHediffMessage>{0} berhasil melakukan vasektomi pada {1}.</Vasectomy.successfullyRemovedHediffMessage>
+</LanguageData>

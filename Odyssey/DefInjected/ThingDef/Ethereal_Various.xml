@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!-- EN: zona pendaratan gravitasi -->
+  <GravshipLandingMarker.label>zona pendaratan gravitasi</GravshipLandingMarker.label>
+  <!-- EN: Garis besar yang menunjukkan di mana gravship kamu akan mendarat. -->
+  <GravshipLandingMarker.description>Garis besar yang menunjukkan di mana gravship kamu akan mendarat.</GravshipLandingMarker.description>
+</LanguageData>

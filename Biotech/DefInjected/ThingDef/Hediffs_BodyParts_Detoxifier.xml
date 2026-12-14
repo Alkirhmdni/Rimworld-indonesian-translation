@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!-- EN: ginjal detoksifikasi -->
+  <DetoxifierKidney.label>ginjal detoksifikasi</DetoxifierKidney.label>
+  <!-- EN: Ginjal buatan canggih. Dengan serangkaian nanofilter, organ ini dapat membuang berbagai macam toksin dari darah dengan cepat, sehingga efektif melawan toksin lingkungan, bisa, dan racun suntik. -->
+  <DetoxifierKidney.description>Ginjal buatan canggih. Dengan serangkaian nanofilter, organ ini dapat membuang berbagai macam toksin dari darah dengan cepat, sehingga efektif melawan toksin lingkungan, bisa, dan racun suntik.</DetoxifierKidney.description>
+  <!-- EN: paru-paru detoksifikasi -->
+  <DetoxifierLung.label>paru-paru detoksifikasi</DetoxifierLung.label>
+  <!-- EN: Paru-paru buatan canggih yang menggunakan mikrofilter untuk mengurangi masuknya toksin lingkungan, sehingga penggunanya dapat bertahan lebih lama di lingkungan tercemar. Organ ini juga meniadakan iritasi akibat kabut asam dan mencegah pembusukan paru-paru pada paru-paru ini. -->
+  <DetoxifierLung.description>Paru-paru buatan canggih yang menggunakan mikrofilter untuk mengurangi masuknya toksin lingkungan, sehingga penggunanya dapat bertahan lebih lama di lingkungan tercemar. Organ ini juga meniadakan iritasi akibat kabut asam dan mencegah pembusukan paru-paru pada paru-paru ini.</DetoxifierLung.description>
+</LanguageData>

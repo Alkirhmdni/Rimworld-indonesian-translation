@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!-- EN: kompleks mekanitor kuno -->
+  <AncientComplex_Mechanitor.label>kompleks mekanitor kuno</AncientComplex_Mechanitor.label>
+  <!-- EN: Kompleks kuno yang berisi mayat seorang mekanitor. Kamu dapat mencoba menembus struktur berbahaya ini untuk mengekstrak mechlink mekanitor itu bagi keperluanmu sendiri. -->
+  <AncientComplex_Mechanitor.description>Kompleks kuno yang berisi mayat seorang mekanitor. Kamu dapat mencoba menembus struktur berbahaya ini untuk mengekstrak mechlink mekanitor itu bagi keperluanmu sendiri.</AncientComplex_Mechanitor.description>
+  <!-- EN: Menyelidiki {0}. -->
+  <AncientComplex_Mechanitor.approachingReportString>Menyelidiki {0}.</AncientComplex_Mechanitor.approachingReportString>
+  <!-- EN: Selidiki {0} -->
+  <AncientComplex_Mechanitor.approachOrderString>Selidiki {0}</AncientComplex_Mechanitor.approachOrderString>
+</LanguageData>

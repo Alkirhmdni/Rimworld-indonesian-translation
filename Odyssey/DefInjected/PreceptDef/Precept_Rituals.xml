@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!-- EN: peluncuran gravitasi -->
+  <GravshipLaunch.label>peluncuran gravitasi</GravshipLaunch.label>
+  <!-- EN: Bepergian ke tujuan terpencil menggunakan gravship kamu. Kecuali kamu membuat grav jangkar, peta kamu saat ini dan apa pun yang tidak ada di substruktur gravship akan hilang secara permanen. kamu tidak akan bisa kembali. -->
+  <GravshipLaunch.description>Bepergian ke tujuan terpencil menggunakan gravship kamu. Kecuali kamu membuat grav jangkar, peta kamu saat ini dan apa pun yang tidak ada di substruktur gravship akan hilang secara permanen. kamu tidak akan bisa kembali.</GravshipLaunch.description>
+</LanguageData>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!-- EN: Tangkap ikan di zona pemancingan. -->
+  <Fishing.description>Tangkap ikan di zona pemancingan.</Fishing.description>
+  <!-- EN: penangkapan ikan -->
+  <Fishing.gerundLabel>penangkapan ikan</Fishing.gerundLabel>
+  <!-- EN: ikan -->
+  <Fishing.labelShort>ikan</Fishing.labelShort>
+  <!-- EN: Nelayan -->
+  <Fishing.pawnLabel>Nelayan</Fishing.pawnLabel>
+  <!-- EN: memancing di -->
+  <Fishing.verb>memancing di</Fishing.verb>
+</LanguageData>

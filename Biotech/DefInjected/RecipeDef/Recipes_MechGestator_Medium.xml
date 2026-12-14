@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!-- EN: tumbuhkan centipede blaster -->
+  <CentipedeBlaster.label>tumbuhkan centipede blaster</CentipedeBlaster.label>
+  <!-- EN: Tumbuhkan mek centipede bersenjata blaster daya berat. -->
+  <CentipedeBlaster.description>Tumbuhkan mek centipede bersenjata blaster daya berat.</CentipedeBlaster.description>
+  <!-- EN: Menumbuhkan mek. -->
+  <CentipedeBlaster.jobString>Menumbuhkan mek.</CentipedeBlaster.jobString>
+  <!-- EN: tumbuhkan lancer -->
+  <Lancer.label>tumbuhkan lancer</Lancer.label>
+  <!-- EN: Tumbuhkan mekanoid lancer. -->
+  <Lancer.description>Tumbuhkan mekanoid lancer.</Lancer.description>
+  <!-- EN: Menumbuhkan mek. -->
+  <Lancer.jobString>Menumbuhkan mek.</Lancer.jobString>
+  <!-- EN: tumbuhkan legioner -->
+  <Legionary.label>tumbuhkan legioner</Legionary.label>
+  <!-- EN: Tumbuhkan mekanoid legioner. -->
+  <Legionary.description>Tumbuhkan mekanoid legioner.</Legionary.description>
+  <!-- EN: Menumbuhkan mek. -->
+  <Legionary.jobString>Menumbuhkan mek.</Legionary.jobString>
+  <!-- EN: tumbuhkan pikeman -->
+  <Pikeman.label>tumbuhkan pikeman</Pikeman.label>
+  <!-- EN: Tumbuhkan mekanoid pikeman. -->
+  <Pikeman.description>Tumbuhkan mekanoid pikeman.</Pikeman.description>
+  <!-- EN: Menumbuhkan mek. -->
+  <Pikeman.jobString>Menumbuhkan mek.</Pikeman.jobString>
+  <!-- EN: tumbuhkan pembakar -->
+  <Scorcher.label>tumbuhkan pembakar</Scorcher.label>
+  <!-- EN: Tumbuhkan mekanoid pembakar. -->
+  <Scorcher.description>Tumbuhkan mekanoid pembakar.</Scorcher.description>
+  <!-- EN: Menumbuhkan mek. -->
+  <Scorcher.jobString>Menumbuhkan mek.</Scorcher.jobString>
+  <!-- EN: tumbuhkan scyther -->
+  <Scyther.label>tumbuhkan scyther</Scyther.label>
+  <!-- EN: Tumbuhkan mekanoid scyther. -->
+  <Scyther.description>Tumbuhkan mekanoid scyther.</Scyther.description>
+  <!-- EN: Menumbuhkan mek. -->
+  <Scyther.jobString>Menumbuhkan mek.</Scyther.jobString>
+  <!-- EN: tumbuhkan tesseron -->
+  <Tesseron.label>tumbuhkan tesseron</Tesseron.label>
+  <!-- EN: Tumbuhkan mekanoid tesseron. -->
+  <Tesseron.description>Tumbuhkan mekanoid tesseron.</Tesseron.description>
+  <!-- EN: Menumbuhkan mek. -->
+  <Tesseron.jobString>Menumbuhkan mek.</Tesseron.jobString>
+</LanguageData>

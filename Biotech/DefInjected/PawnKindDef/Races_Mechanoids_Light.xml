@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!-- EN: tangan tani -->
+  <Mech_Agrihand.label>tangan tani</Mech_Agrihand.label>
+  <!-- EN: penyapu -->
+  <Mech_Cleansweeper.label>penyapu</Mech_Cleansweeper.label>
+  <!-- EN: konstruktor -->
+  <Mech_Constructoid.label>konstruktor</Mech_Constructoid.label>
+  <!-- EN: fabrikator -->
+  <Mech_Fabricor.label>fabrikator</Mech_Fabricor.label>
+  <!-- EN: pengangkat -->
+  <Mech_Lifter.label>pengangkat</Mech_Lifter.label>
+  <!-- EN: paramedis -->
+  <Mech_Paramedic.label>paramedis</Mech_Paramedic.label>
+  <!-- EN: landak perang -->
+  <Mech_WarUrchin.label>landak perang</Mech_WarUrchin.label>
+  <!-- EN: urchin perang -->
+  <Mech_WarUrchin.labelPlural>urchin perang</Mech_WarUrchin.labelPlural>
+</LanguageData>

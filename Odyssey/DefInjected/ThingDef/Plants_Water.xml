@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!-- EN: rumput gajah -->
+  <Plant_Bulrush.label>rumput gajah</Plant_Bulrush.label>
+  <!-- EN: Tumbuhan yang biasa ditemukan di rawa-rawa, dikenali dari bagian atasnya yang berbentuk cerutu berwarna coklat. -->
+  <Plant_Bulrush.description>Tumbuhan yang biasa ditemukan di rawa-rawa, dikenali dari bagian atasnya yang berbentuk cerutu berwarna coklat.</Plant_Bulrush.description>
+  <!-- EN: daun teratai -->
+  <Plant_LilyPad.label>daun teratai</Plant_LilyPad.label>
+  <!-- EN: Tumbuhan air dengan daun terapung yang lebar. -->
+  <Plant_LilyPad.description>Tumbuhan air dengan daun terapung yang lebar.</Plant_LilyPad.description>
+  <!-- EN: teratai -->
+  <Plant_Lotus.label>teratai</Plant_Lotus.label>
+  <!-- EN: Tanaman air yang terkenal dengan bunganya yang harum. -->
+  <Plant_Lotus.description>Tanaman air yang terkenal dengan bunganya yang harum.</Plant_Lotus.description>
+  <!-- EN: alang-alang -->
+  <Plant_Reeds.label>alang-alang</Plant_Reeds.label>
+  <!-- EN: Tanaman tinggi ramping yang tumbuh di air. -->
+  <Plant_Reeds.description>Tanaman tinggi ramping yang tumbuh di air.</Plant_Reeds.description>
+</LanguageData>

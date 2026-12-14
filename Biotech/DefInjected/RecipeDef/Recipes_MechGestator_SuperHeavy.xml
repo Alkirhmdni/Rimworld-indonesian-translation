@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!-- EN: tumbuhkan senturion -->
+  <Centurion.label>tumbuhkan senturion</Centurion.label>
+  <!-- EN: Tumbuhkan mekanoid senturion. -->
+  <Centurion.description>Tumbuhkan mekanoid senturion.</Centurion.description>
+  <!-- EN: Menumbuhkan mek. -->
+  <Centurion.jobString>Menumbuhkan mek.</Centurion.jobString>
+  <!-- EN: tumbuhkan ratu perang -->
+  <Warqueen.label>tumbuhkan ratu perang</Warqueen.label>
+  <!-- EN: Tumbuhkan mekanoid ratu perang. -->
+  <Warqueen.description>Tumbuhkan mekanoid ratu perang.</Warqueen.description>
+  <!-- EN: Menumbuhkan mek. -->
+  <Warqueen.jobString>Menumbuhkan mek.</Warqueen.jobString>
+</LanguageData>

@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!-- EN: mual parah -->
+  <GravNausea.label>mual parah</GravNausea.label>
+  <!-- EN: Mual hebat yang disebabkan oleh percepatan atau perlambatan gravitasi secara tiba-tiba. -->
+  <GravNausea.description>Mual hebat yang disebabkan oleh percepatan atau perlambatan gravitasi secara tiba-tiba.</GravNausea.description>
+  <!-- EN: suara gemuruh -->
+  <ThrumboRoar.label>suara gemuruh</ThrumboRoar.label>
+  <!-- EN: Makhluk ini terguncang oleh auman thrumbo yang dahsyat. -->
+  <ThrumboRoar.description>Makhluk ini terguncang oleh auman thrumbo yang dahsyat.</ThrumboRoar.description>
+  <!-- EN: paparan vakum -->
+  <VacuumExposure.label>paparan vakum</VacuumExposure.label>
+  <!-- EN: Makhluk ini menderita berbagai dampak negatif akibat paparan ruang hampa, termasuk hipoksia dan penyakit dekompresi. Mereka akan segera mati kecuali mereka dapat mencapai area bertekanan. -->
+  <VacuumExposure.description>Makhluk ini menderita berbagai dampak negatif akibat paparan ruang hampa, termasuk hipoksia dan penyakit dekompresi. Mereka akan segera mati kecuali mereka dapat mencapai area bertekanan.</VacuumExposure.description>
+  <!-- EN: awal -->
+  <VacuumExposure.stages.initial-0.label>awal</VacuumExposure.stages.initial-0.label>
+  <!-- EN: awal -->
+  <VacuumExposure.stages.initial-1.label>awal</VacuumExposure.stages.initial-1.label>
+  <!-- EN: lembut -->
+  <VacuumExposure.stages.mild.label>lembut</VacuumExposure.stages.mild.label>
+  <!-- EN: sedang -->
+  <VacuumExposure.stages.moderate.label>sedang</VacuumExposure.stages.moderate.label>
+  <!-- EN: ekstrim -->
+  <VacuumExposure.stages.extreme.label>ekstrim</VacuumExposure.stages.extreme.label>
+  <!-- EN: abu vulkanik -->
+  <VolcanicAsh.label>abu vulkanik</VolcanicAsh.label>
+  <!-- EN: Abu dari letusan gunung berapi. -->
+  <VolcanicAsh.description>Abu dari letusan gunung berapi.</VolcanicAsh.description>
+  <!-- EN: terompet perang -->
+  <WarTrumpet.label>terompet perang</WarTrumpet.label>
+  <!-- EN: Makhluk ini tergoncang oleh sangkakala yang dahsyat dari seekor binatang yang perkasa. -->
+  <WarTrumpet.description>Makhluk ini tergoncang oleh sangkakala yang dahsyat dari seekor binatang yang perkasa.</WarTrumpet.description>
+</LanguageData>

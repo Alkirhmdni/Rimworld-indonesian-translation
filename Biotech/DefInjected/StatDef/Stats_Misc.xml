@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!-- EN: jumlah pemasangan maksimum -->
+  <MaxInstallCount.label>jumlah pemasangan maksimum</MaxInstallCount.label>
+  <!-- EN: Berapa kali ini dapat dipasang. Setiap pemasangan tambahan meningkatkan atau memutakhirkan efek dasar. -->
+  <MaxInstallCount.description>Berapa kali ini dapat dipasang. Setiap pemasangan tambahan meningkatkan atau memutakhirkan efek dasar.</MaxInstallCount.description>
+</LanguageData>

@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!-- EN: sasaran serangan -->
+  <AttackTarget.label>sasaran serangan</AttackTarget.label>
+  <!-- EN: Perintahkan hewan untuk menyerang target tertentu. -->
+  <AttackTarget.description>Perintahkan hewan untuk menyerang target tertentu.</AttackTarget.description>
+  <!-- EN: kenyamanan -->
+  <Comfort.label>kenyamanan</Comfort.label>
+  <!-- EN: Hewan itu akan lebih mendukung secara emosional. Ini akan lebih sering terjadi, dan membuat penjajah kamu lebih bahagia ketika melakukannya. -->
+  <Comfort.description>Hewan itu akan lebih mendukung secara emosional. Ini akan lebih sering terjadi, dan membuat penjajah kamu lebih bahagia ketika melakukannya.</Comfort.description>
+  <!-- EN: menggali -->
+  <Dig.label>menggali</Dig.label>
+  <!-- EN: Hewan itu akan menambang batu yang diperuntukkan bagi penambangan. Hewan umumnya lambat dan tidak efisien dalam menambang. -->
+  <Dig.description>Hewan itu akan menambang batu yang diperuntukkan bagi penambangan. Hewan umumnya lambat dan tidak efisien dalam menambang.</Dig.description>
+  <!-- EN: muntahan telur -->
+  <EggSpew.label>muntahan telur</EggSpew.label>
+  <!-- EN: Perintahkan ratu untuk meluncurkan kantung telur dan semprotan lumpur asam ke area target. Setelah dilatih, ratu hanya akan menghasilkan telur jika diperintahkan. -->
+  <EggSpew.description>Perintahkan ratu untuk meluncurkan kantung telur dan semprotan lumpur asam ke area target. Setelah dilatih, ratu hanya akan menghasilkan telur jika diperintahkan.</EggSpew.description>
+  <!-- EN: makanan ternak -->
+  <Forage.label>makanan ternak</Forage.label>
+  <!-- EN: Hewan itu kadang-kadang menemukan buah beri, jamur, atau makanan. Hewan akan menemukan lebih banyak makanan di bioma dengan kemampuan mencari makan yang lebih tinggi. Mencari makan hanya dapat dilakukan pada lahan yang subur. -->
+  <Forage.description>Hewan itu kadang-kadang menemukan buah beri, jamur, atau makanan. Hewan akan menemukan lebih banyak makanan di bioma dengan kemampuan mencari makan yang lebih tinggi. Mencari makan hanya dapat dilakukan pada lahan yang subur.</Forage.description>
+  <!-- EN: semburan lumpur -->
+  <SludgeSpew.label>semburan lumpur</SludgeSpew.label>
+  <!-- EN: Perintahkan larva untuk menyemprotkan lumpur asam ke seluruh area target. Setelah dilatih, larva hanya akan memuntahkan lumpur jika diperintah. -->
+  <SludgeSpew.description>Perintahkan larva untuk menyemprotkan lumpur asam ke seluruh area target. Setelah dilatih, larva hanya akan memuntahkan lumpur jika diperintah.</SludgeSpew.description>
+  <!-- EN: raungan teror -->
+  <TerrorRoar.label>raungan teror</TerrorRoar.label>
+  <!-- EN: Perintahkan alpha thrumbo untuk mengeluarkan suara gemuruh yang memekakkan telinga. Hal ini berpeluang membuat manusia dan hewan yang berada di dekatnya lari ketakutan. -->
+  <TerrorRoar.description>Perintahkan alpha thrumbo untuk mengeluarkan suara gemuruh yang memekakkan telinga. Hal ini berpeluang membuat manusia dan hewan yang berada di dekatnya lari ketakutan.</TerrorRoar.description>
+  <!-- EN: suara gemuruh -->
+  <ThrumboRoar.label>suara gemuruh</ThrumboRoar.label>
+  <!-- EN: Perintahkan thrumbo untuk mengeluarkan suara gemuruh yang memekakkan telinga. Hal ini berpeluang menyebabkan manusia dan hewan yang bermusuhan gemetar ketakutan, mengurangi kecepatan gerakan dan manipulasi mereka. -->
+  <ThrumboRoar.description>Perintahkan thrumbo untuk mengeluarkan suara gemuruh yang memekakkan telinga. Hal ini berpeluang menyebabkan manusia dan hewan yang bermusuhan gemetar ketakutan, mengurangi kecepatan gerakan dan manipulasi mereka.</ThrumboRoar.description>
+  <!-- EN: terompet perang -->
+  <WarTrumpet.label>terompet perang</WarTrumpet.label>
+  <!-- EN: Perintahkan hewan tersebut untuk mengeluarkan auman yang kuat. Hal ini berpeluang menyebabkan manusia dan hewan yang bermusuhan gemetar ketakutan, mengurangi kecepatan gerakan dan manipulasi mereka. -->
+  <WarTrumpet.description>Perintahkan hewan tersebut untuk mengeluarkan auman yang kuat. Hal ini berpeluang menyebabkan manusia dan hewan yang bermusuhan gemetar ketakutan, mengurangi kecepatan gerakan dan manipulasi mereka.</WarTrumpet.description>
+</LanguageData>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!-- EN: toksalop -->
+  <Toxalope.label>toksalop</Toxalope.label>
+  <!-- EN: anak toksalop -->
+  <Toxalope.lifeStages.toxalope_calf.label>anak toksalop</Toxalope.lifeStages.toxalope_calf.label>
+  <!-- EN: anak toksalop -->
+  <Toxalope.lifeStages.toxalope_calf.labelPlural>anak toksalop</Toxalope.lifeStages.toxalope_calf.labelPlural>
+  <!-- EN: tikus limbah -->
+  <WasteRat.label>tikus limbah</WasteRat.label>
+</LanguageData>

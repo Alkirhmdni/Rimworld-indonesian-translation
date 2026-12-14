@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!-- EN: megastruktur kuno -->
+  <AncientMegastructure.label>megastruktur kuno</AncientMegastructure.label>
+  <!-- EN: lava yang didinginkan -->
+  <CooledLava.label>lava yang didinginkan</CooledLava.label>
+  <!-- EN: dasar danau yang kering -->
+  <DryLakeBed.label>dasar danau yang kering</DryLakeBed.label>
+  <!-- EN: pasir -->
+  <DryLakeBed.tools.sand.label>pasir</DryLakeBed.tools.sand.label>
+  <!-- EN: tanah -->
+  <GlowforestSoil.label>tanah</GlowforestSoil.label>
+  <!-- EN: kotoran -->
+  <GlowforestSoil.tools.dirt.label>kotoran</GlowforestSoil.tools.dirt.label>
+  <!-- EN: tanah -->
+  <GrasslandSoil.label>tanah</GrasslandSoil.label>
+  <!-- EN: kotoran -->
+  <GrasslandSoil.tools.dirt.label>kotoran</GrasslandSoil.tools.dirt.label>
+  <!-- EN: lahar yang dalam -->
+  <LavaDeep.label>lahar yang dalam</LavaDeep.label>
+  <!-- EN: ruang angkasa -->
+  <Space.label>ruang angkasa</Space.label>
+  <!-- EN: batuan vulkanik -->
+  <VolcanicRock.label>batuan vulkanik</VolcanicRock.label>
+  <!-- EN: batuan vulkanik halus -->
+  <VolcanicRock_Smooth.label>batuan vulkanik halus</VolcanicRock_Smooth.label>
+</LanguageData>

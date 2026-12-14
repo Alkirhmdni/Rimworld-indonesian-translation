@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!-- EN: Bayi selalu sehat -->
+  <Difficulty_BabiesAreHealthy_Label>Bayi selalu sehat</Difficulty_BabiesAreHealthy_Label>
+  <!-- EN: Bayi manusia selalu lahir sehat. Ibu tidak bisa meninggal saat melahirkan atau mengalami keguguran. -->
+  <Difficulty_BabiesAreHealthy_Info>Bayi manusia selalu lahir sehat. Ibu tidak bisa meninggal saat melahirkan atau mengalami keguguran.</Difficulty_BabiesAreHealthy_Info>
+  <!-- EN: Nonaktifkan anak -->
+  <Difficulty_NoBabiesOrChildren_Label>Nonaktifkan anak</Difficulty_NoBabiesOrChildren_Label>
+  <!-- EN: Manusia tidak dapat hamil. Bayi dan anak manusia tidak akan pernah muncul kecuali kamu memilih mereka sebagai kolonis awal. -->
+  <Difficulty_NoBabiesOrChildren_Info>Manusia tidak dapat hamil. Bayi dan anak manusia tidak akan pernah muncul kecuali kamu memilih mereka sebagai kolonis awal.</Difficulty_NoBabiesOrChildren_Info>
+  <!-- EN: Laju penuaan anak -->
+  <Difficulty_ChildAgingRate_Label>Laju penuaan anak</Difficulty_ChildAgingRate_Label>
+  <!-- EN: Atur laju penuaan bayi dan anak. Antara usia 11 dan 20, laju penuaan anak akan bertransisi mulus ke laju penuaan dewasa. -->
+  <Difficulty_ChildAgingRate_Info>Atur laju penuaan bayi dan anak. Antara usia 11 dan 20, laju penuaan anak akan bertransisi mulus ke laju penuaan dewasa.</Difficulty_ChildAgingRate_Info>
+  <!-- EN: Laju penuaan dewasa -->
+  <Difficulty_AdultAgingRate_Label>Laju penuaan dewasa</Difficulty_AdultAgingRate_Label>
+  <!-- EN: Atur laju penuaan orang dewasa. -->
+  <Difficulty_AdultAgingRate_Info>Atur laju penuaan orang dewasa.</Difficulty_AdultAgingRate_Info>
+  <!-- EN: Infestasi kepompong paket limbah -->
+  <Difficulty_WastepackInfestationChanceFactor_Label>Infestasi kepompong paket limbah</Difficulty_WastepackInfestationChanceFactor_Label>
+  <!-- EN: Atur peluang paket limbah yang terurai memicu kedatangan kepompong serangga. -->
+  <Difficulty_WastepackInfestationChanceFactor_Info>Atur peluang paket limbah yang terurai memicu kedatangan kepompong serangga.</Difficulty_WastepackInfestationChanceFactor_Info>
+  <!-- EN: Penyerbu anak -->
+  <Difficulty_ChildRaidersAllowed_Label>Penyerbu anak</Difficulty_ChildRaidersAllowed_Label>
+  <!-- EN: Serangan bermusuhan terkadang menyertakan anak-anak. -->
+  <Difficulty_ChildRaidersAllowed_Info>Serangan bermusuhan terkadang menyertakan anak-anak.</Difficulty_ChildRaidersAllowed_Info>
+  <!-- EN: Dinonaktifkan karena pengaturan lain mencegah kelahiran manusia. -->
+  <BabiesAreHealthyDisableReason>Dinonaktifkan karena pengaturan lain mencegah kelahiran manusia.</BabiesAreHealthyDisableReason>
+  <!-- EN: Anak -->
+  <DifficultyChildrenSection>Anak</DifficultyChildrenSection>
+  <!-- EN: Polusi -->
+  <PlanetPollution>Polusi</PlanetPollution>
+</LanguageData>

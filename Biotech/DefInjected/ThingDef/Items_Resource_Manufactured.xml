@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!-- EN: selongsong gas toksik -->
+  <Bullet_Shell_Tox.label>selongsong gas toksik</Bullet_Shell_Tox.label>
+  <!-- EN: serum kapasitas deathrest -->
+  <DeathrestCapacitySerum.label>serum kapasitas deathrest</DeathrestCapacitySerum.label>
+  <!-- EN: Serum yang secara permanen menambah jumlah gedung deathrest yang dapat dihubungkan seseorang saat menjalani deathrest.\n\nSerum ini hanya dapat diminum oleh individu yang memiliki gen deathrest. -->
+  <DeathrestCapacitySerum.description>Serum yang secara permanen menambah jumlah gedung deathrest yang dapat dihubungkan seseorang saat menjalani deathrest.\n\nSerum ini hanya dapat diminum oleh individu yang memiliki gen deathrest.</DeathrestCapacitySerum.description>
+  <!-- EN: minum {0_label} -->
+  <DeathrestCapacitySerum.comps.CompUsable.useLabel>minum {0_label}</DeathrestCapacitySerum.comps.CompUsable.useLabel>
+  <!-- EN: chip struktur nano -->
+  <NanostructuringChip.label>chip struktur nano</NanostructuringChip.label>
+  <!-- EN: Organ mikro mekanoid yang merestrukturisasi molekul. Benda ini diperlukan untuk membuat beberapa mekanoid dan perlengkapan canggih.\n\nMekanitor dapat mempelajari chip ini untuk membuka penelitian teknologi mek tingkat lebih tinggi. -->
+  <NanostructuringChip.description>Organ mikro mekanoid yang merestrukturisasi molekul. Benda ini diperlukan untuk membuat beberapa mekanoid dan perlengkapan canggih.\n\nMekanitor dapat mempelajari chip ini untuk membuka penelitian teknologi mek tingkat lebih tinggi.</NanostructuringChip.description>
+  <!-- EN: Analisis chip struktur nano. -->
+  <NanostructuringChip.comps.CompAnalyzableUnlockResearch.activateDescString>Analisis chip struktur nano.</NanostructuringChip.comps.CompAnalyzableUnlockResearch.activateDescString>
+  <!-- EN: analisis... -->
+  <NanostructuringChip.comps.CompAnalyzableUnlockResearch.activateLabelString>analisis...</NanostructuringChip.comps.CompAnalyzableUnlockResearch.activateLabelString>
+  <!-- EN: Dengan mempelajari chip struktur nano, {PAWN_labelShort} memperoleh wawasan yang dibutuhkan untuk proyek penelitian {RESEARCH}.\n\nPenelitimu kini dapat menggunakan meja penelitian untuk mulai meneliti cara menggunakan teknologi tersebut. -->
+  <NanostructuringChip.comps.CompAnalyzableUnlockResearch.completedLetter>Dengan mempelajari chip struktur nano, {PAWN_labelShort} memperoleh wawasan yang dibutuhkan untuk proyek penelitian {RESEARCH}.\n\nPenelitimu kini dapat menggunakan meja penelitian untuk mulai meneliti cara menggunakan teknologi tersebut.</NanostructuringChip.comps.CompAnalyzableUnlockResearch.completedLetter>
+  <!-- EN: chip struktur nano dipelajari: {RESEARCH} terbuka -->
+  <NanostructuringChip.comps.CompAnalyzableUnlockResearch.completedLetterLabel>chip struktur nano dipelajari: {RESEARCH} terbuka</NanostructuringChip.comps.CompAnalyzableUnlockResearch.completedLetterLabel>
+  <!-- EN: Pilih siapa yang akan menganalisis ini -->
+  <NanostructuringChip.comps.CompAnalyzableUnlockResearch.guiLabelString>Pilih siapa yang akan menganalisis ini</NanostructuringChip.comps.CompAnalyzableUnlockResearch.guiLabelString>
+  <!-- EN: Dapat dianalisis oleh kolonis. -->
+  <NanostructuringChip.comps.CompAnalyzableUnlockResearch.inspectString>Dapat dianalisis oleh kolonis.</NanostructuringChip.comps.CompAnalyzableUnlockResearch.inspectString>
+  <!-- EN: Menganalisis chip struktur nano -->
+  <NanostructuringChip.comps.CompAnalyzableUnlockResearch.jobString>Menganalisis chip struktur nano</NanostructuringChip.comps.CompAnalyzableUnlockResearch.jobString>
+  <!-- EN: chip Powerfocus -->
+  <PowerfocusChip.label>chip Powerfocus</PowerfocusChip.label>
+  <!-- EN: Organ mikro mekanoid pemfokus energi. Benda ini diperlukan untuk membuat jenis mekanoid dan perlengkapan canggih tertentu.\n\nMekanitor dapat mempelajari chip ini untuk membuka penelitian teknologi mek tingkat lebih tinggi. -->
+  <PowerfocusChip.description>Organ mikro mekanoid pemfokus energi. Benda ini diperlukan untuk membuat jenis mekanoid dan perlengkapan canggih tertentu.\n\nMekanitor dapat mempelajari chip ini untuk membuka penelitian teknologi mek tingkat lebih tinggi.</PowerfocusChip.description>
+  <!-- EN: Analisis chip Powerfocus. -->
+  <PowerfocusChip.comps.CompAnalyzableUnlockResearch.activateDescString>Analisis chip Powerfocus.</PowerfocusChip.comps.CompAnalyzableUnlockResearch.activateDescString>
+  <!-- EN: analisis... -->
+  <PowerfocusChip.comps.CompAnalyzableUnlockResearch.activateLabelString>analisis...</PowerfocusChip.comps.CompAnalyzableUnlockResearch.activateLabelString>
+  <!-- EN: Dengan mempelajari chip Powerfocus, {PAWN_labelShort} memperoleh wawasan yang dibutuhkan untuk proyek penelitian {RESEARCH}.\n\nPenelitimu kini dapat menggunakan meja penelitian untuk mulai meneliti cara menggunakan teknologi tersebut. -->
+  <PowerfocusChip.comps.CompAnalyzableUnlockResearch.completedLetter>Dengan mempelajari chip Powerfocus, {PAWN_labelShort} memperoleh wawasan yang dibutuhkan untuk proyek penelitian {RESEARCH}.\n\nPenelitimu kini dapat menggunakan meja penelitian untuk mulai meneliti cara menggunakan teknologi tersebut.</PowerfocusChip.comps.CompAnalyzableUnlockResearch.completedLetter>
+  <!-- EN: chip Powerfocus dipelajari: {RESEARCH} terbuka -->
+  <PowerfocusChip.comps.CompAnalyzableUnlockResearch.completedLetterLabel>chip Powerfocus dipelajari: {RESEARCH} terbuka</PowerfocusChip.comps.CompAnalyzableUnlockResearch.completedLetterLabel>
+  <!-- EN: Pilih siapa yang akan menganalisis ini -->
+  <PowerfocusChip.comps.CompAnalyzableUnlockResearch.guiLabelString>Pilih siapa yang akan menganalisis ini</PowerfocusChip.comps.CompAnalyzableUnlockResearch.guiLabelString>
+  <!-- EN: Dapat dianalisis oleh kolonis. -->
+  <PowerfocusChip.comps.CompAnalyzableUnlockResearch.inspectString>Dapat dianalisis oleh kolonis.</PowerfocusChip.comps.CompAnalyzableUnlockResearch.inspectString>
+  <!-- EN: Menganalisis chip Powerfocus -->
+  <PowerfocusChip.comps.CompAnalyzableUnlockResearch.jobString>Menganalisis chip Powerfocus</PowerfocusChip.comps.CompAnalyzableUnlockResearch.jobString>
+  <!-- EN: selongsong gas toksik -->
+  <Shell_Toxic.label>selongsong gas toksik</Shell_Toxic.label>
+  <!-- EN: Selongsong artileri yang berisi reagen penghasil gas toksik mematikan saat dicampur. Setelah ditembakkan, selongsong akan menancap di tanah dan melepaskan gas toksik selama beberapa waktu sebelum habis.\n\nGas toksik membakar paru-paru dan mata, menyebabkan sesak napas sementara dan penglihatan berkurang. Paparan berkelanjutan menyebabkan penumpukan toksin yang dapat mematikan. -->
+  <Shell_Toxic.description>Selongsong artileri yang berisi reagen penghasil gas toksik mematikan saat dicampur. Setelah ditembakkan, selongsong akan menancap di tanah dan melepaskan gas toksik selama beberapa waktu sebelum habis.\n\nGas toksik membakar paru-paru dan mata, menyebabkan sesak napas sementara dan penglihatan berkurang. Paparan berkelanjutan menyebabkan penumpukan toksin yang dapat mematikan.</Shell_Toxic.description>
+  <!-- EN: selongsong gas toksik -->
+  <Shell_Toxic_Releasing.label>selongsong gas toksik</Shell_Toxic_Releasing.label>
+  <!-- EN: selongsong gas toksik -->
+  <Shell_Toxic_Releasing_Water.label>selongsong gas toksik</Shell_Toxic_Releasing_Water.label>
+  <!-- EN: chip sinyal -->
+  <SignalChip.label>chip sinyal</SignalChip.label>
+  <!-- EN: Organ mikro penyelaras pita mekanoid. Benda ini diperlukan untuk membuat jenis mekanoid dan perlengkapan canggih tertentu.\n\nMekanitor dapat mempelajari chip ini untuk membuka penelitian teknologi mek tingkat lebih tinggi. -->
+  <SignalChip.description>Organ mikro penyelaras pita mekanoid. Benda ini diperlukan untuk membuat jenis mekanoid dan perlengkapan canggih tertentu.\n\nMekanitor dapat mempelajari chip ini untuk membuka penelitian teknologi mek tingkat lebih tinggi.</SignalChip.description>
+  <!-- EN: Analisis chip sinyal. -->
+  <SignalChip.comps.CompAnalyzableUnlockResearch.activateDescString>Analisis chip sinyal.</SignalChip.comps.CompAnalyzableUnlockResearch.activateDescString>
+  <!-- EN: analisis... -->
+  <SignalChip.comps.CompAnalyzableUnlockResearch.activateLabelString>analisis...</SignalChip.comps.CompAnalyzableUnlockResearch.activateLabelString>
+  <!-- EN: Dengan mempelajari chip sinyal, {PAWN_labelShort} memperoleh wawasan yang dibutuhkan untuk proyek penelitian {RESEARCH}.\n\nPenelitimu kini dapat menggunakan meja penelitian untuk mulai meneliti cara menggunakan teknologi tersebut. -->
+  <SignalChip.comps.CompAnalyzableUnlockResearch.completedLetter>Dengan mempelajari chip sinyal, {PAWN_labelShort} memperoleh wawasan yang dibutuhkan untuk proyek penelitian {RESEARCH}.\n\nPenelitimu kini dapat menggunakan meja penelitian untuk mulai meneliti cara menggunakan teknologi tersebut.</SignalChip.comps.CompAnalyzableUnlockResearch.completedLetter>
+  <!-- EN: chip sinyal dipelajari: {RESEARCH} terbuka -->
+  <SignalChip.comps.CompAnalyzableUnlockResearch.completedLetterLabel>chip sinyal dipelajari: {RESEARCH} terbuka</SignalChip.comps.CompAnalyzableUnlockResearch.completedLetterLabel>
+  <!-- EN: Pilih siapa yang akan menganalisis ini -->
+  <SignalChip.comps.CompAnalyzableUnlockResearch.guiLabelString>Pilih siapa yang akan menganalisis ini</SignalChip.comps.CompAnalyzableUnlockResearch.guiLabelString>
+  <!-- EN: Dapat dianalisis oleh kolonis. -->
+  <SignalChip.comps.CompAnalyzableUnlockResearch.inspectString>Dapat dianalisis oleh kolonis.</SignalChip.comps.CompAnalyzableUnlockResearch.inspectString>
+  <!-- EN: Menganalisis chip sinyal -->
+  <SignalChip.comps.CompAnalyzableUnlockResearch.jobString>Menganalisis chip sinyal</SignalChip.comps.CompAnalyzableUnlockResearch.jobString>
+  <!-- EN: subcore dasar -->
+  <SubcoreBasic.label>subcore dasar</SubcoreBasic.label>
+  <!-- EN: Otak mekanoid sesederhana mungkin: unit substrat psikodinamis kecil yang menampung subpersona sederhana. Karena hanya subcore tingkat dasar, benda ini hanya dapat menjalankan mekanoid paling sederhana.\n\nSeperti semua subcore mekanoid, subcore ini berisi subpersona dengan kehadiran psikis, meskipun sangat samar. -->
+  <SubcoreBasic.description>Otak mekanoid sesederhana mungkin: unit substrat psikodinamis kecil yang menampung subpersona sederhana. Karena hanya subcore tingkat dasar, benda ini hanya dapat menjalankan mekanoid paling sederhana.\n\nSeperti semua subcore mekanoid, subcore ini berisi subpersona dengan kehadiran psikis, meskipun sangat samar.</SubcoreBasic.description>
+  <!-- EN: subcore tinggi -->
+  <SubcoreHigh.label>subcore tinggi</SubcoreHigh.label>
+  <!-- EN: Otak mekanoid tingkat tinggi berupa unit substrat psikodinamis yang mendukung subpersona canggih. Subcore tingkat terkuat ini dapat menyalakan mekanoid ultra berat yang kompleks.\n\nSubpersona di dalamnya hampir serumit manusia hidup, meskipun sifatnya sangat berbeda. Seperti pikiran lain, subpersona ini memiliki kehadiran psikis yang jelas.\n\nSubcore ini hanya dapat dibuat dengan mentransfer pola secara utuh dari pikiran canggih lain. Tanpa fasilitas besar, satu-satunya cara melakukannya adalah memindai otak orang hidup dengan ripscanner, yang akan membunuhnya. -->
+  <SubcoreHigh.description>Otak mekanoid tingkat tinggi berupa unit substrat psikodinamis yang mendukung subpersona canggih. Subcore tingkat terkuat ini dapat menyalakan mekanoid ultra berat yang kompleks.\n\nSubpersona di dalamnya hampir serumit manusia hidup, meskipun sifatnya sangat berbeda. Seperti pikiran lain, subpersona ini memiliki kehadiran psikis yang jelas.\n\nSubcore ini hanya dapat dibuat dengan mentransfer pola secara utuh dari pikiran canggih lain. Tanpa fasilitas besar, satu-satunya cara melakukannya adalah memindai otak orang hidup dengan ripscanner, yang akan membunuhnya.</SubcoreHigh.description>
+  <!-- EN: subcore standar -->
+  <SubcoreRegular.label>subcore standar</SubcoreRegular.label>
+  <!-- EN: Otak mekanoid tingkat standar berupa unit substrat psikodinamis yang mendukung subpersona berpikir. Subcore ini cukup kuat untuk menjalankan mekanoid tingkat standar.\n\nMekanoid lebih dari sekadar robot, begitu pula subcore ini lebih dari komputer silikon. Subpersona yang berpikir dan memiliki kehadiran psikis membuatnya lebih mudah beradaptasi daripada sistem silikon. Namun, pola subcore ini hanya dapat dibuat melalui transfer analog dari pikiran lain yang mampu berpikir. -->
+  <SubcoreRegular.description>Otak mekanoid tingkat standar berupa unit substrat psikodinamis yang mendukung subpersona berpikir. Subcore ini cukup kuat untuk menjalankan mekanoid tingkat standar.\n\nMekanoid lebih dari sekadar robot, begitu pula subcore ini lebih dari komputer silikon. Subpersona yang berpikir dan memiliki kehadiran psikis membuatnya lebih mudah beradaptasi daripada sistem silikon. Namun, pola subcore ini hanya dapat dibuat melalui transfer analog dari pikiran lain yang mampu berpikir.</SubcoreRegular.description>
+  <!-- EN: paket limbah beracun -->
+  <Wastepack.label>paket limbah beracun</Wastepack.label>
+  <!-- EN: Paket limbah beracun yang dipadatkan dan perlahan akan terurai jika tidak dibekukan. Permukaannya disegel panas agar aman diangkut. Paket limbah akan mencemari medan di sekitarnya jika terurai, rusak, atau dihancurkan.\n\nPaket limbah beracun mudah terbakar. Jika dibakar atau rusak, paket ini akan melepaskan gas toksik. -->
+  <Wastepack.description>Paket limbah beracun yang dipadatkan dan perlahan akan terurai jika tidak dibekukan. Permukaannya disegel panas agar aman diangkut. Paket limbah akan mencemari medan di sekitarnya jika terurai, rusak, atau dihancurkan.\n\nPaket limbah beracun mudah terbakar. Jika dibakar atau rusak, paket ini akan melepaskan gas toksik.</Wastepack.description>
+</LanguageData>

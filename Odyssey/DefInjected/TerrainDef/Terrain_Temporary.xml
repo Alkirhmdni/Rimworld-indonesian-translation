@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!-- EN: lava dangkal -->
+  <LavaShallow.label>lava dangkal</LavaShallow.label>
+  <!-- EN: air banjir dangkal -->
+  <MarshFlood.label>air banjir dangkal</MarshFlood.label>
+  <!-- EN: air -->
+  <MarshFlood.tools.water.label>air</MarshFlood.tools.water.label>
+  <!-- EN: lumpur -->
+  <MarshFlood.tools.mud.label>lumpur</MarshFlood.tools.mud.label>
+  <!-- EN: air banjir dangkal -->
+  <ShallowFloodwater.label>air banjir dangkal</ShallowFloodwater.label>
+  <!-- EN: air -->
+  <ShallowFloodwater.tools.water.label>air</ShallowFloodwater.tools.water.label>
+  <!-- EN: air banjir dangkal -->
+  <SpringFlood.label>air banjir dangkal</SpringFlood.label>
+  <!-- EN: air -->
+  <SpringFlood.tools.water.label>air</SpringFlood.tools.water.label>
+  <!-- EN: es tipis -->
+  <ThinIce.label>es tipis</ThinIce.label>
+  <!-- EN: air banjir dangkal -->
+  <ToxicFlood.label>air banjir dangkal</ToxicFlood.label>
+  <!-- EN: air -->
+  <ToxicFlood.tools.water.label>air</ToxicFlood.tools.water.label>
+</LanguageData>

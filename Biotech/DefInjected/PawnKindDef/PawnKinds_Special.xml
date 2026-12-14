@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!-- EN: mekanitor -->
+  <Mechanitor.label>mekanitor</Mechanitor.label>
+  <!-- EN: mekanitor -->
+  <Mechanitor_Basic.label>mekanitor</Mechanitor_Basic.label>
+  <!-- EN: sanguofag -->
+  <Sanguophage.label>sanguofag</Sanguophage.label>
+  <!-- EN: sanguofag -->
+  <Sanguophage_Player.label>sanguofag</Sanguophage_Player.label>
+  <!-- EN: hamba -->
+  <SanguophageThrall.label>hamba</SanguophageThrall.label>
+  <!-- EN: penduduk desa -->
+  <Tribal_Child.label>penduduk desa</Tribal_Child.label>
+  <!-- EN: penduduk desa -->
+  <Villager_Child.label>penduduk desa</Villager_Child.label>
+</LanguageData>

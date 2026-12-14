@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!-- EN: halusinasi psilocap -->
+  <PsilocapHigh.label>halusinasi psilocap</PsilocapHigh.label>
+  <!-- EN: Bahan kimia dari spora psilocap, kemungkinan terhirup dari udara, menyebabkan orang tersebut mengalami halusinasi halus yang mengubah persepsinya tentang kenyataan. -->
+  <PsilocapHigh.description>Bahan kimia dari spora psilocap, kemungkinan terhirup dari udara, menyebabkan orang tersebut mengalami halusinasi halus yang mengubah persepsinya tentang kenyataan.</PsilocapHigh.description>
+  <!-- EN: kecil -->
+  <PsilocapHigh.stages.minor.label>kecil</PsilocapHigh.stages.minor.label>
+  <!-- EN: sedang -->
+  <PsilocapHigh.stages.moderate.label>sedang</PsilocapHigh.stages.moderate.label>
+  <!-- EN: ekstrim -->
+  <PsilocapHigh.stages.extreme.label>ekstrim</PsilocapHigh.stages.extreme.label>
+  <!-- EN: toleransi psilocap -->
+  <PsilocapTolerance.label>toleransi psilocap</PsilocapTolerance.label>
+  <!-- EN: Toleransi yang didapat terhadap psilocap. Semakin parah toleransi ini, semakin banyak psilocap yang dibutuhkan untuk mendapatkan efek yang sama. -->
+  <PsilocapTolerance.description>Toleransi yang didapat terhadap psilocap. Semakin parah toleransi ini, semakin banyak psilocap yang dibutuhkan untuk mendapatkan efek yang sama.</PsilocapTolerance.description>
+  <!-- EN: kecil -->
+  <PsilocapTolerance.stages.small.label>kecil</PsilocapTolerance.stages.small.label>
+  <!-- EN: besar -->
+  <PsilocapTolerance.stages.large.label>besar</PsilocapTolerance.stages.large.label>
+  <!-- EN: besar sekali -->
+  <PsilocapTolerance.stages.massive.label>besar sekali</PsilocapTolerance.stages.massive.label>
+</LanguageData>

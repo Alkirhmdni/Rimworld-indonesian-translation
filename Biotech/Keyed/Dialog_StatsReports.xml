@@ -1,0 +1,125 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!-- EN: Gen yang relevan -->
+  <StatsReport_Genes>Gen yang relevan</StatsReport_Genes>
+  <!-- EN: di bawah sinar matahari -->
+  <StatsReport_InSunlight>di bawah sinar matahari</StatsReport_InSunlight>
+  <!-- EN: berpakaian -->
+  <StatsReport_Clothed>berpakaian</StatsReport_Clothed>
+  <!-- EN: tanpa pakaian -->
+  <StatsReport_Unclothed>tanpa pakaian</StatsReport_Unclothed>
+  <!-- EN: di luar angkasa -->
+  <StatsReport_InSpace>di luar angkasa</StatsReport_InSpace>
+  <!-- EN: di permukaan planet -->
+  <StatsReport_NotInSpace>di permukaan planet</StatsReport_NotInSpace>
+  <!-- EN: Pengali laju penuaan -->
+  <StatsReport_AgeRateMultiplier>Pengali laju penuaan</StatsReport_AgeRateMultiplier>
+  <!-- EN: Pengali seberapa cepat orang ini menua secara biologis berdasarkan usia mereka saat ini. -->
+  <StatsReport_AgeRateMultiplier_Desc>Pengali seberapa cepat orang ini menua secara biologis berdasarkan usia mereka saat ini.</StatsReport_AgeRateMultiplier_Desc>
+  <!-- EN: Kelas bobot yang dibutuhkan -->
+  <StatsReport_RechargerWeightClass>Kelas bobot yang dibutuhkan</StatsReport_RechargerWeightClass>
+  <!-- EN: Kelas bobot mekanoid yang dapat menggunakan pengisi ulang ini. Mekanoid berikut yang kompatibel -->
+  <StatsReport_RechargerWeightClass_Desc>Kelas bobot mekanoid yang dapat menggunakan pengisi ulang ini. Mekanoid berikut yang kompatibel</StatsReport_RechargerWeightClass_Desc>
+  <!-- EN: Pengisi ulang yang dibutuhkan -->
+  <StatsReport_RechargerNeeded>Pengisi ulang yang dibutuhkan</StatsReport_RechargerNeeded>
+  <!-- EN: Jenis pengisi ulang yang dapat digunakan mekanoid ini untuk memulihkan energi. Ini didasarkan pada kelas bobot mekanoid. -->
+  <StatsReport_RechargerNeeded_Desc>Jenis pengisi ulang yang dapat digunakan mekanoid ini untuk memulihkan energi. Ini didasarkan pada kelas bobot mekanoid.</StatsReport_RechargerNeeded_Desc>
+  <!-- EN: Efektivitas deathrest -->
+  <StatsReport_DeathrestEffectiveness>Efektivitas deathrest</StatsReport_DeathrestEffectiveness>
+  <!-- EN: Pengali seberapa efektif tempat ini saat digunakan untuk deathrest. Semakin tinggi nilainya, semakin sedikit waktu yang dibutuhkan pengguna untuk deathrest di sini. -->
+  <StatsReport_DeathrestEffectiveness_Desc>Pengali seberapa efektif tempat ini saat digunakan untuk deathrest. Semakin tinggi nilainya, semakin sedikit waktu yang dibutuhkan pengguna untuk deathrest di sini.</StatsReport_DeathrestEffectiveness_Desc>
+  <!-- EN: Batas koneksi deathrest -->
+  <StatsReport_DeathrestConnectionLimit>Batas koneksi deathrest</StatsReport_DeathrestConnectionLimit>
+  <!-- EN: Berapa banyak bangunan ini yang dapat terhubung ke orang yang sedang deathrest. Jumlah ini juga dibatasi oleh kapasitas deathrest orang tersebut. -->
+  <StatsReport_DeathrestConnectionLimit_Desc>Berapa banyak bangunan ini yang dapat terhubung ke orang yang sedang deathrest. Jumlah ini juga dibatasi oleh kapasitas deathrest orang tersebut.</StatsReport_DeathrestConnectionLimit_Desc>
+  <!-- EN: Tingkat pertumbuhan -->
+  <StatsReport_GrowthTier>Tingkat pertumbuhan</StatsReport_GrowthTier>
+  <!-- EN: Anak-anak melewati tingkat pertumbuhan seiring waktu. Semakin tinggi kebutuhan belajar, semakin cepat kemajuannya. Saat momen pertumbuhan tiba (pada usia 7, 10, dan 13), tingkat pertumbuhan anak menentukan berapa banyak pilihan sifat dan minat yang dapat kamu pilih. Tingkat pertumbuhan diatur ulang setelah setiap momen pertumbuhan. -->
+  <StatsReport_GrowthTierDesc>Anak-anak melewati tingkat pertumbuhan seiring waktu. Semakin tinggi kebutuhan belajar, semakin cepat kemajuannya. Saat momen pertumbuhan tiba (pada usia 7, 10, dan 13), tingkat pertumbuhan anak menentukan berapa banyak pilihan sifat dan minat yang dapat kamu pilih. Tingkat pertumbuhan diatur ulang setelah setiap momen pertumbuhan.</StatsReport_GrowthTierDesc>
+  <!-- EN: Tahap kehidupan -->
+  <StatsReport_DevelopmentStage>Tahap kehidupan</StatsReport_DevelopmentStage>
+  <!-- EN: Seorang bayi. Bayi tidak dapat bergerak sendiri. Hidupnya berputar di sekitar kebutuhan sederhana akan makanan, tidur, dan bermain. Saat mereka terkikik, suasana hati orang dewasa di sekitarnya terangkat, dan saat mereka menangis, orang dewasa di sekitarnya merasa terganggu.\n\nPada usia 3 tahun, bayi manusia menjadi anak-anak. -->
+  <StatsReport_DevelopmentStageDesc_Baby>Seorang bayi. Bayi tidak dapat bergerak sendiri. Hidupnya berputar di sekitar kebutuhan sederhana akan makanan, tidur, dan bermain. Saat mereka terkikik, suasana hati orang dewasa di sekitarnya terangkat, dan saat mereka menangis, orang dewasa di sekitarnya merasa terganggu.\n\nPada usia 3 tahun, bayi manusia menjadi anak-anak.</StatsReport_DevelopmentStageDesc_Baby>
+  <!-- EN: Seorang anak. Secara umum, anak-anak lebih lambat dan kurang terampil dibandingkan orang dewasa. Namun, anak-anak memiliki optimisme alami. Saat suasana hati mereka baik, optimisme ini dapat meningkatkan suasana hati kolonis dewasa.\n\nAnak-anak dapat melakukan berbagai jenis pekerjaan, tergantung usia mereka. -->
+  <StatsReport_DevelopmentStageDesc_ChildPart1>Seorang anak. Secara umum, anak-anak lebih lambat dan kurang terampil dibandingkan orang dewasa. Namun, anak-anak memiliki optimisme alami. Saat suasana hati mereka baik, optimisme ini dapat meningkatkan suasana hati kolonis dewasa.\n\nAnak-anak dapat melakukan berbagai jenis pekerjaan, tergantung usia mereka.</StatsReport_DevelopmentStageDesc_ChildPart1>
+  <!-- EN: Seiring bertambahnya usia, anak-anak akan mendapatkan minat dan sifat tambahan.\n\nAnak-anak memiliki berbagai kebutuhan belajar khusus anak dan memerlukan pakaian khusus berukuran anak.\n\nAnak-anak di bawah usia 8 tahun tidak akan merangkak saat terluka.\n\nPada usia 13 tahun, anak manusia menjadi dewasa. -->
+  <StatsReport_DevelopmentStageDesc_ChildPart2>Seiring bertambahnya usia, anak-anak akan mendapatkan minat dan sifat tambahan.\n\nAnak-anak memiliki berbagai kebutuhan belajar khusus anak dan memerlukan pakaian khusus berukuran anak.\n\nAnak-anak di bawah usia 8 tahun tidak akan merangkak saat terluka.\n\nPada usia 13 tahun, anak manusia menjadi dewasa.</StatsReport_DevelopmentStageDesc_ChildPart2>
+  <!-- EN: Seorang dewasa. Manusia dewasa sepenuhnya matang pada usia 18 tahun. -->
+  <StatsReport_DevelopmentStageDesc_Adult>Seorang dewasa. Manusia dewasa sepenuhnya matang pada usia 18 tahun.</StatsReport_DevelopmentStageDesc_Adult>
+  <!-- EN: Pengali untuk polusi -->
+  <StatsReport_Pollution>Pengali untuk polusi</StatsReport_Pollution>
+  <!-- EN: Faktor usia -->
+  <StatsReport_FertilityAgeFactor>Faktor usia</StatsReport_FertilityAgeFactor>
+  <!-- EN: Memiliki gen {0_label} -->
+  <StatsReport_HasGene>Memiliki gen {0_label}</StatsReport_HasGene>
+  <!-- EN: Seseorang dengan xenotipe {0}.\n\nTentang {0}: -->
+  <StatsReport_NonBaselinerDescription>Seseorang dengan xenotipe {0}.\n\nTentang {0}:</StatsReport_NonBaselinerDescription>
+  <!-- EN: Tahap kehidupan -->
+  <Stat_Thing_Apparel_ValidLifestage>Tahap kehidupan</Stat_Thing_Apparel_ValidLifestage>
+  <!-- EN: Pakaian tertentu mengharuskan pemakainya berada dalam rentang usia tertentu. -->
+  <Stat_Thing_Apparel_ValidLifestage_Desc>Pakaian tertentu mengharuskan pemakainya berada dalam rentang usia tertentu.</Stat_Thing_Apparel_ValidLifestage_Desc>
+  <!-- EN: Terhubung {0} -->
+  <StatsReport_Connected>Terhubung {0}</StatsReport_Connected>
+  <!-- EN: Efek -->
+  <Effects>Efek</Effects>
+  <!-- EN: Pengali peluang menjalin hubungan asmara dengan seseorang yang tidak memiliki gen ini. -->
+  <StatsReport_MissingGeneRomanceChance>Pengali peluang menjalin hubungan asmara dengan seseorang yang tidak memiliki gen ini.</StatsReport_MissingGeneRomanceChance>
+  <!-- EN: Kebal terhadap -->
+  <ImmuneTo>Kebal terhadap</ImmuneTo>
+  <!-- EN: Pengali peluang perkelahian sosial -->
+  <SocialFightChanceFactor>Pengali peluang perkelahian sosial</SocialFightChanceFactor>
+  <!-- EN: Peluang gangguan mental bersifat kasar -->
+  <AggroMentalBreakSelectionChanceFactor>Peluang gangguan mental bersifat kasar</AggroMentalBreakSelectionChanceFactor>
+  <!-- EN: Pengali interval kabur dari penjara -->
+  <PrisonBreakIntervalFactor>Pengali interval kabur dari penjara</PrisonBreakIntervalFactor>
+  <!-- EN: Tidak akan pernah mencoba kabur dari penjara. -->
+  <WillNeverPrisonBreak>Tidak akan pernah mencoba kabur dari penjara.</WillNeverPrisonBreak>
+  <!-- EN: Gangguan mental selalu bersifat kasar. -->
+  <AlwaysAggroMentalBreak>Gangguan mental selalu bersifat kasar.</AlwaysAggroMentalBreak>
+  <!-- EN: Gangguan mental tidak pernah bersifat kasar. -->
+  <NeverAggroMentalBreak>Gangguan mental tidak pernah bersifat kasar.</NeverAggroMentalBreak>
+  <!-- EN: Pengali peluang kecanduan {0_label} -->
+  <AddictionChanceFactor>Pengali peluang kecanduan {0_label}</AddictionChanceFactor>
+  <!-- EN: Pengali peluang overdosis {0_label} -->
+  <OverdoseChanceFactor>Pengali peluang overdosis {0_label}</OverdoseChanceFactor>
+  <!-- EN: Pengali penumpukan toleransi {0_label} -->
+  <ToleranceBuildupFactor>Pengali penumpukan toleransi {0_label}</ToleranceBuildupFactor>
+  <!-- EN: Kebal terhadap kecanduan {0_label}. -->
+  <AddictionImmune>Kebal terhadap kecanduan {0_label}.</AddictionImmune>
+  <!-- EN: Kebal terhadap keracunan makanan. -->
+  <FoodPoisoningImmune>Kebal terhadap keracunan makanan.</FoodPoisoningImmune>
+  <!-- EN: Tidak akan pernah terlibat perkelahian sosial. -->
+  <WillNeverSocialFight>Tidak akan pernah terlibat perkelahian sosial.</WillNeverSocialFight>
+  <!-- EN: Faktor penuaan -->
+  <AgeFactors>Faktor penuaan</AgeFactors>
+  <!-- EN: Kecepatan kerja tidak terpengaruh oleh kegelapan. -->
+  <UnaffectedByDarkness>Kecepatan kerja tidak terpengaruh oleh kegelapan.</UnaffectedByDarkness>
+  <!-- EN: Menambah satu tingkat minat pada {0_label}. -->
+  <PassionModAdd>Menambah satu tingkat minat pada {0_label}.</PassionModAdd>
+  <!-- EN: Menghapus semua minat pada {0_label}. -->
+  <PassionModDrop>Menghapus semua minat pada {0_label}.</PassionModDrop>
+  <!-- EN: Memberi kemampuan -->
+  <GivesAbility>Memberi kemampuan</GivesAbility>
+  <!-- EN: Memberi kemampuan -->
+  <GivesAbilities>Memberi kemampuan</GivesAbilities>
+  <!-- EN: {RESOURCE}: {OFFSET} per hari. -->
+  <ResourceLossPerDay>{RESOURCE}: {OFFSET} per hari.</ResourceLossPerDay>
+  <!-- EN: Menghapus -->
+  <Removes>Menghapus</Removes>
+  <!-- EN: Bayi -->
+  <DevelopmentStage_Baby>Bayi</DevelopmentStage_Baby>
+  <!-- EN: Anak -->
+  <DevelopmentStage_Child>Anak</DevelopmentStage_Child>
+  <!-- EN: Dewasa -->
+  <DevelopmentStage_Adult>Dewasa</DevelopmentStage_Adult>
+  <!-- EN: Kecepatan tabung pertumbuhan -->
+  <StatsReport_GrowthVatSpeedFactor>Kecepatan tabung pertumbuhan</StatsReport_GrowthVatSpeedFactor>
+  <!-- EN: Pembawa tidak dapat membangun toleransi terhadap {0_label}. -->
+  <GeneToleranceBuildupImmune>Pembawa tidak dapat membangun toleransi terhadap {0_label}.</GeneToleranceBuildupImmune>
+  <!-- EN: Pembawa membangun toleransi terhadap {0_label} {1} kali lebih cepat. -->
+  <GeneToleranceBuildupFactor>Pembawa membangun toleransi terhadap {0_label} {1} kali lebih cepat.</GeneToleranceBuildupFactor>
+  <!-- EN: Pembawa tidak dapat mengalami overdosis {0_label}. -->
+  <GeneOverdoseImmune>Pembawa tidak dapat mengalami overdosis {0_label}.</GeneOverdoseImmune>
+  <!-- EN: Peluang pembawa mengalami overdosis {0_label} adalah {1} dari normal. -->
+  <GeneOverdoseFactor>Peluang pembawa mengalami overdosis {0_label} adalah {1} dari normal.</GeneOverdoseFactor>
+</LanguageData>

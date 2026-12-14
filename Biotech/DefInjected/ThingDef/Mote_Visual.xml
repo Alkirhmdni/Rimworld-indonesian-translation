@@ -1,0 +1,147 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!-- EN: partikel -->
+  <MechGestatorCycleComplete_East.label>partikel</MechGestatorCycleComplete_East.label>
+  <!-- EN: partikel -->
+  <MechGestatorCycleComplete_North.label>partikel</MechGestatorCycleComplete_North.label>
+  <!-- EN: partikel -->
+  <MechGestatorCycleComplete_South.label>partikel</MechGestatorCycleComplete_South.label>
+  <!-- EN: partikel -->
+  <MechGestatorCycleCompleteLarge_East.label>partikel</MechGestatorCycleCompleteLarge_East.label>
+  <!-- EN: partikel -->
+  <MechGestatorCycleCompleteLarge_North.label>partikel</MechGestatorCycleCompleteLarge_North.label>
+  <!-- EN: partikel -->
+  <MechGestatorCycleCompleteLarge_South.label>partikel</MechGestatorCycleCompleteLarge_South.label>
+  <!-- EN: partikel -->
+  <MechGestatorCycleCompleteLarge_West.label>partikel</MechGestatorCycleCompleteLarge_West.label>
+  <!-- EN: partikel -->
+  <MechGestatorFormed_East.label>partikel</MechGestatorFormed_East.label>
+  <!-- EN: partikel -->
+  <MechGestatorFormed_North.label>partikel</MechGestatorFormed_North.label>
+  <!-- EN: partikel -->
+  <MechGestatorFormed_South.label>partikel</MechGestatorFormed_South.label>
+  <!-- EN: partikel -->
+  <MechGestatorFormedLarge_East.label>partikel</MechGestatorFormedLarge_East.label>
+  <!-- EN: partikel -->
+  <MechGestatorFormedLarge_North.label>partikel</MechGestatorFormedLarge_North.label>
+  <!-- EN: partikel -->
+  <MechGestatorFormedLarge_South.label>partikel</MechGestatorFormedLarge_South.label>
+  <!-- EN: partikel -->
+  <MechGestatorFormedLarge_West.label>partikel</MechGestatorFormedLarge_West.label>
+  <!-- EN: partikel -->
+  <MechGestatorForming_East.label>partikel</MechGestatorForming_East.label>
+  <!-- EN: partikel -->
+  <MechGestatorForming_North.label>partikel</MechGestatorForming_North.label>
+  <!-- EN: partikel -->
+  <MechGestatorForming_South.label>partikel</MechGestatorForming_South.label>
+  <!-- EN: partikel -->
+  <MechGestatorFormingLarge_East.label>partikel</MechGestatorFormingLarge_East.label>
+  <!-- EN: partikel -->
+  <MechGestatorFormingLarge_North.label>partikel</MechGestatorFormingLarge_North.label>
+  <!-- EN: partikel -->
+  <MechGestatorFormingLarge_South.label>partikel</MechGestatorFormingLarge_South.label>
+  <!-- EN: partikel -->
+  <MechGestatorFormingLarge_West.label>partikel</MechGestatorFormingLarge_West.label>
+  <!-- EN: partikel -->
+  <Mote_AnimalWarcallMentalState.label>partikel</Mote_AnimalWarcallMentalState.label>
+  <!-- EN: partikel -->
+  <Mote_AnimalWarcallTarget.label>partikel</Mote_AnimalWarcallTarget.label>
+  <!-- EN: partikel -->
+  <Mote_AnimalWarcallTargetFlash.label>partikel</Mote_AnimalWarcallTargetFlash.label>
+  <!-- EN: partikel -->
+  <Mote_AnimalWarcallWarmup.label>partikel</Mote_AnimalWarcallWarmup.label>
+  <!-- EN: partikel -->
+  <Mote_ApocritonPulse.label>partikel</Mote_ApocritonPulse.label>
+  <!-- EN: partikel -->
+  <Mote_ApocritonWarmupArea.label>partikel</Mote_ApocritonWarmupArea.label>
+  <!-- EN: partikel -->
+  <Mote_BabyCryingDots.label>partikel</Mote_BabyCryingDots.label>
+  <!-- EN: partikel -->
+  <Mote_ChargingCablesPulse.label>partikel</Mote_ChargingCablesPulse.label>
+  <!-- EN: partikel -->
+  <Mote_CoagulateA.label>partikel</Mote_CoagulateA.label>
+  <!-- EN: partikel -->
+  <Mote_CoagulateB.label>partikel</Mote_CoagulateB.label>
+  <!-- EN: partikel -->
+  <Mote_CoagulateStencil.label>partikel</Mote_CoagulateStencil.label>
+  <!-- EN: partikel -->
+  <Mote_Deathresting.label>partikel</Mote_Deathresting.label>
+  <!-- EN: partikel -->
+  <Mote_GraserBeamBase.label>partikel</Mote_GraserBeamBase.label>
+  <!-- EN: partikel -->
+  <Mote_HellsphereCannon_Aim.label>partikel</Mote_HellsphereCannon_Aim.label>
+  <!-- EN: partikel -->
+  <Mote_HellsphereCannon_Charge.label>partikel</Mote_HellsphereCannon_Charge.label>
+  <!-- EN: partikel -->
+  <Mote_HellsphereCannon_Target.label>partikel</Mote_HellsphereCannon_Target.label>
+  <!-- EN: partikel -->
+  <Mote_MechbandAntennaWaves.label>partikel</Mote_MechbandAntennaWaves.label>
+  <!-- EN: partikel -->
+  <Mote_MechbandDishWaves.label>partikel</Mote_MechbandDishWaves.label>
+  <!-- EN: partikel -->
+  <Mote_MechbandElectricity.label>partikel</Mote_MechbandElectricity.label>
+  <!-- EN: partikel -->
+  <Mote_MechbandPreparing.label>partikel</Mote_MechbandPreparing.label>
+  <!-- EN: partikel -->
+  <Mote_MechCharging.label>partikel</Mote_MechCharging.label>
+  <!-- EN: partikel -->
+  <Mote_MechControlTakingSparkArch.label>partikel</Mote_MechControlTakingSparkArch.label>
+  <!-- EN: partikel -->
+  <Mote_MechResurrectFlash.label>partikel</Mote_MechResurrectFlash.label>
+  <!-- EN: partikel -->
+  <Mote_MechResurrectGlow.label>partikel</Mote_MechResurrectGlow.label>
+  <!-- EN: partikel -->
+  <Mote_MechResurrectWarmupOnTarget.label>partikel</Mote_MechResurrectWarmupOnTarget.label>
+  <!-- EN: partikel -->
+  <Mote_MechSparkSimple.label>partikel</Mote_MechSparkSimple.label>
+  <!-- EN: partikel -->
+  <Mote_MechTunnelerSlowedDown.label>partikel</Mote_MechTunnelerSlowedDown.label>
+  <!-- EN: partikel -->
+  <Mote_MechUncontrolled.label>partikel</Mote_MechUncontrolled.label>
+  <!-- EN: partikel -->
+  <Mote_NewbornBecomeChildGlow.label>partikel</Mote_NewbornBecomeChildGlow.label>
+  <!-- EN: partikel -->
+  <Mote_PollutionPump.label>partikel</Mote_PollutionPump.label>
+  <!-- EN: partikel -->
+  <Mote_RedFlash.label>partikel</Mote_RedFlash.label>
+  <!-- EN: partikel -->
+  <Mote_RedFlashStrong.label>partikel</Mote_RedFlashStrong.label>
+  <!-- EN: partikel -->
+  <Mote_RipscannerHeadGlow.label>partikel</Mote_RipscannerHeadGlow.label>
+  <!-- EN: partikel -->
+  <Mote_SanguophageMeetingSmoke.label>partikel</Mote_SanguophageMeetingSmoke.label>
+  <!-- EN: partikel -->
+  <Mote_SubcoreEncoderEast.label>partikel</Mote_SubcoreEncoderEast.label>
+  <!-- EN: partikel -->
+  <Mote_SubcoreEncoderNorth.label>partikel</Mote_SubcoreEncoderNorth.label>
+  <!-- EN: partikel -->
+  <Mote_SubcoreEncoderSouth.label>partikel</Mote_SubcoreEncoderSouth.label>
+  <!-- EN: partikel -->
+  <Mote_VatGlowHorizontal.label>partikel</Mote_VatGlowHorizontal.label>
+  <!-- EN: partikel -->
+  <Mote_VatGlowVertical.label>partikel</Mote_VatGlowVertical.label>
+  <!-- EN: partikel -->
+  <Mote_WarhUrchinSpawnElectricity.label>partikel</Mote_WarhUrchinSpawnElectricity.label>
+  <!-- EN: partikel -->
+  <Mote_WarQueenSpineGlow.label>partikel</Mote_WarQueenSpineGlow.label>
+  <!-- EN: partikel -->
+  <Mote_WarUrchinSpawnFlash.label>partikel</Mote_WarUrchinSpawnFlash.label>
+  <!-- EN: partikel -->
+  <Mote_XenogermImplantation.label>partikel</Mote_XenogermImplantation.label>
+  <!-- EN: partikel -->
+  <RipScannerGlow_East.label>partikel</RipScannerGlow_East.label>
+  <!-- EN: partikel -->
+  <RipScannerGlow_North.label>partikel</RipScannerGlow_North.label>
+  <!-- EN: partikel -->
+  <RipScannerGlow_South.label>partikel</RipScannerGlow_South.label>
+  <!-- EN: partikel -->
+  <RipScannerGlow_West.label>partikel</RipScannerGlow_West.label>
+  <!-- EN: partikel -->
+  <SoftScannerGlow_East.label>partikel</SoftScannerGlow_East.label>
+  <!-- EN: partikel -->
+  <SoftScannerGlow_North.label>partikel</SoftScannerGlow_North.label>
+  <!-- EN: partikel -->
+  <SoftScannerGlow_South.label>partikel</SoftScannerGlow_South.label>
+  <!-- EN: partikel -->
+  <SoftScannerGlow_West.label>partikel</SoftScannerGlow_West.label>
+</LanguageData>

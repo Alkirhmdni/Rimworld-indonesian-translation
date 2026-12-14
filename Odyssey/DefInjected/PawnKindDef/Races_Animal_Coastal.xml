@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!-- EN: kelomang -->
+  <HermitCrab.label>kelomang</HermitCrab.label>
+  <!-- EN: kelomang -->
+  <HermitCrab.labelPlural>kelomang</HermitCrab.labelPlural>
+  <!-- EN: berang-berang -->
+  <Otter.label>berang-berang</Otter.label>
+  <!-- EN: berang-berang -->
+  <Otter.labelPlural>berang-berang</Otter.labelPlural>
+  <!-- EN: segel -->
+  <Seal.label>segel</Seal.label>
+  <!-- EN: segel -->
+  <Seal.labelPlural>segel</Seal.labelPlural>
+  <!-- EN: anak anjing laut -->
+  <Seal.lifeStages.seal_pup.label>anak anjing laut</Seal.lifeStages.seal_pup.label>
+  <!-- EN: anak anjing laut -->
+  <Seal.lifeStages.seal_pup.labelPlural>anak anjing laut</Seal.lifeStages.seal_pup.labelPlural>
+  <!-- EN: singa laut -->
+  <SeaLion.label>singa laut</SeaLion.label>
+  <!-- EN: singa laut -->
+  <SeaLion.labelPlural>singa laut</SeaLion.labelPlural>
+  <!-- EN: anak anjing singa laut -->
+  <SeaLion.lifeStages.sea_lion_pup.label>anak anjing singa laut</SeaLion.lifeStages.sea_lion_pup.label>
+  <!-- EN: anak singa laut -->
+  <SeaLion.lifeStages.sea_lion_pup.labelPlural>anak singa laut</SeaLion.lifeStages.sea_lion_pup.labelPlural>
+  <!-- EN: penyu -->
+  <SeaTurtle.label>penyu</SeaTurtle.label>
+  <!-- EN: penyu -->
+  <SeaTurtle.labelPlural>penyu</SeaTurtle.labelPlural>
+  <!-- EN: kepiting batu -->
+  <StoneCrab.label>kepiting batu</StoneCrab.label>
+  <!-- EN: kepiting batu -->
+  <StoneCrab.labelPlural>kepiting batu</StoneCrab.labelPlural>
+  <!-- EN: anjing laut -->
+  <Walrus.label>anjing laut</Walrus.label>
+  <!-- EN: anjing laut -->
+  <Walrus.labelPlural>anjing laut</Walrus.labelPlural>
+  <!-- EN: anak sapi walrus -->
+  <Walrus.lifeStages.walrus_calf.label>anak sapi walrus</Walrus.lifeStages.walrus_calf.label>
+  <!-- EN: anak sapi walrus -->
+  <Walrus.lifeStages.walrus_calf.labelPlural>anak sapi walrus</Walrus.lifeStages.walrus_calf.labelPlural>
+</LanguageData>

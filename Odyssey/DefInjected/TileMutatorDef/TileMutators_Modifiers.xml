@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!-- EN: habitat hewan -->
+  <AnimalHabitat.label>habitat hewan</AnimalHabitat.label>
+  <!-- EN: Habitat alami {ANIMALKIND_labelPlural}. Mereka muncul dalam jumlah lebih besar di sini. -->
+  <AnimalHabitat.description>Habitat alami {ANIMALKIND_labelPlural}. Mereka muncul dalam jumlah lebih besar di sini.</AnimalHabitat.description>
+  <!-- EN: berkurangnya kehidupan hewan -->
+  <AnimalLife_Decreased.label>berkurangnya kehidupan hewan</AnimalLife_Decreased.label>
+  <!-- EN: Jumlah hewan di sini lebih sedikit dibandingkan biasanya. -->
+  <AnimalLife_Decreased.description>Jumlah hewan di sini lebih sedikit dibandingkan biasanya.</AnimalLife_Decreased.description>
+  <!-- EN: peningkatan kehidupan hewan -->
+  <AnimalLife_Increased.label>peningkatan kehidupan hewan</AnimalLife_Increased.label>
+  <!-- EN: Hewan lebih banyak terdapat di sini. -->
+  <AnimalLife_Increased.description>Hewan lebih banyak terdapat di sini.</AnimalLife_Increased.description>
+  <!-- EN: pohon kuno -->
+  <ArcheanTrees.label>pohon kuno</ArcheanTrees.label>
+  <!-- EN: Daerah ini berisi pohon-pohon archean kuno. Pohon-pohon ini menampung komunitas mikroba khusus di akarnya yang mengubah daerah terdekat menjadi tanah subur. Sistem akarnya yang rapuh membuat tanaman ini tidak mungkin ditanam kembali. -->
+  <ArcheanTrees.description>Daerah ini berisi pohon-pohon archean kuno. Pohon-pohon ini menampung komunitas mikroba khusus di akarnya yang mengubah daerah terdekat menjadi tanah subur. Sistem akarnya yang rapuh membuat tanaman ini tidak mungkin ditanam kembali.</ArcheanTrees.description>
+  <!-- EN: tanah kering -->
+  <DryGround.label>tanah kering</DryGround.label>
+  <!-- EN: Tanah di kawasan ini lebih kering dari biasanya. Tidak ada kolam kecil atau badan air. -->
+  <DryGround.description>Tanah di kawasan ini lebih kering dari biasanya. Tidak ada kolam kecil atau badan air.</DryGround.description>
+  <!-- EN: ikan berkurang -->
+  <Fish_Decreased.label>ikan berkurang</Fish_Decreased.label>
+  <!-- EN: Daerah ini memiliki lebih sedikit ikan dari biasanya. -->
+  <Fish_Decreased.description>Daerah ini memiliki lebih sedikit ikan dari biasanya.</Fish_Decreased.description>
+  <!-- EN: peningkatan ikan -->
+  <Fish_Increased.label>peningkatan ikan</Fish_Increased.label>
+  <!-- EN: Daerah ini memiliki lebih banyak ikan dari biasanya. -->
+  <Fish_Increased.description>Daerah ini memiliki lebih banyak ikan dari biasanya.</Fish_Increased.description>
+  <!-- EN: berkabut -->
+  <FoggyMutator.label>berkabut</FoggyMutator.label>
+  <!-- EN: Kabut biasa terjadi di daerah ini. -->
+  <FoggyMutator.description>Kabut biasa terjadi di daerah ini.</FoggyMutator.description>
+  <!-- EN: tempat barang rongsokan -->
+  <Junkyard.label>tempat barang rongsokan</Junkyard.label>
+  <!-- EN: Tempat pembuangan tua berbagai jenis sampah. -->
+  <Junkyard.description>Tempat pembuangan tua berbagai jenis sampah.</Junkyard.description>
+  <!-- EN: kaya mineral -->
+  <MineralRich.label>kaya mineral</MineralRich.label>
+  <!-- EN: deposit obsidian -->
+  <ObsidianDeposits.label>deposit obsidian</ObsidianDeposits.label>
+  <!-- EN: Daerah ini memiliki endapan obsidian vulkanik yang dapat ditambang untuk dijadikan kaca obsidian. -->
+  <ObsidianDeposits.description>Daerah ini memiliki endapan obsidian vulkanik yang dapat ditambang untuk dijadikan kaca obsidian.</ObsidianDeposits.description>
+  <!-- EN: hutan tanaman -->
+  <PlantGrove.label>hutan tanaman</PlantGrove.label>
+  <!-- EN: Area ini berisi {0} dalam jumlah besar. -->
+  <PlantGrove.description>Area ini berisi {0} dalam jumlah besar.</PlantGrove.description>
+  <!-- EN: penurunan kehidupan tanaman -->
+  <PlantLife_Decreased.label>penurunan kehidupan tanaman</PlantLife_Decreased.label>
+  <!-- EN: Kehidupan tanaman kurang melimpah di sini. -->
+  <PlantLife_Decreased.description>Kehidupan tanaman kurang melimpah di sini.</PlantLife_Decreased.description>
+  <!-- EN: peningkatan kehidupan tanaman -->
+  <PlantLife_Increased.label>peningkatan kehidupan tanaman</PlantLife_Increased.label>
+  <!-- EN: Kehidupan tanaman lebih melimpah di sini. -->
+  <PlantLife_Increased.description>Kehidupan tanaman lebih melimpah di sini.</PlantLife_Increased.description>
+  <!-- EN: peningkatan polusi -->
+  <Pollution_Increased.label>peningkatan polusi</Pollution_Increased.label>
+  <!-- EN: Daerah ini terkontaminasi polutan beracun. -->
+  <Pollution_Increased.description>Daerah ini terkontaminasi polutan beracun.</Pollution_Increased.description>
+  <!-- EN: aktivitas panas bumi yang tinggi -->
+  <SteamGeysers_Increased.label>aktivitas panas bumi yang tinggi</SteamGeysers_Increased.label>
+  <!-- EN: Geyser uap lebih umum terjadi di daerah ini. -->
+  <SteamGeysers_Increased.description>Geyser uap lebih umum terjadi di daerah ini.</SteamGeysers_Increased.description>
+  <!-- EN: cerah -->
+  <SunnyMutator.label>cerah</SunnyMutator.label>
+  <!-- EN: Cuaca cerah lebih sering terjadi di sini. -->
+  <SunnyMutator.description>Cuaca cerah lebih sering terjadi di sini.</SunnyMutator.description>
+  <!-- EN: iklim basah -->
+  <WetClimate.label>iklim basah</WetClimate.label>
+  <!-- EN: Curah hujan lebih sering terjadi di sini. -->
+  <WetClimate.description>Curah hujan lebih sering terjadi di sini.</WetClimate.description>
+  <!-- EN: tanaman liar -->
+  <WildPlants.label>tanaman liar</WildPlants.label>
+  <!-- EN: Jika cuaca cukup hangat, daerah ini dapat menumbuhkan {0} dalam jumlah besar. -->
+  <WildPlants.description>Jika cuaca cukup hangat, daerah ini dapat menumbuhkan {0} dalam jumlah besar.</WildPlants.description>
+  <!-- EN: tanaman liar -->
+  <WildTropicalPlants.label>tanaman liar</WildTropicalPlants.label>
+  <!-- EN: Area ini dapat menumbuhkan {0} dalam jumlah besar. -->
+  <WildTropicalPlants.description>Area ini dapat menumbuhkan {0} dalam jumlah besar.</WildTropicalPlants.description>
+  <!-- EN: berangin -->
+  <WindyMutator.label>berangin</WindyMutator.label>
+  <!-- EN: Angin jauh lebih kencang di daerah ini. -->
+  <WindyMutator.description>Angin jauh lebih kencang di daerah ini.</WindyMutator.description>
+</LanguageData>

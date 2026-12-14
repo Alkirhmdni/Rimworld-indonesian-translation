@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!-- EN: asisten pilot -->
+  <PilotAssistant.label>asisten pilot</PilotAssistant.label>
+  <!-- EN: Asisten pilot yang terpasang. Antarmuka saraf ini menghubungkan otak pilot langsung ke kendaraan, sehingga meningkatkan kendali pilot dan kecepatan reaksi. -->
+  <PilotAssistant.description>Asisten pilot yang terpasang. Antarmuka saraf ini menghubungkan otak pilot langsung ke kendaraan, sehingga meningkatkan kendali pilot dan kecepatan reaksi.</PilotAssistant.description>
+  <!-- EN: seorang asisten pilot -->
+  <PilotAssistant.labelNoun>seorang asisten pilot</PilotAssistant.labelNoun>
+  <!-- EN: katalis perasaan -->
+  <SentienceCatalyst.label>katalis perasaan</SentienceCatalyst.label>
+  <!-- EN: Mekanik khusus telah meningkatkan jalur saraf hewan ini, memungkinkan pelatihan yang tidak mungkin dilakukan. -->
+  <SentienceCatalyst.description>Mekanik khusus telah meningkatkan jalur saraf hewan ini, memungkinkan pelatihan yang tidak mungkin dilakukan.</SentienceCatalyst.description>
+  <!-- EN: katalis perasaan -->
+  <SentienceCatalyst.labelNoun>katalis perasaan</SentienceCatalyst.labelNoun>
+  <!-- EN: kelenjar kulit vaksin -->
+  <VacskinGland.label>kelenjar kulit vaksin</VacskinGland.label>
+  <!-- EN: Kelenjar vaksin yang terpasang. Melepaskan zat lilin yang membentuk penghalang isolasi pada kulit, mencegah luka bakar akibat vakum namun membatasi pergerakan. Kelenjar ini juga mengatur kadar oksigen darah, memungkinkan kelangsungan hidup lebih lama di ruang hampa. -->
+  <VacskinGland.description>Kelenjar vaksin yang terpasang. Melepaskan zat lilin yang membentuk penghalang isolasi pada kulit, mencegah luka bakar akibat vakum namun membatasi pergerakan. Kelenjar ini juga mengatur kadar oksigen darah, memungkinkan kelangsungan hidup lebih lama di ruang hampa.</VacskinGland.description>
+  <!-- EN: kelenjar kulit vaksin -->
+  <VacskinGland.labelNoun>kelenjar kulit vaksin</VacskinGland.labelNoun>
+</LanguageData>

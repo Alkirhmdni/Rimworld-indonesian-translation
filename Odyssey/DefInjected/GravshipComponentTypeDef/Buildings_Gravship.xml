@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!-- EN: kontrol -->
+  <Controls.label>kontrol</Controls.label>
+  <!-- EN: tangki bahan bakar -->
+  <FuelStorage.label>tangki bahan bakar</FuelStorage.label>
+  <!-- EN: sel listrik -->
+  <PowerCell.label>sel listrik</PowerCell.label>
+  <!-- EN: pengacau sinyal -->
+  <SignalJammer.label>pengacau sinyal</SignalJammer.label>
+  <!-- EN: pendorong -->
+  <Thruster.label>pendorong</Thruster.label>
+</LanguageData>

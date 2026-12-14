@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!-- EN: Mulai dengan mek -->
+  <ScenPart_StartingMech>Mulai dengan mek</ScenPart_StartingMech>
+  <!-- EN: Mekanoid -->
+  <Mechanoid>Mekanoid</Mechanoid>
+  <!-- EN: mek acak -->
+  <RandomMech>mek acak</RandomMech>
+  <!-- EN: Peluang diawasi -->
+  <StartOverseenChance>Peluang diawasi</StartOverseenChance>
+</LanguageData>

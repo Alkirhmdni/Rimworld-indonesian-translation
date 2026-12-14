@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!-- EN: penggali -->
+  <Mech_Tunneler.label>penggali</Mech_Tunneler.label>
+  <!-- EN: Mek berat yang dirancang untuk menambang di tempat berbahaya. Walau dibuat untuk menggali, cakar tenaga raksasa dan zirahnya yang sangat tebal menjadikan penggali sebagai kekuatan berbahaya dalam pertempuran. -->
+  <Mech_Tunneler.description>Mek berat yang dirancang untuk menambang di tempat berbahaya. Walau dibuat untuk menggali, cakar tenaga raksasa dan zirahnya yang sangat tebal menjadikan penggali sebagai kekuatan berbahaya dalam pertempuran.</Mech_Tunneler.description>
+  <!-- EN: cakar tenaga kiri -->
+  <Mech_Tunneler.tools.left_power_claw.label>cakar tenaga kiri</Mech_Tunneler.tools.left_power_claw.label>
+  <!-- EN: cakar tenaga -->
+  <Mech_Tunneler.tools.left_power_claw.labelNoLocation>cakar tenaga</Mech_Tunneler.tools.left_power_claw.labelNoLocation>
+  <!-- EN: cakar tenaga kanan -->
+  <Mech_Tunneler.tools.right_power_claw.label>cakar tenaga kanan</Mech_Tunneler.tools.right_power_claw.label>
+  <!-- EN: cakar tenaga -->
+  <Mech_Tunneler.tools.right_power_claw.labelNoLocation>cakar tenaga</Mech_Tunneler.tools.right_power_claw.labelNoLocation>
+</LanguageData>

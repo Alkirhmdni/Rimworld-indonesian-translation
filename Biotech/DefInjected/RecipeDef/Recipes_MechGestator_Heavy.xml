@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!-- EN: tumbuhkan centipede burner -->
+  <CentipedeBurner.label>tumbuhkan centipede burner</CentipedeBurner.label>
+  <!-- EN: Tumbuhkan mek centipede bersenjata meriam inferno. -->
+  <CentipedeBurner.description>Tumbuhkan mek centipede bersenjata meriam inferno.</CentipedeBurner.description>
+  <!-- EN: Menumbuhkan mek. -->
+  <CentipedeBurner.jobString>Menumbuhkan mek.</CentipedeBurner.jobString>
+  <!-- EN: tumbuhkan centipede gunner -->
+  <CentipedeGunner.label>tumbuhkan centipede gunner</CentipedeGunner.label>
+  <!-- EN: Tumbuhkan mek centipede bersenjata senapan mesin. -->
+  <CentipedeGunner.description>Tumbuhkan mek centipede bersenjata senapan mesin.</CentipedeGunner.description>
+  <!-- EN: Menumbuhkan mek. -->
+  <CentipedeGunner.jobString>Menumbuhkan mek.</CentipedeGunner.jobString>
+  <!-- EN: tumbuhkan diabolus -->
+  <Diabolus.label>tumbuhkan diabolus</Diabolus.label>
+  <!-- EN: Tumbuhkan mekanoid diabolus. -->
+  <Diabolus.description>Tumbuhkan mekanoid diabolus.</Diabolus.description>
+  <!-- EN: Menumbuhkan mek. -->
+  <Diabolus.jobString>Menumbuhkan mek.</Diabolus.jobString>
+  <!-- EN: tumbuhkan penggali -->
+  <Tunneler.label>tumbuhkan penggali</Tunneler.label>
+  <!-- EN: Tumbuhkan mekanoid penggali. -->
+  <Tunneler.description>Tumbuhkan mekanoid penggali.</Tunneler.description>
+  <!-- EN: Menumbuhkan mek. -->
+  <Tunneler.jobString>Menumbuhkan mek.</Tunneler.jobString>
+</LanguageData>

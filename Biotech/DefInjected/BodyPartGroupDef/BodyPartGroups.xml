@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!-- EN: turret bohlam -->
+  <BulbTurret.label>turret bohlam</BulbTurret.label>
+  <!-- EN: cakar daya kiri -->
+  <LeftPowerClaw.label>cakar daya kiri</LeftPowerClaw.label>
+  <!-- EN: cakar daya -->
+  <LeftPowerClaw.labelShort>cakar daya</LeftPowerClaw.labelShort>
+  <!-- EN: cakar daya kanan -->
+  <RightPowerClaw.label>cakar daya kanan</RightPowerClaw.label>
+  <!-- EN: cakar daya -->
+  <RightPowerClaw.labelShort>cakar daya</RightPowerClaw.labelShort>
+</LanguageData>

@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!-- EN: spora bercahaya -->
+  <BioluminescentSpores.label>spora bercahaya</BioluminescentSpores.label>
+  <!-- EN: Spora bercahaya -->
+  <BioluminescentSpores.letterLabel>Spora bercahaya</BioluminescentSpores.letterLabel>
+  <!-- EN: Beberapa jenis jamur sedang berkembang, melepaskan spora bercahaya! Sporanya sangat indah dan tidak menimbulkan bahaya. -->
+  <BioluminescentSpores.letterText>Beberapa jenis jamur sedang berkembang, melepaskan spora bercahaya! Sporanya sangat indah dan tidak menimbulkan bahaya.</BioluminescentSpores.letterText>
+  <!-- EN: tunas boomshroom -->
+  <BoomshroomSprout.label>tunas boomshroom</BoomshroomSprout.label>
+  <!-- EN: Tunas boomshroom -->
+  <BoomshroomSprout.letterLabel>Tunas boomshroom</BoomshroomSprout.letterLabel>
+  <!-- EN: Sekelompok boomshroom yang dapat meledak telah tumbuh di dekatnya!\n\nJamur ini hanya tumbuh dalam kegelapan. Setelah matang, dapat dipanen untuk bahan bakar kimia. \n\nHati-hati – boomshroom yang sudah matang akan meledak jika rusak. -->
+  <BoomshroomSprout.letterText>Sekelompok boomshroom yang dapat meledak telah tumbuh di dekatnya!\n\nJamur ini hanya tumbuh dalam kegelapan. Setelah matang, dapat dipanen untuk bahan bakar kimia. \n\nHati-hati – boomshroom yang sudah matang akan meledak jika rusak.</BoomshroomSprout.letterText>
+  <!-- EN: kekeringan -->
+  <Drought.label>kekeringan</Drought.label>
+  <!-- EN: kekeringan -->
+  <Drought.letterLabel>kekeringan</Drought.letterLabel>
+  <!-- EN: kondisi kekeringan awal -->
+  <DroughtInitial.label>kondisi kekeringan awal</DroughtInitial.label>
+  <!-- EN: busuk insang -->
+  <GillRot.label>busuk insang</GillRot.label>
+  <!-- EN: busuk insang -->
+  <GillRot.letterLabel>busuk insang</GillRot.letterLabel>
+  <!-- EN: kemunculan lava -->
+  <LavaEmergence.label>kemunculan lava</LavaEmergence.label>
+  <!-- EN: aliran lahar -->
+  <LavaFlow.label>aliran lahar</LavaFlow.label>
+  <!-- EN: puing-puing orbital -->
+  <OrbitalDebris.label>puing-puing orbital</OrbitalDebris.label>
+  <!-- EN: Puing-puing orbital -->
+  <OrbitalDebris.letterLabel>Puing-puing orbital</OrbitalDebris.letterLabel>
+  <!-- EN: Awan puing orbital meluncur menuju posisi kamu dan akan berdampak dalam hitungan detik. Dapatkan penjajah kamu di bawah atap. -->
+  <OrbitalDebris.letterText>Awan puing orbital meluncur menuju posisi kamu dan akan berdampak dalam hitungan detik. Dapatkan penjajah kamu di bawah atap.</OrbitalDebris.letterText>
+  <!-- EN: banjir musiman -->
+  <SeasonalFlooding.label>banjir musiman</SeasonalFlooding.label>
+  <!-- EN: abu vulkanik -->
+  <VolcanicAsh.label>abu vulkanik</VolcanicAsh.label>
+  <!-- EN: Abu vulkanik -->
+  <VolcanicAsh.letterLabel>Abu vulkanik</VolcanicAsh.letterLabel>
+  <!-- EN: puing-puing vulkanik -->
+  <VolcanicDebris.label>puing-puing vulkanik</VolcanicDebris.label>
+  <!-- EN: Puing-puing vulkanik -->
+  <VolcanicDebris.letterLabel>Puing-puing vulkanik</VolcanicDebris.letterLabel>
+  <!-- EN: Letusan gunung berapi di dekatnya menghujani wilayah tersebut dengan lava cair! -->
+  <VolcanicDebris.letterText>Letusan gunung berapi di dekatnya menghujani wilayah tersebut dengan lava cair!</VolcanicDebris.letterText>
+</LanguageData>

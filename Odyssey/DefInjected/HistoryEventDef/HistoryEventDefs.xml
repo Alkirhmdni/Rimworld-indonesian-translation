@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!-- EN: menghancurkan mechhive -->
+  <DestroyedMechhive.label>menghancurkan mechhive</DestroyedMechhive.label>
+  <!-- EN: polusi orbital -->
+  <OrbitalPollution.label>polusi orbital</OrbitalPollution.label>
+  <!-- EN: anggota diculik saat gravship -->
+  <PawnKidnappedOnGravShip.label>anggota diculik saat gravship</PawnKidnappedOnGravShip.label>
+</LanguageData>

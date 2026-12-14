@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!-- EN: Mekanoid tak terkendali -->
+  <AlertMechLacksOverseer>Mekanoid tak terkendali</AlertMechLacksOverseer>
+  <!-- EN: Satu atau lebih mekanoidmu tidak terkendali. Hubungkan mekanoidmu ke seorang mekanitor dengan bandwidth yang cukup untuk mengendalikan mereka.\n\nJika dibiarkan tidak terkendali lebih dari satu hari, seekor mekanoid bisa menjadi liar. Jika itu terjadi, mereka akan bergabung dengan {0} dan menjadi bermusuhan denganmu. Jika satu mekanoid menjadi liar, ia akan membawa mekanoid lain di sekitarnya.\n\nMekanoid liar tidak dapat dihidupkan kembali di gestator setelah mati. -->
+  <AlertMechLacksOverseerDesc>Satu atau lebih mekanoidmu tidak terkendali. Hubungkan mekanoidmu ke seorang mekanitor dengan bandwidth yang cukup untuk mengendalikan mereka.\n\nJika dibiarkan tidak terkendali lebih dari satu hari, seekor mekanoid bisa menjadi liar. Jika itu terjadi, mereka akan bergabung dengan {0} dan menjadi bermusuhan denganmu. Jika satu mekanoid menjadi liar, ia akan membawa mekanoid lain di sekitarnya.\n\nMekanoid liar tidak dapat dihidupkan kembali di gestator setelah mati.</AlertMechLacksOverseerDesc>
+  <!-- EN: Mekanoid berikut tidak terkendali -->
+  <AlertMechLacksOverseerUncontrolled>Mekanoid berikut tidak terkendali</AlertMechLacksOverseerUncontrolled>
+  <!-- EN: Mekanoid berikut tidak terkendali dan bisa menjadi liar kapan saja -->
+  <AlertMechLacksOverseerMayGoFeral>Mekanoid berikut tidak terkendali dan bisa menjadi liar kapan saja</AlertMechLacksOverseerMayGoFeral>
+  <!-- EN: {0} kekurangan sumber daya -->
+  <AlertWarqueenHasLowResources>{0} kekurangan sumber daya</AlertWarqueenHasLowResources>
+  <!-- EN: Satu atau lebih {0} kekurangan sumber daya. Mereka tidak akan bisa memproduksi mek sesuai perintah jika sumber daya habis. -->
+  <AlertWarqueenHasLowResourcesDesc>Satu atau lebih {0} kekurangan sumber daya. Mereka tidak akan bisa memproduksi mek sesuai perintah jika sumber daya habis.</AlertWarqueenHasLowResourcesDesc>
+  <!-- EN: {PAWN} perlu deathrest -->
+  <AlertLowDeathrestPawn>{PAWN} perlu deathrest</AlertLowDeathrestPawn>
+  <!-- EN: {NUMCULPRITS} kolonis perlu deathrest -->
+  <AlertLowDeathrestPawns>{NUMCULPRITS} kolonis perlu deathrest</AlertLowDeathrestPawns>
+  <!-- EN: Seorang kolonis sudah lama tidak deathrest. Jika terlalu lama tanpa deathrest, mereka akan menderita kelelahan deathrest.\n\nUntuk deathrest, pilih kolonis lalu klik kanan tempat tidurnya atau peti deathrest yang ditugaskan.\n\nOrang-orang ini perlu deathrest:\n{CULPRITS} -->
+  <AlertLowDeathrestDesc>Seorang kolonis sudah lama tidak deathrest. Jika terlalu lama tanpa deathrest, mereka akan menderita kelelahan deathrest.\n\nUntuk deathrest, pilih kolonis lalu klik kanan tempat tidurnya atau peti deathrest yang ditugaskan.\n\nOrang-orang ini perlu deathrest:\n{CULPRITS}</AlertLowDeathrestDesc>
+  <!-- EN: Hemogen rendah -->
+  <AlertLowHemogen>Hemogen rendah</AlertLowHemogen>
+  <!-- EN: Seorang kolonis memiliki hemogen rendah. Pada hemogen nol, mereka akan mengalami keinginan hemogen yang menyakitkan.\n\nBeri mereka paket hemogen untuk mencegahnya. Kamu bisa mendapatkan paket hemogen melalui operasi medis 'ekstrak paket hemogen' pada manusia non-hemogenik.\n\nKolonis berikut memiliki hemogen rendah -->
+  <AlertLowHemogenDesc>Seorang kolonis memiliki hemogen rendah. Pada hemogen nol, mereka akan mengalami keinginan hemogen yang menyakitkan.\n\nBeri mereka paket hemogen untuk mencegahnya. Kamu bisa mendapatkan paket hemogen melalui operasi medis 'ekstrak paket hemogen' pada manusia non-hemogenik.\n\nKolonis berikut memiliki hemogen rendah</AlertLowHemogenDesc>
+  <!-- EN: Pengisi ulang penuh -->
+  <AlertRechargerFull>Pengisi ulang penuh</AlertRechargerFull>
+  <!-- EN: Beberapa pengisi ulang mek telah menyimpan paket limbah beracun dalam jumlah maksimum. Mek tidak dapat menggunakan pengisi ulang ini sampai paket limbah beracunnya diangkut.\n\nPilih seorang kolonis dan klik kanan pengisi ulang untuk mengosongkannya. -->
+  <AlertRechargerFullDesc>Beberapa pengisi ulang mek telah menyimpan paket limbah beracun dalam jumlah maksimum. Mek tidak dapat menggunakan pengisi ulang ini sampai paket limbah beracunnya diangkut.\n\nPilih seorang kolonis dan klik kanan pengisi ulang untuk mengosongkannya.</AlertRechargerFullDesc>
+  <!-- EN: Butuh pengisi ulang mek -->
+  <AlertNeedMechChargers>Butuh pengisi ulang mek</AlertNeedMechChargers>
+  <!-- EN: Kamu belum memiliki pengisi ulang untuk semua mekanoidmu. Jika energi seekor mek habis, ia akan memasuki keadaan dorman yang mengisi daya sendiri dan mengisi daya dengan sangat lambat.\n\nBangun lebih banyak pengisi ulang berikut:\n{0}\n\nCatatan: Hanya mekanoid ringan yang dapat menggunakan pengisi ulang mek biasa. Mekanoid sedang atau lebih berat membutuhkan pengisi ulang mek besar. -->
+  <AlertNeedMechChargersDesc>Kamu belum memiliki pengisi ulang untuk semua mekanoidmu. Jika energi seekor mek habis, ia akan memasuki keadaan dorman yang mengisi daya sendiri dan mengisi daya dengan sangat lambat.\n\nBangun lebih banyak pengisi ulang berikut:\n{0}\n\nCatatan: Hanya mekanoid ringan yang dapat menggunakan pengisi ulang mek biasa. Mekanoid sedang atau lebih berat membutuhkan pengisi ulang mek besar.</AlertNeedMechChargersDesc>
+  <!-- EN: Teliti mechtech dasar atau lebih tinggi untuk membangun pengisi ulang. -->
+  <AlertNeedMechChargerBasicMechtech>Teliti mechtech dasar atau lebih tinggi untuk membangun pengisi ulang.</AlertNeedMechChargerBasicMechtech>
+  <!-- EN: Reimplantasi tersedia -->
+  <AlertReimplantationAvailable>Reimplantasi tersedia</AlertReimplantationAvailable>
+  <!-- EN: {0_nameDef} sedang menunggu untuk menanam kembali xenogerm {0_possessive} ke salah satu kolonismu. -->
+  <AlertReimplantationAvailableDesc>{0_nameDef} sedang menunggu untuk menanam kembali xenogerm {0_possessive} ke salah satu kolonismu.</AlertReimplantationAvailableDesc>
+  <!-- EN: Makanan bayi menipis -->
+  <AlertLowBabyFood>Makanan bayi menipis</AlertLowBabyFood>
+  <!-- EN: Persediaan makanan bayi kamu sangat rendah.\n\n    Bayi yang perlu makan: {0}\n    Persediaan makanan bayi (hari): {1}\n\nBeli, cari, atau buat makanan yang bisa dimakan bayi. Ini termasuk {2}. -->
+  <AlertLowBabyFoodDesc>Persediaan makanan bayi kamu sangat rendah.\n\n    Bayi yang perlu makan: {0}\n    Persediaan makanan bayi (hari): {1}\n\nBeli, cari, atau buat makanan yang bisa dimakan bayi. Ini termasuk {2}.</AlertLowBabyFoodDesc>
+  <!-- EN: Tidak ada pemberi makan bayi -->
+  <AlertNoBabyFeeder>Tidak ada pemberi makan bayi</AlertNoBabyFeeder>
+  <!-- EN: Tidak ada {FACTION_pawnsPlural} yang ditugaskan memberi makan bayi-bayi ini, atau semuanya sedang tumbang.\n\nTugaskan salah satu {FACTION_pawnsPlural} untuk mengasuh anak atau tugaskan {FACTION_pawnSingular} yang menyusui untuk memberi makan bayi-bayi ini dengan prioritas Mendesak di tab pemberian makan bayi, dan pastikan setidaknya salah satu dari mereka tidak tumbang. -->
+  <AlertNoBabyFeederDesc>Tidak ada {FACTION_pawnsPlural} yang ditugaskan memberi makan bayi-bayi ini, atau semuanya sedang tumbang.\n\nTugaskan salah satu {FACTION_pawnsPlural} untuk mengasuh anak atau tugaskan {FACTION_pawnSingular} yang menyusui untuk memberi makan bayi-bayi ini dengan prioritas Mendesak di tab pemberian makan bayi, dan pastikan setidaknya salah satu dari mereka tidak tumbang.</AlertNoBabyFeederDesc>
+  <!-- EN: Bayi terlantar -->
+  <AlertAbandonedBaby>Bayi terlantar</AlertAbandonedBaby>
+  <!-- EN: Ada bayi terlantar di dekat sini tanpa pengasuh. Jika kamu tidak mengadopsi bayi-bayi itu, kemungkinan besar mereka akan mati kelaparan.\n\nUntuk mengadopsi bayi, pilih bayi itu lalu pilih "{0}". -->
+  <AlertAbandonedBabyDesc>Ada bayi terlantar di dekat sini tanpa pengasuh. Jika kamu tidak mengadopsi bayi-bayi itu, kemungkinan besar mereka akan mati kelaparan.\n\nUntuk mengadopsi bayi, pilih bayi itu lalu pilih "{0}".</AlertAbandonedBabyDesc>
+  <!-- EN: Tidak ada makanan bayi di kafilah -->
+  <AlertNoBabyFoodCaravan>Tidak ada makanan bayi di kafilah</AlertNoBabyFoodCaravan>
+  <!-- EN: Bayi-bayi di kafilah ini tidak memiliki makanan bayi dan tidak ada {FACTION_pawnsPlural} yang menyusui yang ditugaskan memberi mereka makan. -->
+  <AlertNoBabyFoodCaravanDesc>Bayi-bayi di kafilah ini tidak memiliki makanan bayi dan tidak ada {FACTION_pawnsPlural} yang menyusui yang ditugaskan memberi mereka makan.</AlertNoBabyFoodCaravanDesc>
+  <!-- EN: Penumpukan racun -->
+  <AlertToxicBuildup>Penumpukan racun</AlertToxicBuildup>
+  <!-- EN: Kolonis-kolonis ini mengalami penumpukan racun serius:\n\n{0}\n\nJauhkan mereka dari sumber racun.\n\nPenumpukan racun dapat disebabkan oleh banyak hal, termasuk hujan racun, gas racun, dan tanah terpolusi. -->
+  <AlertToxicBuildupDesc>Kolonis-kolonis ini mengalami penumpukan racun serius:\n\n{0}\n\nJauhkan mereka dari sumber racun.\n\nPenumpukan racun dapat disebabkan oleh banyak hal, termasuk hujan racun, gas racun, dan tanah terpolusi.</AlertToxicBuildupDesc>
+  <!-- EN: Butuh tempat tidur bayi -->
+  <AlertNeedBabyCribs>Butuh tempat tidur bayi</AlertNeedBabyCribs>
+  <!-- EN: Jumlah bayimu lebih banyak daripada tempat tidur bayi.\n\nBuat lebih banyak tempat tidur bayi, atau jika tidak ada sumber daya, letakkan tempat tidur bayi sederhana secara gratis. -->
+  <AlertNeedBabyCribsDesc>Jumlah bayimu lebih banyak daripada tempat tidur bayi.\n\nBuat lebih banyak tempat tidur bayi, atau jika tidak ada sumber daya, letakkan tempat tidur bayi sederhana secara gratis.</AlertNeedBabyCribsDesc>
+  <!-- EN: Butuh tempat tidur budak -->
+  <AlertNeedSlaveCribs>Butuh tempat tidur budak</AlertNeedSlaveCribs>
+  <!-- EN: Jumlah bayi budakmu lebih banyak daripada tempat tidur yang ditandai untuk budak.\n\nBuat lebih banyak tempat tidur, atau ubah tempat tidur kolonis menjadi tempat tidur budak.\n\nJika tidak ada sumber daya, tempat tidur bayi sederhana gratis dan bisa langsung dipasang. -->
+  <AlertNeedSlaveCribsDesc>Jumlah bayi budakmu lebih banyak daripada tempat tidur yang ditandai untuk budak.\n\nBuat lebih banyak tempat tidur, atau ubah tempat tidur kolonis menjadi tempat tidur budak.\n\nJika tidak ada sumber daya, tempat tidur bayi sederhana gratis dan bisa langsung dipasang.</AlertNeedSlaveCribsDesc>
+  <!-- EN: Tanah terpolusi -->
+  <AlertPollutedTerrain>Tanah terpolusi</AlertPollutedTerrain>
+  <!-- EN: Seseorang atau hewan menderita penumpukan racun dan berada di tanah terpolusi. Setiap kali seseorang berada di tanah terpolusi, penumpukan racunnya akan meningkat seiring waktu hingga mereka mati.\n\nOrang atau hewan berikut terdampak:\n\n{0}\n\nJauhkan orang dari tanah terpolusi, atau cari cara melindungi mereka dari efeknya. Pakaian, implan, dan modifikasi gen tertentu dapat melindungi dari penumpukan racun. Tanah terpolusi tidak dapat ditutup dengan lantai, tetapi dapat dibersihkan dengan tangan dan metode lain. -->
+  <AlertPollutedTerrainDesc>Seseorang atau hewan menderita penumpukan racun dan berada di tanah terpolusi. Setiap kali seseorang berada di tanah terpolusi, penumpukan racunnya akan meningkat seiring waktu hingga mereka mati.\n\nOrang atau hewan berikut terdampak:\n\n{0}\n\nJauhkan orang dari tanah terpolusi, atau cari cara melindungi mereka dari efeknya. Pakaian, implan, dan modifikasi gen tertentu dapat melindungi dari penumpukan racun. Tanah terpolusi tidak dapat ditutup dengan lantai, tetapi dapat dibersihkan dengan tangan dan metode lain.</AlertPollutedTerrainDesc>
+  <!-- EN: Mekanoid kehilangan bagian tubuh -->
+  <AlertMechMissingBodyPart>Mekanoid kehilangan bagian tubuh</AlertMechMissingBodyPart>
+  <!-- EN: Beberapa mekanoid kehilangan bagian tubuh -->
+  <AlertMechsMissingBodyPart>Beberapa mekanoid kehilangan bagian tubuh</AlertMechsMissingBodyPart>
+  <!-- EN: Satu atau lebih mekanoidmu kehilangan bagian tubuh. Seorang mekanitor dapat memperbaiki bagian yang hilang.\n\nMekanoid yang kehilangan bagian tubuh adalah -->
+  <AlertMechMissingBodyPartDesc>Satu atau lebih mekanoidmu kehilangan bagian tubuh. Seorang mekanitor dapat memperbaiki bagian yang hilang.\n\nMekanoid yang kehilangan bagian tubuh adalah</AlertMechMissingBodyPartDesc>
+  <!-- EN: Mekanoid perlu diperbaiki -->
+  <AlertMechNeedsRepair>Mekanoid perlu diperbaiki</AlertMechNeedsRepair>
+  <!-- EN: Mekanoid berikut rusak dan perlu diperbaiki -->
+  <AlertMechNeedsRepairDescPrefix>Mekanoid berikut rusak dan perlu diperbaiki</AlertMechNeedsRepairDescPrefix>
+  <!-- EN: Perintahkan seorang mekanitor untuk memperbaikinya, atau pilih mek dan aktifkan perbaikan otomatis. Memperbaiki mekanoid membutuhkan energi. Jika energi mekanoid sangat rendah hingga tidak bisa bergerak, seseorang harus membawanya ke pengisi ulang. -->
+  <AlertMechNeedsRepairDesc>Perintahkan seorang mekanitor untuk memperbaikinya, atau pilih mek dan aktifkan perbaikan otomatis. Memperbaiki mekanoid membutuhkan energi. Jika energi mekanoid sangat rendah hingga tidak bisa bergerak, seseorang harus membawanya ke pengisi ulang.</AlertMechNeedsRepairDesc>
+  <!-- EN: {0} berhenti -->
+  <AlertToxifierGeneratorStopped>{0} berhenti</AlertToxifierGeneratorStopped>
+  <!-- EN: {0} milikmu tidak menghasilkan daya karena tidak ada tanah subur di dekatnya untuk dikonversi.\n\nBersihkan tanah terpolusi dengan pompa polusi, atau dengan menetapkan area pembersihan polusi. -->
+  <AlertToxifierGeneratorStoppedDesc>{0} milikmu tidak menghasilkan daya karena tidak ada tanah subur di dekatnya untuk dikonversi.\n\nBersihkan tanah terpolusi dengan pompa polusi, atau dengan menetapkan area pembersihan polusi.</AlertToxifierGeneratorStoppedDesc>
+  <!-- EN: Jarak ikatan psikis -->
+  <AlertPsychicBondedPawnsSeparated>Jarak ikatan psikis</AlertPsychicBondedPawnsSeparated>
+  <!-- EN: Beberapa kolonis dengan ikatan psikis telah dipisahkan dan merasakan efek negatif dari jarak itu. Untuk menghindarinya, orang-orang dengan ikatan psikis harus berada di petak dunia, kafilah, atau kendaraan yang sama. Selain itu, mereka tidak boleh berada dalam kriptosleep atau animasi tertunda serupa.\n\nOrang-orang berikut terdampak -->
+  <AlertPsychicBondedPawnsSeparatedDesc>Beberapa kolonis dengan ikatan psikis telah dipisahkan dan merasakan efek negatif dari jarak itu. Untuk menghindarinya, orang-orang dengan ikatan psikis harus berada di petak dunia, kafilah, atau kendaraan yang sama. Selain itu, mereka tidak boleh berada dalam kriptosleep atau animasi tertunda serupa.\n\nOrang-orang berikut terdampak</AlertPsychicBondedPawnsSeparatedDesc>
+  <!-- EN: Bank gen butuh daya -->
+  <AlertGenebankUnpowered>Bank gen butuh daya</AlertGenebankUnpowered>
+  <!-- EN: Sebuah bank gen tidak mendapat daya, sehingga paket gen di dalamnya perlahan rusak. Pulihkan daya bank gen untuk mencegah paket gen rusak.\n\nSetelah bank gen mendapat daya, ia akan perlahan membalikkan kerusakan paket gen di dalamnya. -->
+  <AlertGenebankUnpoweredDesc>Sebuah bank gen tidak mendapat daya, sehingga paket gen di dalamnya perlahan rusak. Pulihkan daya bank gen untuk mencegah paket gen rusak.\n\nSetelah bank gen mendapat daya, ia akan perlahan membalikkan kerusakan paket gen di dalamnya.</AlertGenebankUnpoweredDesc>
+  <!-- EN: {0} mendekat -->
+  <AlertBossgroupIncoming>{0} mendekat</AlertBossgroupIncoming>
+  <!-- EN: Setelah dipanggil oleh mekanitormu, {0} yang bermusuhan mendekat bersama pengawal tempurnya. Bersiaplah, ini bukan pertarungan yang mudah. Mekanoid bermusuhan akan tiba dalam beberapa jam atau hari. -->
+  <AlertBossgroupIncomingDesc>Setelah dipanggil oleh mekanitormu, {0} yang bermusuhan mendekat bersama pengawal tempurnya. Bersiaplah, ini bukan pertarungan yang mudah. Mekanoid bermusuhan akan tiba dalam beberapa jam atau hari.</AlertBossgroupIncomingDesc>
+  <!-- EN: Deathrest selesai -->
+  <AlertDeathrestComplete>Deathrest selesai</AlertDeathrestComplete>
+  <!-- EN: Orang-orang berikut telah menyelesaikan deathrest mereka dan dapat bangun dengan aman -->
+  <AlertDeathrestCompleteDesc>Orang-orang berikut telah menyelesaikan deathrest mereka dan dapat bangun dengan aman</AlertDeathrestCompleteDesc>
+</LanguageData>

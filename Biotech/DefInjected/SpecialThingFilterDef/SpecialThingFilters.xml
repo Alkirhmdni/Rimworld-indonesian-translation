@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!-- EN: izinkan bangkai mek musuh -->
+  <AllowCorpsesMechEnemy.label>izinkan bangkai mek musuh</AllowCorpsesMechEnemy.label>
+  <!-- EN: Izinkan bangkai mekanoid musuh. -->
+  <AllowCorpsesMechEnemy.description>Izinkan bangkai mekanoid musuh.</AllowCorpsesMechEnemy.description>
+  <!-- EN: izinkan bangkai mek ramah -->
+  <AllowCorpsesMechFriendly.label>izinkan bangkai mek ramah</AllowCorpsesMechFriendly.label>
+  <!-- EN: Izinkan bangkai mekanoid ramah. -->
+  <AllowCorpsesMechFriendly.description>Izinkan bangkai mekanoid ramah.</AllowCorpsesMechFriendly.description>
+</LanguageData>

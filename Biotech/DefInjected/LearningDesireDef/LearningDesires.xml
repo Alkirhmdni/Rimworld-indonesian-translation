@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!-- EN: menggambar di lantai -->
+  <Floordrawing.label>menggambar di lantai</Floordrawing.label>
+  <!-- EN: Menggambar pola di tanah menggunakan kapur. Petugas kebersihan akhirnya akan menghapus gambar tersebut. -->
+  <Floordrawing.description>Menggambar pola di tanah menggunakan kapur. Petugas kebersihan akhirnya akan menghapus gambar tersebut.</Floordrawing.description>
+  <!-- EN: mengikuti pelajaran -->
+  <Lessontaking.label>mengikuti pelajaran</Lessontaking.label>
+  <!-- EN: Orang dewasa yang ditugaskan untuk pengasuhan anak akan mengajarkan berbagai topik. Ini memberikan pengalaman dalam keterampilan. Memerlukan meja sekolah. -->
+  <Lessontaking.description>Orang dewasa yang ditugaskan untuk pengasuhan anak akan mengajarkan berbagai topik. Ini memberikan pengalaman dalam keterampilan. Memerlukan meja sekolah.</Lessontaking.description>
+  <!-- EN: berlari di alam -->
+  <NatureRunning.label>berlari di alam</NatureRunning.label>
+  <!-- EN: Jelajahi alam terbuka di sekitar. Memerlukan akses ke luar ruangan. -->
+  <NatureRunning.description>Jelajahi alam terbuka di sekitar. Memerlukan akses ke luar ruangan.</NatureRunning.description>
+  <!-- EN: berbicara di radio -->
+  <Radiotalking.label>berbicara di radio</Radiotalking.label>
+  <!-- EN: Mengobrol dengan orang melalui radio. Memerlukan konsol komunikasi yang mendapat daya. -->
+  <Radiotalking.description>Mengobrol dengan orang melalui radio. Memerlukan konsol komunikasi yang mendapat daya.</Radiotalking.description>
+  <!-- EN: membaca -->
+  <Reading.label>membaca</Reading.label>
+  <!-- EN: Temukan buku dan latih membaca. -->
+  <Reading.description>Temukan buku dan latih membaca.</Reading.description>
+  <!-- EN: melamun di langit -->
+  <Skydreaming.label>melamun di langit</Skydreaming.label>
+  <!-- EN: Temukan tempat di luar dan amati langit. Memerlukan akses ke luar ruangan. -->
+  <Skydreaming.description>Temukan tempat di luar dan amati langit. Memerlukan akses ke luar ruangan.</Skydreaming.description>
+  <!-- EN: mengamati pekerjaan -->
+  <Workwatching.label>mengamati pekerjaan</Workwatching.label>
+  <!-- EN: Ikuti orang dewasa dan amati mereka bekerja. Ini memberikan pengalaman dalam keterampilan. -->
+  <Workwatching.description>Ikuti orang dewasa dan amati mereka bekerja. Ini memberikan pengalaman dalam keterampilan.</Workwatching.description>
+</LanguageData>

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!-- EN: kilang bahan bakar kimia kuno -->
+  <AncientChemfuelRefinery.label>kilang bahan bakar kimia kuno</AncientChemfuelRefinery.label>
+  <!-- EN: Instalasi industri terbengkalai yang mengandung bahan bakar kimia dalam jumlah besar. Ini mungkin juga berisi sistem keamanan yang berbahaya. -->
+  <AncientChemfuelRefinery.description>Instalasi industri terbengkalai yang mengandung bahan bakar kimia dalam jumlah besar. Ini mungkin juga berisi sistem keamanan yang berbahaya.</AncientChemfuelRefinery.description>
+  <!-- EN: garnisun kuno -->
+  <AncientGarrison.label>garnisun kuno</AncientGarrison.label>
+  <!-- EN: Struktur militer yang sudah lama ditinggalkan. Mungkin masih berisi barang-barang berharga, serta sistem keamanan aktif. Berhati-hatilah saat menjelajahi reruntuhan ini. -->
+  <AncientGarrison.description>Struktur militer yang sudah lama ditinggalkan. Mungkin masih berisi barang-barang berharga, serta sistem keamanan aktif. Berhati-hatilah saat menjelajahi reruntuhan ini.</AncientGarrison.description>
+  <!-- EN: pemukiman yang terinfestasi -->
+  <AncientInfestedSettlement.label>pemukiman yang terinfestasi</AncientInfestedSettlement.label>
+  <!-- EN: Permukiman yang dulunya makmur namun hancur karena serangan serangga. Ini mungkin masih mengandung sumber daya yang berharga. -->
+  <AncientInfestedSettlement.description>Permukiman yang dulunya makmur namun hancur karena serangan serangga. Ini mungkin masih mengandung sumber daya yang berharga.</AncientInfestedSettlement.description>
+  <!-- EN: situs peluncuran kuno -->
+  <AncientLaunchSite.label>situs peluncuran kuno</AncientLaunchSite.label>
+  <!-- EN: Kumpulan landasan peluncuran yang digunakan untuk mengirimkan pasokan ke platform orbital. Ini berisi pod transportasi yang berfungsi. -->
+  <AncientLaunchSite.description>Kumpulan landasan peluncuran yang digunakan untuk mengirimkan pasokan ke platform orbital. Ini berisi pod transportasi yang berfungsi.</AncientLaunchSite.description>
+  <!-- EN: gudang kuno -->
+  <AncientWarehouse.label>gudang kuno</AncientWarehouse.label>
+  <!-- EN: Gudang yang ditinggalkan. Masih berisi barang-barang berharga. Ini mungkin juga berisi sistem keamanan yang berbahaya. -->
+  <AncientWarehouse.description>Gudang yang ditinggalkan. Masih berisi barang-barang berharga. Ini mungkin juga berisi sistem keamanan yang berbahaya.</AncientWarehouse.description>
+</LanguageData>

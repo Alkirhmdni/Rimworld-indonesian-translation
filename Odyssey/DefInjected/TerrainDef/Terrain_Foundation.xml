@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!-- EN: jembatan berat -->
+  <HeavyBridge.label>jembatan berat</HeavyBridge.label>
+  <!-- EN: Versi jembatan dasar yang lebih kuat yang menopang struktur berat di atasnya. kamu dapat membangun seluruh koloni di atas air dengan ini. -->
+  <HeavyBridge.description>Versi jembatan dasar yang lebih kuat yang menopang struktur berat di atasnya. kamu dapat membangun seluruh koloni di atas air dengan ini.</HeavyBridge.description>
+  <!-- EN: substruktur gravitasi -->
+  <Substructure.label>substruktur gravitasi</Substructure.label>
+  <!-- EN: Struktur rangka ringan dengan lantai di atasnya yang membentuk dek kapal gravship. Hanya benda yang berada di atas substruktur ini yang dapat diangkat oleh medan levitasi mesin gravitasi. Lantai ini harus dibangun dalam jangkauan mesin grav. \n\nSubstruktur gravitasi dapat dihilangkan dengan menggunakan penanda 'lepaskan pondasi'. -->
+  <Substructure.description>Struktur rangka ringan dengan lantai di atasnya yang membentuk dek kapal gravship. Hanya benda yang berada di atas substruktur ini yang dapat diangkat oleh medan levitasi mesin gravitasi. Lantai ini harus dibangun dalam jangkauan mesin grav. \n\nSubstruktur gravitasi dapat dihilangkan dengan menggunakan penanda 'lepaskan pondasi'.</Substructure.description>
+</LanguageData>

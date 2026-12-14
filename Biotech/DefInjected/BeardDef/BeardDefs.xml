@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!-- EN: simpul -->
+  <BeardFurskinKnots.label>simpul</BeardFurskinKnots.label>
+  <!-- EN: kepang mega -->
+  <BeardFurskinMegabraid.label>kepang mega</BeardFurskinMegabraid.label>
+  <!-- EN: monyet -->
+  <BeardFurskinMonkey.label>monyet</BeardFurskinMonkey.label>
+  <!-- EN: kumis panjang -->
+  <BeardFurskinMoustache.label>kumis panjang</BeardFurskinMoustache.label>
+  <!-- EN: berantakan -->
+  <BeardFurskinScruffy.label>berantakan</BeardFurskinScruffy.label>
+  <!-- EN: pikun -->
+  <BeardFurskinSenile.label>pikun</BeardFurskinSenile.label>
+  <!-- EN: cambang tebal -->
+  <BeardFurskinSideChops.label>cambang tebal</BeardFurskinSideChops.label>
+  <!-- EN: jambul -->
+  <BeardFurskinSideTufts.label>jambul</BeardFurskinSideTufts.label>
+  <!-- EN: cambang kuat -->
+  <BeardFurskinStrongChops.label>cambang kuat</BeardFurskinStrongChops.label>
+  <!-- EN: kumis keriting -->
+  <FurskinCurlyMoustache.label>kumis keriting</FurskinCurlyMoustache.label>
+</LanguageData>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!-- EN: pasang ginjal detoksifikasi -->
+  <InstallDetoxifierKidney.label>pasang ginjal detoksifikasi</InstallDetoxifierKidney.label>
+  <!-- EN: Pasang ginjal detoksifikasi. -->
+  <InstallDetoxifierKidney.description>Pasang ginjal detoksifikasi.</InstallDetoxifierKidney.description>
+  <!-- EN: Memasang ginjal detoksifikasi. -->
+  <InstallDetoxifierKidney.jobString>Memasang ginjal detoksifikasi.</InstallDetoxifierKidney.jobString>
+  <!-- EN: pasang paru-paru detoksifikasi -->
+  <InstallDetoxifierLung.label>pasang paru-paru detoksifikasi</InstallDetoxifierLung.label>
+  <!-- EN: Pasang paru-paru detoksifikasi. -->
+  <InstallDetoxifierLung.description>Pasang paru-paru detoksifikasi.</InstallDetoxifierLung.description>
+  <!-- EN: Memasang paru-paru detoksifikasi. -->
+  <InstallDetoxifierLung.jobString>Memasang paru-paru detoksifikasi.</InstallDetoxifierLung.jobString>
+</LanguageData>

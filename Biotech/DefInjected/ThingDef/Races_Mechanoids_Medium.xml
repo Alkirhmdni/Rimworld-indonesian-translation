@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!-- EN: legioner -->
+  <Mech_Legionary.label>legioner</Mech_Legionary.label>
+  <!-- EN: Mekanoid pendukung tempur dengan perisai peluru berjangkauan luas dan senapan jarum jarak menengah. Legioner dirancang untuk mendukung mekanoid lain, tetapi rentan terhadap musuh yang berhasil menembus perisainya. -->
+  <Mech_Legionary.description>Mekanoid pendukung tempur dengan perisai peluru berjangkauan luas dan senapan jarum jarak menengah. Legioner dirancang untuk mendukung mekanoid lain, tetapi rentan terhadap musuh yang berhasil menembus perisainya.</Mech_Legionary.description>
+  <!-- EN: kepalan kiri -->
+  <Mech_Legionary.tools.left_fist.label>kepalan kiri</Mech_Legionary.tools.left_fist.label>
+  <!-- EN: kepalan -->
+  <Mech_Legionary.tools.left_fist.labelNoLocation>kepalan</Mech_Legionary.tools.left_fist.labelNoLocation>
+  <!-- EN: kepalan kanan -->
+  <Mech_Legionary.tools.right_fist.label>kepalan kanan</Mech_Legionary.tools.right_fist.label>
+  <!-- EN: kepalan -->
+  <Mech_Legionary.tools.right_fist.labelNoLocation>kepalan</Mech_Legionary.tools.right_fist.labelNoLocation>
+  <!-- EN: kepala -->
+  <Mech_Legionary.tools.head.label>kepala</Mech_Legionary.tools.head.label>
+  <!-- EN: pembakar -->
+  <Mech_Scorcher.label>pembakar</Mech_Scorcher.label>
+  <!-- EN: Mekanoid perang penyerbu yang mengkhususkan diri pada serangan pembakar. Semburan apinya berjangkauan pendek, tetapi setelah mendekati sekelompok lawan, ia dapat membakar dan mengacaukan mereka dengan semburan api yang menyengat. -->
+  <Mech_Scorcher.description>Mekanoid perang penyerbu yang mengkhususkan diri pada serangan pembakar. Semburan apinya berjangkauan pendek, tetapi setelah mendekati sekelompok lawan, ia dapat membakar dan mengacaukan mereka dengan semburan api yang menyengat.</Mech_Scorcher.description>
+  <!-- EN: kaki depan kiri -->
+  <Mech_Scorcher.tools.front_left_leg.label>kaki depan kiri</Mech_Scorcher.tools.front_left_leg.label>
+  <!-- EN: kaki -->
+  <Mech_Scorcher.tools.front_left_leg.labelNoLocation>kaki</Mech_Scorcher.tools.front_left_leg.labelNoLocation>
+  <!-- EN: kaki depan kanan -->
+  <Mech_Scorcher.tools.front_right_leg.label>kaki depan kanan</Mech_Scorcher.tools.front_right_leg.label>
+  <!-- EN: kaki -->
+  <Mech_Scorcher.tools.front_right_leg.labelNoLocation>kaki</Mech_Scorcher.tools.front_right_leg.labelNoLocation>
+  <!-- EN: kepala -->
+  <Mech_Scorcher.tools.head.label>kepala</Mech_Scorcher.tools.head.label>
+  <!-- EN: Mekanoid tempur jarak menengah. Meski cukup rentan terhadap serangan, senjata berkas sapu Tesseron dapat menembus zirah tebal dan bahkan membakar sasaran yang terlindung perisai. -->
+  <Mech_Tesseron.description>Mekanoid tempur jarak menengah. Meski cukup rentan terhadap serangan, senjata berkas sapu Tesseron dapat menembus zirah tebal dan bahkan membakar sasaran yang terlindung perisai.</Mech_Tesseron.description>
+  <!-- EN: kepalan kiri -->
+  <Mech_Tesseron.tools.left_fist.label>kepalan kiri</Mech_Tesseron.tools.left_fist.label>
+  <!-- EN: kepalan -->
+  <Mech_Tesseron.tools.left_fist.labelNoLocation>kepalan</Mech_Tesseron.tools.left_fist.labelNoLocation>
+  <!-- EN: kepalan kanan -->
+  <Mech_Tesseron.tools.right_fist.label>kepalan kanan</Mech_Tesseron.tools.right_fist.label>
+  <!-- EN: kepalan -->
+  <Mech_Tesseron.tools.right_fist.labelNoLocation>kepalan</Mech_Tesseron.tools.right_fist.labelNoLocation>
+  <!-- EN: kepala -->
+  <Mech_Tesseron.tools.head.label>kepala</Mech_Tesseron.tools.head.label>
+  <Mech_Tesseron.label>tesseron</Mech_Tesseron.label>
+</LanguageData>

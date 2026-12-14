@@ -1,0 +1,135 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!-- EN: Kehamilan {PAWN_labelShort} berlanjut dari trimester ke-1 ke trimester ke-2. -->
+  <MessageColonistReaching2ndTrimesterPregnancy>Kehamilan {PAWN_labelShort} berlanjut dari trimester ke-1 ke trimester ke-2.</MessageColonistReaching2ndTrimesterPregnancy>
+  <!-- EN: Kehamilan {PAWN_labelShort} berlanjut dari trimester ke-2 ke trimester ke-3. -->
+  <MessageColonistReaching3rdTrimesterPregnancy>Kehamilan {PAWN_labelShort} berlanjut dari trimester ke-2 ke trimester ke-3.</MessageColonistReaching3rdTrimesterPregnancy>
+  <!-- EN: Persalinan {PAWN_labelShort} telah memasuki tahap akhir. -->
+  <MessageColonistInFinalStagesOfLabor>Persalinan {PAWN_labelShort} telah memasuki tahap akhir.</MessageColonistInFinalStagesOfLabor>
+  <!-- EN: Pengisi ulang mek hancur saat {PAWN_nameDef} sedang mengisi daya! Gangguan daya mengacaukan otaknya, dan ia mengamuk. -->
+  <MessageMechChargerDestroyedMechGoesBerserk>Pengisi ulang mek hancur saat {PAWN_nameDef} sedang mengisi daya! Gangguan daya mengacaukan otaknya, dan ia mengamuk.</MessageMechChargerDestroyedMechGoesBerserk>
+  <!-- EN: Tidak dapat menggunakan {ABILITY_label} pada orang yang akan secara aktif melawan. -->
+  <MessageCantUseOnResistingPerson>Tidak dapat menggunakan {ABILITY_label} pada orang yang akan secara aktif melawan.</MessageCantUseOnResistingPerson>
+  <!-- EN: {0_labelShort} sudah memiliki xenotipe {0_xenotype}. -->
+  <MessageCannotUseOnSameXenotype>{0_labelShort} sudah memiliki xenotipe {0_xenotype}.</MessageCannotUseOnSameXenotype>
+  <!-- EN: {0_labelShort} tidak memiliki xenogen yang dapat ditanamkan. -->
+  <MessagePawnHasNoXenogenes>{0_labelShort} tidak memiliki xenogen yang dapat ditanamkan.</MessagePawnHasNoXenogenes>
+  <!-- EN: Xenogerm hanya dapat ditanamkan pada kolonis, tahanan, dan budak. -->
+  <MessageCanOnlyTargetColonistsPrisonersAndSlaves>Xenogerm hanya dapat ditanamkan pada kolonis, tahanan, dan budak.</MessageCanOnlyTargetColonistsPrisonersAndSlaves>
+  <!-- EN: Tidak dapat menanamkan pada anggota faksi sementara. -->
+  <MessageCannotImplantInTempFactionMembers>Tidak dapat menanamkan pada anggota faksi sementara.</MessageCannotImplantInTempFactionMembers>
+  <!-- EN: Sebuah xenogerm telah selesai. -->
+  <MessageXenogermCompleted>Sebuah xenogerm telah selesai.</MessageXenogermCompleted>
+  <!-- EN: Pengerjaan xenogerm di {0_labelShort} dibatalkan: paket gen yang dibutuhkan tidak ada. -->
+  <MessageXenogermCancelledMissingPack>Pengerjaan xenogerm di {0_labelShort} dibatalkan: paket gen yang dibutuhkan tidak ada.</MessageXenogermCancelledMissingPack>
+  <!-- EN: Menyerap xenogerm {PAWN_nameDef} akan membuat {0} marah. -->
+  <MessageAbsorbingXenogermWillAngerFaction>Menyerap xenogerm {PAWN_nameDef} akan membuat {0} marah.</MessageAbsorbingXenogermWillAngerFaction>
+  <!-- EN: {ABILITY_label} hanya dapat digunakan pada kolonis, tahanan, dan budak. -->
+  <MessageCannotUseOnOtherFactions>{ABILITY_label} hanya dapat digunakan pada kolonis, tahanan, dan budak.</MessageCannotUseOnOtherFactions>
+  <!-- EN: {0_labelShort} menolak menjadi xenotipe yang tidak disukainya. -->
+  <MessageCannotBecomeNonPreferredXenotype>{0_labelShort} menolak menjadi xenotipe yang tidak disukainya.</MessageCannotBecomeNonPreferredXenotype>
+  <!-- EN: Otomatis menambahkan {MECH_nameDef} ke kafilah, karena ia mengawal {OVERSEER_nameDef} -->
+  <MessageCaravanAddingEscortingMech>Otomatis menambahkan {MECH_nameDef} ke kafilah, karena ia mengawal {OVERSEER_nameDef}</MessageCaravanAddingEscortingMech>
+  <!-- EN: Otomatis mengeluarkan {MECH_nameDef} dari kafilah, karena ia mengawal {OVERSEER_nameDef} -->
+  <MessageCaravanRemovingEscortingMech>Otomatis mengeluarkan {MECH_nameDef} dari kafilah, karena ia mengawal {OVERSEER_nameDef}</MessageCaravanRemovingEscortingMech>
+  <!-- EN: {0} adalah seorang mekanitor. Kamu dapat melepas {1_label} {0_possessive} dan menggunakannya pada seorang kolonis. -->
+  <MessageMechanitorCasketOpened>{0} adalah seorang mekanitor. Kamu dapat melepas {1_label} {0_possessive} dan menggunakannya pada seorang kolonis.</MessageMechanitorCasketOpened>
+  <!-- EN: Mode interaksi beberapa tahanan memerlukan pemakan darah. Karena pemakan darah terakhir telah pergi, mode interaksi mereka diatur ulang ke "Tidak ada interaksi". -->
+  <MessageNoBloodfeedersPrisonerInteractionReset>Mode interaksi beberapa tahanan memerlukan pemakan darah. Karena pemakan darah terakhir telah pergi, mode interaksi mereka diatur ulang ke "Tidak ada interaksi".</MessageNoBloodfeedersPrisonerInteractionReset>
+  <!-- EN: Kehamilan {PAWN_nameDef} berhasil diakhiri. -->
+  <MessagePregnancyTerminated>Kehamilan {PAWN_nameDef} berhasil diakhiri.</MessagePregnancyTerminated>
+  <!-- EN: {0} menjadi marah ({1}) -->
+  <MessageAngeredPollutedCell>{0} menjadi marah ({1})</MessageAngeredPollutedCell>
+  <!-- EN: Butuh tanah yang tidak terpolusi. -->
+  <MessageWarningPollutedCell>Butuh tanah yang tidak terpolusi.</MessageWarningPollutedCell>
+  <!-- EN: Butuh tanah terpolusi. -->
+  <MessageWarningNotPollutedCell>Butuh tanah terpolusi.</MessageWarningNotPollutedCell>
+  <!-- EN: {0} mati karena polusi. -->
+  <MessagePlantDiedOfPollution>{0} mati karena polusi.</MessagePlantDiedOfPollution>
+  <!-- EN: {0} mati karena kekurangan polusi. -->
+  <MessagePlantDiedOfNoPollution>{0} mati karena kekurangan polusi.</MessagePlantDiedOfNoPollution>
+  <!-- EN: Polusi di {1} meningkat sebesar {0}. -->
+  <MessageWorldTilePollutionChanged>Polusi di {1} meningkat sebesar {0}.</MessageWorldTilePollutionChanged>
+  <!-- EN: Sebuah kepompong terganggu dan mulai terbuka! -->
+  <MessageCocoonDisturbed>Sebuah kepompong terganggu dan mulai terbuka!</MessageCocoonDisturbed>
+  <!-- EN: Kepompong-kepompong terganggu dan mulai terbuka! -->
+  <MessageCocoonDisturbedPlural>Kepompong-kepompong terganggu dan mulai terbuka!</MessageCocoonDisturbedPlural>
+  <!-- EN: {0} membusuk karena tanah terpolusi. -->
+  <MessagePlantDiedOfRot_PollutedTerrain>{0} membusuk karena tanah terpolusi.</MessagePlantDiedOfRot_PollutedTerrain>
+  <!-- EN: {PAWN_nameDef} harus tumbang sebelum kamu dapat memaksa {PAWN_objective} menanamkan kembali xenogerm {PAWN_possessive}. -->
+  <MessageTargetMustBeDownedToForceReimplant>{PAWN_nameDef} harus tumbang sebelum kamu dapat memaksa {PAWN_objective} menanamkan kembali xenogerm {PAWN_possessive}.</MessageTargetMustBeDownedToForceReimplant>
+  <!-- EN: {0_nameDef} baru berusia {1} tahun. Pekerjaan {2} hanya dapat dilakukan mulai usia {3}. -->
+  <MessageWorkTypeDisabledAge>{0_nameDef} baru berusia {1} tahun. Pekerjaan {2} hanya dapat dilakukan mulai usia {3}.</MessageWorkTypeDisabledAge>
+  <!-- EN: {PAWN_nameDef} sekarang dapat bangun dari deathrest dengan aman. -->
+  <MessageDeathrestingPawnCanWakeSafely>{PAWN_nameDef} sekarang dapat bangun dari deathrest dengan aman.</MessageDeathrestingPawnCanWakeSafely>
+  <!-- EN: {0_nameDef} kehilangan kendali atas mek {1_kindBase} -->
+  <MessageMechanitorLostControlOfMech>{0_nameDef} kehilangan kendali atas mek {1_kindBase}</MessageMechanitorLostControlOfMech>
+  <!-- EN: {0_nameDef} telah terputus dari mek {1_nameDef}. -->
+  <MessageMechanitorDisconnectedFromMech>{0_nameDef} telah terputus dari mek {1_nameDef}.</MessageMechanitorDisconnectedFromMech>
+  <!-- EN: Total metabolisme gen yang dipilih harus {MIN} atau lebih untuk melanjutkan, tetapi saat ini hanya {AMOUNT}. -->
+  <MetabolismTooLowToCreateXenogerm>Total metabolisme gen yang dipilih harus {MIN} atau lebih untuk melanjutkan, tetapi saat ini hanya {AMOUNT}.</MetabolismTooLowToCreateXenogerm>
+  <!-- EN: Total kompleksitas gen yang dipilih harus {MAX} atau kurang untuk membuat xenogerm, tetapi saat ini {AMOUNT}. -->
+  <ComplexityTooHighToCreateXenogerm>Total kompleksitas gen yang dipilih harus {MAX} atau kurang untuk membuat xenogerm, tetapi saat ini {AMOUNT}.</ComplexityTooHighToCreateXenogerm>
+  <!-- EN: Tidak dapat membuat xenogerm tanpa gen. -->
+  <MessageNoSelectedGenepacks>Tidak dapat membuat xenogerm tanpa gen.</MessageNoSelectedGenepacks>
+  <!-- EN: Tidak dapat membuat xenotipe tanpa gen. -->
+  <MessageNoSelectedGenes>Tidak dapat membuat xenotipe tanpa gen.</MessageNoSelectedGenes>
+  <!-- EN: {0_label} hanya dapat menyimpan {1} paket gen. -->
+  <CanOnlyStoreNumGenepacks>{0_label} hanya dapat menyimpan {1} paket gen.</CanOnlyStoreNumGenepacks>
+  <!-- EN: Nama xenotipe tidak boleh kosong. -->
+  <XenotypeNameCannotBeEmpty>Nama xenotipe tidak boleh kosong.</XenotypeNameCannotBeEmpty>
+  <!-- EN: {0} kekurangan gen prasyarat -->
+  <MessageGeneMissingPrerequisite>{0} kekurangan gen prasyarat</MessageGeneMissingPrerequisite>
+  <!-- EN: Kapasitas deathrest {PAWN_nameDef} meningkat dari {OLD} menjadi {NEW}. -->
+  <MessageDeathrestCapacityChanged>Kapasitas deathrest {PAWN_nameDef} meningkat dari {OLD} menjadi {NEW}.</MessageDeathrestCapacityChanged>
+  <!-- EN: Para sanguofag akan tiba dalam beberapa jam untuk pertemuan mereka. -->
+  <SanguophagesArrivingSoon>Para sanguofag akan tiba dalam beberapa jam untuk pertemuan mereka.</SanguophagesArrivingSoon>
+  <!-- EN: Para sanguofag telah memulai pertemuan mereka. -->
+  <SanguophagesBegunMeeting>Para sanguofag telah memulai pertemuan mereka.</SanguophagesBegunMeeting>
+  <!-- EN: Para sanguofag pergi karena suhu yang mengancam nyawa. -->
+  <SanguophagesLeavingTemperature>Para sanguofag pergi karena suhu yang mengancam nyawa.</SanguophagesLeavingTemperature>
+  <!-- EN: {PAWN_nameDef} terbangun dari deathrest {PAWN_possessive} karena terpapar sinar matahari. -->
+  <MessagePawnWokenFromSunlight>{PAWN_nameDef} terbangun dari deathrest {PAWN_possessive} karena terpapar sinar matahari.</MessagePawnWokenFromSunlight>
+  <!-- EN: {BED_labelShort} yang ditugaskan untuk deathrest {PAWN_nameDef} telah terpapar sinar matahari. {PAWN_nameDef} tidak dapat deathrest di sana. -->
+  <MessageBedExposedToSunlight>{BED_labelShort} yang ditugaskan untuk deathrest {PAWN_nameDef} telah terpapar sinar matahari. {PAWN_nameDef} tidak dapat deathrest di sana.</MessageBedExposedToSunlight>
+  <!-- EN: {PAWN_labelShort} dikeluarkan dari ekstraktor gen karena kekurangan daya. -->
+  <GeneExtractorNoPowerEjectedMessage>{PAWN_labelShort} dikeluarkan dari ekstraktor gen karena kekurangan daya.</GeneExtractorNoPowerEjectedMessage>
+  <!-- EN: Otak {PAWN_nameDef} telah dihancurkan oleh pemindai subcore. -->
+  <MessagePawnKilledRipscanner>Otak {PAWN_nameDef} telah dihancurkan oleh pemindai subcore.</MessagePawnKilledRipscanner>
+  <!-- EN: Pemindai subcore lunak selesai untuk {PAWN_nameDef}. -->
+  <MessageSubcoreSoftscannerCompleted>Pemindai subcore lunak selesai untuk {PAWN_nameDef}.</MessageSubcoreSoftscannerCompleted>
+  <!-- EN: Tidak dapat menghidupkan kembali mayat yang telah mengering. -->
+  <MessageCannotResurrectDessicatedCorpse>Tidak dapat menghidupkan kembali mayat yang telah mengering.</MessageCannotResurrectDessicatedCorpse>
+  <!-- EN: {0} akan segera meledak! -->
+  <MessageAboutToExplode>{0} akan segera meledak!</MessageAboutToExplode>
+  <!-- EN: {FEEDER_labelShort} tidak dapat melakukan tugas pengasuhan anak. -->
+  <MessageChildcareDisabled>{FEEDER_labelShort} tidak dapat melakukan tugas pengasuhan anak.</MessageChildcareDisabled>
+  <!-- EN: {FEEDER_labelShort} tidak ditugaskan untuk melakukan tugas pengasuhan anak. -->
+  <MessageChildcareNotAssigned>{FEEDER_labelShort} tidak ditugaskan untuk melakukan tugas pengasuhan anak.</MessageChildcareNotAssigned>
+  <!-- EN: Kamu sudah mencapai jumlah maksimum xenotipe kustom. Kamu harus menghapus beberapa jika ingin membuat lebih banyak. -->
+  <MessageTooManyCustomXenotypes>Kamu sudah mencapai jumlah maksimum xenotipe kustom. Kamu harus menghapus beberapa jika ingin membuat lebih banyak.</MessageTooManyCustomXenotypes>
+  <!-- EN: Tidak dapat menyimpan xenotipe dengan beberapa gen yang saling bertentangan. -->
+  <MessageConflictingGenesPresent>Tidak dapat menyimpan xenotipe dengan beberapa gen yang saling bertentangan.</MessageConflictingGenesPresent>
+  <!-- EN: {BUILDING_labelShort} telah terikat pada {PAWN_nameDef} ({CUR}/{MAX} kapasitas deathrest). -->
+  <MessageDeathrestBuildingBound>{BUILDING_labelShort} telah terikat pada {PAWN_nameDef} ({CUR}/{MAX} kapasitas deathrest).</MessageDeathrestBuildingBound>
+  <!-- EN: Pemilihan tahap perkembangan dinonaktifkan oleh skenario. -->
+  <MessageDevelopmentalStageSelectionDisabledByScenario>Pemilihan tahap perkembangan dinonaktifkan oleh skenario.</MessageDevelopmentalStageSelectionDisabledByScenario>
+  <!-- EN: {PAWN_nameDef} tidak memiliki cukup darah untuk memproduksi paket hemogen. -->
+  <MessagePawnHadNotEnoughBloodToProduceHemogenPack>{PAWN_nameDef} tidak memiliki cukup darah untuk memproduksi paket hemogen.</MessagePawnHadNotEnoughBloodToProduceHemogenPack>
+  <!-- EN: {PAWN_nameDef} tidak memiliki cukup darah untuk memproduksi paket hemogen. -->
+  <MessageCannotStartHemogenExtraction>{PAWN_nameDef} tidak memiliki cukup darah untuk memproduksi paket hemogen.</MessageCannotStartHemogenExtraction>
+  <!-- EN: Kamu harus memilih bagaimana {PAWN_nameDef} akan tumbuh sekarang. -->
+  <MessageCannotPostponeGrowthMoment>Kamu harus memilih bagaimana {PAWN_nameDef} akan tumbuh sekarang.</MessageCannotPostponeGrowthMoment>
+  <!-- EN: Peringatan: {0_labelShort} sedang menggendong bayi saat diperintah bertempur. -->
+  <MessageDraftedPawnCarryingBaby>Peringatan: {0_labelShort} sedang menggendong bayi saat diperintah bertempur.</MessageDraftedPawnCarryingBaby>
+  <!-- EN: {ADULT_nameDef} memindahkan {BABY_nameDef} ke tempat dengan suhu yang lebih aman. -->
+  <MessageTakingBabyToSafeTemperature>{ADULT_nameDef} memindahkan {BABY_nameDef} ke tempat dengan suhu yang lebih aman.</MessageTakingBabyToSafeTemperature>
+  <!-- EN: Kehamilan antara {MOTHER_nameDef} dan {FATHER_nameDef} gagal -->
+  <MessagePregnancyFailed>Kehamilan antara {MOTHER_nameDef} dan {FATHER_nameDef} gagal</MessagePregnancyFailed>
+  <!-- EN: {PAWN_nameDef} gagal membuahi ovum -->
+  <MessageFerilizeFailed>{PAWN_nameDef} gagal membuahi ovum</MessageFerilizeFailed>
+  <!-- EN: Gen gabungan melebihi batas metabolisme. -->
+  <CombinedGenesExceedMetabolismLimits>Gen gabungan melebihi batas metabolisme.</CombinedGenesExceedMetabolismLimits>
+  <!-- EN: Kolonis awal harus mampu melakukan kekerasan dalam mode tutorial. -->
+  <MessageStartingPawnCapableOfViolence>Kolonis awal harus mampu melakukan kekerasan dalam mode tutorial.</MessageStartingPawnCapableOfViolence>
+</LanguageData>

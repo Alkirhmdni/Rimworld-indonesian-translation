@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!-- EN: ruang booming -->
+  <Boomshroom.label>ruang booming</Boomshroom.label>
+  <!-- EN: Jamur ini menghasilkan bahan kimia yang mudah menguap sebagai tindakan pertahanan. Mereka dapat dipanen untuk bahan bakar kimia. Namun, hal ini harus dilakukan dengan sangat hati-hati, karena jamur dapat meledak jika dimusnahkan. \n\nPara peneliti Glitterworld telah menggunakan materi genetik dari boomshroom untuk merekayasa biologi sejumlah hewan penghasil bahan bakar kimia. -->
+  <Boomshroom.description>Jamur ini menghasilkan bahan kimia yang mudah menguap sebagai tindakan pertahanan. Mereka dapat dipanen untuk bahan bakar kimia. Namun, hal ini harus dilakukan dengan sangat hati-hati, karena jamur dapat meledak jika dimusnahkan. \n\nPara peneliti Glitterworld telah menggunakan materi genetik dari boomshroom untuk merekayasa biologi sejumlah hewan penghasil bahan bakar kimia.</Boomshroom.description>
+  <!-- EN: semak beri -->
+  <Plant_Berry_Leafless.label>semak beri</Plant_Berry_Leafless.label>
+  <!-- EN: Tanaman liar lebat yang menghasilkan buah beri yang lezat. Buah beri bisa dimasak, tapi juga enak dimakan meski mentah. -->
+  <Plant_Berry_Leafless.description>Tanaman liar lebat yang menghasilkan buah beri yang lezat. Buah beri bisa dimasak, tapi juga enak dimakan meski mentah.</Plant_Berry_Leafless.description>
+  <!-- EN: semak duri -->
+  <Plant_Brambles_Leafless.label>semak duri</Plant_Brambles_Leafless.label>
+  <!-- EN: Tunas-tunas yang kusut, berduri, berkayu ditutupi dedaunan. Semak berduri tumbuh berkelompok dan memperlambat siapa pun yang bergerak di atasnya. -->
+  <Plant_Brambles_Leafless.description>Tunas-tunas yang kusut, berduri, berkayu ditutupi dedaunan. Semak berduri tumbuh berkelompok dan memperlambat siapa pun yang bergerak di atasnya.</Plant_Brambles_Leafless.description>
+  <!-- EN: semak-semak -->
+  <Plant_Bush_Leafless.label>semak-semak</Plant_Bush_Leafless.label>
+  <!-- EN: Semak pendek. Biasanya tidak berbicara. -->
+  <Plant_Bush_Leafless.description>Semak pendek. Biasanya tidak berbicara.</Plant_Bush_Leafless.description>
+  <!-- EN: rumput api -->
+  <Plant_Fireweed.label>rumput api</Plant_Fireweed.label>
+  <!-- EN: Tumbuhan dataran rendah yang menghasilkan tandan bunga berwarna ungu. Hal ini biasa terjadi di lingkungan pegunungan. -->
+  <Plant_Fireweed.description>Tumbuhan dataran rendah yang menghasilkan tandan bunga berwarna ungu. Hal ini biasa terjadi di lingkungan pegunungan.</Plant_Fireweed.description>
+  <!-- EN: kaktus magma -->
+  <Plant_MagmaCactus.label>kaktus magma</Plant_MagmaCactus.label>
+  <!-- EN: Spesies kaktus tangguh yang terkenal karena kemampuannya bertahan dalam panas ekstrem. -->
+  <Plant_MagmaCactus.description>Spesies kaktus tangguh yang terkenal karena kemampuannya bertahan dalam panas ekstrem.</Plant_MagmaCactus.description>
+  <!-- EN: rumput malam -->
+  <Plant_Nightgrass.label>rumput malam</Plant_Nightgrass.label>
+  <!-- EN: Jamur mirip rumput yang tumbuh sebagai bagian dari jaringan miselium besar. -->
+  <Plant_Nightgrass.description>Jamur mirip rumput yang tumbuh sebagai bagian dari jaringan miselium besar.</Plant_Nightgrass.description>
+  <!-- EN: raflesia malam -->
+  <Plant_NightRafflesia.label>raflesia malam</Plant_NightRafflesia.label>
+  <!-- EN: Sepupu jauh dari rafflesia raksasa, tanaman ini telah beradaptasi untuk tumbuh subur di lokasi gelap. Keindahannya diimbangi dengan bau musk dan telur busuk yang menyengat. -->
+  <Plant_NightRafflesia.description>Sepupu jauh dari rafflesia raksasa, tanaman ini telah beradaptasi untuk tumbuh subur di lokasi gelap. Keindahannya diimbangi dengan bau musk dan telur busuk yang menyengat.</Plant_NightRafflesia.description>
+  <!-- EN: Jamur yang mengeluarkan spora halusinogen. Berdiri di samping mereka sudah cukup untuk menimbulkan halusinasi ringan. Psilocaps dapat dipanen dan dicerna untuk menghasilkan pengalaman sensorik yang jelas yang meningkatkan mood pengguna. -->
+  <Plant_Psilocap.description>Jamur yang mengeluarkan spora halusinogen. Berdiri di samping mereka sudah cukup untuk menimbulkan halusinasi ringan. Psilocaps dapat dipanen dan dicerna untuk menghasilkan pengalaman sensorik yang jelas yang meningkatkan mood pengguna.</Plant_Psilocap.description>
+  <!-- EN: duri -->
+  <Plant_Thornvine.label>duri</Plant_Thornvine.label>
+  <!-- EN: Pohon anggur berduri beradaptasi untuk hidup dalam kondisi yang keras. -->
+  <Plant_Thornvine.description>Pohon anggur berduri beradaptasi untuk hidup dalam kondisi yang keras.</Plant_Thornvine.description>
+  <!-- EN: pohon akar manis -->
+  <Plant_TreeSnagroot.label>pohon akar manis</Plant_TreeSnagroot.label>
+  <!-- EN: Pohon berbonggol yang tumbuh lambat, beradaptasi untuk hidup di lahan bekas beracun. Ketika dipanen, jumlah kayu yang dihasilkan sedikit. -->
+  <Plant_TreeSnagroot.description>Pohon berbonggol yang tumbuh lambat, beradaptasi untuk hidup di lahan bekas beracun. Ketika dipanen, jumlah kayu yang dihasilkan sedikit.</Plant_TreeSnagroot.description>
+  <!-- EN: pohon willowgill -->
+  <Plant_Willowgill.label>pohon willowgill</Plant_Willowgill.label>
+  <!-- EN: Jamur tinggi kurus yang tumbuh lambat dengan insang terkulai seperti pohon willow. Ini memancarkan cahaya lembut. -->
+  <Plant_Willowgill.description>Jamur tinggi kurus yang tumbuh lambat dengan insang terkulai seperti pohon willow. Ini memancarkan cahaya lembut.</Plant_Willowgill.description>
+  <!-- EN: rumput kuning -->
+  <Plant_YellowGrass.label>rumput kuning</Plant_YellowGrass.label>
+  <!-- EN: Rumput liar. Tumbuh di mana saja dengan tanah yang sedikit terang dan sedikit kesuburannya. -->
+  <Plant_YellowGrass.description>Rumput liar. Tumbuh di mana saja dengan tanah yang sedikit terang dan sedikit kesuburannya.</Plant_YellowGrass.description>
+  <!-- EN: rumput kuning yang tinggi -->
+  <Plant_YellowTallGrass.label>rumput kuning yang tinggi</Plant_YellowTallGrass.label>
+  <!-- EN: Rerumputan tinggi liar yang tumbuh di semak belukar. Ini memperlambat siapa pun yang bergerak di atasnya. -->
+  <Plant_YellowTallGrass.description>Rerumputan tinggi liar yang tumbuh di semak belukar. Ini memperlambat siapa pun yang bergerak di atasnya.</Plant_YellowTallGrass.description>
+  <Plant_Psilocap.label>psilocap</Plant_Psilocap.label>
+</LanguageData>

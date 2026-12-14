@@ -1,0 +1,157 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!-- EN: Bukan mekanitor -->
+  <NotAMechanitor>Bukan mekanitor</NotAMechanitor>
+  <!-- EN: Bandwidth tidak cukup -->
+  <NotEnoughBandwidth>Bandwidth tidak cukup</NotEnoughBandwidth>
+  <!-- EN: Kendalikan {0} -->
+  <ControlMech>Kendalikan {0}</ControlMech>
+  <!-- EN: Tidak dapat mengendalikan {0} -->
+  <CannotControlMech>Tidak dapat mengendalikan {0}</CannotControlMech>
+  <!-- EN: Sudah dikendalikan oleh {0} -->
+  <CannotControlMechAlreadyControlled>Sudah dikendalikan oleh {0}</CannotControlMechAlreadyControlled>
+  <!-- EN: Bandwidth tidak cukup -->
+  <CannotControlMechNotEnoughBandwidth>Bandwidth tidak cukup</CannotControlMechNotEnoughBandwidth>
+  <!-- EN: Tidak dapat dikendalikan -->
+  <CannotControlMechNeverControllable>Tidak dapat dikendalikan</CannotControlMechNeverControllable>
+  <!-- EN: Tidak dapat melepaskan dari {0} -->
+  <CannotDisconnectMech>Tidak dapat melepaskan dari {0}</CannotDisconnectMech>
+  <!-- EN: Lepaskan dari {0} -->
+  <DisconnectMech>Lepaskan dari {0}</DisconnectMech>
+  <!-- EN: Bongkar permanen {0} -->
+  <DisassembleMech>Bongkar permanen {0}</DisassembleMech>
+  <!-- EN: Tidak dapat membongkar permanen {0} -->
+  <CannotDisassembleMech>Tidak dapat membongkar permanen {0}</CannotDisassembleMech>
+  <!-- EN: Harus pengawas -->
+  <MustBeOverseer>Harus pengawas</MustBeOverseer>
+  <!-- EN: Ekstrak -->
+  <Extract>Ekstrak</Extract>
+  <!-- EN: Di luar jangkauan komando -->
+  <OutOfCommandRange>Di luar jangkauan komando</OutOfCommandRange>
+  <!-- EN: Tidak dapat ke sini -->
+  <CannotGoOutOfRange>Tidak dapat ke sini</CannotGoOutOfRange>
+  <!-- EN: Harus dikosongkan -->
+  <WasteContainerFull>Harus dikosongkan</WasteContainerFull>
+  <!-- EN: Tidak dapat memperbaiki mek {0} -->
+  <CannotRepairMech>Tidak dapat memperbaiki mek {0}</CannotRepairMech>
+  <!-- EN: Ekstrak xenogerm dari {PAWN_nameDef} -->
+  <ExtractXenogermFrom>Ekstrak xenogerm dari {PAWN_nameDef}</ExtractXenogermFrom>
+  <!-- EN: Masuk ke {0_labelShort} -->
+  <EnterBuilding>Masuk ke {0_labelShort}</EnterBuilding>
+  <!-- EN: {PAWN_nameDef} tidak memiliki gen -->
+  <PawnHasNoGenes>{PAWN_nameDef} tidak memiliki gen</PawnHasNoGenes>
+  <!-- EN: {PAWN_nameDef} tidak memiliki gen yang dapat diekstrak. -->
+  <PawnHasNoNonArchiteGenes>{PAWN_nameDef} tidak memiliki gen yang dapat diekstrak.</PawnHasNoNonArchiteGenes>
+  <!-- EN: Dalam koma xenogerminasi -->
+  <InXenogerminationComa>Dalam koma xenogerminasi</InXenogerminationComa>
+  <!-- EN: Terisi -->
+  <Occupied>Terisi</Occupied>
+  <!-- EN: {PAWN_nameDef} dikeluarkan dari tabung pertumbuhan -->
+  <OccupantEjectedFromGrowthVat>{PAWN_nameDef} dikeluarkan dari tabung pertumbuhan</OccupantEjectedFromGrowthVat>
+  <!-- EN: {PAWN_nameDef} harus lebih muda dari {AGEYEARS} tahun. -->
+  <TooOld>{PAWN_nameDef} harus lebih muda dari {AGEYEARS} tahun.</TooOld>
+  <!-- EN: {PAWN_nameDef} terlalu tua. -->
+  <PawnIsTooOld>{PAWN_nameDef} terlalu tua.</PawnIsTooOld>
+  <!-- EN: {PAWN_nameDef} menderita biokelaparan. -->
+  <PawnBiostarving>{PAWN_nameDef} menderita biokelaparan.</PawnBiostarving>
+  <!-- EN: Tidak ada orang yang tersedia -->
+  <NoViablePawns>Tidak ada orang yang tersedia</NoViablePawns>
+  <!-- EN: Tidak ada orang yang dapat diekstrak -->
+  <NoExtractablePawns>Tidak ada orang yang dapat diekstrak</NoExtractablePawns>
+  <!-- EN: Tidak ada orang yang dapat ditanami -->
+  <NoImplantablePawns>Tidak ada orang yang dapat ditanami</NoImplantablePawns>
+  <!-- EN: Tidak dapat masuk ke {0_labelShort} -->
+  <CannotEnterBuilding>Tidak dapat masuk ke {0_labelShort}</CannotEnterBuilding>
+  <!-- EN: {0_labelShort} ditugaskan ke orang lain. -->
+  <AssignedToOtherPawn>{0_labelShort} ditugaskan ke orang lain.</AssignedToOtherPawn>
+  <!-- EN: Serap xenogerm {PAWN_nameDef} -->
+  <AbsorbXenogerm>Serap xenogerm {PAWN_nameDef}</AbsorbXenogerm>
+  <!-- EN: Tidak dapat menyerap xenogerm {PAWN_nameDef} -->
+  <CannotAbsorbXenogerm>Tidak dapat menyerap xenogerm {PAWN_nameDef}</CannotAbsorbXenogerm>
+  <!-- EN: {PAWN_nameDef} sudah memiliki xenotipe {PAWN_xenotype} -->
+  <SameXenotype>{PAWN_nameDef} sudah memiliki xenotipe {PAWN_xenotype}</SameXenotype>
+  <!-- EN: {PAWN_nameDef} menderita syok kehilangan xenogerm -->
+  <XenogermLossShockPresent>{PAWN_nameDef} menderita syok kehilangan xenogerm</XenogermLossShockPresent>
+  <!-- EN: Bawa ke {0_labelShort} -->
+  <CarryToSpecificThing>Bawa ke {0_labelShort}</CarryToSpecificThing>
+  <!-- EN: Tidak ada tempat tidur atau peti deathrest yang dapat dijangkau dan belum dipesan di suhu aman. -->
+  <NoCasketOrBed>Tidak ada tempat tidur atau peti deathrest yang dapat dijangkau dan belum dipesan di suhu aman.</NoCasketOrBed>
+  <!-- EN: {PAWN_nameDef} adalah anggota faksi sementara. -->
+  <TemporaryFactionMember>{PAWN_nameDef} adalah anggota faksi sementara.</TemporaryFactionMember>
+  <!-- EN: Pemindai belum dimulai -->
+  <SubcoreScannerNotInit>Pemindai belum dimulai</SubcoreScannerNotInit>
+  <!-- EN: Menunggu bahan -->
+  <SubcoreScannerRequiresIngredients>Menunggu bahan</SubcoreScannerRequiresIngredients>
+  <!-- EN: Terisi -->
+  <SubcoreScannerOccupied>Terisi</SubcoreScannerOccupied>
+  <!-- EN: Masuk ke {0} -->
+  <EnterSubcoreScanner>Masuk ke {0}</EnterSubcoreScanner>
+  <!-- EN: Susui {BABY_labelShort} -->
+  <BabyCareBreastfeed>Susui {BABY_labelShort}</BabyCareBreastfeed>
+  <!-- EN: Tidak dapat menyusui {BABY_labelShort} -->
+  <BabyCareBreastfeedUnable>Tidak dapat menyusui {BABY_labelShort}</BabyCareBreastfeedUnable>
+  <!-- EN: Sudah menyusui {BABY_labelShort} -->
+  <AlreadyBreastfeeding>Sudah menyusui {BABY_labelShort}</AlreadyBreastfeeding>
+  <!-- EN: Tidak ada makanan yang bisa dimakan bayi -->
+  <NoBabyFood>Tidak ada makanan yang bisa dimakan bayi</NoBabyFood>
+  <!-- EN: kebutuhan bermain sudah penuh -->
+  <CannotInteractBabyPlayFull>kebutuhan bermain sudah penuh</CannotInteractBabyPlayFull>
+  <!-- EN: Hisap darah {PAWN_nameDef} -->
+  <BloodfeedOn>Hisap darah {PAWN_nameDef}</BloodfeedOn>
+  <!-- EN: Tidak dapat menghisap darah {PAWN_nameDef} -->
+  <CannotBloodfeedOn>Tidak dapat menghisap darah {PAWN_nameDef}</CannotBloodfeedOn>
+  <!-- EN: Darahnya tidak cukup. -->
+  <CannotFeedOnWouldKill>Darahnya tidak cukup.</CannotFeedOnWouldKill>
+  <!-- EN: {MOM_labelShort} tidak memiliki cukup ASI -->
+  <BreastfeedFailReason_MomNotEnoughMilk>{MOM_labelShort} tidak memiliki cukup ASI</BreastfeedFailReason_MomNotEnoughMilk>
+  <!-- EN: {MOM_labelShort} tidak dapat menyusui saat ini -->
+  <BreastfeedFailReason_MomInMentalState>{MOM_labelShort} tidak dapat menyusui saat ini</BreastfeedFailReason_MomInMentalState>
+  <!-- EN: {BABY_labelShort} terlalu kenyang untuk menyusu -->
+  <BreastfeedFailReason_BabyTooFull>{BABY_labelShort} terlalu kenyang untuk menyusu</BreastfeedFailReason_BabyTooFull>
+  <!-- EN: {BABY_labelShort} dilarang mendekati {MOM_labelShort} -->
+  <BreastfeedFailReason_BabyForbiddenToMom>{BABY_labelShort} dilarang mendekati {MOM_labelShort}</BreastfeedFailReason_BabyForbiddenToMom>
+  <!-- EN: {BABY_labelShort} dilarang mendekati {HAULER_labelShort} -->
+  <BreastfeedFailReason_BabyForbiddenToHauler>{BABY_labelShort} dilarang mendekati {HAULER_labelShort}</BreastfeedFailReason_BabyForbiddenToHauler>
+  <!-- EN: {MOM_labelShort} dilarang mendekati {HAULER_labelShort} -->
+  <BreastfeedFailReason_MomForbiddenToHauler>{MOM_labelShort} dilarang mendekati {HAULER_labelShort}</BreastfeedFailReason_MomForbiddenToHauler>
+  <!-- EN: {MOM_labelShort} dapat menyusui {BABY_labelShort} tanpa bantuan -->
+  <BreastfeedFailReason_MomIsMobile>{MOM_labelShort} dapat menyusui {BABY_labelShort} tanpa bantuan</BreastfeedFailReason_MomIsMobile>
+  <!-- EN: {HAULER_labelShort} tidak dapat pergi dari {BABY_labelShort} ke {MOM_labelShort} -->
+  <BreastfeedFailReason_HaulerCannotReachMom>{HAULER_labelShort} tidak dapat pergi dari {BABY_labelShort} ke {MOM_labelShort}</BreastfeedFailReason_HaulerCannotReachMom>
+  <!-- EN: {HAULER_labelShort} tidak dapat menjangkau {BABY_labelShort} -->
+  <BreastfeedFailReason_HaulerCannotReachBaby>{HAULER_labelShort} tidak dapat menjangkau {BABY_labelShort}</BreastfeedFailReason_HaulerCannotReachBaby>
+  <!-- EN: Tidak ada {BABY_factionPawnsPlural} yang menyusui yang ditugaskan ke {BABY_labelShort} -->
+  <BreastfeedFailReason_NoMomsAssignedToBaby>Tidak ada {BABY_factionPawnsPlural} yang menyusui yang ditugaskan ke {BABY_labelShort}</BreastfeedFailReason_NoMomsAssignedToBaby>
+  <!-- EN: {MOM_labelShort} tidak ditugaskan untuk pengasuhan anak -->
+  <BreastfeedFailReason_MomNotAssignedToChildcare>{MOM_labelShort} tidak ditugaskan untuk pengasuhan anak</BreastfeedFailReason_MomNotAssignedToChildcare>
+  <!-- EN: {MOM_labelShort} berada di dalam wadah -->
+  <BreastfeedFailReason_MomInsideContainer>{MOM_labelShort} berada di dalam wadah</BreastfeedFailReason_MomInsideContainer>
+  <!-- EN: {MOM_labelShort} sedang digendong -->
+  <BreastfeedFailReason_MomBeingCarried>{MOM_labelShort} sedang digendong</BreastfeedFailReason_MomBeingCarried>
+  <!-- EN: Perintahkan penanaman ke {PAWN_nameDef} -->
+  <OrderImplantationIntoPawn>Perintahkan penanaman ke {PAWN_nameDef}</OrderImplantationIntoPawn>
+  <!-- EN: Terima xenogerm {0_xenotype} -->
+  <AcceptXenogerm>Terima xenogerm {0_xenotype}</AcceptXenogerm>
+  <!-- EN: Bawa {PAWN_labelShort} ke pengisi ulang -->
+  <CarryToRechargerOrdered>Bawa {PAWN_labelShort} ke pengisi ulang</CarryToRechargerOrdered>
+  <!-- EN: Tidak dapat membawa {PAWN_labelShort} ke pengisi ulang -->
+  <CannotCarryToRecharger>Tidak dapat membawa {PAWN_labelShort} ke pengisi ulang</CannotCarryToRecharger>
+  <!-- EN: Tidak ada pengisi ulang yang tersedia -->
+  <CannotCarryToRechargerNoneAvailable>Tidak ada pengisi ulang yang tersedia</CannotCarryToRechargerNoneAvailable>
+  <!-- EN: Paket hemogen dinonaktifkan oleh pembatasan makanan. -->
+  <NotAllowedHemogen>Paket hemogen dinonaktifkan oleh pembatasan makanan.</NotAllowedHemogen>
+  <!-- EN: Keluarkan paket gen dari bank gen -->
+  <EjectGenepackFromGeneBank>Keluarkan paket gen dari bank gen</EjectGenepackFromGeneBank>
+  <!-- EN: Metabolisme yang dihasilkan akan terlalu rendah -->
+  <ResultingMetTooLow>Metabolisme yang dihasilkan akan terlalu rendah</ResultingMetTooLow>
+  <!-- EN: baru saja mencoba merayu -->
+  <RomanceOnCooldown>baru saja mencoba merayu</RomanceOnCooldown>
+  <!-- EN: Bawa ke tempat aman -->
+  <CarryToSafePlace>Bawa ke tempat aman</CarryToSafePlace>
+  <!-- EN: Tidak dapat membawa ke tempat aman -->
+  <CannotCarryToSafePlace>Tidak dapat membawa ke tempat aman</CannotCarryToSafePlace>
+  <!-- EN: Tidak ada tempat yang lebih aman dari lokasi saat ini -->
+  <NoBetterSafePlace>Tidak ada tempat yang lebih aman dari lokasi saat ini</NoBetterSafePlace>
+  <!-- EN: Sudah membawa ke tempat aman -->
+  <AlreadyCarryingToSafePlace>Sudah membawa ke tempat aman</AlreadyCarryingToSafePlace>
+</LanguageData>

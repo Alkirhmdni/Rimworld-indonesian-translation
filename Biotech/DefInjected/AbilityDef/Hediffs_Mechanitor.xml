@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!-- EN: perbaikan jarak jauh -->
+  <RemoteRepair.label>perbaikan jarak jauh</RemoteRepair.label>
+  <!-- EN: Perbaiki mek dari jarak jauh. Mekanitor terhubung dengan mek dan menggunakan otaknya untuk memberikan panduan rinci bagi mechanite perbaikan diri mek, melampaui kapasitas psikisnya sendiri. Ini memungkinkan mek membuat kemajuan dalam penyembuhan kerusakan dengan cepat. -->
+  <RemoteRepair.description>Perbaiki mek dari jarak jauh. Mekanitor terhubung dengan mek dan menggunakan otaknya untuk memberikan panduan rinci bagi mechanite perbaikan diri mek, melampaui kapasitas psikisnya sendiri. Ini memungkinkan mek membuat kemajuan dalam penyembuhan kerusakan dengan cepat.</RemoteRepair.description>
+  <!-- EN: perisai jarak jauh -->
+  <RemoteShield.label>perisai jarak jauh</RemoteShield.label>
+  <!-- EN: Proyeksikan perisai pertahanan pribadi ke mek dari jarak jauh. Perisai menghentikan kerusakan yang datang, tetapi juga mencegah menembak keluar, jadi ini bisa berguna bahkan saat dipakai pada musuh. Mekanitor harus terus memusatkan perhatian pada mek untuk mempertahankan perisai. -->
+  <RemoteShield.description>Proyeksikan perisai pertahanan pribadi ke mek dari jarak jauh. Perisai menghentikan kerusakan yang datang, tetapi juga mencegah menembak keluar, jadi ini bisa berguna bahkan saat dipakai pada musuh. Mekanitor harus terus memusatkan perhatian pada mek untuk mempertahankan perisai.</RemoteShield.description>
+</LanguageData>

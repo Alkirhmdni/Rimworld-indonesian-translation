@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!-- EN: sedang bermain dengan TargetA. -->
+  <BabyPlay.reportString>sedang bermain dengan TargetA.</BabyPlay.reportString>
+  <!-- EN: sedang menyusu dari TargetA. -->
+  <BabySuckle.reportString>sedang menyusu dari TargetA.</BabySuckle.reportString>
+  <!-- EN: sedang memberi makan TargetA dengan TargetB. -->
+  <BottleFeedBaby.reportString>sedang memberi makan TargetA dengan TargetB.</BottleFeedBaby.reportString>
+  <!-- EN: sedang menyusui TargetA. -->
+  <Breastfeed.reportString>sedang menyusui TargetA.</Breastfeed.reportString>
+  <!-- EN: sedang membawa TargetA ke TargetB. -->
+  <BreastfeedCarryToMom.reportString>sedang membawa TargetA ke TargetB.</BreastfeedCarryToMom.reportString>
+  <!-- EN: sedang menempatkan TargetA di tempat aman. -->
+  <BringBabyToSafety.reportString>sedang menempatkan TargetA di tempat aman.</BringBabyToSafety.reportString>
+  <!-- EN: sedang menempatkan TargetA di tempat aman. -->
+  <BringBabyToSafetyUnforced.reportString>sedang menempatkan TargetA di tempat aman.</BringBabyToSafetyUnforced.reportString>
+  <!-- EN: sedang membawa TargetA ke TargetB. -->
+  <CarryToMomAfterBirth.reportString>sedang membawa TargetA ke TargetB.</CarryToMomAfterBirth.reportString>
+  <!-- EN: sedang membuahi TargetA. -->
+  <FertilizeOvum.reportString>sedang membuahi TargetA.</FertilizeOvum.reportString>
+</LanguageData>

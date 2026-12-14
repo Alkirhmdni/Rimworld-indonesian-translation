@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!-- EN: instal asisten pilot -->
+  <InstallPilotAssistant.label>instal asisten pilot</InstallPilotAssistant.label>
+  <!-- EN: Instal asisten pilot. -->
+  <InstallPilotAssistant.description>Instal asisten pilot.</InstallPilotAssistant.description>
+  <!-- EN: memasang asisten pilot -->
+  <InstallPilotAssistant.jobString>memasang asisten pilot</InstallPilotAssistant.jobString>
+  <!-- EN: pasang kelenjar vaksin -->
+  <InstallVacskinGland.label>pasang kelenjar vaksin</InstallVacskinGland.label>
+  <!-- EN: Pasang kelenjar vaksin. -->
+  <InstallVacskinGland.description>Pasang kelenjar vaksin.</InstallVacskinGland.description>
+  <!-- EN: memasang kelenjar vaksin -->
+  <InstallVacskinGland.jobString>memasang kelenjar vaksin</InstallVacskinGland.jobString>
+  <!-- EN: hapus asisten pilot -->
+  <RemovePilotAssistant.label>hapus asisten pilot</RemovePilotAssistant.label>
+  <!-- EN: Hapus asisten pilot. -->
+  <RemovePilotAssistant.description>Hapus asisten pilot.</RemovePilotAssistant.description>
+  <!-- EN: menghapus asisten pilot -->
+  <RemovePilotAssistant.jobString>menghapus asisten pilot</RemovePilotAssistant.jobString>
+  <!-- EN: menghilangkan kelenjar vaksin -->
+  <RemoveVacskinGland.label>menghilangkan kelenjar vaksin</RemoveVacskinGland.label>
+  <!-- EN: Hapus kelenjar vaksin. -->
+  <RemoveVacskinGland.description>Hapus kelenjar vaksin.</RemoveVacskinGland.description>
+  <!-- EN: mengeluarkan kelenjar kulit vaksin -->
+  <RemoveVacskinGland.jobString>mengeluarkan kelenjar kulit vaksin</RemoveVacskinGland.jobString>
+</LanguageData>

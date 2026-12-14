@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!-- EN: koloni yang ditinggalkan -->
+  <AbandonedColonyOutlander.label>koloni yang ditinggalkan</AbandonedColonyOutlander.label>
+  <!-- EN: koloni yang ditinggalkan -->
+  <AbandonedColonyTribal.label>koloni yang ditinggalkan</AbandonedColonyTribal.label>
+  <!-- EN: kilang bahan bakar kimia kuno -->
+  <AncientChemfuelRefinery.label>kilang bahan bakar kimia kuno</AncientChemfuelRefinery.label>
+  <!-- EN: garnisun kuno -->
+  <AncientGarrison.label>garnisun kuno</AncientGarrison.label>
+  <!-- EN: ventilasi kuno -->
+  <AncientHeatVent.label>ventilasi kuno</AncientHeatVent.label>
+  <!-- EN: pemukiman yang terinfestasi -->
+  <AncientInfestedSettlement.label>pemukiman yang terinfestasi</AncientInfestedSettlement.label>
+  <!-- EN: situs peluncuran kuno -->
+  <AncientLaunchSite.label>situs peluncuran kuno</AncientLaunchSite.label>
+  <!-- EN: tambang kuno -->
+  <AncientQuarry.label>tambang kuno</AncientQuarry.label>
+  <!-- EN: ventilasi kuno -->
+  <AncientSmokeVent.label>ventilasi kuno</AncientSmokeVent.label>
+  <!-- EN: ventilasi kuno -->
+  <AncientToxVent.label>ventilasi kuno</AncientToxVent.label>
+  <!-- EN: gudang kuno -->
+  <AncientWarehouse.label>gudang kuno</AncientWarehouse.label>
+  <!-- EN: kepulauan -->
+  <Archipelago.label>kepulauan</Archipelago.label>
+  <!-- EN: baskom -->
+  <Basin.label>baskom</Basin.label>
+  <!-- EN: teluk -->
+  <Bay.label>teluk</Bay.label>
+  <!-- EN: gua besar -->
+  <Cavern.label>gua besar</Cavern.label>
+  <!-- EN: jurang -->
+  <Chasm.label>jurang</Chasm.label>
+  <!-- EN: tebing -->
+  <Cliffs.label>tebing</Cliffs.label>
+  <!-- EN: atol pesisir -->
+  <CoastalAtoll.label>atol pesisir</CoastalAtoll.label>
+  <!-- EN: pulau pesisir -->
+  <CoastalIsland.label>pulau pesisir</CoastalIsland.label>
+  <!-- EN: teluk -->
+  <Cove.label>teluk</Cove.label>
+  <!-- EN: jurang -->
+  <Crevasse.label>jurang</Crevasse.label>
+  <!-- EN: danau kering -->
+  <DryLake.label>danau kering</DryLake.label>
+  <!-- EN: bukit pasir -->
+  <Dunes.label>bukit pasir</Dunes.label>
+  <!-- EN: fyord -->
+  <Fjord.label>fyord</Fjord.label>
+  <!-- EN: reruntuhan beku -->
+  <FrozenRuins.label>reruntuhan beku</FrozenRuins.label>
+  <!-- EN: pelabuhan -->
+  <Harbor.label>pelabuhan</Harbor.label>
+  <!-- EN: kosong -->
+  <Hollow.label>kosong</Hollow.label>
+  <!-- EN: sumber air panas -->
+  <HotSprings.label>sumber air panas</HotSprings.label>
+  <!-- EN: gunung es -->
+  <Iceberg.label>gunung es</Iceberg.label>
+  <!-- EN: bukit pasir es -->
+  <IceDunes.label>bukit pasir es</IceDunes.label>
+  <!-- EN: danau -->
+  <Lake.label>danau</Lake.label>
+  <!-- EN: danau -->
+  <LakeWithIsland.label>danau</LakeWithIsland.label>
+  <!-- EN: danau -->
+  <LakeWithIslands.label>danau</LakeWithIslands.label>
+  <!-- EN: danau lava -->
+  <LavaCrater.label>danau lava</LavaCrater.label>
+  <!-- EN: aliran lahar -->
+  <LavaFlow.label>aliran lahar</LavaFlow.label>
+  <!-- EN: danau lava -->
+  <LavaLake.label>danau lava</LavaLake.label>
+  <!-- EN: oase -->
+  <Oasis.label>oase</Oasis.label>
+  <!-- EN: semenanjung -->
+  <Peninsula.label>semenanjung</Peninsula.label>
+  <!-- EN: dataran tinggi -->
+  <Plateau.label>dataran tinggi</Plateau.label>
+  <!-- EN: danau -->
+  <Pond.label>danau</Pond.label>
+  <!-- EN: reruntuhan -->
+  <Ruins.label>reruntuhan</Ruins.label>
+  <!-- EN: bekas luka terraforming -->
+  <TerraformingScar.label>bekas luka terraforming</TerraformingScar.label>
+  <!-- EN: danau beracun -->
+  <ToxicLake.label>danau beracun</ToxicLake.label>
+  <!-- EN: lembah -->
+  <Valley.label>lembah</Valley.label>
+  <!-- EN: lahan basah -->
+  <Wetland.label>lahan basah</Wetland.label>
+</LanguageData>

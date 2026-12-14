@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!-- EN: hisap darah -->
+  <Bloodfeed.label>hisap darah</Bloodfeed.label>
+  <!-- EN: Saat kadar hemogen pemakan darah rendah, mereka dapat memakan tahanan ini. Tahanan lain yang pemakan darah juga dapat memakan tahanan ini, jika mereka berada di sel yang sama. -->
+  <Bloodfeed.description>Saat kadar hemogen pemakan darah rendah, mereka dapat memakan tahanan ini. Tahanan lain yang pemakan darah juga dapat memakan tahanan ini, jika mereka berada di sel yang sama.</Bloodfeed.description>
+  <!-- EN: peternakan hemogen -->
+  <HemogenFarm.label>peternakan hemogen</HemogenFarm.label>
+  <!-- EN: Operasi untuk mengekstrak paket hemogen akan otomatis diantrikan pada tahanan ini kapan pun dapat dilakukan tanpa membunuh mereka. Operasi akan dilakukan oleh dokter. -->
+  <HemogenFarm.description>Operasi untuk mengekstrak paket hemogen akan otomatis diantrikan pada tahanan ini kapan pun dapat dilakukan tanpa membunuh mereka. Operasi akan dilakukan oleh dokter.</HemogenFarm.description>
+</LanguageData>

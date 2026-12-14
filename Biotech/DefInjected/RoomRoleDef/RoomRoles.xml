@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!-- EN: ruang kelas -->
+  <Classroom.label>ruang kelas</Classroom.label>
+  <!-- EN: kamar deathrest -->
+  <DeathrestChamber.label>kamar deathrest</DeathrestChamber.label>
+  <!-- EN: kamar bayi -->
+  <Nursery.label>kamar bayi</Nursery.label>
+  <!-- EN: ruang bermain -->
+  <Playroom.label>ruang bermain</Playroom.label>
+</LanguageData>

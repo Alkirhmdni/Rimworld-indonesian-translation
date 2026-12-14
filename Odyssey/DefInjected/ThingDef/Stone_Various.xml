@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!-- EN: blok batu vakum -->
+  <BlocksVacstone.label>blok batu vakum</BlocksVacstone.label>
+  <!-- EN: Blok batuan vacstone yang dipadatkan yang diambil dari asteroid. -->
+  <BlocksVacstone.description>Blok batuan vacstone yang dipadatkan yang diambil dari asteroid.</BlocksVacstone.description>
+  <!-- EN: batu vaksin -->
+  <BlocksVacstone.stuffProps.stuffAdjective>batu vaksin</BlocksVacstone.stuffProps.stuffAdjective>
+  <!-- EN: potongan batu vakum -->
+  <ChunkVacstone.label>potongan batu vakum</ChunkVacstone.label>
+  <!-- EN: Sebongkah batu. Dapat dipotong menjadi balok batu yang bisa digunakan. -->
+  <ChunkVacstone.description>Sebongkah batu. Dapat dipotong menjadi balok batu yang bisa digunakan.</ChunkVacstone.description>
+  <!-- EN: es padat yang dihaluskan -->
+  <SmoothedSolidIce.label>es padat yang dihaluskan</SmoothedSolidIce.label>
+  <!-- EN: Es glasial padat. Itu dapat ditambang dengan relatif mudah. Permukaan yang dipoles berkilau dengan warna biru muda yang lembut. -->
+  <SmoothedSolidIce.description>Es glasial padat. Itu dapat ditambang dengan relatif mudah. Permukaan yang dipoles berkilau dengan warna biru muda yang lembut.</SmoothedSolidIce.description>
+  <!-- EN: batu vakum yang dihaluskan -->
+  <SmoothedVacstone.label>batu vakum yang dihaluskan</SmoothedVacstone.label>
+  <!-- EN: Batuan dan debu yang dihaluskan dan dipadatkan yang diambil dari asteroid. -->
+  <SmoothedVacstone.description>Batuan dan debu yang dihaluskan dan dipadatkan yang diambil dari asteroid.</SmoothedVacstone.description>
+  <!-- EN: es padat -->
+  <SolidIce.label>es padat</SolidIce.label>
+  <!-- EN: Es glasial padat. Itu dapat ditambang dengan relatif mudah. -->
+  <SolidIce.description>Es glasial padat. Itu dapat ditambang dengan relatif mudah.</SolidIce.description>
+  <!-- EN: batu vaksin -->
+  <Vacstone.label>batu vaksin</Vacstone.label>
+  <!-- EN: Batuan dan debu yang dipadatkan yang diambil dari asteroid. -->
+  <Vacstone.description>Batuan dan debu yang dipadatkan yang diambil dari asteroid.</Vacstone.description>
+</LanguageData>

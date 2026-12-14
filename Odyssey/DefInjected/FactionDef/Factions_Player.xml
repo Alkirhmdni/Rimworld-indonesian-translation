@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!-- EN: kru gravitasi -->
+  <GravshipCrew.label>kru gravitasi</GravshipCrew.label>
+  <!-- EN: Awak kapal gravship. -->
+  <GravshipCrew.description>Awak kapal gravship.</GravshipCrew.description>
+  <!-- EN: pemimpin -->
+  <GravshipCrew.leaderTitle>pemimpin</GravshipCrew.leaderTitle>
+  <!-- EN: {0} dari {1} menyerang {2} kamu. -->
+  <GravshipCrew.messageDefendersAttacking>{0} dari {1} menyerang {2} kamu.</GravshipCrew.messageDefendersAttacking>
+  <!-- EN: kolonis -->
+  <GravshipCrew.pawnSingular>kolonis</GravshipCrew.pawnSingular>
+  <!-- EN: penjajah -->
+  <GravshipCrew.pawnsPlural>penjajah</GravshipCrew.pawnsPlural>
+</LanguageData>

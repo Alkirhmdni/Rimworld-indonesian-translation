@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!-- EN: pengimbang kecepatan kerja mek -->
+  <WorkSpeedGlobalOffsetMech.label>pengimbang kecepatan kerja mek</WorkSpeedGlobalOffsetMech.label>
+  <!-- EN: Pengimbang kecepatan kerja yang diterapkan pada mek seorang mekanitor. -->
+  <WorkSpeedGlobalOffsetMech.description>Pengimbang kecepatan kerja yang diterapkan pada mek seorang mekanitor.</WorkSpeedGlobalOffsetMech.description>
+</LanguageData>

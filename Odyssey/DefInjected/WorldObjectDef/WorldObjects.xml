@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!-- EN: landmark yang ditinggalkan -->
+  <AbandonedLandmark.label>landmark yang ditinggalkan</AbandonedLandmark.label>
+  <!-- EN: Perkemahan yang ditinggalkan di sebuah landmark. -->
+  <AbandonedLandmark.description>Perkemahan yang ditinggalkan di sebuah landmark.</AbandonedLandmark.description>
+  <!-- EN: dasar asteroid -->
+  <AsteroidBasic.label>dasar asteroid</AsteroidBasic.label>
+  <!-- EN: Asteroid vacstone yang telah lama ditarik ke orbit mengelilingi planet ini sebagai bagian dari operasi penambangan. Sebagian besar sumber daya berharga telah habis dari asteroid ini.\n\nLokasi ini dapat dicapai menggunakan transport pod, pesawat ulang-alik, atau gravship. -->
+  <AsteroidBasic.description>Asteroid vacstone yang telah lama ditarik ke orbit mengelilingi planet ini sebagai bagian dari operasi penambangan. Sebagian besar sumber daya berharga telah habis dari asteroid ini.\n\nLokasi ini dapat dicapai menggunakan transport pod, pesawat ulang-alik, atau gravship.</AsteroidBasic.description>
+  <!-- EN: lokasi penambangan asteroid -->
+  <AsteroidMiningSite.label>lokasi penambangan asteroid</AsteroidMiningSite.label>
+  <!-- EN: Asteroid vacstone yang telah lama ditarik ke orbit mengelilingi planet ini sebagai bagian dari operasi penambangan. Asteroid ini baru ditambang sebagian.\n\nLokasi ini dapat dicapai menggunakan transport pod, pesawat ulang-alik, atau gravship. -->
+  <AsteroidMiningSite.description>Asteroid vacstone yang telah lama ditarik ke orbit mengelilingi planet ini sebagai bagian dari operasi penambangan. Asteroid ini baru ditambang sebagian.\n\nLokasi ini dapat dicapai menggunakan transport pod, pesawat ulang-alik, atau gravship.</AsteroidMiningSite.description>
+  <!-- EN: situs yang dapat diklaim -->
+  <ClaimableSite.label>situs yang dapat diklaim</ClaimableSite.label>
+  <!-- EN: situs luar angkasa yang dapat diklaim -->
+  <ClaimableSpaceSite.label>situs luar angkasa yang dapat diklaim</ClaimableSpaceSite.label>
+  <!-- EN: pemukiman yang hancur -->
+  <DestroyedSpaceSettlement.label>pemukiman yang hancur</DestroyedSpaceSettlement.label>
+  <!-- EN: Pemukiman yang hancur. -->
+  <DestroyedSpaceSettlement.description>Pemukiman yang hancur.</DestroyedSpaceSettlement.description>
+  <!-- EN: gravitasi -->
+  <Gravship.label>gravitasi</Gravship.label>
+  <!-- EN: Sebuah gravitasi dalam penerbangan. -->
+  <Gravship.description>Sebuah gravitasi dalam penerbangan.</Gravship.description>
+  <!-- EN: peluncuran gravitasi -->
+  <GravshipLaunch.label>peluncuran gravitasi</GravshipLaunch.label>
+  <!-- EN: Tempat peluncuran sebuah kapal gravship. -->
+  <GravshipLaunch.description>Tempat peluncuran sebuah kapal gravship.</GravshipLaunch.description>
+  <!-- EN: sarang lebah -->
+  <Mechhive.label>sarang lebah</Mechhive.label>
+  <!-- EN: simpanan item orbital -->
+  <OrbitalItemStash.label>simpanan item orbital</OrbitalItemStash.label>
+  <!-- EN: Asteroid vacstone yang telah lama ditarik ke orbit mengelilingi planet ini sebagai bagian dari operasi penambangan. Sebagian besar sumber daya berharga telah habis dari asteroid ini.\n\nLokasi ini dapat dicapai menggunakan transport pod, pesawat ulang-alik, atau gravship. -->
+  <OrbitalItemStash.description>Asteroid vacstone yang telah lama ditarik ke orbit mengelilingi planet ini sebagai bagian dari operasi penambangan. Sebagian besar sumber daya berharga telah habis dari asteroid ini.\n\nLokasi ini dapat dicapai menggunakan transport pod, pesawat ulang-alik, atau gravship.</OrbitalItemStash.description>
+  <!-- EN: antar-jemput penumpang -->
+  <PassengerShuttle.label>antar-jemput penumpang</PassengerShuttle.label>
+  <!-- EN: Antar-jemput penumpang dalam penerbangan. -->
+  <PassengerShuttle.description>Antar-jemput penumpang dalam penerbangan.</PassengerShuttle.description>
+  <!-- EN: ruang angkasa -->
+  <Space.label>ruang angkasa</Space.label>
+  <!-- EN: pemukiman orbital -->
+  <SpaceSettlement.label>pemukiman orbital</SpaceSettlement.label>
+  <!-- EN: Platform orbital yang dikendalikan oleh faksi manusia lain. Mereka tidak akan menghargai pengunjung.\n\nPlatform ini memiliki sistem senjata otomatis jarak jauh yang mampu menghancurkan kapal yang masuk. Mereka hanya dapat didekati dengan aman menggunakan gravitasi yang dilengkapi pengacau sinyal. -->
+  <SpaceSettlement.description>Platform orbital yang dikendalikan oleh faksi manusia lain. Mereka tidak akan menghargai pengunjung.\n\nPlatform ini memiliki sistem senjata otomatis jarak jauh yang mampu menghancurkan kapal yang masuk. Mereka hanya dapat didekati dengan aman menggunakan gravitasi yang dilengkapi pengacau sinyal.</SpaceSettlement.description>
+  <!-- EN: situs luar angkasa -->
+  <SpaceSite.label>situs luar angkasa</SpaceSite.label>
+</LanguageData>

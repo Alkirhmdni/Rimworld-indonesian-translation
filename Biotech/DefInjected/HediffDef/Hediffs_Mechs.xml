@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!-- EN: dorman, mengisi daya sendiri -->
+  <SelfShutdown.label>dorman, mengisi daya sendiri</SelfShutdown.label>
+  <!-- EN: Mek ini tidak memiliki cukup energi untuk tetap aktif. Ia menjadi dorman untuk mengisi daya sendiri. Pengisian daya mandiri jauh lebih lambat daripada mengisi daya di stasiun pengisian. -->
+  <SelfShutdown.description>Mek ini tidak memiliki cukup energi untuk tetap aktif. Ia menjadi dorman untuk mengisi daya sendiri. Pengisian daya mandiri jauh lebih lambat daripada mengisi daya di stasiun pengisian.</SelfShutdown.description>
+</LanguageData>

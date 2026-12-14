@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!-- EN: Orang dengan gen deathrest harus deathrest setiap beberapa hari atau kuadrum. Deathrest berarti memasuki koma regeneratif selama beberapa hari, di mana orang yang deathrest tampak mati.\n\nBerbagai bangunan khusus dapat terhubung ke orang yang deathrest dan memberi mereka bonus saat bangun.\n\nTerlalu lama tanpa deathrest akan menyebabkan kelelahan deathrest, yang sangat menurunkan kapasitas fisik seseorang. -->
+  <Deathrest.description>Orang dengan gen deathrest harus deathrest setiap beberapa hari atau kuadrum. Deathrest berarti memasuki koma regeneratif selama beberapa hari, di mana orang yang deathrest tampak mati.\n\nBerbagai bangunan khusus dapat terhubung ke orang yang deathrest dan memberi mereka bonus saat bangun.\n\nTerlalu lama tanpa deathrest akan menyebabkan kelelahan deathrest, yang sangat menurunkan kapasitas fisik seseorang.</Deathrest.description>
+  <!-- EN: kepuasan membunuh -->
+  <KillThirst.label>kepuasan membunuh</KillThirst.label>
+  <!-- EN: Kepuasan membunuh memenuhi keinginan bawaan untuk melakukan kekerasan jarak dekat terhadap korban manusia. Jika tidak terpenuhi, orang tersebut akan menjadi sangat tidak bahagia. -->
+  <KillThirst.description>Kepuasan membunuh memenuhi keinginan bawaan untuk melakukan kekerasan jarak dekat terhadap korban manusia. Jika tidak terpenuhi, orang tersebut akan menjadi sangat tidak bahagia.</KillThirst.description>
+  <!-- EN: belajar -->
+  <Learning.label>belajar</Learning.label>
+  <!-- EN: Anak-anak membutuhkan pelajaran dan pengalaman baru untuk tumbuh dengan baik, dan akan menjadi tidak bahagia tanpanya.\n\nAnak-anak hanya akan melakukan aktivitas belajar ketika jadwal mereka diatur ke Rekreasi atau Apa saja.\n\nAktivitas yang memenuhi keinginan belajar anak meliputi:\n{ACTIVITIES}\n\nKebutuhan belajar yang terpenuhi membantu anak mendapatkan tingkat pertumbuhan lebih cepat, memberi mereka lebih banyak minat dan pilihan selama momen pertumbuhan. -->
+  <Learning.description>Anak-anak membutuhkan pelajaran dan pengalaman baru untuk tumbuh dengan baik, dan akan menjadi tidak bahagia tanpanya.\n\nAnak-anak hanya akan melakukan aktivitas belajar ketika jadwal mereka diatur ke Rekreasi atau Apa saja.\n\nAktivitas yang memenuhi keinginan belajar anak meliputi:\n{ACTIVITIES}\n\nKebutuhan belajar yang terpenuhi membantu anak mendapatkan tingkat pertumbuhan lebih cepat, memberi mereka lebih banyak minat dan pilihan selama momen pertumbuhan.</Learning.description>
+  <!-- EN: energi -->
+  <MechEnergy.label>energi</MechEnergy.label>
+  <!-- EN: Cadangan energi bioelektrik yang dibutuhkan mekanoid untuk berfungsi. Energi dapat diisi ulang di stasiun pengisian. Jika mencapai nol, mek akan masuk mode dorman mengisi daya sendiri dan mengisi daya dengan sangat lambat. -->
+  <MechEnergy.description>Cadangan energi bioelektrik yang dibutuhkan mekanoid untuk berfungsi. Energi dapat diisi ulang di stasiun pengisian. Jika mencapai nol, mek akan masuk mode dorman mengisi daya sendiri dan mengisi daya dengan sangat lambat.</MechEnergy.description>
+  <!-- EN: bermain -->
+  <Play.label>bermain</Play.label>
+  <!-- EN: Bayi perlu diajak bermain oleh orang dewasa. Jika tidak diajak bermain, mereka akan menjadi tidak bahagia. -->
+  <Play.description>Bayi perlu diajak bermain oleh orang dewasa. Jika tidak diajak bermain, mereka akan menjadi tidak bahagia.</Play.description>
+  <Deathrest.label>istirahat kematian</Deathrest.label>
+</LanguageData>

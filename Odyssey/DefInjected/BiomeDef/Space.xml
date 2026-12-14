@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!-- EN: Ruang kosong beberapa ratus kilometer di atas permukaan dunia. -->
+  <Orbit.description>Ruang kosong beberapa ratus kilometer di atas permukaan dunia.</Orbit.description>
+  <!-- EN: ruang angkasa -->
+  <Space.label>ruang angkasa</Space.label>
+  <!-- EN: Kekosongan kosong. -->
+  <Space.description>Kekosongan kosong.</Space.description>
+  <Orbit.label>orbit</Orbit.label>
+</LanguageData>

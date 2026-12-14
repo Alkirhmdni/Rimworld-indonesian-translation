@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!-- EN: mual parah -->
+  <GravNausea.letterLabel>mual parah</GravNausea.letterLabel>
+  <!-- EN: Saat mendaratkan {GRAVSHIP}, {PILOT_nameDef} terpaksa melakukan manuver darurat, sehingga terjadi perlambatan yang intens dan berkepanjangan. Pengalaman ini membuat penjajah kamu merasa sangat mual. Efeknya akan cepat memudar. -->
+  <GravNausea.letterText>Saat mendaratkan {GRAVSHIP}, {PILOT_nameDef} terpaksa melakukan manuver darurat, sehingga terjadi perlambatan yang intens dan berkepanjangan. Pengalaman ini membuat penjajah kamu merasa sangat mual. Efeknya akan cepat memudar.</GravNausea.letterText>
+  <!-- EN: kecelakaan gravitasi kecil -->
+  <MinorGravshipCrash.letterLabel>kecelakaan gravitasi kecil</MinorGravshipCrash.letterLabel>
+  <!-- EN: Saat mendaratkan {GRAVSHIP}, {PILOT_nameDef} secara tidak sengaja menonaktifkan mesin grav terlalu dini, menyebabkan gravship tersebut jatuh bebas sejauh beberapa kaki. Beberapa bangunan di gravitasi mengalami kerusakan ringan akibat kecelakaan tersebut. -->
+  <MinorGravshipCrash.letterText>Saat mendaratkan {GRAVSHIP}, {PILOT_nameDef} secara tidak sengaja menonaktifkan mesin grav terlalu dini, menyebabkan gravship tersebut jatuh bebas sejauh beberapa kaki. Beberapa bangunan di gravitasi mengalami kerusakan ringan akibat kecelakaan tersebut.</MinorGravshipCrash.letterText>
+  <!-- EN: mesin gravitasi terlalu panas -->
+  <OverheatedGravEngine.letterLabel>mesin gravitasi terlalu panas</OverheatedGravEngine.letterLabel>
+  <!-- EN: Saat mendaratkan {GRAVSHIP}, {PILOT_nameDef} mengaktifkan mesin grav secara berlebihan, sehingga menyebabkannya menjadi terlalu panas. Mesin grav akan membutuhkan waktu lebih lama dari biasanya untuk menjadi dingin. Sementara itu, gragship tidak dapat diluncurkan. -->
+  <OverheatedGravEngine.letterText>Saat mendaratkan {GRAVSHIP}, {PILOT_nameDef} mengaktifkan mesin grav secara berlebihan, sehingga menyebabkannya menjadi terlalu panas. Mesin grav akan membutuhkan waktu lebih lama dari biasanya untuk menjadi dingin. Sementara itu, gragship tidak dapat diluncurkan.</OverheatedGravEngine.letterText>
+  <!-- EN: kerusakan pendorong -->
+  <ThrusterBreakdown.letterLabel>kerusakan pendorong</ThrusterBreakdown.letterLabel>
+  <!-- EN: Saat mendaratkan {GRAVSHIP}, {PILOT_nameDef} membuat pendorong kapal menjadi terlalu panas, sehingga menggoreng komponen-komponen berharga. Pendorongnya perlu diperbaiki sebelum dapat digunakan kembali. -->
+  <ThrusterBreakdown.letterText>Saat mendaratkan {GRAVSHIP}, {PILOT_nameDef} membuat pendorong kapal menjadi terlalu panas, sehingga menggoreng komponen-komponen berharga. Pendorongnya perlu diperbaiki sebelum dapat digunakan kembali.</ThrusterBreakdown.letterText>
+</LanguageData>

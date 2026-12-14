@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!-- EN: orang awal -->
+  <ConfigurePawnsKindDefs.label>orang awal</ConfigurePawnsKindDefs.label>
+  <!-- EN: orang awal -->
+  <ConfigurePawnsXenotypes.label>orang awal</ConfigurePawnsXenotypes.label>
+  <!-- EN: nonaktifkan sisa-sisa exostrider -->
+  <DisableExostriderRemains.label>nonaktifkan sisa-sisa exostrider</DisableExostriderRemains.label>
+  <!-- EN: mulai dengan mekanoid -->
+  <StartingMech.label>mulai dengan mekanoid</StartingMech.label>
+</LanguageData>

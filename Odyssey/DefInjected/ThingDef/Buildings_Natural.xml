@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!-- EN: cahaya kuno -->
+  <AncientEmergencyLight_Blue.label>cahaya kuno</AncientEmergencyLight_Blue.label>
+  <!-- EN: Cahaya kuno berisi baterai yang tahan lama. -->
+  <AncientEmergencyLight_Blue.description>Cahaya kuno berisi baterai yang tahan lama.</AncientEmergencyLight_Blue.description>
+  <!-- EN: cahaya mekanoid -->
+  <AncientEmergencyLight_Green.label>cahaya mekanoid</AncientEmergencyLight_Green.label>
+  <!-- EN: Lampu yang digunakan di fasilitas mekanoid. Rona hijau optimal untuk susunan optik mekanoid. -->
+  <AncientEmergencyLight_Green.description>Lampu yang digunakan di fasilitas mekanoid. Rona hijau optimal untuk susunan optik mekanoid.</AncientEmergencyLight_Green.description>
+  <!-- EN: lampu darurat kuno -->
+  <AncientEmergencyLight_Red.label>lampu darurat kuno</AncientEmergencyLight_Red.label>
+  <!-- EN: Cahaya kuno berisi baterai yang tahan lama. -->
+  <AncientEmergencyLight_Red.description>Cahaya kuno berisi baterai yang tahan lama.</AncientEmergencyLight_Red.description>
+  <!-- EN: ventilasi panas kuno -->
+  <AncientHeatVent.label>ventilasi panas kuno</AncientHeatVent.label>
+  <!-- EN: Sebuah saluran besar yang mengalir tanpa henti ke dalam tanah. Ini secara teratur akan melepaskan panas dari megastruktur bawah tanah, sehingga secara dramatis meningkatkan suhu daerah sekitarnya. -->
+  <AncientHeatVent.description>Sebuah saluran besar yang mengalir tanpa henti ke dalam tanah. Ini secara teratur akan melepaskan panas dari megastruktur bawah tanah, sehingga secara dramatis meningkatkan suhu daerah sekitarnya.</AncientHeatVent.description>
+  <!-- EN: lubang asap kuno -->
+  <AncientSmokeVent.label>lubang asap kuno</AncientSmokeVent.label>
+  <!-- EN: Ventilasi pembuangan dari beberapa megastruktur bawah tanah yang telah lama terlupakan. Secara berkala ia mengeluarkan asap dalam jumlah besar, menghalangi sinar matahari selama berhari-hari. -->
+  <AncientSmokeVent.description>Ventilasi pembuangan dari beberapa megastruktur bawah tanah yang telah lama terlupakan. Secara berkala ia mengeluarkan asap dalam jumlah besar, menghalangi sinar matahari selama berhari-hari.</AncientSmokeVent.description>
+  <!-- EN: lubang racun kuno -->
+  <AncientToxVent.label>lubang racun kuno</AncientToxVent.label>
+  <!-- EN: Saluran besar yang mengeluarkan asap beracun dari megastruktur bawah tanah. Ini secara teratur akan menyebabkan dampak beracun di area tersebut. -->
+  <AncientToxVent.description>Saluran besar yang mengeluarkan asap beracun dari megastruktur bawah tanah. Ini secara teratur akan menyebabkan dampak beracun di area tersebut.</AncientToxVent.description>
+  <!-- EN: dinding liang -->
+  <BurrowWall.label>dinding liang</BurrowWall.label>
+  <!-- EN: Campuran padat kotoran, batu, dan sekresi serangga. -->
+  <BurrowWall.description>Campuran padat kotoran, batu, dan sekresi serangga.</BurrowWall.description>
+  <!-- EN: semburan belerang -->
+  <GeothermalVent.label>semburan belerang</GeothermalVent.label>
+  <!-- EN: Sebuah retakan yang terjadi secara alami pada tanah tempat keluarnya gas vulkanik. Ventilasi ini membawa nutrisi ke permukaan dari bawah tanah. Secara kolektif, asap yang mereka keluarkan cukup untuk menghalangi sinar matahari. -->
+  <GeothermalVent.description>Sebuah retakan yang terjadi secara alami pada tanah tempat keluarnya gas vulkanik. Ventilasi ini membawa nutrisi ke permukaan dari bawah tanah. Secara kolektif, asap yang mereka keluarkan cukup untuk menghalangi sinar matahari.</GeothermalVent.description>
+  <!-- EN: pintu masuk gua -->
+  <InsectLairEntrance.label>pintu masuk gua</InsectLairEntrance.label>
+  <!-- EN: Pintu masuk ke jaringan gua. Dimungkinkan untuk turun ke gua-gua di bawah. -->
+  <InsectLairEntrance.description>Pintu masuk ke jaringan gua. Dimungkinkan untuk turun ke gua-gua di bawah.</InsectLairEntrance.description>
+  <!-- EN: Tidak bisa runtuh -->
+  <InsectLairEntrance.comps.CompSealable.cannotSealLabel>Tidak bisa runtuh</InsectLairEntrance.comps.CompSealable.cannotSealLabel>
+  <!-- EN: Runtuhnya pintu masuk gua bersifat permanen. Apa pun atau siapa pun yang tertinggal di bawah akan hilang selamanya.{0}\n\nApakah kamu yakin ingin melanjutkan? -->
+  <InsectLairEntrance.comps.CompSealable.confirmSealText>Runtuhnya pintu masuk gua bersifat permanen. Apa pun atau siapa pun yang tertinggal di bawah akan hilang selamanya.{0}\n\nApakah kamu yakin ingin melanjutkan?</InsectLairEntrance.comps.CompSealable.confirmSealText>
+  <!-- EN: Pilih penjajah untuk menutup pintu masuk secara permanen. Apa pun atau siapa pun yang tertinggal di bawah akan hilang selamanya. -->
+  <InsectLairEntrance.comps.CompSealable.sealCommandDesc>Pilih penjajah untuk menutup pintu masuk secara permanen. Apa pun atau siapa pun yang tertinggal di bawah akan hilang selamanya.</InsectLairEntrance.comps.CompSealable.sealCommandDesc>
+  <!-- EN: Runtuhnya pintu masuk gua -->
+  <InsectLairEntrance.comps.CompSealable.sealCommandLabel>Runtuhnya pintu masuk gua</InsectLairEntrance.comps.CompSealable.sealCommandLabel>
+  <!-- EN: satuan penunjang kehidupan -->
+  <LifeSupportUnit.label>satuan penunjang kehidupan</LifeSupportUnit.label>
+  <!-- EN: Sebuah unit yang terhubung ke jaringan pendukung kehidupan platform orbital yang lebih besar. Itu membuat ruangan tetap panas dan bertekanan. -->
+  <LifeSupportUnit.description>Sebuah unit yang terhubung ke jaringan pendukung kehidupan platform orbital yang lebih besar. Itu membuat ruangan tetap panas dan bertekanan.</LifeSupportUnit.description>
+  <!-- EN: Batuan vulkanik terbentuk dari lava yang mendingin dengan cepat. Itu dapat ditambang untuk kaca obsidian. -->
+  <MineableObsidian.description>Batuan vulkanik terbentuk dari lava yang mendingin dengan cepat. Itu dapat ditambang untuk kaca obsidian.</MineableObsidian.description>
+  <MineableObsidian.label>obsidian</MineableObsidian.label>
+</LanguageData>

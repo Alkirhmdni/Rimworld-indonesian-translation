@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!-- EN: uni kasar manusia babi -->
+  <OutlanderRoughPig.label>uni kasar manusia babi</OutlanderRoughPig.label>
+  <!-- EN: Gabungan longgar permukiman manusia babi yang tangguh. Mereka bersedia berteman, bahkan dengan si berhidung tipis, tetapi juga siap melempar bom dan mengunyah tulang rawan manusia bila menguntungkan. Perlakukan mereka dengan hormat dan mereka akan menawarkan kaki kepada sekutu yang membutuhkan. Berbalik melawan mereka dan hal terakhir yang kamu dengar mungkin adalah pekik kemenangan pertempuran. -->
+  <OutlanderRoughPig.description>Gabungan longgar permukiman manusia babi yang tangguh. Mereka bersedia berteman, bahkan dengan si berhidung tipis, tetapi juga siap melempar bom dan mengunyah tulang rawan manusia bila menguntungkan. Perlakukan mereka dengan hormat dan mereka akan menawarkan kaki kepada sekutu yang membutuhkan. Berbalik melawan mereka dan hal terakhir yang kamu dengar mungkin adalah pekik kemenangan pertempuran.</OutlanderRoughPig.description>
+  <!-- EN: anggota dewan utama -->
+  <OutlanderRoughPig.leaderTitle>anggota dewan utama</OutlanderRoughPig.leaderTitle>
+  <!-- EN: {0} dari {1} menyerang {2} milikmu. -->
+  <OutlanderRoughPig.messageDefendersAttacking>{0} dari {1} menyerang {2} milikmu.</OutlanderRoughPig.messageDefendersAttacking>
+  <!-- EN: manusia babi -->
+  <OutlanderRoughPig.pawnSingular>manusia babi</OutlanderRoughPig.pawnSingular>
+  <!-- EN: manusia babi -->
+  <OutlanderRoughPig.pawnsPlural>manusia babi</OutlanderRoughPig.pawnsPlural>
+  <!-- EN: bajak laut manusia limbah -->
+  <PirateWaster.label>bajak laut manusia limbah</PirateWaster.label>
+  <!-- EN: Kumpulan longgar kelompok bajak laut kejam yang sebagian besar terdiri dari manusia limbah - xenomanusia yang direkayasa untuk berkembang di sekitar racun dan polusi. Mereka tidak tertarik membangun atau bertani, lebih suka mengambil makanan dari orang lain dengan kekerasan.\n\nTingkat teknologi mereka sebagian besar bergantung pada siapa yang berhasil mereka rampok baru-baru ini. Sebagian besar mereka membawa senjata mesiu, meskipun beberapa lebih suka menusuk korban dari jarak dekat. -->
+  <PirateWaster.description>Kumpulan longgar kelompok bajak laut kejam yang sebagian besar terdiri dari manusia limbah - xenomanusia yang direkayasa untuk berkembang di sekitar racun dan polusi. Mereka tidak tertarik membangun atau bertani, lebih suka mengambil makanan dari orang lain dengan kekerasan.\n\nTingkat teknologi mereka sebagian besar bergantung pada siapa yang berhasil mereka rampok baru-baru ini. Sebagian besar mereka membawa senjata mesiu, meskipun beberapa lebih suka menusuk korban dari jarak dekat.</PirateWaster.description>
+  <!-- EN: bos -->
+  <PirateWaster.leaderTitle>bos</PirateWaster.leaderTitle>
+  <!-- EN: {0} dari {1} menyerang {2} milikmu. -->
+  <PirateWaster.messageDefendersAttacking>{0} dari {1} menyerang {2} milikmu.</PirateWaster.messageDefendersAttacking>
+  <!-- EN: manusia limbah -->
+  <PirateWaster.pawnSingular>manusia limbah</PirateWaster.pawnSingular>
+  <!-- EN: manusia limbah -->
+  <PirateWaster.pawnsPlural>manusia limbah</PirateWaster.pawnsPlural>
+  <!-- EN: bajak laut yttakin -->
+  <PirateYttakin.label>bajak laut yttakin</PirateYttakin.label>
+  <!-- EN: Kelompok bajak laut yttakin bertubuh besar dan berbulu yang erat. Mereka menolak berurusan dengan orang luar dan cepat memanggil pejuang hewan mereka untuk melawan siapa pun yang tidak menghormati mereka - atau yang kekayaannya ingin mereka ambil.\n\nAwalnya direkayasa untuk menghuni planet es Yttak, yttakin sekarang menjalani gaya hidup tradisional mereka di banyak dunia. -->
+  <PirateYttakin.description>Kelompok bajak laut yttakin bertubuh besar dan berbulu yang erat. Mereka menolak berurusan dengan orang luar dan cepat memanggil pejuang hewan mereka untuk melawan siapa pun yang tidak menghormati mereka - atau yang kekayaannya ingin mereka ambil.\n\nAwalnya direkayasa untuk menghuni planet es Yttak, yttakin sekarang menjalani gaya hidup tradisional mereka di banyak dunia.</PirateYttakin.description>
+  <!-- EN: bos -->
+  <PirateYttakin.leaderTitle>bos</PirateYttakin.leaderTitle>
+  <!-- EN: {0} dari {1} menyerang {2} milikmu. -->
+  <PirateYttakin.messageDefendersAttacking>{0} dari {1} menyerang {2} milikmu.</PirateYttakin.messageDefendersAttacking>
+  <!-- EN: sanguofag -->
+  <Sanguophages.label>sanguofag</Sanguophages.label>
+  <!-- EN: Sekelompok sanguofag kuno. -->
+  <Sanguophages.description>Sekelompok sanguofag kuno.</Sanguophages.description>
+  <!-- EN: pemimpin -->
+  <Sanguophages.leaderTitle>pemimpin</Sanguophages.leaderTitle>
+  <!-- EN: {0} dari {1} menyerang {2} milikmu. -->
+  <Sanguophages.messageDefendersAttacking>{0} dari {1} menyerang {2} milikmu.</Sanguophages.messageDefendersAttacking>
+  <!-- EN: sanguofag -->
+  <Sanguophages.pawnSingular>sanguofag</Sanguophages.pawnSingular>
+  <!-- EN: sanguofag -->
+  <Sanguophages.pawnsPlural>sanguofag</Sanguophages.pawnsPlural>
+  <!-- EN: suku neanderthal galak -->
+  <TribeRoughNeanderthal.label>suku neanderthal galak</TribeRoughNeanderthal.label>
+  <!-- EN: Suku neanderthal yang tidak ramah dan sangat teritorial. Mereka terbuka untuk perdagangan damai, tetapi selain itu tidak ramah dan teritorial. Pejuang dari suku mereka tidak akan ragu menghancurkan tengkorak siapa pun yang mereka anggap berbahaya. Jumlah mereka dan kerusakan ekstrem yang mereka tahan sebelum jatuh membuat mereka lawan serius meskipun teknologi dan kemampuan analitis mereka rendah.\n\nSetelah berada di planet ini selama tak terhitung generasi, mereka tidak memiliki ingatan tentang bagaimana mereka sampai di sini. Mereka mungkin keturunan kasta pelayan neanderthal dari peradaban yang telah mati, atau bahkan sisa-sisa dari suatu eksperimen sains kuno. -->
+  <TribeRoughNeanderthal.description>Suku neanderthal yang tidak ramah dan sangat teritorial. Mereka terbuka untuk perdagangan damai, tetapi selain itu tidak ramah dan teritorial. Pejuang dari suku mereka tidak akan ragu menghancurkan tengkorak siapa pun yang mereka anggap berbahaya. Jumlah mereka dan kerusakan ekstrem yang mereka tahan sebelum jatuh membuat mereka lawan serius meskipun teknologi dan kemampuan analitis mereka rendah.\n\nSetelah berada di planet ini selama tak terhitung generasi, mereka tidak memiliki ingatan tentang bagaimana mereka sampai di sini. Mereka mungkin keturunan kasta pelayan neanderthal dari peradaban yang telah mati, atau bahkan sisa-sisa dari suatu eksperimen sains kuno.</TribeRoughNeanderthal.description>
+  <!-- EN: kepala suku -->
+  <TribeRoughNeanderthal.leaderTitle>kepala suku</TribeRoughNeanderthal.leaderTitle>
+  <!-- EN: {0} dari {1} menyerang {2} milikmu. -->
+  <TribeRoughNeanderthal.messageDefendersAttacking>{0} dari {1} menyerang {2} milikmu.</TribeRoughNeanderthal.messageDefendersAttacking>
+  <!-- EN: neanderthal -->
+  <TribeRoughNeanderthal.pawnsPlural>neanderthal</TribeRoughNeanderthal.pawnsPlural>
+  <!-- EN: suku imp buas -->
+  <TribeSavageImpid.label>suku imp buas</TribeSavageImpid.label>
+  <!-- EN: Suku imp berkulit kuning yang kejam dan menyemburkan api. Suku ini tidak berniat hidup damai dengan siapa pun. Pejuang mereka ahli menggunakan kecepatan alami dan serangan api untuk membakar kota dan anak-anak bangsa lain.\n\nKarena telah berada di sini selama ribuan tahun, asal-usul suku ini hilang dalam mitos. Mereka mungkin keturunan sekelompok pemukim yang kehilangan teknologi, atau komunitas imp dalam peradaban yang telah lama runtuh. -->
+  <TribeSavageImpid.description>Suku imp berkulit kuning yang kejam dan menyemburkan api. Suku ini tidak berniat hidup damai dengan siapa pun. Pejuang mereka ahli menggunakan kecepatan alami dan serangan api untuk membakar kota dan anak-anak bangsa lain.\n\nKarena telah berada di sini selama ribuan tahun, asal-usul suku ini hilang dalam mitos. Mereka mungkin keturunan sekelompok pemukim yang kehilangan teknologi, atau komunitas imp dalam peradaban yang telah lama runtuh.</TribeSavageImpid.description>
+  <!-- EN: kepala suku -->
+  <TribeSavageImpid.leaderTitle>kepala suku</TribeSavageImpid.leaderTitle>
+  <!-- EN: {0} dari {1} menyerang {2} milikmu. -->
+  <TribeSavageImpid.messageDefendersAttacking>{0} dari {1} menyerang {2} milikmu.</TribeSavageImpid.messageDefendersAttacking>
+  <!-- EN: imp -->
+  <TribeSavageImpid.pawnsPlural>imp</TribeSavageImpid.pawnsPlural>
+  <TribeRoughNeanderthal.pawnSingular>neanderthal</TribeRoughNeanderthal.pawnSingular>
+  <PirateYttakin.pawnSingular>begitulah</PirateYttakin.pawnSingular>
+  <PirateYttakin.pawnsPlural>begitulah</PirateYttakin.pawnsPlural>
+  <TribeSavageImpid.pawnSingular>imp</TribeSavageImpid.pawnSingular>
+</LanguageData>

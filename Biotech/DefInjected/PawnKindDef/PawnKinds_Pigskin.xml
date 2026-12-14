@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!-- EN: elit manusia babi -->
+  <Mercenary_Elite_Pig.label>elit manusia babi</Mercenary_Elite_Pig.label>
+  <!-- EN: tentara bayaran elit -->
+  <Mercenary_Elite_Pig.labelPlural>tentara bayaran elit</Mercenary_Elite_Pig.labelPlural>
+  <!-- EN: penembak manusia babi -->
+  <Mercenary_Gunner_Pig.label>penembak manusia babi</Mercenary_Gunner_Pig.label>
+  <!-- EN: anggota dewan kota -->
+  <Town_Councilman_Pig.label>anggota dewan kota</Town_Councilman_Pig.label>
+  <!-- EN: anggota dewan kota -->
+  <Town_Councilman_Pig.labelPlural>anggota dewan kota</Town_Councilman_Pig.labelPlural>
+  <!-- EN: penjaga kota -->
+  <Town_Guard_Pig.label>penjaga kota</Town_Guard_Pig.label>
+  <!-- EN: pedagang kota -->
+  <Town_Trader_Pig.label>pedagang kota</Town_Trader_Pig.label>
+  <!-- EN: penduduk desa -->
+  <Villager_Child_Pig.label>penduduk desa</Villager_Child_Pig.label>
+  <!-- EN: penduduk desa -->
+  <Villager_Pig.label>penduduk desa</Villager_Pig.label>
+</LanguageData>

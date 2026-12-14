@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!-- EN: menangis -->
+  <BabyCriedSocial.stages.cried.label>menangis</BabyCriedSocial.stages.cried.label>
+  <!-- EN: terkikik -->
+  <BabyGiggledSocial.stages.giggled.label>terkikik</BabyGiggledSocial.stages.giggled.label>
+  <!-- EN: menyusui -->
+  <BreastfedBaby.stages.breastfed.label>menyusui</BreastfedBaby.stages.breastfed.label>
+  <!-- EN: menyusuiku -->
+  <BreastfedMe.stages.breastfed_me.label>menyusuiku</BreastfedMe.stages.breastfed_me.label>
+  <!-- EN: memberi makan -->
+  <FedBaby.stages.fed.label>memberi makan</FedBaby.stages.fed.label>
+  <!-- EN: memberi makan padaku -->
+  <FedMe.stages.fed_me.label>memberi makan padaku</FedMe.stages.fed_me.label>
+  <!-- EN: membunuh anak -->
+  <KilledChild_Opinion.stages.killed_a_child.label>membunuh anak</KilledChild_Opinion.stages.killed_a_child.label>
+  <!-- EN: bermain denganku -->
+  <PlayedWithMe.stages.played_with_me.label>bermain denganku</PlayedWithMe.stages.played_with_me.label>
+  <!-- EN: ikatan psikis -->
+  <PsychicBond.stages.psychic_bond.label>ikatan psikis</PsychicBond.stages.psychic_bond.label>
+</LanguageData>

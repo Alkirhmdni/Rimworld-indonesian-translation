@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!-- EN: area yang diizinkan -->
+  <AllowedAreaMech.label>area yang diizinkan</AllowedAreaMech.label>
+  <!-- EN: Area yang diizinkan hanya berlaku untuk mek dalam mode bekerja dan isi ulang. -->
+  <AllowedAreaMech.headerTip>Area yang diizinkan hanya berlaku untuk mek dalam mode bekerja dan isi ulang.</AllowedAreaMech.headerTip>
+  <!-- EN: perbaikan otomatis -->
+  <AutoRepair.label>perbaikan otomatis</AutoRepair.label>
+  <!-- EN: grup kendali -->
+  <ControlGroup.label>grup kendali</ControlGroup.label>
+  <!-- EN: perintah bertempur -->
+  <DraftMech.label>perintah bertempur</DraftMech.label>
+  <!-- EN: energi -->
+  <Energy.label>energi</Energy.label>
+  <!-- EN: pengawas -->
+  <Overseer.label>pengawas</Overseer.label>
+  <!-- EN: mode kerja -->
+  <WorkMode.label>mode kerja</WorkMode.label>
+</LanguageData>

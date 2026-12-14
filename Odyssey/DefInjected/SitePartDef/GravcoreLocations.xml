@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!-- EN: pemukiman yang ditinggalkan -->
+  <AbandonedSettlement.label>pemukiman yang ditinggalkan</AbandonedSettlement.label>
+  <!-- EN: Tanda energi gravcore datang dari suatu tempat di pemukiman ini. Jelajahi bangunan yang ditinggalkan untuk menemukan gravcore. -->
+  <AbandonedSettlement.description>Tanda energi gravcore datang dari suatu tempat di pemukiman ini. Jelajahi bangunan yang ditinggalkan untuk menemukan gravcore.</AbandonedSettlement.description>
+  <!-- EN: Berisi: Gravcore -->
+  <AbandonedSettlement.mainPartAllThreatsLabel>Berisi: Gravcore</AbandonedSettlement.mainPartAllThreatsLabel>
+  <!-- EN: reaktor kuno -->
+  <AncientReactor.label>reaktor kuno</AncientReactor.label>
+  <!-- EN: Sebuah reaktor kuno tersembunyi di dalam reruntuhan di dekatnya. Reaktornya retak dan mengeluarkan dampak beracun ke seluruh wilayah. Temukan dan nonaktifkan reaktor untuk mendapatkan gravcore dan hentikan dampaknya. -->
+  <AncientReactor.description>Sebuah reaktor kuno tersembunyi di dalam reruntuhan di dekatnya. Reaktornya retak dan mengeluarkan dampak beracun ke seluruh wilayah. Temukan dan nonaktifkan reaktor untuk mendapatkan gravcore dan hentikan dampaknya.</AncientReactor.description>
+  <!-- EN: Berisi: Gravcore -->
+  <AncientReactor.mainPartAllThreatsLabel>Berisi: Gravcore</AncientReactor.mainPartAllThreatsLabel>
+  <!-- EN: timbunan kuno -->
+  <AncientStockpile.label>timbunan kuno</AncientStockpile.label>
+  <!-- EN: kamu telah mendeteksi tanda energi gravcore yang berasal dari timbunan bawah tanah kuno. Lokasi ditandai di peta dunia.\n\nDapatkan gravcore dan panel gravlite untuk meningkatkan ukuran gravship kamu. -->
+  <AncientStockpile.description>Kamu telah mendeteksi tanda energi gravcore yang berasal dari timbunan bawah tanah kuno. Lokasi ditandai di peta dunia.\n\nDapatkan gravcore dan panel gravlite untuk meningkatkan ukuran gravship kamu.</AncientStockpile.description>
+  <!-- EN: Berisi: Gravcore -->
+  <AncientStockpile.mainPartAllThreatsLabel>Berisi: Gravcore</AncientStockpile.mainPartAllThreatsLabel>
+  <!-- EN: platform mekanoid yang jatuh -->
+  <CrashedMechanoidPlatform.label>platform mekanoid yang jatuh</CrashedMechanoidPlatform.label>
+  <!-- EN: Sisa-sisa platform orbital berserakan di dekatnya. Hati-hati, puing-puing berisi mekanoid yang bermusuhan. \n\nSinyal gravcore datang dari suatu tempat di dalam lokasi kecelakaan. -->
+  <CrashedMechanoidPlatform.description>Sisa-sisa platform orbital berserakan di dekatnya. Hati-hati, puing-puing berisi mekanoid yang bermusuhan. \n\nSinyal gravcore datang dari suatu tempat di dalam lokasi kecelakaan.</CrashedMechanoidPlatform.description>
+  <!-- EN: Berisi: Gravcore -->
+  <CrashedMechanoidPlatform.mainPartAllThreatsLabel>Berisi: Gravcore</CrashedMechanoidPlatform.mainPartAllThreatsLabel>
+  <!-- EN: terraformer beku -->
+  <FrozenTerraformer.label>terraformer beku</FrozenTerraformer.label>
+  <!-- EN: kamu telah mendeteksi tanda energi gravcore. Gravcore memberi daya pada terraformer kuno yang tidak berfungsi. Lokasinya ditandai di peta dunia.\n\nTerraformer mendinginkan wilayah lokal hingga suhu sangat rendah. Bersiaplah untuk cuaca dingin.\n\nDapatkan gravcore dan panel gravlite untuk meningkatkan ukuran gravship kamu. -->
+  <FrozenTerraformer.description>Kamu telah mendeteksi tanda energi gravcore. Gravcore memberi daya pada terraformer kuno yang tidak berfungsi. Lokasinya ditandai di peta dunia.\n\nTerraformer mendinginkan wilayah lokal hingga suhu sangat rendah. Bersiaplah untuk cuaca dingin.\n\nDapatkan gravcore dan panel gravlite untuk meningkatkan ukuran gravship kamu.</FrozenTerraformer.description>
+  <!-- EN: Berisi: Gravcore -->
+  <FrozenTerraformer.mainPartAllThreatsLabel>Berisi: Gravcore</FrozenTerraformer.mainPartAllThreatsLabel>
+  <!-- EN: sistem gua -->
+  <InsectLair.label>sistem gua</InsectLair.label>
+  <!-- EN: kamu telah mendeteksi tanda energi gravcore yang berasal dari sistem gua jauh di bawah tanah. Pintu masuk ke sistem gua ditandai di peta dunia.\n\nDapatkan gravcore dan panel gravlite untuk meningkatkan gravship kamu. -->
+  <InsectLair.description>Kamu telah mendeteksi tanda energi gravcore yang berasal dari sistem gua jauh di bawah tanah. Pintu masuk ke sistem gua ditandai di peta dunia.\n\nDapatkan gravcore dan panel gravlite untuk meningkatkan gravship kamu.</InsectLair.description>
+  <!-- EN: Berisi: Gravcore -->
+  <InsectLair.mainPartAllThreatsLabel>Berisi: Gravcore</InsectLair.mainPartAllThreatsLabel>
+  <!-- EN: relai mekanisoid -->
+  <MechanoidRelay.label>relai mekanisoid</MechanoidRelay.label>
+  <!-- EN: Tanda energi gravcore berasal dari relai komunikasi mekanoid di sini. Bongkar untuk mendapatkan gravcore. -->
+  <MechanoidRelay.description>Tanda energi gravcore berasal dari relai komunikasi mekanoid di sini. Bongkar untuk mendapatkan gravcore.</MechanoidRelay.description>
+  <!-- EN: Berisi: Gravcore -->
+  <MechanoidRelay.mainPartAllThreatsLabel>Berisi: Gravcore</MechanoidRelay.mainPartAllThreatsLabel>
+  <!-- EN: platform orbital yang ditinggalkan -->
+  <OrbitalAncientPlatform.label>platform orbital yang ditinggalkan</OrbitalAncientPlatform.label>
+  <!-- EN: kamu telah mendeteksi tanda energi gravcore.\n\nHati-hati - lokasi orbital sangat berbahaya. Pastikan kapal gravitasi kamu tertutup sepenuhnya dengan dinding kedap udara dan lengkapi penjajah kamu dengan pakaian vakum. Rencanakan perjalanan pulang kamu, karena tinggal di orbit dalam waktu lama sangatlah sulit. -->
+  <OrbitalAncientPlatform.description>Kamu telah mendeteksi tanda energi gravcore.\n\nHati-hati - lokasi orbital sangat berbahaya. Pastikan kapal gravitasi kamu tertutup sepenuhnya dengan dinding kedap udara dan lengkapi penjajah kamu dengan pakaian vakum. Rencanakan perjalanan pulang kamu, karena tinggal di orbit dalam waktu lama sangatlah sulit.</OrbitalAncientPlatform.description>
+  <!-- EN: Berisi: Gravcore -->
+  <OrbitalAncientPlatform.mainPartAllThreatsLabel>Berisi: Gravcore</OrbitalAncientPlatform.mainPartAllThreatsLabel>
+  <!-- EN: platform mekanisoid -->
+  <OrbitalMechanoidPlatform.label>platform mekanisoid</OrbitalMechanoidPlatform.label>
+  <!-- EN: kamu telah mendeteksi tanda energi gravcore pada platform ini. Terdapat kehadiran mekanoid yang berat.\n\nHati-hati, lokasi orbital sangat berbahaya. Pastikan kapal gravitasi kamu tertutup sepenuhnya dengan dinding kedap udara dan lengkapi penjajah kamu dengan pakaian vakum. Rencanakan perjalanan pulang kamu, karena tinggal di orbit dalam waktu lama sangatlah sulit. -->
+  <OrbitalMechanoidPlatform.description>Kamu telah mendeteksi tanda energi gravcore pada platform ini. Terdapat kehadiran mekanoid yang berat.\n\nHati-hati, lokasi orbital sangat berbahaya. Pastikan kapal gravitasi kamu tertutup sepenuhnya dengan dinding kedap udara dan lengkapi penjajah kamu dengan pakaian vakum. Rencanakan perjalanan pulang kamu, karena tinggal di orbit dalam waktu lama sangatlah sulit.</OrbitalMechanoidPlatform.description>
+  <!-- EN: Berisi: Gravcore -->
+  <OrbitalMechanoidPlatform.mainPartAllThreatsLabel>Berisi: Gravcore</OrbitalMechanoidPlatform.mainPartAllThreatsLabel>
+  <!-- EN: sarang lebah -->
+  <OrbitalMechhive.label>sarang lebah</OrbitalMechhive.label>
+  <!-- EN: kamu telah mendeteksi sarang lebah di orbit di atas planet ini. Lokasinya ditandai di peta dunia.\n\nMechhive adalah pusat kecerdasan mekanoid dan mengarahkan mekanoid ke seluruh planet. Jika dimatikan, itu akan menonaktifkan mekanoid di seluruh planet. Atau, kamu mungkin dapat menggunakan mechhive untuk tujuan kamu sendiri.\n\nBerhati-hatilah, mechhive sangat berbahaya. Selesaikan penjelajahan lokasi lain terlebih dahulu dan pastikan kamu siap untuk tinggal lama di orbit. -->
+  <OrbitalMechhive.description>Kamu telah mendeteksi sarang lebah di orbit di atas planet ini. Lokasinya ditandai di peta dunia.\n\nMechhive adalah pusat kecerdasan mekanoid dan mengarahkan mekanoid ke seluruh planet. Jika dimatikan, itu akan menonaktifkan mekanoid di seluruh planet. Atau, kamu mungkin dapat menggunakan mechhive untuk tujuan kamu sendiri.\n\nBerhati-hatilah, mechhive sangat berbahaya. Selesaikan penjelajahan lokasi lain terlebih dahulu dan pastikan kamu siap untuk tinggal lama di orbit.</OrbitalMechhive.description>
+</LanguageData>

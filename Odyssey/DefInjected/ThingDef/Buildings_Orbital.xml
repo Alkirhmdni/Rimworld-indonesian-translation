@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!-- EN: pemindai orbital -->
+  <OrbitalScanner.label>pemindai orbital</OrbitalScanner.label>
+  <!-- EN: Unit sensor yang secara pasif memindai objek tidak beraturan yang mengorbit planet. Ini akan secara berkala mendeteksi lokasi di orbit yang dapat dikunjungi dengan pod transportasi, pesawat ulang-alik, atau kapal gravship.\n\nPemindai tidak akan berfungsi di bawah atap. Membangun beberapa pemindai orbital tidak meningkatkan peluang untuk menemukan lokasi baru. -->
+  <OrbitalScanner.description>Unit sensor yang secara pasif memindai objek tidak beraturan yang mengorbit planet. Ini akan secara berkala mendeteksi lokasi di orbit yang dapat dikunjungi dengan pod transportasi, pesawat ulang-alik, atau kapal gravship.\n\nPemindai tidak akan berfungsi di bawah atap. Membangun beberapa pemindai orbital tidak meningkatkan peluang untuk menemukan lokasi baru.</OrbitalScanner.description>
+  <!-- EN: pompa oksigen -->
+  <OxygenPump.label>pompa oksigen</OxygenPump.label>
+  <!-- EN: Unit kecil yang dipasang di dinding yang melepaskan oksigen ke ruangan di sekitarnya, memungkinkan area tertutup memberikan tekanan kembali di dalam ruangan. Penting untuk tinggal lama di orbit. -->
+  <OxygenPump.description>Unit kecil yang dipasang di dinding yang melepaskan oksigen ke ruangan di sekitarnya, memungkinkan area tertutup memberikan tekanan kembali di dalam ruangan. Penting untuk tinggal lama di orbit.</OxygenPump.description>
+  <!-- EN: penghalang vakum -->
+  <VacBarrier.label>penghalang vakum</VacBarrier.label>
+  <!-- EN: Penghalang ultrasonik yang mencegah depresurisasi di ruang angkasa. Medan tersebut memampatkan molekul udara di dekat ambang batas, mencegah keluarnya gas sekaligus memungkinkan orang untuk bergerak bebas melaluinya. Penghalang vakum tidak akan melakukan apa pun untuk mencegah penyusup.\n\nHarus diberi daya untuk mencegah depresurisasi. -->
+  <VacBarrier.description>Penghalang ultrasonik yang mencegah depresurisasi di ruang angkasa. Medan tersebut memampatkan molekul udara di dekat ambang batas, mencegah keluarnya gas sekaligus memungkinkan orang untuk bergerak bebas melaluinya. Penghalang vakum tidak akan melakukan apa pun untuk mencegah penyusup.\n\nHarus diberi daya untuk mencegah depresurisasi.</VacBarrier.description>
+</LanguageData>

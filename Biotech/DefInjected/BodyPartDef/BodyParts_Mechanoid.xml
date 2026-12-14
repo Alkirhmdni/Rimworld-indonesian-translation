@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!-- EN: turret bohlam -->
+  <BulbTurret.label>turret bohlam</BulbTurret.label>
+  <!-- EN: hiperkapasitor -->
+  <DiabolusCapacitor.label>hiperkapasitor</DiabolusCapacitor.label>
+  <!-- EN: cincin tubuh kelima -->
+  <MechanicalDiabolusBodyFifthRing.label>cincin tubuh kelima</MechanicalDiabolusBodyFifthRing.label>
+  <!-- EN: cincin tubuh -->
+  <MechanicalDiabolusBodyFifthRing.labelShort>cincin tubuh</MechanicalDiabolusBodyFifthRing.labelShort>
+  <!-- EN: cincin tubuh pertama -->
+  <MechanicalDiabolusBodyFirstRing.label>cincin tubuh pertama</MechanicalDiabolusBodyFirstRing.label>
+  <!-- EN: cincin tubuh -->
+  <MechanicalDiabolusBodyFirstRing.labelShort>cincin tubuh</MechanicalDiabolusBodyFirstRing.labelShort>
+  <!-- EN: cincin tubuh keempat -->
+  <MechanicalDiabolusBodyFourthRing.label>cincin tubuh keempat</MechanicalDiabolusBodyFourthRing.label>
+  <!-- EN: cincin tubuh -->
+  <MechanicalDiabolusBodyFourthRing.labelShort>cincin tubuh</MechanicalDiabolusBodyFourthRing.labelShort>
+  <!-- EN: cincin tubuh kedua -->
+  <MechanicalDiabolusBodySecondRing.label>cincin tubuh kedua</MechanicalDiabolusBodySecondRing.label>
+  <!-- EN: cincin tubuh -->
+  <MechanicalDiabolusBodySecondRing.labelShort>cincin tubuh</MechanicalDiabolusBodySecondRing.labelShort>
+  <!-- EN: cincin tubuh keenam -->
+  <MechanicalDiabolusBodySixthRing.label>cincin tubuh keenam</MechanicalDiabolusBodySixthRing.label>
+  <!-- EN: cincin tubuh -->
+  <MechanicalDiabolusBodySixthRing.labelShort>cincin tubuh</MechanicalDiabolusBodySixthRing.labelShort>
+  <!-- EN: cincin tubuh ketiga -->
+  <MechanicalDiabolusBodyThirdRing.label>cincin tubuh ketiga</MechanicalDiabolusBodyThirdRing.label>
+  <!-- EN: cincin tubuh -->
+  <MechanicalDiabolusBodyThirdRing.labelShort>cincin tubuh</MechanicalDiabolusBodyThirdRing.labelShort>
+  <!-- EN: cincin tubuh kelima -->
+  <MechanicalWarqueenBodyFifthRing.label>cincin tubuh kelima</MechanicalWarqueenBodyFifthRing.label>
+  <!-- EN: cincin tubuh -->
+  <MechanicalWarqueenBodyFifthRing.labelShort>cincin tubuh</MechanicalWarqueenBodyFifthRing.labelShort>
+  <!-- EN: cincin tubuh pertama -->
+  <MechanicalWarqueenBodyFirstRing.label>cincin tubuh pertama</MechanicalWarqueenBodyFirstRing.label>
+  <!-- EN: cincin tubuh -->
+  <MechanicalWarqueenBodyFirstRing.labelShort>cincin tubuh</MechanicalWarqueenBodyFirstRing.labelShort>
+  <!-- EN: cincin tubuh keempat -->
+  <MechanicalWarqueenBodyFourthRing.label>cincin tubuh keempat</MechanicalWarqueenBodyFourthRing.label>
+  <!-- EN: cincin tubuh -->
+  <MechanicalWarqueenBodyFourthRing.labelShort>cincin tubuh</MechanicalWarqueenBodyFourthRing.labelShort>
+  <!-- EN: cincin tubuh kedua -->
+  <MechanicalWarqueenBodySecondRing.label>cincin tubuh kedua</MechanicalWarqueenBodySecondRing.label>
+  <!-- EN: cincin tubuh -->
+  <MechanicalWarqueenBodySecondRing.labelShort>cincin tubuh</MechanicalWarqueenBodySecondRing.labelShort>
+  <!-- EN: cincin tubuh ketiga -->
+  <MechanicalWarqueenBodyThirdRing.label>cincin tubuh ketiga</MechanicalWarqueenBodyThirdRing.label>
+  <!-- EN: cincin tubuh -->
+  <MechanicalWarqueenBodyThirdRing.labelShort>cincin tubuh</MechanicalWarqueenBodyThirdRing.labelShort>
+  <!-- EN: kantong pembentukan -->
+  <MechanicalWarqueenFormingPod.label>kantong pembentukan</MechanicalWarqueenFormingPod.label>
+  <!-- EN: cakar daya -->
+  <PowerClaw.label>cakar daya</PowerClaw.label>
+  <!-- EN: kaki kecil -->
+  <SmallMechanicalFoot.label>kaki kecil</SmallMechanicalFoot.label>
+  <!-- EN: tungkai kecil -->
+  <SmallMechanicalLeg.label>tungkai kecil</SmallMechanicalLeg.label>
+</LanguageData>

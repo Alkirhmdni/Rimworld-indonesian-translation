@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!-- EN: lumpur serangga -->
+  <InsectSludge.label>lumpur serangga</InsectSludge.label>
+  <!-- EN: platform mekanisoid -->
+  <MechanoidPlatform.label>platform mekanisoid</MechanoidPlatform.label>
+  <!-- EN: platform orbit -->
+  <OrbitalPlatform.label>platform orbit</OrbitalPlatform.label>
+</LanguageData>

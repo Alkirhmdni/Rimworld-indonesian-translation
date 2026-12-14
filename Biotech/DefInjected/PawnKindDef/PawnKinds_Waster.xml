@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!-- EN: grenadir manusia limbah -->
+  <Grenadier_Tox.label>grenadir manusia limbah</Grenadier_Tox.label>
+  <!-- EN: manusia limbah elit -->
+  <Mercenary_EliteTox.label>manusia limbah elit</Mercenary_EliteTox.label>
+  <!-- EN: tentara bayaran elit -->
+  <Mercenary_EliteTox.labelPlural>tentara bayaran elit</Mercenary_EliteTox.labelPlural>
+  <!-- EN: penembak manusia limbah -->
+  <Mercenary_GunnerTox.label>penembak manusia limbah</Mercenary_GunnerTox.label>
+  <!-- EN: manusia limbah berat -->
+  <Mercenary_HeavyTox.label>manusia limbah berat</Mercenary_HeavyTox.label>
+  <!-- EN: penebas manusia limbah -->
+  <Mercenary_SlasherTox.label>penebas manusia limbah</Mercenary_SlasherTox.label>
+  <!-- EN: bos manusia limbah -->
+  <PirateBossTox.label>bos manusia limbah</PirateBossTox.label>
+  <!-- EN: bos manusia limbah -->
+  <PirateBossTox.labelPlural>bos manusia limbah</PirateBossTox.labelPlural>
+</LanguageData>

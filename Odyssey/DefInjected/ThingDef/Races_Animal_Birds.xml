@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!-- EN: blue Bird -->
+  <Bluebird.label>blue Bird</Bluebird.label>
+  <!-- EN: Burung penyanyi kecil dengan bulu biru cerah. -->
+  <Bluebird.description>Burung penyanyi kecil dengan bulu biru cerah.</Bluebird.description>
+  <!-- EN: cakar -->
+  <Bluebird.tools.claws.label>cakar</Bluebird.tools.claws.label>
+  <!-- EN: paruh -->
+  <Bluebird.tools.beak.label>paruh</Bluebird.tools.beak.label>
+  <!-- EN: kepala -->
+  <Bluebird.tools.head.label>kepala</Bluebird.tools.head.label>
+  <!-- EN: burung gagak -->
+  <Crow.label>burung gagak</Crow.label>
+  <!-- EN: Burung hitam cerdas dengan struktur sosial yang kompleks. Dengan sedikit kesabaran, burung gagak dapat dilatih untuk melakukan sejumlah tugas yang cukup rumit. -->
+  <Crow.description>Burung hitam cerdas dengan struktur sosial yang kompleks. Dengan sedikit kesabaran, burung gagak dapat dilatih untuk melakukan sejumlah tugas yang cukup rumit.</Crow.description>
+  <!-- EN: cakar -->
+  <Crow.tools.claws.label>cakar</Crow.tools.claws.label>
+  <!-- EN: paruh -->
+  <Crow.tools.beak.label>paruh</Crow.tools.beak.label>
+  <!-- EN: kepala -->
+  <Crow.tools.head.label>kepala</Crow.tools.head.label>
+  <!-- EN: Burung rendam yang terkenal dengan bulunya yang berwarna merah jambu cerah. Kaki panjang mereka beradaptasi dengan baik di perairan dangkal. -->
+  <Flamingo.description>Burung rendam yang terkenal dengan bulunya yang berwarna merah jambu cerah. Kaki panjang mereka beradaptasi dengan baik di perairan dangkal.</Flamingo.description>
+  <!-- EN: cakar -->
+  <Flamingo.tools.claws.label>cakar</Flamingo.tools.claws.label>
+  <!-- EN: paruh -->
+  <Flamingo.tools.beak.label>paruh</Flamingo.tools.beak.label>
+  <!-- EN: kepala -->
+  <Flamingo.tools.head.label>kepala</Flamingo.tools.head.label>
+  <!-- EN: bangau -->
+  <Heron.label>bangau</Heron.label>
+  <!-- EN: Burung berkaki panjang dan berleher panjang. Mereka cenderung hidup di habitat berawa. -->
+  <Heron.description>Burung berkaki panjang dan berleher panjang. Mereka cenderung hidup di habitat berawa.</Heron.description>
+  <!-- EN: cakar -->
+  <Heron.tools.claws.label>cakar</Heron.tools.claws.label>
+  <!-- EN: paruh -->
+  <Heron.tools.beak.label>paruh</Heron.tools.beak.label>
+  <!-- EN: kepala -->
+  <Heron.tools.head.label>kepala</Heron.tools.head.label>
+  <!-- EN: Burung beo yang terkenal dengan kecerdasan dan bulunya yang cemerlang. -->
+  <Macaw.description>Burung beo yang terkenal dengan kecerdasan dan bulunya yang cemerlang.</Macaw.description>
+  <!-- EN: cakar -->
+  <Macaw.tools.claws.label>cakar</Macaw.tools.claws.label>
+  <!-- EN: paruh -->
+  <Macaw.tools.beak.label>paruh</Macaw.tools.beak.label>
+  <!-- EN: kepala -->
+  <Macaw.tools.head.label>kepala</Macaw.tools.head.label>
+  <!-- EN: merak jantan -->
+  <Peacock.label>merak jantan</Peacock.label>
+  <!-- EN: Burung besar dengan bulu yang mewah. Burung merak jantan menggunakan bulu ekornya dalam pertunjukan pacaran yang rumit. -->
+  <Peacock.description>Burung besar dengan bulu yang mewah. Burung merak jantan menggunakan bulu ekornya dalam pertunjukan pacaran yang rumit.</Peacock.description>
+  <!-- EN: cakar -->
+  <Peacock.tools.claws.label>cakar</Peacock.tools.claws.label>
+  <!-- EN: paruh -->
+  <Peacock.tools.beak.label>paruh</Peacock.tools.beak.label>
+  <!-- EN: kepala -->
+  <Peacock.tools.head.label>kepala</Peacock.tools.head.label>
+  <!-- EN: Seekor burung yang tidak bisa terbang, mahir bertahan hidup di daerah dingin. Bulu hitam dan putih serta gaya berjalannya yang berjalan terhuyung-huyung membuat mereka tidak salah lagi. Mereka adalah pemburu mematikan di air, namun lambat dan rentan di darat. -->
+  <Penguin.description>Seekor burung yang tidak bisa terbang, mahir bertahan hidup di daerah dingin. Bulu hitam dan putih serta gaya berjalannya yang berjalan terhuyung-huyung membuat mereka tidak salah lagi. Mereka adalah pemburu mematikan di air, namun lambat dan rentan di darat.</Penguin.description>
+  <!-- EN: cakar -->
+  <Penguin.tools.claws.label>cakar</Penguin.tools.claws.label>
+  <!-- EN: paruh -->
+  <Penguin.tools.beak.label>paruh</Penguin.tools.beak.label>
+  <!-- EN: kepala -->
+  <Penguin.tools.head.label>kepala</Penguin.tools.head.label>
+  <!-- EN: burung puyuh -->
+  <Quail.label>burung puyuh</Quail.label>
+  <!-- EN: Burung kecil yang hidup di tanah dengan bulu yang khas. -->
+  <Quail.description>Burung kecil yang hidup di tanah dengan bulu yang khas.</Quail.description>
+  <!-- EN: cakar -->
+  <Quail.tools.claws.label>cakar</Quail.tools.claws.label>
+  <!-- EN: paruh -->
+  <Quail.tools.beak.label>paruh</Quail.tools.beak.label>
+  <!-- EN: kepala -->
+  <Quail.tools.head.label>kepala</Quail.tools.head.label>
+  <!-- EN: burung gereja -->
+  <Sparrow.label>burung gereja</Sparrow.label>
+  <!-- EN: Burung kecil yang sering bepergian berkelompok. Mereka dapat berkembang di berbagai lingkungan. -->
+  <Sparrow.description>Burung kecil yang sering bepergian berkelompok. Mereka dapat berkembang di berbagai lingkungan.</Sparrow.description>
+  <!-- EN: cakar -->
+  <Sparrow.tools.claws.label>cakar</Sparrow.tools.claws.label>
+  <!-- EN: paruh -->
+  <Sparrow.tools.beak.label>paruh</Sparrow.tools.beak.label>
+  <!-- EN: kepala -->
+  <Sparrow.tools.head.label>kepala</Sparrow.tools.head.label>
+  <!-- EN: angsa -->
+  <Swan.label>angsa</Swan.label>
+  <!-- EN: Unggas air besar yang anggun terkenal karena kecantikannya dan keganasannya yang mengejutkan. -->
+  <Swan.description>Unggas air besar yang anggun terkenal karena kecantikannya dan keganasannya yang mengejutkan.</Swan.description>
+  <!-- EN: cakar -->
+  <Swan.tools.claws.label>cakar</Swan.tools.claws.label>
+  <!-- EN: paruh -->
+  <Swan.tools.beak.label>paruh</Swan.tools.beak.label>
+  <!-- EN: kepala -->
+  <Swan.tools.head.label>kepala</Swan.tools.head.label>
+  <!-- EN: burung bangkai -->
+  <Vulture.label>burung bangkai</Vulture.label>
+  <!-- EN: Pemulung dengan paruh kuat dan sayap lebar. Asam lambungnya yang kuat memungkinkan mereka memakan mayat yang membusuk. -->
+  <Vulture.description>Pemulung dengan paruh kuat dan sayap lebar. Asam lambungnya yang kuat memungkinkan mereka memakan mayat yang membusuk.</Vulture.description>
+  <!-- EN: cakar -->
+  <Vulture.tools.claws.label>cakar</Vulture.tools.claws.label>
+  <!-- EN: paruh -->
+  <Vulture.tools.beak.label>paruh</Vulture.tools.beak.label>
+  <!-- EN: kepala -->
+  <Vulture.tools.head.label>kepala</Vulture.tools.head.label>
+  <Macaw.label>macaw</Macaw.label>
+  <Flamingo.label>flamingo</Flamingo.label>
+  <Penguin.label>penguin</Penguin.label>
+</LanguageData>

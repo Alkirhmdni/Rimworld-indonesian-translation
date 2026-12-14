@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!-- EN: Faktor kualitas menentukan durasi cooldown mesin dan kemungkinan terjadinya kecelakaan saat mendarat. -->
+  <GravshipLaunch.description>Faktor kualitas menentukan durasi cooldown mesin dan kemungkinan terjadinya kecelakaan saat mendarat.</GravshipLaunch.description>
+  <!-- EN: kemampuan uji coba {PAWN_labelShort} -->
+  <GravshipLaunch.comps.0.label>kemampuan uji coba {PAWN_labelShort}</GravshipLaunch.comps.0.label>
+  <!-- EN: kemampuan piloting -->
+  <GravshipLaunch.comps.0.labelAbstract>kemampuan piloting</GravshipLaunch.comps.0.labelAbstract>
+  <!-- EN: kemampuan uji coba {PAWN_labelShort} -->
+  <GravshipLaunch.comps.1.label>kemampuan uji coba {PAWN_labelShort}</GravshipLaunch.comps.1.label>
+  <!-- EN: kemampuan piloting kopilot -->
+  <GravshipLaunch.comps.1.labelAbstract>kemampuan piloting kopilot</GravshipLaunch.comps.1.labelAbstract>
+  <!-- EN: jumlah kru -->
+  <GravshipLaunch.comps.2.label>jumlah kru</GravshipLaunch.comps.2.label>
+  <!-- EN: pendorong kecil -->
+  <GravshipLaunch.comps.3.label>pendorong kecil</GravshipLaunch.comps.3.label>
+  <!-- EN: pendorong besar -->
+  <GravshipLaunch.comps.4.label>pendorong besar</GravshipLaunch.comps.4.label>
+  <!-- EN: inti subpersona percontohan -->
+  <GravshipLaunch.comps.5.label>inti subpersona percontohan</GravshipLaunch.comps.5.label>
+  <!-- EN: Pada kualitas saat ini, gravship tidak akan dapat diluncurkan lagi untuk {0_time} setelah mendarat. -->
+  <GravshipLaunch.extraOutcomeDescriptions.0.description>Pada kualitas saat ini, gravship tidak akan dapat diluncurkan lagi untuk {0_time} setelah mendarat.</GravshipLaunch.extraOutcomeDescriptions.0.description>
+  <!-- EN: Selain itu, ada kemungkinan {0_percentage} mengalami insiden kecil saat mendaratkan gravship. -->
+  <GravshipLaunch.extraOutcomeDescriptions.1.description>Selain itu, ada kemungkinan {0_percentage} mengalami insiden kecil saat mendaratkan gravship.</GravshipLaunch.extraOutcomeDescriptions.1.description>
+</LanguageData>

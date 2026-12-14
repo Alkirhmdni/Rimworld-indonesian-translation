@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!-- EN: gelombang kejut band mek -->
+  <MechBandShockwave.label>gelombang kejut band mek</MechBandShockwave.label>
+  <!-- EN: {0} tewas tersetrum. -->
+  <MechBandShockwave.deathMessage>{0} tewas tersetrum.</MechBandShockwave.deathMessage>
+</LanguageData>

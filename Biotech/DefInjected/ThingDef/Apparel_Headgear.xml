@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!-- EN: headset Airwire -->
+  <Apparel_AirwireHeadset.label>headset Airwire</Apparel_AirwireHeadset.label>
+  <!-- EN: Komputer komunikasi sederhana yang dipasang di kepala dan sedikit menambah bandwidth kendali mekanitor. Dengan begitu, mekanitor dapat mengendalikan lebih banyak mek. -->
+  <Apparel_AirwireHeadset.description>Komputer komunikasi sederhana yang dipasang di kepala dan sedikit menambah bandwidth kendali mekanitor. Dengan begitu, mekanitor dapat mengendalikan lebih banyak mek.</Apparel_AirwireHeadset.description>
+  <!-- EN: helm komandan mek -->
+  <Apparel_ArmorHelmetMechCommander.label>helm komandan mek</Apparel_ArmorHelmetMechCommander.label>
+  <!-- EN: Helm tempur beranyam baja plasteel yang dirancang untuk mekanitor tempur. Komputer dan penguat sinyal di dalamnya meningkatkan bandwidth kendali maksimum pemakainya secara moderat. Dengan begitu, mekanitor dapat mengendalikan lebih banyak mek. -->
+  <Apparel_ArmorHelmetMechCommander.description>Helm tempur beranyam baja plasteel yang dirancang untuk mekanitor tempur. Komputer dan penguat sinyal di dalamnya meningkatkan bandwidth kendali maksimum pemakainya secara moderat. Dengan begitu, mekanitor dapat mengendalikan lebih banyak mek.</Apparel_ArmorHelmetMechCommander.description>
+  <!-- EN: helm lord mek -->
+  <Apparel_ArmorHelmetMechlordHelmet.label>helm lord mek</Apparel_ArmorHelmetMechlordHelmet.label>
+  <!-- EN: Helm berat beranyam baja plasteel yang dilengkapi perlengkapan bantuan mekanitor. Helm lord mek meningkatkan bandwidth mekanitor secara drastis, tetapi perlindungannya sedikit lebih lemah daripada zirah berat khusus. -->
+  <Apparel_ArmorHelmetMechlordHelmet.description>Helm berat beranyam baja plasteel yang dilengkapi perlengkapan bantuan mekanitor. Helm lord mek meningkatkan bandwidth mekanitor secara drastis, tetapi perlindungannya sedikit lebih lemah daripada zirah berat khusus.</Apparel_ArmorHelmetMechlordHelmet.description>
+  <!-- EN: headset array -->
+  <Apparel_ArrayHeadset.label>headset array</Apparel_ArrayHeadset.label>
+  <!-- EN: Komputer kepala dengan array sinyal yang menambah bandwidth kendali mekanitor. Dengan begitu, mekanitor dapat mengendalikan lebih banyak mek. -->
+  <Apparel_ArrayHeadset.description>Komputer kepala dengan array sinyal yang menambah bandwidth kendali mekanitor. Dengan begitu, mekanitor dapat mengendalikan lebih banyak mek.</Apparel_ArrayHeadset.description>
+  <!-- EN: masker gas -->
+  <Apparel_GasMask.label>masker gas</Apparel_GasMask.label>
+  <!-- EN: Masker lentur yang dikenakan menutupi wajah dan dilengkapi penyaring udara. Masker ini sangat mengurangi paparan polusi melalui paru-paru, tetapi tidak melindungi kulit di bagian tubuh lainnya.\n\nMasker ini mencegah iritan gas toksik masuk melalui mata dan mulut. -->
+  <Apparel_GasMask.description>Masker lentur yang dikenakan menutupi wajah dan dilengkapi penyaring udara. Masker ini sangat mengurangi paparan polusi melalui paru-paru, tetapi tidak melindungi kulit di bagian tubuh lainnya.\n\nMasker ini mencegah iritan gas toksik masuk melalui mata dan mulut.</Apparel_GasMask.description>
+  <!-- EN: headset integrator -->
+  <Apparel_IntegratorHeadset.label>headset integrator</Apparel_IntegratorHeadset.label>
+  <!-- EN: Komputer kepala canggih dengan array sinyal yang sangat meningkatkan bandwidth kendali mekanitor. Dengan begitu, pemakainya dapat mengendalikan jauh lebih banyak mekanoid sekaligus. -->
+  <Apparel_IntegratorHeadset.description>Komputer kepala canggih dengan array sinyal yang sangat meningkatkan bandwidth kendali mekanitor. Dengan begitu, pemakainya dapat mengendalikan jauh lebih banyak mekanoid sekaligus.</Apparel_IntegratorHeadset.description>
+</LanguageData>

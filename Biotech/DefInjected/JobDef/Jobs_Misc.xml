@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!-- EN: sedang menyerap xenogerm dari TargetA. -->
+  <AbsorbXenogerm.reportString>sedang menyerap xenogerm dari TargetA.</AbsorbXenogerm.reportString>
+  <!-- EN: sedang mengangkut TargetA ke TargetB. -->
+  <CarryGenepackToContainer.reportString>sedang mengangkut TargetA ke TargetB.</CarryGenepackToContainer.reportString>
+  <!-- EN: sedang membawa TargetB ke TargetA. -->
+  <CarryToBuilding.reportString>sedang membawa TargetB ke TargetA.</CarryToBuilding.reportString>
+  <!-- EN: Melakukan sesuatu. -->
+  <CastAbilityGoToThing.reportString>Melakukan sesuatu.</CastAbilityGoToThing.reportString>
+  <!-- EN: Melakukan sesuatu. -->
+  <CastAbilityOnThingWithoutWeapon.reportString>Melakukan sesuatu.</CastAbilityOnThingWithoutWeapon.reportString>
+  <!-- EN: Melakukan sesuatu. -->
+  <CastAbilityOnThingWithoutWeaponInterruptible.reportString>Melakukan sesuatu.</CastAbilityOnThingWithoutWeaponInterruptible.reportString>
+  <!-- EN: sedang membersihkan polusi. -->
+  <ClearPollution.reportString>sedang membersihkan polusi.</ClearPollution.reportString>
+  <!-- EN: sedang mengambil kendali atas TargetA. -->
+  <ControlMech.reportString>sedang mengambil kendali atas TargetA.</ControlMech.reportString>
+  <!-- EN: sedang membuat xenogerm. -->
+  <CreateXenogerm.reportString>sedang membuat xenogerm.</CreateXenogerm.reportString>
+  <!-- EN: sedang deathrest. -->
+  <Deathrest.reportString>sedang deathrest.</Deathrest.reportString>
+  <!-- EN: sedang membongkar TargetA. -->
+  <DisassembleMech.reportString>sedang membongkar TargetA.</DisassembleMech.reportString>
+  <!-- EN: sedang masuk ke TargetA. -->
+  <EnterBuilding.reportString>sedang masuk ke TargetA.</EnterBuilding.reportString>
+  <!-- EN: sedang menyerap xenogerm dari TargetA. -->
+  <GetReimplanted.reportString>sedang menyerap xenogerm dari TargetA.</GetReimplanted.reportString>
+  <!-- EN: sedang mengangkut TargetA ke pengisi ulang. -->
+  <HaulMechToCharger.reportString>sedang mengangkut TargetA ke pengisi ulang.</HaulMechToCharger.reportString>
+  <!-- EN: sedang memasang TargetA. -->
+  <InstallMechlink.reportString>sedang memasang TargetA.</InstallMechlink.reportString>
+  <!-- EN: sedang mengisi daya. -->
+  <MechCharge.reportString>sedang mengisi daya.</MechCharge.reportString>
+  <!-- EN: sedang menghisap darah TargetA. -->
+  <PrisonerBloodfeed.reportString>sedang menghisap darah TargetA.</PrisonerBloodfeed.reportString>
+  <!-- EN: sedang mendekripsi TargetA. -->
+  <ReadDatacore.reportString>sedang mendekripsi TargetA.</ReadDatacore.reportString>
+  <!-- EN: sedang melepaskan mekanoid. -->
+  <ReleaseMechs.reportString>sedang melepaskan mekanoid.</ReleaseMechs.reportString>
+  <!-- EN: Melakukan sesuatu. -->
+  <RemoveMechlink.reportString>Melakukan sesuatu.</RemoveMechlink.reportString>
+  <!-- EN: sedang memperbaiki TargetA. -->
+  <RepairMech.reportString>sedang memperbaiki TargetA.</RepairMech.reportString>
+  <!-- EN: sedang memperbaiki TargetA. -->
+  <RepairMechRemote.reportString>sedang memperbaiki TargetA.</RepairMechRemote.reportString>
+  <!-- EN: dorman mengisi daya sendiri. -->
+  <SelfShutdown.reportString>dorman mengisi daya sendiri.</SelfShutdown.reportString>
+  <!-- EN: sedang melindungi TargetA. -->
+  <ShieldMech.reportString>sedang melindungi TargetA.</ShieldMech.reportString>
+  <!-- EN: sedang merayu TargetA. -->
+  <TryRomance.reportString>sedang merayu TargetA.</TryRomance.reportString>
+  <!-- EN: sedang menunggu. -->
+  <Wait_WithSleeping.reportString>sedang menunggu.</Wait_WithSleeping.reportString>
+</LanguageData>

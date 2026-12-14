@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!-- EN: panggilan perang mengamuk -->
+  <BerserkWarcall.label>panggilan perang mengamuk</BerserkWarcall.label>
+  <!-- EN: Kondisi mental: Panggilan perang mengamuk -->
+  <BerserkWarcall.baseInspectLine>Kondisi mental: Panggilan perang mengamuk</BerserkWarcall.baseInspectLine>
+  <!-- EN: {0} telah dibangkitkan oleh panggilan perang.\n\n[PAWN_pronoun] akan menyerang setiap musuh koloni. -->
+  <BerserkWarcall.beginLetter>{0} telah dibangkitkan oleh panggilan perang.\n\n[PAWN_pronoun] akan menyerang setiap musuh koloni.</BerserkWarcall.beginLetter>
+  <!-- EN: Amarah {0} telah berakhir. -->
+  <BerserkWarcall.recoveryMessage>Amarah {0} telah berakhir.</BerserkWarcall.recoveryMessage>
+  <!-- EN: panik menghindari api -->
+  <PanicFleeFire.label>panik menghindari api</PanicFleeFire.label>
+  <!-- EN: Kondisi mental: Menghindari api -->
+  <PanicFleeFire.baseInspectLine>Kondisi mental: Menghindari api</PanicFleeFire.baseInspectLine>
+  <!-- EN: {0} sedang menghindari api. -->
+  <PanicFleeFire.beginLetter>{0} sedang menghindari api.</PanicFleeFire.beginLetter>
+  <!-- EN: menghindari api -->
+  <PanicFleeFire.beginLetterLabel>menghindari api</PanicFleeFire.beginLetterLabel>
+  <!-- EN: {0} tidak lagi menghindari api. -->
+  <PanicFleeFire.recoveryMessage>{0} tidak lagi menghindari api.</PanicFleeFire.recoveryMessage>
+</LanguageData>

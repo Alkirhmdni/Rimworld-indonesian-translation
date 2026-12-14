@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!-- EN: semburan senapan mini -->
+  <Bullet_MiniShotgun.label>semburan senapan mini</Bullet_MiniShotgun.label>
+  <!-- EN: peluru timah -->
+  <Bullet_Slugthrower.label>peluru timah</Bullet_Slugthrower.label>
+  <!-- EN: duri -->
+  <Bullet_Spiner.label>duri</Bullet_Spiner.label>
+  <!-- EN: penyembur api mini -->
+  <Gun_MiniFlameblaster.label>penyembur api mini</Gun_MiniFlameblaster.label>
+  <!-- EN: Penyembur api kecil dengan semburan cepat yang digunakan oleh mekanoid. -->
+  <Gun_MiniFlameblaster.description>Penyembur api kecil dengan semburan cepat yang digunakan oleh mekanoid.</Gun_MiniFlameblaster.description>
+  <!-- EN: laras -->
+  <Gun_MiniFlameblaster.tools.barrel.label>laras</Gun_MiniFlameblaster.tools.barrel.label>
+  <!-- EN: penyembur api mini -->
+  <Gun_MiniFlameblaster.verbs.Verb_SpewFire.label>penyembur api mini</Gun_MiniFlameblaster.verbs.Verb_SpewFire.label>
+  <!-- EN: senapan mini -->
+  <Gun_MiniShotgun.label>senapan mini</Gun_MiniShotgun.label>
+  <!-- EN: Senapan ringkas berjangkauan pendek yang dirancang untuk dipasang pada mekanoid tempur ringan. -->
+  <Gun_MiniShotgun.description>Senapan ringkas berjangkauan pendek yang dirancang untuk dipasang pada mekanoid tempur ringan.</Gun_MiniShotgun.description>
+  <!-- EN: laras -->
+  <Gun_MiniShotgun.tools.barrel.label>laras</Gun_MiniShotgun.tools.barrel.label>
+  <!-- EN: senapan mini -->
+  <Gun_MiniShotgun.verbs.Verb_Shoot.label>senapan mini</Gun_MiniShotgun.verbs.Verb_Shoot.label>
+  <!-- EN: pelontar peluru timah -->
+  <Gun_Slugthrower.label>pelontar peluru timah</Gun_Slugthrower.label>
+  <!-- EN: Pelontar peluru timah sekali tembak yang ringkas, dirancang untuk dipasang pada mekanoid tempur ringan. -->
+  <Gun_Slugthrower.description>Pelontar peluru timah sekali tembak yang ringkas, dirancang untuk dipasang pada mekanoid tempur ringan.</Gun_Slugthrower.description>
+  <!-- EN: laras -->
+  <Gun_Slugthrower.tools.barrel-0.label>laras</Gun_Slugthrower.tools.barrel-0.label>
+  <!-- EN: laras -->
+  <Gun_Slugthrower.tools.barrel-1.label>laras</Gun_Slugthrower.tools.barrel-1.label>
+  <!-- EN: pelontar peluru timah -->
+  <Gun_Slugthrower.verbs.Verb_Shoot.label>pelontar peluru timah</Gun_Slugthrower.verbs.Verb_Shoot.label>
+  <!-- EN: senapan duri -->
+  <Gun_Spiner.label>senapan duri</Gun_Spiner.label>
+  <!-- EN: Senapan sangat kecil yang digunakan landak perang untuk menembakkan proyektil menyerupai duri dengan cepat. Jangkauannya pendek, tetapi mematikan. -->
+  <Gun_Spiner.description>Senapan sangat kecil yang digunakan landak perang untuk menembakkan proyektil menyerupai duri dengan cepat. Jangkauannya pendek, tetapi mematikan.</Gun_Spiner.description>
+  <!-- EN: laras -->
+  <Gun_Spiner.tools.barrel.label>laras</Gun_Spiner.tools.barrel.label>
+  <!-- EN: senapan duri -->
+  <Gun_Spiner.verbs.Verb_Shoot.label>senapan duri</Gun_Spiner.verbs.Verb_Shoot.label>
+</LanguageData>

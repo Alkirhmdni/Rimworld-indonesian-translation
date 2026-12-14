@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!-- EN: unit perisai berat -->
+  <Apparel_HeavyShield.label>unit perisai berat</Apparel_HeavyShield.label>
+  <!-- EN: Perangkat pemantul proyektil buatan mekanoid. Penggunanya dapat menembak keluar, sementara perisai menahan tembakan yang masuk. Perisai ini hanya melindungi penggunanya, bukan orang di sekitarnya. Perisai tidak berguna melawan serangan jarak dekat atau panas. Tembakan EMP akan langsung menghancurkannya. -->
+  <Apparel_HeavyShield.description>Perangkat pemantul proyektil buatan mekanoid. Penggunanya dapat menembak keluar, sementara perisai menahan tembakan yang masuk. Perisai ini hanya melindungi penggunanya, bukan orang di sekitarnya. Perisai tidak berguna melawan serangan jarak dekat atau panas. Tembakan EMP akan langsung menghancurkannya.</Apparel_HeavyShield.description>
+</LanguageData>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!-- EN: setelan jas -->
+  <Apparel_Vacsuit.label>setelan jas</Apparel_Vacsuit.label>
+  <!-- EN: Pakaian pelindung yang menjaga pengguna tetap aman di ruang hampa. Setelan tersebut membatasi pergerakan pemakainya, sehingga sangat mengurangi kecepatan gerakan mereka. -->
+  <Apparel_Vacsuit.description>Pakaian pelindung yang menjaga pengguna tetap aman di ruang hampa. Setelan tersebut membatasi pergerakan pemakainya, sehingga sangat mengurangi kecepatan gerakan mereka.</Apparel_Vacsuit.description>
+  <!-- EN: vakum anak -->
+  <Apparel_VacsuitChildren.label>vakum anak</Apparel_VacsuitChildren.label>
+  <!-- EN: Pakaian pelindung yang dirancang untuk anak-anak. Itu membuat pengguna tetap aman di ruang hampa. -->
+  <Apparel_VacsuitChildren.description>Pakaian pelindung yang dirancang untuk anak-anak. Itu membuat pengguna tetap aman di ruang hampa.</Apparel_VacsuitChildren.description>
+</LanguageData>
