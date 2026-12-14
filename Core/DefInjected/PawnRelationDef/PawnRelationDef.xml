@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
   <Bond.label>ikatan</Bond.label>
-  <Parent.label>father</Parent.label>
+  <Parent.label>ayah</Parent.label>
   <Parent.labelFemale>mother</Parent.labelFemale>
   <ChildInLaw.label>menantu laki-laki</ChildInLaw.label>
   <ChildInLaw.labelFemale>menantu perempuan</ChildInLaw.labelFemale>

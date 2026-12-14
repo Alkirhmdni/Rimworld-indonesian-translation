@@ -1,34 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <!-- EN: lahir di kapal -->
+  <!-- EN: shipborn -->
   <Shipborn.label>lahir di kapal</Shipborn.label>
-  <!-- EN: Manusia ditakdirkan untuk hidup di antara bintang-bintang. -->
+  <!-- EN: Humans were destined to live among the stars. -->
   <Shipborn.description>Manusia ditakdirkan untuk hidup di antara bintang-bintang.</Shipborn.description>
-  <!-- EN:
-    <li>creation(tag=meme_Shipborn)        ->[deity0_name] membentuk umat manusia dari debu [celestialComponents], memberikan kehidupan kepada umat manusia dengan angin bintang [deity0_possessive].</li>
-    <li>episode(uses=1,tag=meme_Shipborn)  ->[deity0_name] membubarkan orang-orang hebat [place_name], mengirim mereka ke dalam kehampaan sehingga mereka dapat menyaksikan menyatunya bintang dan jiwa.</li>
-    <li>intro(tag=meme_Shipborn)           ->Di hari-hari kegelapan, [deity0_name] melihat bahwa umat manusia membutuhkan bimbingan, dan memerintahkan [deity0_possessive] [memberNamePlural] untuk membangun kapal-kapal besar.</li>
-    <li>conflict(tag=meme_Shipborn)        ->Ketika [memberNamePlural] mulai memenuhi visi [deity0_name], [foeLeader] pengkhianat bergerak untuk mencegahnya. [foeLeader_possessive] [foeSoldiers] menggunakan [place_personalWeapon] yang kejam terhadap mereka yang mencoba menaiki kapal suci.</li>
-    <li>founderJoin(tag=meme_Shipborn)     ->[place_job] bernama [founderName] mengumpulkan orang-orang beriman sejati, membawa mereka ke [altarRoomLabel] yang tersembunyi. Di sana [founder_pronoun] menjadi [veneratedRole] mereka.</li>
-    <li>victory(tag=meme_Shipborn)         ->Kemudian [founderName] berbicara dengan suara [deity0_name]. Dalam konvergensi cahaya dan energi yang cemerlang, [founderName] mengalahkan musuh [founder_possessive] dan memimpin orang-orang [founder_possessive] ke kapal suci.</li>
-    <li>setup(tag=meme_Shipborn)           ->Di kapal ilahi [founder_possessive], [founderName] mengarungi lautan bintang selama seribu tahun, berkomunikasi dengan roh surgawi dan mengungkap rahasia kosmos.</li>
-    <li>story(uses=1,tag=meme_Shipborn)    ->[founderName] melihat bahwa takdir umat manusia hanya dapat terpenuhi di antara bintang-bintang.</li>
-    <li>lessonIntro(tag=meme_Shipborn)         ->Dalam pengamatan saya terhadap [celestialComponents], saya menemukan satu kebenaran di atas segalanya:</li>
-    <li>lesson(tag=meme_Shipborn)              ->bintang-bintang adalah [veneratedRole] sejati kita, dan tugas kita adalah mencari kebijaksanaan mereka dan melakukan perjalanan di antara mereka</li>
-    <li>lesson(tag=meme_Shipborn)              ->umat manusia tidak pernah dimaksudkan untuk menjadi tawanan batu. Kita harus hidup di antara surga</li>
-    <li>lesson(tag=meme_Shipborn)              ->kapal kami adalah ibu suci dan ayah suci kami. Kita harus merawat mereka sebagaimana mereka merawat kita</li>
-    <li>lessonReinforcement(tag=meme_Shipborn) ->Semoga kakimu tidak pernah menyentuh tanah.</li>
-    <li>archistBasis(tag=meme_Shipborn)    ->Sejak kemunculannya, para archotech telah memperluas kesadaran mereka di antara bintang-bintang.</li>
-    <li>archistFact(tag=meme_Shipborn)     ->Archotech melampaui keterbatasan kehidupan di planet ini.</li>
-    <li>archistProphecy(tag=meme_Shipborn) ->[inTheEnd], para archotech akan mengajari kita untuk bergerak dengan mudah di antara bintang-bintang jika kita mengamati kebijaksanaan kosmiknya.</li>
-    <li>animistBasis(tag=meme_Shipborn)    ->Nenek moyang kita telah melakukan perjalanan [celestialComponents] dan mengajari kita untuk menganggap umat manusia dan entitas surgawi sebagai pasangan yang setara.</li>
-    <li>animistFact(tag=meme_Shipborn)     ->Roh-roh yang sama yang menghuni benda-benda angkasa memandu nasib umat manusia.</li>
-    <li>celestialComponents->bintang, bulan, dan komet</li>
-    <li>celestialComponents->kosmos</li>
-    <li>celestialComponents->seribu matahari</li>
-    <li>veneratedRole->navigator</li>
-    <li>veneratedRole->kapten</li>
-  -->
   <Shipborn.descriptionMaker.rules.rulesStrings>
     <li>creation(tag=meme_Shipborn)        -&gt;[deity0_name] membentuk umat manusia dari debu [celestialComponents], memberikan kehidupan kepada umat manusia dengan angin bintang [deity0_possessive].</li>
     <li>episode(uses=1,tag=meme_Shipborn)  -&gt;[deity0_name] membubarkan orang-orang hebat [place_name], mengirim mereka ke dalam kehampaan sehingga mereka dapat menyaksikan menyatunya bintang dan jiwa.</li>

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
   <Kills.description>Jumlah makhluk yang telah kubunuh.</Kills.description>
-  <Kills.label>kills</Kills.label>
+  <Kills.label>pembunuhan</Kills.label>
   <TimeAsColonistOrColonyAnimal.description>Total waktu yang dihabiskan dengan setia kepada komunitasmu.</TimeAsColonistOrColonyAnimal.description>
   <TimeAsColonistOrColonyAnimal.label>waktu sebagai kolonis</TimeAsColonistOrColonyAnimal.label>
   <AnimalsSlaughtered.label>hewan disembelih</AnimalsSlaughtered.label>

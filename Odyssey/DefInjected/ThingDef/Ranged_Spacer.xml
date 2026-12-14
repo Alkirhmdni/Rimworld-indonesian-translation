@@ -1,23 +1,19 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <!-- EN: laser pengulang sinar -->
+  <!-- EN: beam repeater laser -->
   <Bullet_BeamRepeater.label>laser pengulang sinar</Bullet_BeamRepeater.label>
-  <!-- EN: ledakan senjata pencar -->
+  <!-- EN: scattergun blast -->
   <Bullet_Scattergun.label>ledakan senjata pencar</Bullet_Scattergun.label>
-  <!-- EN: pengulang sinar -->
+  <!-- EN: beam repeater -->
   <Gun_BeamRepeater.label>pengulang sinar</Gun_BeamRepeater.label>
-  <!-- EN: Senjata ultrateknologi yang memancarkan ledakan laser sinar gamma dalam urutan cepat. Sinar gamma yang rapat dapat menembus perisai. -->
+  <!-- EN: An ultratech weapon that emits gamma ray laser bursts in a rapid sequence. The tight gamma beams can pierce shields. -->
   <Gun_BeamRepeater.description>Senjata ultrateknologi yang memancarkan ledakan laser sinar gamma dalam urutan cepat. Sinar gamma yang rapat dapat menembus perisai.</Gun_BeamRepeater.description>
-  <!-- EN: barel -->
   <Gun_BeamRepeater.tools.barrels.label>barel</Gun_BeamRepeater.tools.barrels.label>
-  <!-- EN: pengulang sinar -->
   <Gun_BeamRepeater.verbs.Verb_Shoot.label>pengulang sinar</Gun_BeamRepeater.verbs.Verb_Shoot.label>
-  <!-- EN: senjata pencar -->
+  <!-- EN: scattergun -->
   <Gun_Scattergun.label>senjata pencar</Gun_Scattergun.label>
-  <!-- EN: Senapan jarak pendek kompak yang dirancang untuk dipasang pada drone penjaga. -->
+  <!-- EN: A compact short-range shotgun designed to be mounted on a sentry drone. -->
   <Gun_Scattergun.description>Senapan jarak pendek kompak yang dirancang untuk dipasang pada drone penjaga.</Gun_Scattergun.description>
-  <!-- EN: barel -->
   <Gun_Scattergun.tools.barrel.label>barel</Gun_Scattergun.tools.barrel.label>
-  <!-- EN: senjata pencar -->
   <Gun_Scattergun.verbs.Verb_Shoot.label>senjata pencar</Gun_Scattergun.verbs.Verb_Shoot.label>
 </LanguageData>

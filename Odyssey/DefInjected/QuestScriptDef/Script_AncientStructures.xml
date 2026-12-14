@@ -1,12 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <!-- EN:
-    <li>questDescription->[discoveryMethod] lokasi [structureNameWithArticle]. kamu dapat menjarah bangunan tersebut untuk mendapatkan sumber daya yang berharga.\n\nBerhati-hatilah, bangunan kuno dapat mengandung berbagai ancaman.</li>
-    <li>structureNameWithArticle->pemukiman yang terinfestasi</li>
-  -->
   <Opportunity_AncientInfestedSettlement.questDescriptionRules.rulesStrings>
     <li>questDescription-&gt;[discoveryMethod] lokasi [structureNameWithArticle]. kamu dapat menjarah bangunan tersebut untuk mendapatkan sumber daya yang berharga.\n\nBerhati-hatilah, bangunan kuno dapat mengandung berbagai ancaman.</li>
-    <li>structureNameWithArticle-&gt;pemukiman yang terinfestasi</li>
+    <li>structureNameWithArticle-&gt;permukiman yang terinfestasi</li>
   </Opportunity_AncientInfestedSettlement.questDescriptionRules.rulesStrings>
   <!-- EN:
     <li>questName->[ancient] [structureName]</li>
@@ -24,7 +20,7 @@
     <li>questName-&gt;Penemuan [structureName]</li>
     <li>ancient(p=2)-&gt;Kuno</li>
     <li>ancient-&gt;Hilang</li>
-    <li>structureName-&gt;pemukiman yang terinfestasi</li>
+    <li>structureName-&gt;permukiman yang terinfestasi</li>
   </Opportunity_AncientInfestedSettlement.questNameRules.rulesStrings>
   <!-- EN:
     <li>subject->bangunan kuno</li>
@@ -56,10 +52,6 @@
     <li>questMapFeature-&gt;gambar anatomi megaspider</li>
     <li>questMapText-&gt;serangga di mana-mana</li>
   </Opportunity_AncientInfestedSettlement.questSubjectRules.rulesStrings>
-  <!-- EN:
-    <li>questDescription->[discoveryMethod] lokasi [structureNameWithArticle]. kamu dapat menjarah bangunan tersebut untuk mendapatkan sumber daya yang berharga.\n\nBerhati-hatilah, bangunan kuno dapat mengandung berbagai ancaman.</li>
-    <li>structureNameWithArticle->kilang bahan bakar kimia kuno</li>
-  -->
   <Opportunity_AncientStructureChemfuelRefinery.questDescriptionRules.rulesStrings>
     <li>questDescription-&gt;[discoveryMethod] lokasi [structureNameWithArticle]. kamu dapat menjarah bangunan tersebut untuk mendapatkan sumber daya yang berharga.\n\nBerhati-hatilah, bangunan kuno dapat mengandung berbagai ancaman.</li>
     <li>structureNameWithArticle-&gt;kilang bahan bakar kimia kuno</li>
@@ -116,10 +108,6 @@
     <li>questMapText-&gt;depot bahan bakar kimia</li>
     <li>questMapText-&gt;bahan bakar kimia di sini</li>
   </Opportunity_AncientStructureChemfuelRefinery.questSubjectRules.rulesStrings>
-  <!-- EN:
-    <li>questDescription->[discoveryMethod] lokasi [structureNameWithArticle]. kamu dapat menjarah bangunan tersebut untuk mendapatkan sumber daya yang berharga.\n\nBerhati-hatilah, bangunan kuno dapat mengandung berbagai ancaman.</li>
-    <li>structureNameWithArticle->sebuah garnisun kuno</li>
-  -->
   <Opportunity_AncientStructureGarrison.questDescriptionRules.rulesStrings>
     <li>questDescription-&gt;[discoveryMethod] lokasi [structureNameWithArticle]. kamu dapat menjarah bangunan tersebut untuk mendapatkan sumber daya yang berharga.\n\nBerhati-hatilah, bangunan kuno dapat mengandung berbagai ancaman.</li>
     <li>structureNameWithArticle-&gt;sebuah garnisun kuno</li>
@@ -178,10 +166,6 @@
     <li>questMapText-&gt;gudang senjata kuno</li>
     <li>questMapText-&gt;banyak peralatan militer</li>
   </Opportunity_AncientStructureGarrison.questSubjectRules.rulesStrings>
-  <!-- EN:
-    <li>questDescription->[discoveryMethod] lokasi [structureNameWithArticle]. kamu dapat menjarah bangunan tersebut untuk mendapatkan sumber daya yang berharga.\n\nBerhati-hatilah, bangunan kuno dapat mengandung berbagai ancaman.</li>
-    <li>structureNameWithArticle->situs peluncuran kuno</li>
-  -->
   <Opportunity_AncientStructureLaunchSite.questDescriptionRules.rulesStrings>
     <li>questDescription-&gt;[discoveryMethod] lokasi [structureNameWithArticle]. kamu dapat menjarah bangunan tersebut untuk mendapatkan sumber daya yang berharga.\n\nBerhati-hatilah, bangunan kuno dapat mengandung berbagai ancaman.</li>
     <li>structureNameWithArticle-&gt;situs peluncuran kuno</li>
@@ -236,10 +220,6 @@
     <li>questMapFeature-&gt;sketsa harta karun yang dimuat ke dalam pod transportasi</li>
     <li>questMapText-&gt;mereka punya bahan bakar</li>
   </Opportunity_AncientStructureLaunchSite.questSubjectRules.rulesStrings>
-  <!-- EN:
-    <li>questDescription->[discoveryMethod] lokasi [structureNameWithArticle]. kamu dapat menjarah bangunan tersebut untuk mendapatkan sumber daya yang berharga.\n\nBerhati-hatilah, bangunan kuno dapat mengandung berbagai ancaman.</li>
-    <li>structureNameWithArticle->sebuah gudang kuno</li>
-  -->
   <Opportunity_AncientStructureWarehouse.questDescriptionRules.rulesStrings>
     <li>questDescription-&gt;[discoveryMethod] lokasi [structureNameWithArticle]. kamu dapat menjarah bangunan tersebut untuk mendapatkan sumber daya yang berharga.\n\nBerhati-hatilah, bangunan kuno dapat mengandung berbagai ancaman.</li>
     <li>structureNameWithArticle-&gt;sebuah gudang kuno</li>

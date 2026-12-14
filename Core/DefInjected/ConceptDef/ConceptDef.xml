@@ -2,9 +2,9 @@
 <LanguageData>
   <CameraDolly.helpText>Gerakkan kamera dengan cara klik dan drag TOMBOL tikus 3 (tombol tengah) atau dengan tombol {Key:MapDolly_Up}-{Key:MapDolly_Left}-{Key:MapDolly_Down}-{Key:MapDolly_Right}.</CameraDolly.helpText>
   <CameraDolly.helpTextController>Gerakkan kamera dengan menggunakan D-pad.</CameraDolly.helpTextController>
-  <CameraDolly.label>Camera dolly</CameraDolly.label>
+  <CameraDolly.label>Dolly kamera</CameraDolly.label>
   <ReformCaravan.helpText>Setelah pertemuan, kamu dapat dengan mudah membentuk kembali karavan dengan menggunakan perintah RE-bentuk CARAVAN di tampilan dunia.</ReformCaravan.helpText>
-  <ReformCaravan.label>Reforming caravans</ReformCaravan.label>
+  <ReformCaravan.label>Membentuk ulang karavan</ReformCaravan.label>
   <Rescuing.helpTextController>Untuk menyelamatkan orang yang terluka, pilih kolonis yang sehat lalu tekan tombol pemicu kiri pada kolonis yang terluka.\n\nJika kamu menyelamatkan non-kolonis, mereka belum tentu bergabung dengan kolonimu. Mereka mungkin pergi begitu saja setelah penyembuhan. Jika kamu ingin menjamin mereka bergabung, tangkap dan rekrut mereka.</Rescuing.helpTextController>
   <WorldCameraMovement.helpText>Perbesar/perkecil dengan RODA TETIKUS atau tombol {Key:MapZoom_In} dan {Key:MapZoom_Out}.\n\nGeser peta dengan tombol {Key:MapDolly_Up}-{Key:MapDolly_Left}-{Key:MapDolly_Down}-{Key:MapDolly_Right}, atau dengan MENEKAN TENGAH dan MENYERET tetikus.</WorldCameraMovement.helpText>
   <WorldCameraMovement.helpTextController>Perbesar/perkecil dengan {Key:MapZoom_In} dan {Key:MapZoom_Out}.\n\nGeser peta dengan tombol arah atau menggunakan layar sentuh.</WorldCameraMovement.helpTextController>

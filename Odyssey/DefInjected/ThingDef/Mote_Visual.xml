@@ -1,17 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <!-- EN: lebih banyak -->
   <Mote_BeamRepeater_Charge.label>lebih banyak</Mote_BeamRepeater_Charge.label>
-  <!-- EN: lebih banyak -->
   <Mote_BeamRepeaterLaser.label>lebih banyak</Mote_BeamRepeaterLaser.label>
-  <!-- EN: lebih banyak -->
   <Mote_FishingRod.label>lebih banyak</Mote_FishingRod.label>
-  <!-- EN: lebih banyak -->
   <Mote_TerrorRoarDistortion.label>lebih banyak</Mote_TerrorRoarDistortion.label>
-  <!-- EN: lebih banyak -->
   <Mote_TerrorRoarFlash.label>lebih banyak</Mote_TerrorRoarFlash.label>
-  <!-- EN: lebih banyak -->
   <Mote_WarTrumpetDistortion.label>lebih banyak</Mote_WarTrumpetDistortion.label>
-  <!-- EN: lebih banyak -->
   <Mote_WarTrumpetFlash.label>lebih banyak</Mote_WarTrumpetFlash.label>
 </LanguageData>

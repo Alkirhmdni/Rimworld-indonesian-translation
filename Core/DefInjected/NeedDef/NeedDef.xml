@@ -8,8 +8,8 @@
   <Chemical_Luciferium.label>luciferium</Chemical_Luciferium.label>
   <Chemical_WakeUp.description>Karena kecanduan wake-up, orang ini perlu mengonsumsi obat ini secara teratur untuk menghindari gejala putus zat.</Chemical_WakeUp.description>
   <Chemical_WakeUp.label>wake-up</Chemical_WakeUp.label>
-  <Mood.description>Mood mewakili seberapa bahagia atau stres seseorang. Jika mood terlalu rendah, orang tersebut dapat mengalami gangguan.</Mood.description>
-  <Mood.label>mood</Mood.label>
+  <Mood.description>Suasana hati mewakili seberapa bahagia atau stres seseorang. Jika suasana hati terlalu rendah, orang tersebut dapat mengalami gangguan mental. Tergantung seberapa rendah suasana hatinya, gangguan mental dapat berupa gangguan ringan seperti bersembunyi di kamar selama sehari, atau gangguan berat seperti mengamuk dan membunuh.</Mood.description>
+  <Mood.label>suasana hati</Mood.label>
   <Food.description>Makanan adalah jumlah nutrisi yang dikonsumsi makhluk secara terakhir. Jika berada pada nol, makhluk akan kelaparan.</Food.description>
   <Food.label>makanan</Food.label>
   <Rest.description>Tidur adalah berapa waktu yang dihabiskan makhluk untuk tidur secara terakhir. Jika berada pada nol, makhluk akan kelelahan.</Rest.description>
@@ -20,11 +20,11 @@
   <Beauty.label>keindahan</Beauty.label>
   <Comfort.description>Kenyamanan diperoleh dengan duduk atau tidur di mebel yang nyaman. Didapat saat berbaring di mebel.</Comfort.description>
   <Comfort.label>kenyamanan</Comfort.label>
-  <Outdoors.description>Outdoors mengekspresikan kebutuhan untuk tidak tertutup di dalam. Dikenali oleh periode panjang di dalam.</Outdoors.description>
+  <Outdoors.description>Outdoors merupakan kebutuhan untuk tidak terus-menerus berada di dalam ruangan. Kebutuhan ini berkurang akibat waktu lama di dalam, terutama di bawah tanah, dan meningkat saat seseorang menghabiskan waktu di bawah langit, terutama di luar ruangan. Ini bukan soal ukuran ruangan, melainkan kebutuhan untuk sesekali berada di luar. Kurangnya waktu di luar ruangan menjadi tantangan besar bagi orang yang tinggal di markas bawah tanah.</Outdoors.description>
   <Outdoors.label>di luar</Outdoors.label>
   <Indoors.description>Indoors mengekspresikan kebutuhan untuk merasa aman di dalam dinding dan di bawah atap.</Indoors.description>
   <Indoors.label>di dalam</Indoors.label>
-  <DrugDesire.description>Kimia mengekspresikan keinginan untuk mengkonsumsi obat. Ketika di atas tingkat tertentu, itu akan menciptakan mood yang baik.</DrugDesire.description>
+  <DrugDesire.description>Kimia mengekspresikan keinginan untuk mengonsumsi obat. Ketika di atas tingkat tertentu, itu akan menciptakan suasana hati yang baik.</DrugDesire.description>
   <DrugDesire.label>kimia</DrugDesire.label>
   <RoomSize.label>ukuran ruangan</RoomSize.label>
   <Chemical_GoJuice.description>Karena kecanduan go-juice, orang ini perlu secara teratur mengonsumsi obat untuk menghindari gejala penarikan.</Chemical_GoJuice.description>

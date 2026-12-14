@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <!-- EN: cairan empedu mudah terbakar -->
+  <!-- EN: flammable bile -->
   <Filth_FlammableBile.label>cairan empedu mudah terbakar</Filth_FlammableBile.label>
-  <!-- EN: coretan lantai -->
+  <!-- EN: floordrawing -->
   <Filth_Floordrawing.label>coretan lantai</Filth_Floordrawing.label>
 </LanguageData>

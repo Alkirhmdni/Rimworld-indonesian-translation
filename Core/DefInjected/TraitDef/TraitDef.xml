@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
   <NaturalMood.degreeDatas.3.description>[PAWN_nameDef] selalu tidak senang. [PAWN_pronoun] kesulitan mempertahankan suasana hati yang baik meskipun semuanya baik-baik saja.</NaturalMood.degreeDatas.3.description>
-  <NaturalMood.degreeDatas.3.label>depressive</NaturalMood.degreeDatas.3.label>
+  <NaturalMood.degreeDatas.3.label>depresif</NaturalMood.degreeDatas.3.label>
   <Nudist.degreeDatas.0.description>{PAWN_nameDef} menikmati perasaan kebebasan yang muncul dari keberadaan telanjang. {PAWN_pronoun} bisa menangani pakaian, tapi akan lebih bahagia tanpanya.</Nudist.degreeDatas.0.description>
   <Nudist.degreeDatas.0.label>nudist</Nudist.degreeDatas.0.label>
   <SpeedOffset.degreeDatas.0.description>[PAWN_nameDef] selalu tertinggal dari grup setiap kali [PAWN_pronoun] pergi kemana saja.</SpeedOffset.degreeDatas.0.description>

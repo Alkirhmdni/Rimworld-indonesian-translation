@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <AmbrosiaSprout.letterLabel>Ambrosia sprout</AmbrosiaSprout.letterLabel>
+  <AmbrosiaSprout.letterLabel>Tunas ambrosia</AmbrosiaSprout.letterLabel>
   <AmbrosiaSprout.letterText>Hutan semak ambrosia yang misterius telah tumbuh di dekatnya! Jika kamu menunggu tanamannya tumbuh, kamu akan bisa memanen buah yang lezat, nikmat, dan sedikit membuat ketagihan.</AmbrosiaSprout.letterText>
   <Ambush.label>penyergapan</Ambush.label>
   <Ambush.letterLabel>Karavan disergap</Ambush.letterLabel>
@@ -18,7 +18,7 @@
   <DefoliatorShipPartCrash.letterLabel>Kapal penggugur daun</DefoliatorShipPartCrash.letterLabel>
   <DefoliatorShipPartCrash.letterText>Bagian besar dari kapal kuno jatuh di dekat sini.\n\nPengaruh misteriusnya akan membunuh semua tanaman dalam lingkaran yang terus meluas di sekitarnya.\n\nHancurkan secepatnya. Namun, berhati-hatilah — benda itu mungkin akan mempertahankan diri.</DefoliatorShipPartCrash.letterText>
   <Disease_Flu.label>flu</Disease_Flu.label>
-  <Disease_Flu.letterLabel>Disease: Flu</Disease_Flu.letterLabel>
+  <Disease_Flu.letterLabel>Penyakit: Flu</Disease_Flu.letterLabel>
   <Disease_OrganDecay.diseaseLethalLetterText>Tanpa obat atau organ pengganti dari kerabat, {PAWN_labelShort} akan mati.</Disease_OrganDecay.diseaseLethalLetterText>
   <Eclipse.label>gerhana</Eclipse.label>
   <Eclipse.letterLabel>Gerhana</Eclipse.letterLabel>

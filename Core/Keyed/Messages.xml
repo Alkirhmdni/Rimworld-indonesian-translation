@@ -5,7 +5,7 @@
   <MessageRaidersDetectedEarlyAssault>{0} dari {1} melihatmu dan mulai menyerang lebih awal.</MessageRaidersDetectedEarlyAssault>
   <MessageRaidersKidnapping>{0} dari {1} memutuskan menculik siapa pun yang bisa mereka bawa lalu pergi.</MessageRaidersKidnapping>
   <MessageRaidersStealing>{0} dari {1} memutuskan mencuri apa pun yang bisa mereka ambil lalu pergi.</MessageRaidersStealing>
-  <MechanoidsMovingOn>Mekaanoid tidak lagi mendeteksi sasaran dan mulai pergi.</MechanoidsMovingOn>
+  <MechanoidsMovingOn>Mekanoid tidak lagi mendeteksi sasaran dan mulai pergi.</MechanoidsMovingOn>
   <MessageCaravanDetectedRaidArrived>{0} dari {1} telah tiba dan menyerang! Lebih banyak musuh sedang menuju ke sini dan akan tiba dalam {2}.</MessageCaravanDetectedRaidArrived>
   <MessageRaidersLeaving>{0} dari {1} sedang pergi.</MessageRaidersLeaving>
   <MessageRaidersGivenUpLeaving>{0} dari {1} menyerah dan pergi.</MessageRaidersGivenUpLeaving>
@@ -56,7 +56,7 @@
   <MessageMustDesignatePaintableBuildings>Tandai bangunan yang dapat dicat dan belum dicat dengan {0_label}.</MessageMustDesignatePaintableBuildings>
   <MessageMustDesignatePaintableFloors>Tandai lantai yang dapat dicat dan belum dicat dengan {0_label}.</MessageMustDesignatePaintableFloors>
   <MessageMustDesignatePainted>Tandai bangunan atau lantai yang sudah dicat.</MessageMustDesignatePainted>
-  <MessageMustDesignateDeconstructibleMechCluster>Kamu harus mengalahkan gugus mekaanoid sebelum membongkarnya.</MessageMustDesignateDeconstructibleMechCluster>
+  <MessageMustDesignateDeconstructibleMechCluster>Kamu harus mengalahkan klaster mekanoid sebelum membongkarnya.</MessageMustDesignateDeconstructibleMechCluster>
   <MessageMustDesignateSmoothableSurface>Tandai permukaan batu kasar.</MessageMustDesignateSmoothableSurface>
   <MessageMustDesignateSmoothableFloor>Tandai tanah batu kasar.</MessageMustDesignateSmoothableFloor>
   <MessageMustDesignateSmoothableWall>Tandai dinding batu kasar.</MessageMustDesignateSmoothableWall>
@@ -176,9 +176,9 @@
   <MessageScreenResTooSmallForUIScale>Pada resolusi dan skala antarmuka ini, antarmuka permainan tidak akan muat di layar. Kurangi skala antarmuka atau tingkatkan resolusi.</MessageScreenResTooSmallForUIScale>
   <MessageYouHaveToReformCaravanNow>Kamu harus segera membentuk ulang karavan. Semua yang tertinggal akan ditinggalkan.</MessageYouHaveToReformCaravanNow>
   <MessageDefendersAttacking>{0} dari {1} sedang menyerang {2}-mu.</MessageDefendersAttacking>
-  <MessageMechanoidsAssembled>Mekaanoid telah tumbuh dan akan mempertahankan gugusnya.</MessageMechanoidsAssembled>
-  <MessageMechanoidsLeftToAssemble>Mekaanoid yang masih harus ditumbuhkan</MessageMechanoidsLeftToAssemble>
-  <MessageMechanoidsReinforcementsDrop>Suar jatuhan mekaanoid memanggil bala bantuan dengan kapsul pendarat di dekat sini.</MessageMechanoidsReinforcementsDrop>
+  <MessageMechanoidsAssembled>Mekanoid telah tumbuh dan akan mempertahankan gugusnya.</MessageMechanoidsAssembled>
+  <MessageMechanoidsLeftToAssemble>Mekanoid yang masih harus ditumbuhkan</MessageMechanoidsLeftToAssemble>
+  <MessageMechanoidsReinforcementsDrop>Suar jatuhan mekanoid memanggil bala bantuan dengan kapsul pendarat di dekat sini.</MessageMechanoidsReinforcementsDrop>
   <MessageSelfTendUnsatisfied>Agar dapat merawat diri, {1_labelShort} juga harus ditugaskan ke pekerjaan Dokter.</MessageSelfTendUnsatisfied>
   <MessageCannotSelfTendEver>{1_labelShort} tidak mampu melakukan pekerjaan Dokter sehingga tidak akan pernah bisa merawat diri sendiri.</MessageCannotSelfTendEver>
   <MessageCantAddWaypointBecauseImpassable>Petak ini tidak dapat dilalui.</MessageCantAddWaypointBecauseImpassable>
@@ -190,7 +190,7 @@
   <MessageCanReformCaravanNowNoMoreEnemiesButUnexploredAreas>Area ini kini aman, tetapi masih ada ruangan yang belum dijelajahi. Kamu dapat menjelajah lebih jauh atau membentuk ulang karavan di peta dunia.</MessageCanReformCaravanNowNoMoreEnemiesButUnexploredAreas>
   <MessageCantBanishDownedPawn>Tidak dapat mengusir {1_labelShort} karena {1_pronoun} tidak dapat berjalan.</MessageCantBanishDownedPawn>
   <MessageSleepingPawnsWokenUp>{0} telah terbangun.</MessageSleepingPawnsWokenUp>
-  <MessageMechClusterDefeated>Bangunan gugus mekaanoid telah dikalahkan.</MessageMechClusterDefeated>
+  <MessageMechClusterDefeated>Bangunan klaster mekanoid telah dikalahkan.</MessageMechClusterDefeated>
   <MessageCompSpawnerSpawnedItem>Barang dihasilkan: {0}.</MessageCompSpawnerSpawnedItem>
   <MessageHediffCuredByItem>Kondisi kesehatan disembuhkan: {0}.</MessageHediffCuredByItem>
   <MessageBodyPartCuredByItem>Bagian tubuh dipulihkan: {0}.</MessageBodyPartCuredByItem>

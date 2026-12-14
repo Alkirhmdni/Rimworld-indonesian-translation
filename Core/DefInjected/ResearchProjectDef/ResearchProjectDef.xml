@@ -3,15 +3,15 @@
   <Electricity.description>Manfaatkan kuasa listrik untuk ratusan tugas berbeda.</Electricity.description>
   <Electricity.discoveredLetterText>Koloni kamu telah memanfaatkan kuasa yang oleh pihak luar disebut "listrik". Ia memiliki potensi untuk mengubah setiap aspek cara hidup masyarakat kamu.\n\nSekarang kamu telah membuka tab kuasa di menu Arsitek yang dapat digunakan untuk membuat generator listrik, saluran kuasa, dan mekanisme lain untuk mengendalikan kekuatan baru ini. Tab kuasa juga menampilkan jaringan listrik yang menghubungkan generator dan peralatan listrik.</Electricity.discoveredLetterText>
   <Electricity.discoveredLetterTitle>Tentang: Listrik</Electricity.discoveredLetterTitle>
-  <Electricity.label>electricity</Electricity.label>
-  <Fabrication.discoveredLetterText>kamu sekarang memiliki teknologi untuk membangun bangku fabrikasi - tetapi hal ini juga memerlukan beberapa komponen canggih untuk memulai. kamu dapat mengumpulkan komponen tingkat lanjut dengan beberapa cara:\n\n -semua pemukiman pendatang menjual komponen tingkat lanjut. Kirim karavan untuk membeli beberapa.\n -beberapa pedagang yang berkunjung menjual komponen canggih. Undang atau tunggu mereka.\n -beberapa misi dihargai dengan komponen lanjutan.</Fabrication.discoveredLetterText>
+  <Electricity.label>listrik</Electricity.label>
+  <Fabrication.discoveredLetterText>kamu sekarang memiliki teknologi untuk membangun bangku fabrikasi - tetapi hal ini juga memerlukan beberapa komponen canggih untuk memulai. kamu dapat mengumpulkan komponen tingkat lanjut dengan beberapa cara:\n\n -semua permukiman pendatang menjual komponen tingkat lanjut. Kirim karavan untuk membeli beberapa.\n -beberapa pedagang yang berkunjung menjual komponen canggih. Undang atau tunggu mereka.\n -beberapa misi dihargai dengan komponen lanjutan.</Fabrication.discoveredLetterText>
   <Fabrication.discoveredLetterTitle>Tentang: Mendapatkan komponen tingkat lanjut</Fabrication.discoveredLetterTitle>
   <MicroelectronicsBasics.description>Bekerja dengan mikroelektronika kompleks. Ini membuka bangku penelitian teknologi tinggi dan konsol komunikasi.</MicroelectronicsBasics.description>
-  <MicroelectronicsBasics.label>microelectronics</MicroelectronicsBasics.label>
+  <MicroelectronicsBasics.label>mikroelektronika</MicroelectronicsBasics.label>
   <MultiAnalyzer.description>Membangun multi-analisis yang meningkatkan kecepatan penelitian dan memungkinkan proyek penelitian tingkat lebih tinggi.</MultiAnalyzer.description>
-  <MultiAnalyzer.label>multi-analyzer</MultiAnalyzer.label>
+  <MultiAnalyzer.label>multi-analisistor</MultiAnalyzer.label>
   <PsychoidBrewing.description>Siapkan daun psikoid menjadi teh yang sedikit menimbulkan euforia dan membuat ketagihan di api unggun atau kompor memasak.</PsychoidBrewing.description>
-  <PsychoidBrewing.label>psychoid brewing</PsychoidBrewing.label>
+  <PsychoidBrewing.label>seduhan psikoid</PsychoidBrewing.label>
   <ShipBasics.description>Bangun struktur dan komponen pendukung kapal antarbintang. Ini langkah pertama untuk membuat kapal yang dapat meninggalkan sistem bintang ini.</ShipBasics.description>
   <ShipBasics.discoveredLetterText>Meninggalkan planet ini berarti akhirnya bebas, dan mungkin bisa pulang.\n\nNamun, itu juga sangat berbahaya.\n\nKategori Kapal baru tersedia di menu Arsitek. Di sana kamu dapat membangun bagian kapal setelah meneliti teknologi yang sesuai. Kapal memerlukan beberapa bagian berbeda agar dapat diluncurkan, termasuk reaktor kapal.\n\nReaktor kapal memerlukan 15 hari untuk mengisi daya, dan banyak jiwa putus asa ingin meninggalkan planet ini. Setelah proses itu dimulai, reaktor kapal akan memancarkan tanda energi yang dapat dideteksi dari jarak ribuan kilometer. Para penyerbu akan berbondong-bondong menyerangmu dalam gelombang dengan intensitas yang belum pernah kamu lihat. Mekanoid juga diketahui tertarik pada tanda energi seperti itu.\n\nSemua itu belum dimulai sampai kamu mengaktifkan reaktor kapal, tetapi setelah aktif serangannya akan ganas. Kamu perlu menimbun sumber daya, senjata, dan pertahanan untuk menghadapi gempuran itu jika ingin melarikan diri hidup-hidup.</ShipBasics.discoveredLetterText>
   <ShipBasics.discoveredLetterTitle>Tentang: Meluncurkan kapal</ShipBasics.discoveredLetterTitle>
@@ -48,19 +48,19 @@
   <RocketswarmLauncher.label>peluncur roket swarm</RocketswarmLauncher.label>
   <FlatscreenTelevision.description>Produseri televisi layar datar resolusi tinggi untuk kesenangan yang lebih besar.</FlatscreenTelevision.description>
   <FlatscreenTelevision.label>televisi layar datar</FlatscreenTelevision.label>
-  <MoisturePump.description>Buat pompa kelembaban, yang sangat lambat menormalisasi kelembaban di tanah sekitarnya. Mereka c</MoisturePump.description>
+  <MoisturePump.description>Sangat lambat menyeimbangkan kelembapan tanah di sekitarnya, mengubah rawa atau air dangkal menjadi tanah kering, dan pasir lembut menjadi pasir biasa. Tidak memengaruhi air dalam.</MoisturePump.description>
   <MoisturePump.label>pompa kelembaban</MoisturePump.label>
   <HospitalBed.description>Buat ranjang rumah sakit yang meningkatkan hasil medis.</HospitalBed.description>
   <HospitalBed.label>ranjang rumah sakit</HospitalBed.label>
   <DeepDrilling.description>Borin dalam untuk mengekstraksi sumber daya dari bawah tanah. Kamu perlu pemindai tanah yang menembus.</DeepDrilling.description>
   <DeepDrilling.label>boring dalam</DeepDrilling.label>
-  <GroundPenetratingScanner.description>Buat pemindai tanah yang menembus yang dapat mendeteksi sumber daya yang dapat ditambang di bawah permukaan. Membutuhkan</GroundPenetratingScanner.description>
+  <GroundPenetratingScanner.description>Unit sensor yang digunakan peneliti untuk mencari sumber daya yang terkubur. Peluang menemukan sumber daya bergantung pada kemampuan penelitian operator. Sensor ini mengonsumsi banyak listrik. Jika kamu menemukan sumber daya terkubur, kamu harus menggunakan bor dalam untuk mengekstraknya. Sensor ini tidak berfungsi di bawah atap.</GroundPenetratingScanner.description>
   <GroundPenetratingScanner.label>pemindai tanah yang menembus</GroundPenetratingScanner.label>
   <TransportPod.description>Buat kapsul transportasi yang dapat diluncurkan yang dapat kamu gunakan untuk mengirim orang dan barang ke jarak jauh.</TransportPod.description>
   <TransportPod.label>kapsul transportasi</TransportPod.label>
   <MedicineProduction.description>Produseri obat standar industrial-tech dengan menggabungkan obat herbal, neutroamine, dan kain.</MedicineProduction.description>
   <MedicineProduction.label>produksi obat</MedicineProduction.label>
-  <LongRangeMineralScanner.description>Buat pemindai mineral jarak jauh yang dapat digunakan peneliti kamu untuk mendeteksi mineral berharga di seluruh.</LongRangeMineralScanner.description>
+  <LongRangeMineralScanner.description>Unit sensor lateral yang digunakan peneliti untuk mendeteksi jenis mineral tertentu di seluruh planet. Peluang menemukan sumber daya bergantung pada kemampuan penelitian operator. Sensor ini dapat disetel untuk membidik jenis sumber daya tertentu. Sensor ini mengonsumsi banyak listrik. Jika kamu menemukan sumber daya, kamu harus melakukan perjalanan untuk mengambilnya.</LongRangeMineralScanner.description>
   <LongRangeMineralScanner.label>pemindai mineral jarak jauh</LongRangeMineralScanner.label>
   <ShieldBelt.description>Buat gear perisai yang dapat dikenakan. Perisai menggunakan teknologi repulsi momentum untuk mencegah proyektil dari.</ShieldBelt.description>
   <ShieldBelt.label>perisai</ShieldBelt.label>
@@ -142,7 +142,7 @@
   <LongBlades.description>Buat pedang panjang dan tombak.</LongBlades.description>
   <PassiveCooler.label>pendingin pasif</PassiveCooler.label>
   <PassiveCooler.description>Buat pendingin pasif untuk mendinginkan ruangan dalam tanpa listrik.</PassiveCooler.description>
-  <Pemmican.label>pemmican</Pemmican.label>
+  <Pemmican.label>pemikan</Pemmican.label>
   <Pemmican.description>Buat pemmican, campuran awetan daging dan bahan tanaman yang tidak cepat rusak untuk waktu lama. Cocok untuk perjalanan.</Pemmican.description>
   <PenoxycylineProduction.label>produksi penoxycyline</PenoxycylineProduction.label>
   <PenoxycylineProduction.description>Produksi penoxycyline, obat pencegah penyakit yang memblokir wabah, malaria, dan lainnya sebelum dimulai.</PenoxycylineProduction.description>
@@ -419,7 +419,7 @@
     <li>subject-&gt;hidroponik</li>
     <li>subject_story-&gt;bergabung dengan kru kapal generasi sebagai spesialis tanaman mereka</li>
     <li>subject_story-&gt;mendirikan fasilitas hidroponik untuk memberi makan mereka yang kelaparan</li>
-    <li>subject_story-&gt;berkeliling, mengajarkan pertumbuhan tanaman buatan kepada penjajah baru</li>
+    <li>subject_story-&gt;berkeliling, mengajarkan pertumbuhan tanaman buatan kepada kolonis baru</li>
     <li>subject_gerund-&gt;membangun hidroponik</li>
     <li>subject_gerund-&gt;menanam tanaman di dalam ruangan</li>
   </Hydroponics.generalRules.rulesStrings>
@@ -427,7 +427,7 @@
     <li>subject-&gt;perangkap bahan peledak improvisasi</li>
     <li>subject_story-&gt;melucuti peluru sisa perang, mengirimnya ke garis depan baru sebagai ranjau</li>
     <li>subject_story-&gt;mendapat serangan mortir, hanya bertahan hidup dengan membuat jebakan dari banyak peluru tak berguna milik musuh</li>
-    <li>subject_story-&gt;mengadvokasi hak-hak pemukiman kecil, di mana amunisi yang tidak meledak selalu menimbulkan bahaya</li>
+    <li>subject_story-&gt;mengadvokasi hak-hak permukiman kecil, di mana amunisi yang tidak meledak selalu menimbulkan bahaya</li>
     <li>subject_gerund-&gt;membuat perangkap bahan peledak improvisasi</li>
   </IEDs.generalRules.rulesStrings>
   <LongBlades.generalRules.rulesStrings>
@@ -440,7 +440,7 @@
   <LongRangeMineralScanner.generalRules.rulesStrings>
     <li>subject-&gt;deteksi mineral jarak jauh</li>
     <li>subject_story-&gt;membangun begitu banyak pemindai sehingga seluruh geologi planet ini terungkap</li>
-    <li>subject_story-&gt;menemukan dengan pemindai apa yang ditambang oleh pemukiman lain dan menghasilkan keuntungan besar melalui perdagangan</li>
+    <li>subject_story-&gt;menemukan dengan pemindai apa yang ditambang oleh permukiman lain dan menghasilkan keuntungan besar melalui perdagangan</li>
     <li>subject_story-&gt;menambang seluruh batu giok di planet ini untuk patung keagamaan</li>
     <li>subject_gerund-&gt;membangun pemindai mineral jarak jauh</li>
   </LongRangeMineralScanner.generalRules.rulesStrings>
@@ -597,7 +597,7 @@
   <RocketswarmLauncher.generalRules.rulesStrings>
     <li>subject-&gt;menara roket</li>
     <li>subject_story-&gt;bersaksi tentang penggunaan peluncur roket terhadap sasaran sipil</li>
-    <li>subject_story-&gt;membangun pertahanan terakhir, termasuk perangkap dan peluncur, jika pemukiman terancam</li>
+    <li>subject_story-&gt;membangun pertahanan terakhir, termasuk perangkap dan peluncur, jika permukiman terancam</li>
     <li>subject_story-&gt;dimulai dengan membuat roket primitif untuk mencapai luar angkasa, namun tingkat kegagalan yang tinggi menyebabkan roket tersebut digunakan kembali sebagai senjata</li>
     <li>subject_gerund-&gt;membangun menara roket</li>
   </RocketswarmLauncher.generalRules.rulesStrings>
@@ -650,7 +650,7 @@
   <ShipSensorCluster.generalRules.rulesStrings>
     <li>subject-&gt;navigasi antarbintang</li>
     <li>subject_story-&gt;menggunakan prototipe sensor kapal luar angkasa untuk mendeteksi asteroid tingkat kepunahan yang akan datang dan mengevakuasi planet ini</li>
-    <li>subject_story-&gt;bekerja sebagai navigator dan memasak di kapal pesiar berbintang Glitterworld</li>
+    <li>subject_story-&gt;bekerja sebagai navigator dan memasak di kapal pesiar berbintang dunia gemerlap</li>
     <li>subject_story-&gt;menyempurnakan desain sensor jarak jauh, meningkatkan kegunaannya</li>
     <li>subject_gerund-&gt;menavigasi ruang antarbintang</li>
     <li>subject_gerund-&gt;membangun sensor kapal luar angkasa</li>

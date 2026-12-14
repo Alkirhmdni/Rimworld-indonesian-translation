@@ -1,19 +1,19 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <!-- EN: kecepatan memancing -->
+  <!-- EN: fishing speed -->
   <FishingSpeed.label>kecepatan memancing</FishingSpeed.label>
-  <!-- EN: Kecepatan orang tersebut menangkap ikan. -->
+  <!-- EN: The speed at which this person catches fish. -->
   <FishingSpeed.description>Kecepatan orang tersebut menangkap ikan.</FishingSpeed.description>
-  <!-- EN: hasil penangkapan ikan -->
+  <!-- EN: fishing yield -->
   <FishingYield.label>hasil penangkapan ikan</FishingYield.label>
-  <!-- EN: Persentase hasil yang diterima orang ini saat mereka memancing. -->
+  <!-- EN: The percentage yield this person receives when they fish. -->
   <FishingYield.description>Persentase hasil yang diterima orang ini saat mereka memancing.</FishingYield.description>
-  <!-- EN: kemampuan uji coba -->
+  <!-- EN: piloting ability -->
   <PilotingAbility.label>kemampuan uji coba</PilotingAbility.label>
-  <!-- EN: Seberapa baik orang ini dapat mengemudikan kendaraan. -->
+  <!-- EN: How well this person can pilot a vehicle. -->
   <PilotingAbility.description>Seberapa baik orang ini dapat mengemudikan kendaraan.</PilotingAbility.description>
-  <!-- EN: ketahanan vakum -->
+  <!-- EN: vacuum resistance -->
   <VacuumResistance.label>ketahanan vakum</VacuumResistance.label>
-  <!-- EN: Betapa tahannya makhluk ini terhadap dampak negatif ruang hampa udara. -->
+  <!-- EN: How resistant this creature is to the negative effects of the vacuum of space. -->
   <VacuumResistance.description>Betapa tahannya makhluk ini terhadap dampak negatif ruang hampa udara.</VacuumResistance.description>
 </LanguageData>

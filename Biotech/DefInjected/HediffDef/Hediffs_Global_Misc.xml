@@ -1,109 +1,79 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <!-- EN: penyakit bayi -->
+  <!-- EN: infant illness -->
   <InfantIllness.label>penyakit bayi</InfantIllness.label>
-  <!-- EN: Dampak berbagai komplikasi kelahiran. Jika bayi dapat bertahan hidup selama 10 hari, tubuhnya akan cukup kuat untuk pulih sendiri.\n\nKondisi ini dapat memburuk atau membaik seiring waktu, sehingga tingkat perawatan dan obat yang dibutuhkan untuk pulih juga berubah. -->
+  <!-- EN: Effects of various birth complications. If the baby can survive for 10 days, they will be strong enough to recover on their own.\n\nThe illness will wax and wane in strength over time, requiring different levels of tending and medicine to recover. -->
   <InfantIllness.description>Dampak berbagai komplikasi kelahiran. Jika bayi dapat bertahan hidup selama 10 hari, tubuhnya akan cukup kuat untuk pulih sendiri.\n\nKondisi ini dapat memburuk atau membaik seiring waktu, sehingga tingkat perawatan dan obat yang dibutuhkan untuk pulih juga berubah.</InfantIllness.description>
-  <!-- EN: Penyakit bayi {PAWN_labelShort} berubah dari {1} menjadi {2}. -->
   <InfantIllness.comps.HediffComp_RandomizeSeverityPhases.notifyMessage>Penyakit bayi {PAWN_labelShort} berubah dari {1} menjadi {2}.</InfantIllness.comps.HediffComp_RandomizeSeverityPhases.notifyMessage>
-  <!-- EN: yang mengancam nyawa tanpa perawatan medis luar biasa dan obat Dunia Gemerlap. -->
   <InfantIllness.comps.HediffComp_RandomizeSeverityPhases.phases.0.descriptionExtra>yang mengancam nyawa tanpa perawatan medis luar biasa dan obat Dunia Gemerlap.</InfantIllness.comps.HediffComp_RandomizeSeverityPhases.phases.0.descriptionExtra>
-  <!-- EN: parah -->
   <InfantIllness.comps.HediffComp_RandomizeSeverityPhases.phases.0.labelPrefix>parah</InfantIllness.comps.HediffComp_RandomizeSeverityPhases.phases.0.labelPrefix>
-  <!-- EN: yang mengancam nyawa tanpa perawatan medis baik dan obat standar. -->
   <InfantIllness.comps.HediffComp_RandomizeSeverityPhases.phases.1.descriptionExtra>yang mengancam nyawa tanpa perawatan medis baik dan obat standar.</InfantIllness.comps.HediffComp_RandomizeSeverityPhases.phases.1.descriptionExtra>
-  <!-- EN: buruk -->
   <InfantIllness.comps.HediffComp_RandomizeSeverityPhases.phases.1.labelPrefix>buruk</InfantIllness.comps.HediffComp_RandomizeSeverityPhases.phases.1.labelPrefix>
-  <!-- EN: yang dapat mengancam nyawa tanpa obat dasar dan perawatan. -->
   <InfantIllness.comps.HediffComp_RandomizeSeverityPhases.phases.2.descriptionExtra>yang dapat mengancam nyawa tanpa obat dasar dan perawatan.</InfantIllness.comps.HediffComp_RandomizeSeverityPhases.phases.2.descriptionExtra>
-  <!-- EN: umum -->
   <InfantIllness.comps.HediffComp_RandomizeSeverityPhases.phases.2.labelPrefix>umum</InfantIllness.comps.HediffComp_RandomizeSeverityPhases.phases.2.labelPrefix>
-  <!-- EN: yang membuat bayi sedikit sakit, tetapi dengan laju ini ia akan pulih sendiri. -->
   <InfantIllness.comps.HediffComp_RandomizeSeverityPhases.phases.3.descriptionExtra>yang membuat bayi sedikit sakit, tetapi dengan laju ini ia akan pulih sendiri.</InfantIllness.comps.HediffComp_RandomizeSeverityPhases.phases.3.descriptionExtra>
-  <!-- EN: ringan -->
   <InfantIllness.comps.HediffComp_RandomizeSeverityPhases.phases.3.labelPrefix>ringan</InfantIllness.comps.HediffComp_RandomizeSeverityPhases.phases.3.labelPrefix>
-  <!-- EN: Dampak berbagai komplikasi kelahiran -->
+  <!-- EN: Effects of various birth complications -->
   <InfantIllness.descriptionShort>Dampak berbagai komplikasi kelahiran</InfantIllness.descriptionShort>
-  <!-- EN: ringan -->
   <InfantIllness.stages.minor.label>ringan</InfantIllness.stages.minor.label>
-  <!-- EN: berat -->
   <InfantIllness.stages.major.label>berat</InfantIllness.stages.major.label>
-  <!-- EN: ekstrem -->
-  <InfantIllness.stages.extreme-0.label>ekstrem</InfantIllness.stages.extreme-0.label>
-  <!-- EN: ekstrem -->
-  <InfantIllness.stages.extreme-1.label>ekstrem</InfantIllness.stages.extreme-1.label>
-  <!-- EN: menyusui -->
+  <!-- EN: lactating -->
   <Lactating.label>menyusui</Lactating.label>
-  <!-- EN: Kondisi yang memungkinkan seseorang menyusui bayi. Payudara sedang memproduksi dan menyimpan ASI. Kondisi menyusui dimulai setelah seorang ibu melahirkan dan berlanjut tanpa batas selama ia menyusui bayi setidaknya sekali setiap 10 hari.\n\nOrang yang sedang menyusui akan lebih sulit hamil. -->
+  <!-- EN: The condition of being able to breastfeed a baby. The breasts are actively producing and storing milk. The lactating state begins when a mother gives birth, and continues indefinitely as long as she breastfeeds a baby at least once every 10 days.\n\nPeople who are lactating will have a harder time becoming pregnant. -->
   <Lactating.description>Kondisi yang memungkinkan seseorang menyusui bayi. Payudara sedang memproduksi dan menyimpan ASI. Kondisi menyusui dimulai setelah seorang ibu melahirkan dan berlanjut tanpa batas selama ia menyusui bayi setidaknya sekali setiap 10 hari.\n\nOrang yang sedang menyusui akan lebih sulit hamil.</Lactating.description>
-  <!-- EN: {0} tidak lagi menyusui karena sudah 10 hari tidak menyusui. -->
   <Lactating.comps.HediffComp_MessageOnRemoval.message>{0} tidak lagi menyusui karena sudah 10 hari tidak menyusui.</Lactating.comps.HediffComp_MessageOnRemoval.message>
-  <!-- EN: kepenuhan ASI {CHARGEFACTOR_percentage} -->
   <Lactating.comps.HediffComp_Lactating.labelInBrackets>kepenuhan ASI {CHARGEFACTOR_percentage}</Lactating.comps.HediffComp_Lactating.labelInBrackets>
-  <!-- EN: {0} tidak lagi menyusui karena kekurangan gizi. -->
   <Lactating.comps.HediffComp_RemoveIfOtherHediff.message>{0} tidak lagi menyusui karena kekurangan gizi.</Lactating.comps.HediffComp_RemoveIfOtherHediff.message>
-  <!-- EN: mual kehamilan -->
+  <!-- EN: morning sickness -->
   <MorningSickness.label>mual kehamilan</MorningSickness.label>
-  <!-- EN: Ini efek samping kehamilan yang umum dan, meski namanya demikian, tidak hanya terjadi pada pagi hari. Selama mengalaminya, seseorang merasa mual, pusing, dan sulit berpikir jernih. -->
+  <!-- EN: This is a common side effect of pregnancy, and despite the name isn't limited to mornings. While this is ongoing, the person suffers from nausea, dizziness, and fuzzy thinking. -->
   <MorningSickness.description>Ini efek samping kehamilan yang umum dan, meski namanya demikian, tidak hanya terjadi pada pagi hari. Selama mengalaminya, seseorang merasa mual, pusing, dan sulit berpikir jernih.</MorningSickness.description>
-  <!-- EN: ovum diekstrak -->
+  <!-- EN: ovum extracted -->
   <OvumExtracted.label>ovum diekstrak</OvumExtracted.label>
-  <!-- EN: Perempuan ini baru menjalani prosedur ekstraksi ovum. Ovum lain belum dapat diekstrak sampai beberapa waktu berlalu. -->
+  <!-- EN: This woman recently underwent an ovum extraction procedure. No more ova can be extracted until some time has passed. -->
   <OvumExtracted.description>Perempuan ini baru menjalani prosedur ekstraksi ovum. Ovum lain belum dapat diekstrak sampai beberapa waktu berlalu.</OvumExtracted.description>
-  <!-- EN: stimulan polusi -->
+  <!-- EN: pollution stimulus -->
   <PollutionStimulus.label>stimulan polusi</PollutionStimulus.label>
-  <!-- EN: Makhluk ini mendapat dorongan energi setelah terpapar polusi.\n\nRespons terhadap stimulan polusi awalnya direkayasa untuk membantu serangga raksasa menjalankan perannya sebagai senjata biologis antarmekanoid. Namun, gen ini kemudian juga digunakan agar manusia dapat beraktivitas di daerah tercemar. -->
+  <!-- EN: This creature has been energized by exposure to pollution.\n\nThe pollution-stimulus response was originally engineered to help giant insects in their role as anti-mechanoid bioweapons. However, the gene has since been used to help people function in polluted areas as well. -->
   <PollutionStimulus.description>Makhluk ini mendapat dorongan energi setelah terpapar polusi.\n\nRespons terhadap stimulan polusi awalnya direkayasa untuk membantu serangga raksasa menjalankan perannya sebagai senjata biologis antarmekanoid. Namun, gen ini kemudian juga digunakan agar manusia dapat beraktivitas di daerah tercemar.</PollutionStimulus.description>
-  <!-- EN: Makhluk ini mendapat dorongan energi setelah terpapar polusi. -->
+  <!-- EN: This creature has been energized by exposure to pollution. -->
   <PollutionStimulus.descriptionShort>Makhluk ini mendapat dorongan energi setelah terpapar polusi.</PollutionStimulus.descriptionShort>
-  <!-- EN: ringan -->
   <PollutionStimulus.stages.minor.label>ringan</PollutionStimulus.stages.minor.label>
-  <!-- EN: sedang -->
   <PollutionStimulus.stages.moderate.label>sedang</PollutionStimulus.stages.moderate.label>
-  <!-- EN: maksimum -->
   <PollutionStimulus.stages.maximum.label>maksimum</PollutionStimulus.stages.maximum.label>
-  <!-- EN: kelelahan pascapersalinan -->
+  <!-- EN: postpartum exhaustion -->
   <PostpartumExhaustion.label>kelelahan pascapersalinan</PostpartumExhaustion.label>
-  <!-- EN: Dampak umum setelah melahirkan. Ibu ini membutuhkan waktu untuk pulih secara fisik. -->
+  <!-- EN: General after-effects of giving birth. This mother needs some time to physically recover. -->
   <PostpartumExhaustion.description>Dampak umum setelah melahirkan. Ibu ini membutuhkan waktu untuk pulih secara fisik.</PostpartumExhaustion.description>
-  <!-- EN: persalinan (pembukaan) -->
+  <!-- EN: labor (dilation) -->
   <PregnancyLabor.label>persalinan (pembukaan)</PregnancyLabor.label>
-  <!-- EN: Kondisi saat seseorang akan melahirkan. Persalinan melewati beberapa tahap dengan tingkat nyeri dan kontraksi yang berbeda. Setiap persalinan berbeda, dan rasa nyeri dapat naik turun tanpa terduga. Persalinan berakhir saat bayi lahir. -->
+  <!-- EN: The condition of being about to give birth. Labor moves through multiple stages with different levels of pain and contractions. Each labor is different, and pain can rise and fall unpredictably over time. Labor ends when the baby is born. -->
   <PregnancyLabor.description>Kondisi saat seseorang akan melahirkan. Persalinan melewati beberapa tahap dengan tingkat nyeri dan kontraksi yang berbeda. Setiap persalinan berbeda, dan rasa nyeri dapat naik turun tanpa terduga. Persalinan berakhir saat bayi lahir.</PregnancyLabor.description>
-  <!-- EN: Persalinan {PAWN_labelShort} berubah dari {1} menjadi {2}. -->
   <PregnancyLabor.comps.HediffComp_RandomizeStageWithInterval.notifyMessage>Persalinan {PAWN_labelShort} berubah dari {1} menjadi {2}.</PregnancyLabor.comps.HediffComp_RandomizeStageWithInterval.notifyMessage>
-  <!-- EN: ringan -->
   <PregnancyLabor.stages.mild.label>ringan</PregnancyLabor.stages.mild.label>
-  <!-- EN: intens -->
   <PregnancyLabor.stages.intense.label>intens</PregnancyLabor.stages.intense.label>
-  <!-- EN: melemahkan -->
   <PregnancyLabor.stages.debilitating.label>melemahkan</PregnancyLabor.stages.debilitating.label>
-  <!-- EN: persalinan (mengejan) -->
+  <!-- EN: labor (pushing) -->
   <PregnancyLaborPushing.label>persalinan (mengejan)</PregnancyLaborPushing.label>
-  <!-- EN: Bayi mulai turun melalui jalan lahir dan sang ibu merasa sangat ingin mengejan. Bayi akan segera lahir. -->
+  <!-- EN: The baby is descending the birth canal and the mother has a strong urge to push. The birth is imminent. -->
   <PregnancyLaborPushing.description>Bayi mulai turun melalui jalan lahir dan sang ibu merasa sangat ingin mengejan. Bayi akan segera lahir.</PregnancyLaborPushing.description>
-  <!-- EN: suasana hati kehamilan -->
+  <!-- EN: pregnancy mood -->
   <PregnancyMood.label>suasana hati kehamilan</PregnancyMood.label>
-  <!-- EN: Efek samping kehamilan yang umum ini menggambarkan perubahan suasana hati akibat hormon yang tidak seimbang. -->
+  <!-- EN: This common side effect of pregnancy represents a rising and falling mood caused by unbalanced hormones. -->
   <PregnancyMood.description>Efek samping kehamilan yang umum ini menggambarkan perubahan suasana hati akibat hormon yang tidak seimbang.</PregnancyMood.description>
-  <!-- EN: hamil -->
+  <!-- EN: pregnant -->
   <PregnantHuman.label>hamil</PregnantHuman.label>
-  <!-- EN: Bayi tumbuh di dalam rahim seorang perempuan dan bersiap untuk dilahirkan. Pada manusia, kehamilan berlangsung selama 18 hari dan terbagi menjadi 3 trimester. Semakin lanjut kehamilan, semakin terbatas gerak ibu. Sebagian ibu dapat mengalami mual atau perubahan suasana hati yang sulit dihadapi. -->
+  <!-- EN: A baby growing inside a woman, preparing to be born. In humans, pregnancy lasts for 18 days and is divided into 3 trimesters. As the pregnancy grows it will reduce the mother's mobility. For some mothers, pregnancy may induce nausea or mood swings that can be hard to deal with. -->
   <PregnantHuman.description>Bayi tumbuh di dalam rahim seorang perempuan dan bersiap untuk dilahirkan. Pada manusia, kehamilan berlangsung selama 18 hari dan terbagi menjadi 3 trimester. Semakin lanjut kehamilan, semakin terbatas gerak ibu. Sebagian ibu dapat mengalami mual atau perubahan suasana hati yang sulit dihadapi.</PregnantHuman.description>
-  <!-- EN: {0_labelShort} hamil -->
   <PregnantHuman.comps.HediffComp_MessageAfterTicks.letterLabel>{0_labelShort} hamil</PregnantHuman.comps.HediffComp_MessageAfterTicks.letterLabel>
-  <!-- EN: {0_labelShort} sedang hamil! -->
   <PregnantHuman.comps.HediffComp_MessageAfterTicks.letterText>{0_labelShort} sedang hamil!</PregnantHuman.comps.HediffComp_MessageAfterTicks.letterText>
-  <!-- EN: kehamilan -->
+  <!-- EN: pregnancy -->
   <PregnantHuman.labelNoun>kehamilan</PregnantHuman.labelNoun>
-  <!-- EN: trimester pertama -->
   <PregnantHuman.stages.first_trimester.label>trimester pertama</PregnantHuman.stages.first_trimester.label>
-  <!-- EN: trimester kedua -->
   <PregnantHuman.stages.second_trimester.label>trimester kedua</PregnantHuman.stages.second_trimester.label>
-  <!-- EN: trimester ketiga -->
   <PregnantHuman.stages.third_trimester.label>trimester ketiga</PregnantHuman.stages.third_trimester.label>
-  <!-- EN: lahir mati -->
+  <!-- EN: stillborn -->
   <Stillborn.label>lahir mati</Stillborn.label>
-  <!-- EN: Bayi ini meninggal akibat komplikasi kehamilan yang tidak spesifik. -->
+  <!-- EN: This baby died due to non-specific complications during pregnancy. -->
   <Stillborn.description>Bayi ini meninggal akibat komplikasi kehamilan yang tidak spesifik.</Stillborn.description>
 </LanguageData>

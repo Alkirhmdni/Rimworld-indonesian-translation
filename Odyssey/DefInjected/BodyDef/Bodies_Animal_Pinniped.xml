@@ -1,67 +1,37 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <!-- EN: dijepit -->
+  <!-- EN: pinniped -->
   <Pinniped.label>dijepit</Pinniped.label>
-  <!-- EN: paru-paru kiri -->
   <Pinniped.corePart.parts.left_lung.customLabel>paru-paru kiri</Pinniped.corePart.parts.left_lung.customLabel>
-  <!-- EN: paru-paru kanan -->
   <Pinniped.corePart.parts.right_lung.customLabel>paru-paru kanan</Pinniped.corePart.parts.right_lung.customLabel>
-  <!-- EN: ginjal kiri -->
   <Pinniped.corePart.parts.left_kidney.customLabel>ginjal kiri</Pinniped.corePart.parts.left_kidney.customLabel>
-  <!-- EN: ginjal kanan -->
   <Pinniped.corePart.parts.right_kidney.customLabel>ginjal kanan</Pinniped.corePart.parts.right_kidney.customLabel>
-  <!-- EN: mata kiri -->
   <Pinniped.corePart.parts.Neck.parts.HeadWithEarHoles.parts.left_eye.customLabel>mata kiri</Pinniped.corePart.parts.Neck.parts.HeadWithEarHoles.parts.left_eye.customLabel>
-  <!-- EN: mata kanan -->
   <Pinniped.corePart.parts.Neck.parts.HeadWithEarHoles.parts.right_eye.customLabel>mata kanan</Pinniped.corePart.parts.Neck.parts.HeadWithEarHoles.parts.right_eye.customLabel>
-  <!-- EN: kaki depan kiri -->
   <Pinniped.corePart.parts.left_forelimb.customLabel>kaki depan kiri</Pinniped.corePart.parts.left_forelimb.customLabel>
-  <!-- EN: sirip kiri depan -->
   <Pinniped.corePart.parts.left_forelimb.parts.front_left_flipper.customLabel>sirip kiri depan</Pinniped.corePart.parts.left_forelimb.parts.front_left_flipper.customLabel>
-  <!-- EN: kaki depan kanan -->
   <Pinniped.corePart.parts.right_forelimb.customLabel>kaki depan kanan</Pinniped.corePart.parts.right_forelimb.customLabel>
-  <!-- EN: sirip kanan depan -->
   <Pinniped.corePart.parts.right_forelimb.parts.front_right_flipper.customLabel>sirip kanan depan</Pinniped.corePart.parts.right_forelimb.parts.front_right_flipper.customLabel>
-  <!-- EN: tungkai belakang kiri -->
   <Pinniped.corePart.parts.left_hindlimb.customLabel>tungkai belakang kiri</Pinniped.corePart.parts.left_hindlimb.customLabel>
-  <!-- EN: sirip kiri belakang -->
   <Pinniped.corePart.parts.left_hindlimb.parts.rear_left_flipper.customLabel>sirip kiri belakang</Pinniped.corePart.parts.left_hindlimb.parts.rear_left_flipper.customLabel>
-  <!-- EN: tungkai belakang kanan -->
   <Pinniped.corePart.parts.right_hindlimb.customLabel>tungkai belakang kanan</Pinniped.corePart.parts.right_hindlimb.customLabel>
-  <!-- EN: sirip kanan belakang -->
   <Pinniped.corePart.parts.right_hindlimb.parts.rear_right_flipper.customLabel>sirip kanan belakang</Pinniped.corePart.parts.right_hindlimb.parts.rear_right_flipper.customLabel>
-  <!-- EN: dijepit -->
+  <!-- EN: pinniped -->
   <PinnipedWithTusks.label>dijepit</PinnipedWithTusks.label>
-  <!-- EN: paru-paru kiri -->
   <PinnipedWithTusks.corePart.parts.left_lung.customLabel>paru-paru kiri</PinnipedWithTusks.corePart.parts.left_lung.customLabel>
-  <!-- EN: paru-paru kanan -->
   <PinnipedWithTusks.corePart.parts.right_lung.customLabel>paru-paru kanan</PinnipedWithTusks.corePart.parts.right_lung.customLabel>
-  <!-- EN: ginjal kiri -->
   <PinnipedWithTusks.corePart.parts.left_kidney.customLabel>ginjal kiri</PinnipedWithTusks.corePart.parts.left_kidney.customLabel>
-  <!-- EN: ginjal kanan -->
   <PinnipedWithTusks.corePart.parts.right_kidney.customLabel>ginjal kanan</PinnipedWithTusks.corePart.parts.right_kidney.customLabel>
-  <!-- EN: mata kiri -->
   <PinnipedWithTusks.corePart.parts.Neck.parts.HeadWithEarHoles.parts.left_eye.customLabel>mata kiri</PinnipedWithTusks.corePart.parts.Neck.parts.HeadWithEarHoles.parts.left_eye.customLabel>
-  <!-- EN: mata kanan -->
   <PinnipedWithTusks.corePart.parts.Neck.parts.HeadWithEarHoles.parts.right_eye.customLabel>mata kanan</PinnipedWithTusks.corePart.parts.Neck.parts.HeadWithEarHoles.parts.right_eye.customLabel>
-  <!-- EN: gading kiri -->
   <PinnipedWithTusks.corePart.parts.Neck.parts.HeadWithEarHoles.parts.left_tusk.customLabel>gading kiri</PinnipedWithTusks.corePart.parts.Neck.parts.HeadWithEarHoles.parts.left_tusk.customLabel>
-  <!-- EN: gading kanan -->
   <PinnipedWithTusks.corePart.parts.Neck.parts.HeadWithEarHoles.parts.right_tusk.customLabel>gading kanan</PinnipedWithTusks.corePart.parts.Neck.parts.HeadWithEarHoles.parts.right_tusk.customLabel>
-  <!-- EN: kaki depan kiri -->
   <PinnipedWithTusks.corePart.parts.left_forelimb.customLabel>kaki depan kiri</PinnipedWithTusks.corePart.parts.left_forelimb.customLabel>
-  <!-- EN: sirip kiri depan -->
   <PinnipedWithTusks.corePart.parts.left_forelimb.parts.front_left_flipper.customLabel>sirip kiri depan</PinnipedWithTusks.corePart.parts.left_forelimb.parts.front_left_flipper.customLabel>
-  <!-- EN: kaki depan kanan -->
   <PinnipedWithTusks.corePart.parts.right_forelimb.customLabel>kaki depan kanan</PinnipedWithTusks.corePart.parts.right_forelimb.customLabel>
-  <!-- EN: sirip kanan depan -->
   <PinnipedWithTusks.corePart.parts.right_forelimb.parts.front_right_flipper.customLabel>sirip kanan depan</PinnipedWithTusks.corePart.parts.right_forelimb.parts.front_right_flipper.customLabel>
-  <!-- EN: tungkai belakang kiri -->
   <PinnipedWithTusks.corePart.parts.left_hindlimb.customLabel>tungkai belakang kiri</PinnipedWithTusks.corePart.parts.left_hindlimb.customLabel>
-  <!-- EN: sirip kiri belakang -->
   <PinnipedWithTusks.corePart.parts.left_hindlimb.parts.rear_left_flipper.customLabel>sirip kiri belakang</PinnipedWithTusks.corePart.parts.left_hindlimb.parts.rear_left_flipper.customLabel>
-  <!-- EN: tungkai belakang kanan -->
   <PinnipedWithTusks.corePart.parts.right_hindlimb.customLabel>tungkai belakang kanan</PinnipedWithTusks.corePart.parts.right_hindlimb.customLabel>
-  <!-- EN: sirip kanan belakang -->
   <PinnipedWithTusks.corePart.parts.right_hindlimb.parts.rear_right_flipper.customLabel>sirip kanan belakang</PinnipedWithTusks.corePart.parts.right_hindlimb.parts.rear_right_flipper.customLabel>
 </LanguageData>

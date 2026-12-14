@@ -177,7 +177,7 @@
   <Difficulty_ThreatScale_Label>Skala ancaman</Difficulty_ThreatScale_Label>
   <Difficulty_ThreatScale_Info>Atur besar ancaman seperti serangan dan infestasi, serta tingkat kesulitan misi.</Difficulty_ThreatScale_Info>
   <Difficulty_AllowBigThreats_Label>Ancaman besar</Difficulty_AllowBigThreats_Label>
-  <Difficulty_AllowBigThreats_Info>Izinkan ancaman besar seperti serangan, infestasi, kawanan pemburu manusia, kapal mekaanoid yang jatuh, dan lainnya.</Difficulty_AllowBigThreats_Info>
+  <Difficulty_AllowBigThreats_Info>Izinkan ancaman besar seperti serangan, infestasi, kawanan pemburu manusia, kapal mekanoid yang jatuh, dan lainnya.</Difficulty_AllowBigThreats_Info>
   <Difficulty_AllowViolentQuests_Label>Ancaman misi</Difficulty_AllowViolentQuests_Label>
   <Difficulty_AllowViolentQuests_Info>Izinkan misi menghadirkan ancaman dan tantangan penuh kekerasan. Jika dinonaktifkan, misi akan diubah agar tidak mengandung kekerasan.</Difficulty_AllowViolentQuests_Info>
   <Difficulty_AllowIntroThreats_Label>Ancaman pembuka</Difficulty_AllowIntroThreats_Label>
@@ -194,7 +194,7 @@
   <Difficulty_MineYieldFactor_Label>Hasil penambangan</Difficulty_MineYieldFactor_Label>
   <Difficulty_MineYieldFactor_Info>Atur jumlah bahan yang dihasilkan saat menambang.</Difficulty_MineYieldFactor_Info>
   <Difficulty_ButcherYieldFactor_Label>Hasil penyembelihan</Difficulty_ButcherYieldFactor_Label>
-  <Difficulty_ButcherYieldFactor_Info>Atur jumlah bahan yang dihasilkan saat menyembelih, termasuk daging, kulit, dan hasil penghancuran mekaanoid.</Difficulty_ButcherYieldFactor_Info>
+  <Difficulty_ButcherYieldFactor_Info>Atur jumlah bahan yang dihasilkan saat menyembelih, termasuk daging, kulit, dan hasil penghancuran mekanoid.</Difficulty_ButcherYieldFactor_Info>
   <Difficulty_ResearchSpeedFactor_Label>Kecepatan penelitian</Difficulty_ResearchSpeedFactor_Label>
   <Difficulty_ResearchSpeedFactor_Info>Atur kecepatan penelitian.</Difficulty_ResearchSpeedFactor_Info>
   <Difficulty_QuestRewardValueFactor_Label>Hadiah misi</Difficulty_QuestRewardValueFactor_Label>
@@ -368,4 +368,6 @@
   <BakingModAssetPacks>Membuat paket aset</BakingModAssetPacks>
   <BakingModAssetPacksFor>Membuat paket aset untuk {0}</BakingModAssetPacksFor>
   <ModAssetPackBakeFailed>Pembuatan paket aset untuk {0} gagal, mod tidak diunggah:</ModAssetPackBakeFailed>
+  <PreparingWorkshopUpload>Menyiapkan unggahan Workshop</PreparingWorkshopUpload>
+  <WorkshopUploadStagingFailed>Gagal menyiapkan unggahan Workshop</WorkshopUploadStagingFailed>
 </LanguageData>

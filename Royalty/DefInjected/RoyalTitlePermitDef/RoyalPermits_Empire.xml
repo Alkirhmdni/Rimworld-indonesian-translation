@@ -49,9 +49,9 @@
   <!-- EN: Call for a drop of 250 steel. -->
   <SteelDrop.description>Minta penurunan 250 baja.</SteelDrop.description>
   <!-- EN: trade with caravans -->
-  <TradeCaravan.label>berdagang dengan kafilah</TradeCaravan.label>
+  <TradeCaravan.label>berdagang dengan karavan</TradeCaravan.label>
   <!-- EN: trade with orbital traders -->
   <TradeOrbital.label>berdagang dengan pedagang orbit</TradeOrbital.label>
   <!-- EN: trade with settlements -->
-  <TradeSettlement.label>berdagang dengan pemukiman</TradeSettlement.label>
+  <TradeSettlement.label>berdagang dengan permukiman</TradeSettlement.label>
 </LanguageData>

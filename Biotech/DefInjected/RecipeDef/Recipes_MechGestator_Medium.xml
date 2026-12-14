@@ -1,45 +1,38 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <!-- EN: tumbuhkan centipede blaster -->
+  <!-- EN: gestate centipede blaster -->
   <CentipedeBlaster.label>tumbuhkan centipede blaster</CentipedeBlaster.label>
-  <!-- EN: Tumbuhkan mek centipede bersenjata blaster daya berat. -->
+  <!-- EN: Gestate a centipede mechanoid armed with a heavy charge blaster. -->
   <CentipedeBlaster.description>Tumbuhkan mek centipede bersenjata blaster daya berat.</CentipedeBlaster.description>
-  <!-- EN: Menumbuhkan mek. -->
   <CentipedeBlaster.jobString>Menumbuhkan mek.</CentipedeBlaster.jobString>
-  <!-- EN: tumbuhkan lancer -->
+  <!-- EN: gestate lancer -->
   <Lancer.label>tumbuhkan lancer</Lancer.label>
-  <!-- EN: Tumbuhkan mekanoid lancer. -->
+  <!-- EN: Gestate a lancer mechanoid. -->
   <Lancer.description>Tumbuhkan mekanoid lancer.</Lancer.description>
-  <!-- EN: Menumbuhkan mek. -->
   <Lancer.jobString>Menumbuhkan mek.</Lancer.jobString>
-  <!-- EN: tumbuhkan legioner -->
+  <!-- EN: gestate legionary -->
   <Legionary.label>tumbuhkan legioner</Legionary.label>
-  <!-- EN: Tumbuhkan mekanoid legioner. -->
+  <!-- EN: Gestate a legionary mechanoid. -->
   <Legionary.description>Tumbuhkan mekanoid legioner.</Legionary.description>
-  <!-- EN: Menumbuhkan mek. -->
   <Legionary.jobString>Menumbuhkan mek.</Legionary.jobString>
-  <!-- EN: tumbuhkan pikeman -->
+  <!-- EN: gestate pikeman -->
   <Pikeman.label>tumbuhkan pikeman</Pikeman.label>
-  <!-- EN: Tumbuhkan mekanoid pikeman. -->
+  <!-- EN: Gestate a pikeman mechanoid. -->
   <Pikeman.description>Tumbuhkan mekanoid pikeman.</Pikeman.description>
-  <!-- EN: Menumbuhkan mek. -->
   <Pikeman.jobString>Menumbuhkan mek.</Pikeman.jobString>
-  <!-- EN: tumbuhkan pembakar -->
+  <!-- EN: gestate scorcher -->
   <Scorcher.label>tumbuhkan pembakar</Scorcher.label>
-  <!-- EN: Tumbuhkan mekanoid pembakar. -->
+  <!-- EN: Gestate a scorcher mechanoid. -->
   <Scorcher.description>Tumbuhkan mekanoid pembakar.</Scorcher.description>
-  <!-- EN: Menumbuhkan mek. -->
   <Scorcher.jobString>Menumbuhkan mek.</Scorcher.jobString>
-  <!-- EN: tumbuhkan scyther -->
+  <!-- EN: gestate scyther -->
   <Scyther.label>tumbuhkan scyther</Scyther.label>
-  <!-- EN: Tumbuhkan mekanoid scyther. -->
+  <!-- EN: Gestate a scyther mechanoid. -->
   <Scyther.description>Tumbuhkan mekanoid scyther.</Scyther.description>
-  <!-- EN: Menumbuhkan mek. -->
   <Scyther.jobString>Menumbuhkan mek.</Scyther.jobString>
-  <!-- EN: tumbuhkan tesseron -->
+  <!-- EN: gestate tesseron -->
   <Tesseron.label>tumbuhkan tesseron</Tesseron.label>
-  <!-- EN: Tumbuhkan mekanoid tesseron. -->
+  <!-- EN: Gestate a tesseron mechanoid. -->
   <Tesseron.description>Tumbuhkan mekanoid tesseron.</Tesseron.description>
-  <!-- EN: Menumbuhkan mek. -->
   <Tesseron.jobString>Menumbuhkan mek.</Tesseron.jobString>
 </LanguageData>

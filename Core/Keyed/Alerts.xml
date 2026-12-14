@@ -107,9 +107,9 @@
   <DisallowedBuildingInsideMonument>Monumen akan dihancurkan</DisallowedBuildingInsideMonument>
   <DisallowedBuildingInsideMonumentDesc>Kamu membangun bangunan terlarang di dalam salah satu monumenmu. Monumen itu akan dianggap hancur dalam {0}.</DisallowedBuildingInsideMonumentDesc>
   <ActivatorCountdown>Pengaktif hitung mundur {0}</ActivatorCountdown>
-  <ActivatorCountdownDesc>Sebuah pengaktif hitung mundur sedang menghitung mundur untuk membangunkan mekaanoid di dekatnya.</ActivatorCountdownDesc>
+  <ActivatorCountdownDesc>Sebuah pengaktif hitung mundur sedang menghitung mundur untuk membangunkan mekanoid di dekatnya.</ActivatorCountdownDesc>
   <ActivatorCountdownMultiple>{0} pengaktif hitung mundur</ActivatorCountdownMultiple>
-  <ActivatorCountdownDescMultiple>Ada {0} pengaktif hitung mundur yang sedang menghitung mundur untuk membangunkan mekaanoid di dekatnya.</ActivatorCountdownDescMultiple>
+  <ActivatorCountdownDescMultiple>Ada {0} pengaktif hitung mundur yang sedang menghitung mundur untuk membangunkan mekanoid di dekatnya.</ActivatorCountdownDescMultiple>
   <QuestExpiresSoon>Misi kedaluwarsa dalam {0}</QuestExpiresSoon>
   <QuestExpiresSoonDesc>Misi “{0}” akan kedaluwarsa dalam {1}.</QuestExpiresSoonDesc>
   <AlertAnimalFilth>Kotoran hewan</AlertAnimalFilth>

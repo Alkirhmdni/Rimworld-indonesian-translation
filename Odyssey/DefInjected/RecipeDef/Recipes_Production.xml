@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <!-- EN: membuat balok graser -->
+  <!-- EN: make beam graser -->
   <Make_BeamGraser.label>membuat balok graser</Make_BeamGraser.label>
-  <!-- EN: Buatlah beam graser. -->
+  <!-- EN: Make a beam graser. -->
   <Make_BeamGraser.description>Buatlah beam graser.</Make_BeamGraser.description>
-  <!-- EN: membuat beam graser -->
+  <!-- EN: Making beam graser. -->
   <Make_BeamGraser.jobString>membuat beam graser</Make_BeamGraser.jobString>
 </LanguageData>

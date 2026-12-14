@@ -3,10 +3,10 @@
   <GameplayTips.DismissLetters>kamu dapat mengabaikan surat dan pesan dengan mengklik kanannya.</GameplayTips.DismissLetters>
   <GameplayTips.QueueOrders>kamu dapat menahan tombol shift untuk mengantri pesanan pada koloni kamu.</GameplayTips.QueueOrders>
   <GameplayTips.ReorderColonistbar>kamu dapat mengklik kanan dan menyeret untuk menyusun ulang koloni di bilah koloni.</GameplayTips.ReorderColonistbar>
-  <GameplayTips.SelectPrevNextColonist>kamu dapat memilih penjajah sebelumnya atau berikutnya dengan , dan . kunci.</GameplayTips.SelectPrevNextColonist>
+  <GameplayTips.SelectPrevNextColonist>kamu dapat memilih kolonis sebelumnya atau berikutnya dengan , dan . kunci.</GameplayTips.SelectPrevNextColonist>
   <GameplayTips.SettingPainting>Banyak menu yang memungkinkan kamu mengklik dan menyeret pengaturan untuk 'melukiskannya' pada banyak entri. Ini bahkan berlaku untuk hal-hal seperti pakaian atau pembatasan makanan.</GameplayTips.SettingPainting>
   <GameplayTips.ManualPriorities>Dalam mode prioritas manual tab kerja, 1 adalah prioritas pertama, sedangkan 4 adalah prioritas terakhir.</GameplayTips.ManualPriorities>
-  <GameplayTips.ColonistMood>Suasana hati masing-masing penjajah ditampilkan di latar belakang ikon mereka di bilah penjajah di bagian atas layar.</GameplayTips.ColonistMood>
+  <GameplayTips.ColonistMood>Suasana hati masing-masing kolonis ditampilkan di latar belakang ikon mereka di bilah kolonis di bagian atas layar.</GameplayTips.ColonistMood>
   <GameplayTips.WorkTabChangeAllColonists>Mengklik shift nama jenis pekerjaan di tab Pekerjaan akan mengubah pengaturan untuk semua kolonis sekaligus.</GameplayTips.WorkTabChangeAllColonists>
   <GameplayTips.WorkTabDecreasePriority>Mengklik kanan nomor di tab Pekerjaan menggunakan prioritas manual akan mengurangi prioritas, bukan menambahnya.</GameplayTips.WorkTabDecreasePriority>
   <GameplayTips.CellInspector>kamu dapat menahan tombol alt untuk menampilkan informasi rinci tentang ubin tertentu.</GameplayTips.CellInspector>
@@ -35,16 +35,16 @@
   <GameplayTips.CaravanUntrainedAnimals>Jika kamu memiliki hewan yang tidak terlatih di karavan kamu, kamu dapat membaginya menjadi karavan terpisah sebelum menyerang musuh, agar mereka tidak ikut berperang.</GameplayTips.CaravanUntrainedAnimals>
   <GameplayTips.CaravanDontForgetMedicine>Jangan lupa untuk mengemas obat di karavan kamu.</GameplayTips.CaravanDontForgetMedicine>
   <GameplayTips.StoryGenerator>RimWorld adalah pembuat cerita, bukan tes keterampilan. Sebuah koloni yang hancur adalah sebuah tragedi yang dramatis, bukan sebuah kegagalan.</GameplayTips.StoryGenerator>
-  <GameplayTips.BadAllies>Beberapa penjajah lebih buruk daripada tidak berguna. Sekutu yang buruk adalah bagian dari tantangan ini.</GameplayTips.BadAllies>
+  <GameplayTips.BadAllies>Beberapa kolonis lebih buruk daripada tidak berguna. Sekutu yang buruk adalah bagian dari tantangan ini.</GameplayTips.BadAllies>
   <GameplayTips.MakeCaravanRunBeforeDefeat>Jika kamu tidak dapat bertahan melawan ancaman, buatlah karavan dan lari. kamu mungkin kehilangan rumah, tapi cerita kamu bisa terus berlanjut.</GameplayTips.MakeCaravanRunBeforeDefeat>
   <GameplayTips.FixedWealthMode>Ketika kamu memiliki lebih banyak kekayaan, musuh yang lebih kuat akan menyerang. Jika kamu ingin tantangannya berkembang seiring waktu, pilih 'Mode kemajuan yang tidak bergantung pada kekayaan' di pengaturan pendongeng.</GameplayTips.FixedWealthMode>
-  <GameplayTips.StoneDoors>Hindari menggunakan batu untuk pintu. Mereka terbuka sangat lambat, sehingga membuang-buang waktu penjajah kamu.</GameplayTips.StoneDoors>
+  <GameplayTips.StoneDoors>Hindari menggunakan batu untuk pintu. Mereka terbuka sangat lambat, sehingga membuang-buang waktu kolonis kamu.</GameplayTips.StoneDoors>
   <GameplayTips.ChairsWorkbench>Letakkan kursi di depan meja kerja agar pekerja dapat duduk dengan nyaman saat bekerja.</GameplayTips.ChairsWorkbench>
   <GameplayTips.MechanicalBreakdown>Struktur mekanis rusak dan memerlukan komponen pengganti. Jangan membangun sesuatu yang tidak kamu perlukan.</GameplayTips.MechanicalBreakdown>
   <GameplayTips.CarefulConstructionOnBridges>Berhati-hatilah dengan apa yang kamu bangun di jembatan. Jembatan mudah runtuh akibat ledakan, dan bangunan kamu akan ikut terbawa ledakan.</GameplayTips.CarefulConstructionOnBridges>
   <GameplayTips.CleanRooms>Ruangan yang bersih meningkatkan kecepatan penelitian, meningkatkan hasil medis, dan mengurangi keracunan makanan. Ubin yang steril membuat ruangan ekstra bersih.</GameplayTips.CleanRooms>
   <GameplayTips.ColonyOneStructure>Membangun seluruh koloni kamu dalam satu bangunan akan menghemat sumber daya, tetapi juga mempersulit pemadaman kebakaran.</GameplayTips.ColonyOneStructure>
-  <GameplayTips.TerrainMovementSpeed>Medan mempengaruhi kecepatan pergerakan. Bangun lantai untuk membantu penjajah kamu bergerak lebih cepat.</GameplayTips.TerrainMovementSpeed>
+  <GameplayTips.TerrainMovementSpeed>Medan mempengaruhi kecepatan pergerakan. Bangun lantai untuk membantu kolonis kamu bergerak lebih cepat.</GameplayTips.TerrainMovementSpeed>
   <GameplayTips.TerrainCleanliness>Medan yang berbeda memiliki tingkat kebersihan yang berbeda pula. Ubin pada dasarnya bersih; kotoran pada dasarnya kotor.</GameplayTips.TerrainCleanliness>
   <GameplayTips.TerrainCleanSpeed>Beberapa jenis lantai lebih cepat dibersihkan dibandingkan jenis lantai lainnya. Membersihkan karpet membutuhkan waktu lebih lama dibandingkan ubin logam.</GameplayTips.TerrainCleanSpeed>
   <GameplayTips.PrisonersAsGifts>kamu bisa memberikan tahanan sebagai hadiah. Mengembalikan tahanan ke faksi mereka sendiri akan sangat dihargai.</GameplayTips.PrisonersAsGifts>
@@ -52,7 +52,7 @@
   <GameplayTips.TransportPodsSendGift>kamu dapat menggunakan transport pod untuk mengirim hadiah langsung ke markas faksi lain - bahkan musuh kamu. Hal ini meningkatkan hubungan faksi.</GameplayTips.TransportPodsSendGift>
   <GameplayTips.KeepingPrisonersTogether>Menyatukan tahanan akan menghemat ruang. Namun, para tahanan yang ditahan bersama akan mencoba melarikan diri bersama-sama.</GameplayTips.KeepingPrisonersTogether>
   <GameplayTips.EnemyFactionBaseDefenses>Basis faksi musuh dipertahankan dengan sangat baik. kamu tidak perlu menyerang mereka - namun bersiaplah dengan baik jika kamu memilih untuk mencoba.</GameplayTips.EnemyFactionBaseDefenses>
-  <GameplayTips.AnimalNuzzle>Hewan jinak yang lucu akan membuat penjajah kamu terpesona dan meningkatkan suasana hati mereka.</GameplayTips.AnimalNuzzle>
+  <GameplayTips.AnimalNuzzle>Hewan jinak yang lucu akan membuat kolonis kamu terpesona dan meningkatkan suasana hati mereka.</GameplayTips.AnimalNuzzle>
   <GameplayTips.AnimalHerbivorousGrassArea>Tempatkan hewan herbivora kamu di area yang banyak rumputnya. Mereka akan memakan rumput dan membuat kamu tidak perlu memberi makan mereka.</GameplayTips.AnimalHerbivorousGrassArea>
   <GameplayTips.RemoveLimbInfection>Jika seseorang mengalami infeksi serius pada salah satu anggota tubuhnya, kamu dapat mencabut anggota tubuh tersebut untuk menyelamatkan nyawanya.</GameplayTips.RemoveLimbInfection>
   <GameplayTips.SloshingWater>Menumpahkan air membuat orang tidak bahagia. Bangun jembatan bila kamu bisa.</GameplayTips.SloshingWater>
@@ -80,14 +80,14 @@
   <GameplayTips.StoreBooksInBookcases>Simpan buku di rak buku. Hal ini meningkatkan keindahan ruangan, mempercepat bangku penelitian di dekatnya, dan meningkatkan XP serta rekreasi yang diperoleh dari membaca.</GameplayTips.StoreBooksInBookcases>
   <GameplayTips.TakeToShelves>Ingin barang yang baru dibuat dibawa ke rak tertentu? Setelah rak diberi nama atau dihubungkan dengan rak lainnya, rak tersebut akan muncul sebagai tujuan pengangkutan di jendela “Detail...” tagihan.</GameplayTips.TakeToShelves>
   <GameplayTips.ChangeUnits>kamu dapat mengubah ke jam 12 jam, atau mengubah suhu Celcius ke Fahrenheit, di menu opsi.</GameplayTips.ChangeUnits>
-  <GameplayTips.TargetColonistBar>Saat menargetkan penjajah dengan kemampuan atau item, kamu juga dapat menargetkan potret mereka di bilah penjajah atas.</GameplayTips.TargetColonistBar>
+  <GameplayTips.TargetColonistBar>Saat menargetkan kolonis dengan kemampuan atau item, kamu juga dapat menargetkan potret mereka di bilah kolonis atas.</GameplayTips.TargetColonistBar>
   <GameplayTips.WorkTableRoomRole>Beberapa bangunan akan lebih efisien jika berada di ruangan khusus. Meja kerja di ruangannya sendiri dijadikan bengkel. Bangku penelitian di ruangan sendiri dijadikan laboratorium.</GameplayTips.WorkTableRoomRole>
   <GameplayTips.RenamingBills>kamu dapat mengganti nama tagihan di dialog detail tagihan.</GameplayTips.RenamingBills>
-  <GameplayTips.FriendlyFire>Friendly fire tidak bisa terjadi jika penembak berada dekat dengan sekutunya. kamu dapat dengan aman menempatkan penjajah jarak dekat di depan penjajah yang memegang senjata.</GameplayTips.FriendlyFire>
+  <GameplayTips.FriendlyFire>Friendly fire tidak bisa terjadi jika penembak berada dekat dengan sekutunya. kamu dapat dengan aman menempatkan kolonis jarak dekat di depan kolonis yang memegang senjata.</GameplayTips.FriendlyFire>
   <GameplayTips.RightClickGizmos>Klik kanan pada tombol tertentu di menu pesanan untuk opsi tambahan. Misalnya, kamu dapat melarang semua item di peta atau membatalkan semua tugas berburu.</GameplayTips.RightClickGizmos>
   <GameplayTips.FastScroll>Tahan tombol shift sambil menggulir peta untuk menggulir lebih cepat.</GameplayTips.FastScroll>
   <GameplayTips.Shelves>Rak bukan hanya untuk pertunjukan. Mereka meningkatkan kapasitas penyimpanan kamu dengan menyimpan beberapa item di tempat yang sama.</GameplayTips.Shelves>
   <GameplayTips.MechanoidPsychicSensitivity>Mechanoids memiliki kepekaan psikis. Gunakan tombak psikis untuk mengubah pertarungan.</GameplayTips.MechanoidPsychicSensitivity>
-  <GameplayTips.InsectMeat>Kebanyakan penjajah benci makan daging serangga. Ubah menjadi bahan bakar kimia menggunakan kilang biofuel.</GameplayTips.InsectMeat>
+  <GameplayTips.InsectMeat>Kebanyakan kolonis benci makan daging serangga. Ubah menjadi bahan bakar kimia menggunakan kilang biofuel.</GameplayTips.InsectMeat>
   <GameplayTips.MapSearch>Menekan Z akan memungkinkan kamu mencari item, makhluk, bangunan, dan lainnya di peta. kamu juga dapat mencari di peta dunia.</GameplayTips.MapSearch>
 </LanguageData>

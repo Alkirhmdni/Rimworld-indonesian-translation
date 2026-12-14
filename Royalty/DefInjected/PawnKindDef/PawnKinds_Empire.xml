@@ -22,7 +22,6 @@
   <Empire_Fighter_Trooper.label>prajurit</Empire_Fighter_Trooper.label>
   <!-- EN: acolyte -->
   <Empire_Royal_Acolyte.label>acolit</Empire_Royal_Acolyte.label>
-  <!-- EN: baron -->
   <Empire_Royal_Baron.label>baron</Empire_Royal_Baron.label>
   <!-- EN: baroness -->
   <Empire_Royal_Baron.labelFemale>istri baron</Empire_Royal_Baron.labelFemale>
@@ -40,7 +39,6 @@
   <Empire_Royal_Knight.labelFemale>wanita</Empire_Royal_Knight.labelFemale>
   <!-- EN: noble -->
   <Empire_Royal_NobleWimp.label>bangsawan</Empire_Royal_NobleWimp.label>
-  <!-- EN: praetor -->
   <Empire_Royal_Praetor.label>praetor</Empire_Royal_Praetor.label>
   <!-- EN: stellarch -->
   <Empire_Royal_Stellarch.label>bintang</Empire_Royal_Stellarch.label>

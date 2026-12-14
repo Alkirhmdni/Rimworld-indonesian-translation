@@ -89,11 +89,9 @@
   <!-- EN: {0_nameIndef} issues decree -->
   <LetterLabelRandomDecree>{0_nameIndef} mengeluarkan dekrit</LetterLabelRandomDecree>
   <!-- EN: {0_nameIndef}, in an attempt to release {0_possessive} stress, has issued a wild royal decree and is now demanding that it be carried out.\n    \nIf it isn't carried out in good time, {0_nameIndef} will become very unhappy. -->
-  <LetterDecreeMentalBreak>{0_nameIndef}, dalam upaya melepaskan stres {0_possessive}, telah mengeluarkan dekrit kerajaan liar dan kini menuntut agar dekrit itu dilaksanakan.
-    \nJika tidak dilaksanakan dalam waktu yang tepat, {0_nameIndef} akan menjadi sangat tidak bahagia.</LetterDecreeMentalBreak>
+  <LetterDecreeMentalBreak>{0_nameIndef}, dalam upaya melepaskan stres {0_possessive}, telah mengeluarkan dekrit kerajaan liar dan kini menuntut agar dekrit itu dilaksanakan.\n    \nJika tidak dilaksanakan dalam waktu yang tepat, {0_nameIndef} akan menjadi sangat tidak bahagia.</LetterDecreeMentalBreak>
   <!-- EN: {0_nameIndef}, in order to affirm {0_possessive} title of {0_bestRoyalTitleIndef}, has issued a decree and is now demanding that it be carried out.\n    \nIf it isn't carried out in good time, {0_nameIndef} will become very unhappy. -->
-  <LetterRandomDecree>{0_nameIndef}, untuk menegaskan gelar {0_bestRoyalTitleIndef} {0_possessive}, telah mengeluarkan dekrit dan kini menuntut agar dekrit itu dilaksanakan.
-    \nJika tidak dilaksanakan dalam waktu yang tepat, {0_nameIndef} akan menjadi sangat tidak bahagia.</LetterRandomDecree>
+  <LetterRandomDecree>{0_nameIndef}, untuk menegaskan gelar {0_bestRoyalTitleIndef} {0_possessive}, telah mengeluarkan dekrit dan kini menuntut agar dekrit itu dilaksanakan.\n    \nJika tidak dilaksanakan dalam waktu yang tepat, {0_nameIndef} akan menjadi sangat tidak bahagia.</LetterRandomDecree>
   <!-- EN: The decree is titled "{0}". -->
   <LetterDecree_Quest>Dekrit berjudul "{0}".</LetterDecree_Quest>
   <!-- EN: {PAWN_nameDef} was lent to {FACTION}. They will return the body of {PAWN_nameDef} shortly. -->

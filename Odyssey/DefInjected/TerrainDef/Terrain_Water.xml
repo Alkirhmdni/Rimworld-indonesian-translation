@@ -1,31 +1,24 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <!-- EN: air panas -->
+  <!-- EN: hot spring water -->
   <HotSpring.label>air panas</HotSpring.label>
-  <!-- EN: air -->
   <HotSpring.tools.water.label>air</HotSpring.tools.water.label>
-  <!-- EN: perairan dalam yang beracun -->
+  <!-- EN: toxic deep water -->
   <ToxicWaterDeep.label>perairan dalam yang beracun</ToxicWaterDeep.label>
-  <!-- EN: air -->
   <ToxicWaterDeep.tools.water.label>air</ToxicWaterDeep.tools.water.label>
-  <!-- EN: air mengalir setinggi dada yang beracun -->
+  <!-- EN: toxic chest-deep moving water -->
   <ToxicWaterMovingChestDeep.label>air mengalir setinggi dada yang beracun</ToxicWaterMovingChestDeep.label>
-  <!-- EN: air -->
   <ToxicWaterMovingChestDeep.tools.water.label>air</ToxicWaterMovingChestDeep.tools.water.label>
-  <!-- EN: air bergerak dangkal yang beracun -->
+  <!-- EN: toxic shallow moving water -->
   <ToxicWaterMovingShallow.label>air bergerak dangkal yang beracun</ToxicWaterMovingShallow.label>
-  <!-- EN: air -->
   <ToxicWaterMovingShallow.tools.water.label>air</ToxicWaterMovingShallow.tools.water.label>
-  <!-- EN: air laut dalam yang beracun -->
+  <!-- EN: toxic deep ocean water -->
   <ToxicWaterOceanDeep.label>air laut dalam yang beracun</ToxicWaterOceanDeep.label>
-  <!-- EN: air -->
   <ToxicWaterOceanDeep.tools.water.label>air</ToxicWaterOceanDeep.tools.water.label>
-  <!-- EN: air laut dangkal yang beracun -->
+  <!-- EN: toxic shallow ocean water -->
   <ToxicWaterOceanShallow.label>air laut dangkal yang beracun</ToxicWaterOceanShallow.label>
-  <!-- EN: air -->
   <ToxicWaterOceanShallow.tools.water.label>air</ToxicWaterOceanShallow.tools.water.label>
-  <!-- EN: perairan dangkal yang beracun -->
+  <!-- EN: toxic shallow water -->
   <ToxicWaterShallow.label>perairan dangkal yang beracun</ToxicWaterShallow.label>
-  <!-- EN: air -->
   <ToxicWaterShallow.tools.water.label>air</ToxicWaterShallow.tools.water.label>
 </LanguageData>

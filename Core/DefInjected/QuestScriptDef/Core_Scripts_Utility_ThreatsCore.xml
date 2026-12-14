@@ -4,7 +4,7 @@
     <li>threatDescription-&gt;[enemyFaction_pawnsPlural] dari [enemyFaction_name] akan menyerang kamu. Kelompok mereka terdiri dari:\n\n[raidPawnKinds]\n\n[raidArrivalModeInfo]</li>
   </Util_Raid.questDescriptionRules.rulesStrings>
   <Util_MechCluster.questDescriptionRules.rulesStrings>
-    <li>threatDescription-&gt;kluster mekanoid akan mendarat di [map_definite] berisi:\n\n[allThreats]</li>
+    <li>threatDescription-&gt;klaster mekanoid akan mendarat di [map_definite] berisi:\n\n[allThreats]</li>
   </Util_MechCluster.questDescriptionRules.rulesStrings>
   <Util_RaidDelayRepeatable.questDescriptionRules.rulesStrings>
     <li>pawnKindsParagraph(raidCount==1)-&gt;Kelompok [enemyFaction_pawnsPlural] terdiri dari: \n\n[raid0/raidPawnKinds]\n\n[raid0/raidArrivalModeInfo]</li>

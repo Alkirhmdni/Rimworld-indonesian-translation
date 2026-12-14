@@ -242,7 +242,7 @@
   <ViewHyperlink>Lihat: {0}</ViewHyperlink>
   <DetonationCountdown>Meledak dalam {0} hari</DetonationCountdown>
   <ExplosionOnDamageWarning>Akan terjadi ledakan besar jika rusak.</ExplosionOnDamageWarning>
-  <MechCluster>Kelompok mekanoid</MechCluster>
+  <MechCluster>Klaster mekanoid</MechCluster>
   <SpawningNextPawnIn>Memunculkan dalam {0}</SpawningNextPawnIn>
   <MechAssemblyCompleteIn>Gestasi {0} selesai dalam {1}.</MechAssemblyCompleteIn>
   <MechAssemblyNextType>Akan menjalani gestasi</MechAssemblyNextType>

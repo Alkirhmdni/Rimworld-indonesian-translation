@@ -1,15 +1,13 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <!-- EN: tumbuhkan senturion -->
+  <!-- EN: gestate centurion -->
   <Centurion.label>tumbuhkan senturion</Centurion.label>
-  <!-- EN: Tumbuhkan mekanoid senturion. -->
+  <!-- EN: Gestate a centurion mechanoid. -->
   <Centurion.description>Tumbuhkan mekanoid senturion.</Centurion.description>
-  <!-- EN: Menumbuhkan mek. -->
   <Centurion.jobString>Menumbuhkan mek.</Centurion.jobString>
-  <!-- EN: tumbuhkan ratu perang -->
+  <!-- EN: gestate war queen -->
   <Warqueen.label>tumbuhkan ratu perang</Warqueen.label>
-  <!-- EN: Tumbuhkan mekanoid ratu perang. -->
+  <!-- EN: Gestate a war queen mechanoid. -->
   <Warqueen.description>Tumbuhkan mekanoid ratu perang.</Warqueen.description>
-  <!-- EN: Menumbuhkan mek. -->
   <Warqueen.jobString>Menumbuhkan mek.</Warqueen.jobString>
 </LanguageData>

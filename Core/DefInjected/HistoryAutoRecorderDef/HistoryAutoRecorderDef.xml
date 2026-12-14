@@ -12,7 +12,7 @@
   <FreeColonists.valueFormat>{0}</FreeColonists.valueFormat>
   <Prisoners.label>tahanan</Prisoners.label>
   <Prisoners.valueFormat>{0}</Prisoners.valueFormat>
-  <ColonistMood.label>mood</ColonistMood.label>
+  <ColonistMood.label>suasana hati</ColonistMood.label>
   <ColonistMood.valueFormat>{0}%</ColonistMood.valueFormat>
   <Adaptation.label>pulih</Adaptation.label>
   <Adaptation.valueFormat>{0} hari</Adaptation.valueFormat>

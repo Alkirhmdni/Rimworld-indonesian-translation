@@ -33,7 +33,7 @@
   <!-- EN: {FACTION_name} has dropped resources nearby. -->
   <MessagePermitTransportDrop>{FACTION_name} telah menjatuhkan sumber daya di dekat sini.</MessagePermitTransportDrop>
   <!-- EN: {FACTION_name} has sent resources to {PAWN_nameDef}'s caravan. -->
-  <MessagePermitTransportDropCaravan>{FACTION_name} telah mengirim sumber daya ke kafilah {PAWN_nameDef}.</MessagePermitTransportDropCaravan>
+  <MessagePermitTransportDropCaravan>{FACTION_name} telah mengirim sumber daya ke karavan {PAWN_nameDef}.</MessagePermitTransportDropCaravan>
   <!-- EN: No orbiting mechanoids found. -->
   <MessageNoFactionForVerbMechCluster>Tidak ditemukan mekanoid yang mengorbit.</MessageNoFactionForVerbMechCluster>
 </LanguageData>

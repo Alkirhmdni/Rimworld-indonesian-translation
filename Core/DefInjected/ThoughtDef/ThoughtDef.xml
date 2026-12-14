@@ -194,7 +194,7 @@
   <AteHumanlikeMeatDirectCannibal.stages.0.label>kanibalisme mentah</AteHumanlikeMeatDirectCannibal.stages.0.label>
   <AteHumanlikeMeatAsIngredient.stages.0.description>Saya makan hidangan yang terbuat dari daging manusia lain. Ini adalah hal yang mengerikan.</AteHumanlikeMeatAsIngredient.stages.0.description>
   <AteHumanlikeMeatAsIngredient.stages.0.label>kanibalisme masak</AteHumanlikeMeatAsIngredient.stages.0.label>
-  <AteHumanlikeMeatAsIngredientCannibal.stages.0.description>Saya makan hidangan yang terbuat dari daging manusia lain. Sangat menyenangkan. Kalau saja saya punya beberapa kacang buncis dan</AteHumanlikeMeatAsIngredientCannibal.stages.0.description>
+  <AteHumanlikeMeatAsIngredientCannibal.stages.0.description>Saya makan hidangan yang terbuat dari daging manusia lain. Sangat menyenangkan. Kalau saja saya punya beberapa kacang fava dan chianti yang nikmat.</AteHumanlikeMeatAsIngredientCannibal.stages.0.description>
   <AteHumanlikeMeatAsIngredientCannibal.stages.0.label>kanibalisme masak</AteHumanlikeMeatAsIngredientCannibal.stages.0.label>
   <AteInsectMeatDirect.stages.0.description>Saya makan daging sericoklat yang lama dan lendir. Ini mungkin hal yang paling menjerap yang pernah saya rasakan.</AteInsectMeatDirect.stages.0.description>
   <AteInsectMeatDirect.stages.0.label>makan daging serangga</AteInsectMeatDirect.stages.0.label>
@@ -318,7 +318,7 @@
   <SleptOutside.stages.0.label>tidur di luar</SleptOutside.stages.0.label>
   <SoakingWet.stages.0.description>Aku basah kuyup.</SoakingWet.stages.0.description>
   <SoakingWet.stages.0.label>basah kuyup</SoakingWet.stages.0.label>
-  <TravelAnticipation.stages.0.description>Aku sudah lama menyiapkan kafilah ini. Aku menantikan perjalanan yang akan datang.</TravelAnticipation.stages.0.description>
+  <TravelAnticipation.stages.0.description>Aku sudah lama menyiapkan karavan ini. Aku menantikan perjalanan yang akan datang.</TravelAnticipation.stages.0.description>
   <TravelAnticipation.stages.0.label>ingin bepergian</TravelAnticipation.stages.0.label>
   <TravelAnticipation.stages.1.description>Begitu banyak pemikiran dan persiapan tercurah untuk petualangan ini. Aku tidak sabar untuk berangkat!</TravelAnticipation.stages.1.description>
   <TravelAnticipation.stages.1.label>bersemangat bepergian</TravelAnticipation.stages.1.label>

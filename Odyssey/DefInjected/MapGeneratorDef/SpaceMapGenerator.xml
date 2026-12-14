@@ -1,15 +1,14 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <!-- EN: dasar asteroid -->
+  <!-- EN: basic asteroid -->
   <AsteroidBasic.label>dasar asteroid</AsteroidBasic.label>
-  <!-- EN: simpanan item orbital -->
+  <!-- EN: orbital item stash -->
   <OrbitalItemStash.label>simpanan item orbital</OrbitalItemStash.label>
-  <!-- EN: relai orbital -->
+  <!-- EN: orbital relay -->
   <OrbitalRelay.label>relai orbital</OrbitalRelay.label>
-  <!-- EN: platform penyelesaian -->
+  <!-- EN: settlement platform -->
   <SettlementPlatform.label>platform penyelesaian</SettlementPlatform.label>
-  <!-- EN: ruang angkasa -->
+  <!-- EN: space -->
   <Space.label>ruang angkasa</Space.label>
-  <!-- EN: ruang angkasa -->
   <SpacePocket.label>ruang angkasa</SpacePocket.label>
 </LanguageData>

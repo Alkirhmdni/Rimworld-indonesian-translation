@@ -49,7 +49,7 @@
   <Mechanoid.leaderTitle>pemimpin</Mechanoid.leaderTitle>
   <Mechanoid.messageDefendersAttacking>{0} dari {1} menyerang {2} kamu.</Mechanoid.messageDefendersAttacking>
   <Mechanoid.pawnSingular>mekanis</Mechanoid.pawnSingular>
-  <Mechanoid.pawnsPlural>mekanik</Mechanoid.pawnsPlural>
+  <Mechanoid.pawnsPlural>mekanoid</Mechanoid.pawnsPlural>
   <Insect.fixedName>maaf Geneline</Insect.fixedName>
   <Insect.leaderTitle>pemimpin</Insect.leaderTitle>
   <Insect.messageDefendersAttacking>{0} dari {1} menyerang {2} kamu.</Insect.messageDefendersAttacking>

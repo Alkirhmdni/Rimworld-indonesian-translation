@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <!-- EN: puing-puing gravitasi -->
+  <!-- EN: gravship wreckage -->
   <GravshipWreckage.label>puing-puing gravitasi</GravshipWreckage.label>
-  <!-- EN: Lokasi jatuhnya sebuah gravitasi. -->
+  <!-- EN: The crash site of a gravship. -->
   <GravshipWreckage.description>Lokasi jatuhnya sebuah gravitasi.</GravshipWreckage.description>
-  <!-- EN: Berisi: mesin Grav -->
+  <!-- EN: Contains: Grav engine -->
   <GravshipWreckage.mainPartAllThreatsLabel>Berisi: mesin Grav</GravshipWreckage.mainPartAllThreatsLabel>
 </LanguageData>

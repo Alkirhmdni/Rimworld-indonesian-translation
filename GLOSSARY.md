@@ -3,7 +3,7 @@
 Acuan tunggal istilah untuk Core, Royalty, Biotech, dan Odyssey dalam repo ini.
 Kalau sebuah istilah belum ada di glosarium, tambahkan dulu ke tabel sebelum
 dipakai di banyak file. Entri di sini mencerminkan pemakaian nyata pada pack
-terjemahan yang terverifikasi bersih dengan TranslationReport game (14 Desember 2026).
+terjemahan yang lolos validasi statis `tools/validate.py` (14 Desember 2026).
 
 ## Gaya bahasa
 
@@ -41,12 +41,12 @@ Aturan:
 | Inggris | Indonesia | Catatan |
 |---|---|---|
 | pawn | pawn / kolonis | “pawn” sebagai istilah mekanik game; “kolonis” untuk pawn pemain |
-| colonist | kolonis | Jamak pada label faksi pemain: “penjajah” mengikuti pack utama |
+| colonist | kolonis | Prose memakai “kolonis”; label faksi pemain (`pawnsPlural`) tetap “penjajah” mengikuti pack utama |
 | mood | suasana hati | Judul UI: “Suasana hati” |
 | research | penelitian | Tab UI: “Penelitian” |
 | skill | keahlian | |
 | faction | faksi | |
-| caravan | kafilah | Perjalanan dagangnya; label tab UI memakai “Karavan” mengikuti pack utama |
+| caravan | karavan | Label tab UI dan prose memakai “karavan” |
 | colony | koloni | |
 | steel | baja | |
 | silver | perak | |
@@ -64,10 +64,12 @@ Aturan:
 | turret | turret | Kata serapan gaming; dipertahankan |
 | shield | perisai | |
 | weapon | senjata | |
-| damage | kerusakan | Pada teks deskriptif; label teknis dapat memakai “damage” mengikuti pack |
+| damage | kerusakan | Dipakai konsisten pada teks deskriptif dan label |
 | armor | armor / zirah | “armor” pada label barang, “zirah” pada deskripsi prose — keduanya dipakai pack |
 | Glitterworld | dunia gemerlap | Istilah lore; huruf kecil di tengah kalimat |
 | coreworld | dunia inti | |
+| rimworld (istilah latar) | dunia pinggiran | Bukan nama game; huruf kecil, diterjemahkan |
+| RimWorld (nama game) | RimWorld | Nama permainan; pertahankan kapitalisasinya |
 | mechanoid | mekanoid | Bukan “mekanik” atau “mekaanoid” |
 | mech cluster | klaster mekanoid | Istilah event; konsisten dengan “klaster” |
 | ancient complex | kompleks kuno | |
@@ -254,7 +256,8 @@ sesuai gaya RimWorld: `scyther`, `lancer`, `pikeman`, `cyclops`.
   nama faksi spesifik — periksa konteks pack utama dulu.
 - Istilah *vac-* Odyssey berarti **vakum**, bukan vaksin.
 - Kata benda kapal Odyssey adalah **gravship**; *gravitasi* hanya untuk konsep
-  gaya beratnya (mis. mual gravitasi, teknologi gravitasi).
+  gaya beratnya (mis. mual gravitasi, teknologi gravitasi). Tulis `gravship`
+  dengan huruf kecil, kecuali di awal kalimat.
 - Istilah medis/psikis yang sama lintas DLC (deathrest, sanguofag, mekanoid)
   wajib konsisten di semua folder.
 

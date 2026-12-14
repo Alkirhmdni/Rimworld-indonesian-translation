@@ -36,7 +36,7 @@
     <li>hidingFrom(gameCondition==WeatherController)-&gt;satelit pengontrol cuaca yang tidak berfungsi</li>
     <li>condDesc(gameCondition==WeatherController)-&gt;Jika [joiner_pronoun] bergabung dengan kamu, cuacanya akan menjadi [forcedWeather_label] untuk [gameConditionDuration_duration] hingga satelit direset.</li>
     <li>hidingFrom(gameCondition==PsychicDrone)-&gt;persona mesin pendendam yang baru-baru ini disinggung [joiner_pronoun]</li>
-    <li>condDesc(gameCondition==PsychicDrone)-&gt;Jika [joiner_pronoun] bergabung dengan kamu, pikiran mesin akan meledakkan [map_definite] dengan drone psikis tingkat [psychicDroneLevel] untuk [gameConditionDuration_duration], mengurangi mood semua [psychicDroneGender].</li>
+    <li>condDesc(gameCondition==PsychicDrone)-&gt;Jika [joiner_pronoun] bergabung dengan kamu, pikiran mesin akan meledakkan [map_definite] dengan drone psikis tingkat [psychicDroneLevel] untuk [gameConditionDuration_duration], mengurangi suasana hati semua [psychicDroneGender].</li>
     <li>hidingFrom(gameCondition==PsychicSuppression)-&gt;persona mesin bermusuhan yang baru-baru ini dibangunkan [joiner_pronoun]</li>
     <li>condDesc(gameCondition==PsychicSuppression)-&gt;Jika [joiner_pronoun] bergabung dengan kamu, persona tersebut akan menyerang [map_definite] dengan gelombang penekanan psikis untuk [gameConditionDuration_duration], mengurangi kesadaran semua [psychicSuppressorGender].</li>
     <li>introduction(childCount==1,priority=1)-&gt;Seorang anak berusia [joiner_age] tahun</li>
@@ -114,7 +114,6 @@
   </ThreatReward_Manhunters_Joiner.questNameRules.rulesStrings>
   <!-- EN: {BASELABEL}: Chasing [joiner_nameDef] -->
   <ThreatReward_Manhunters_Joiner.root.nodes.Delay.node.nodes.ManhunterPack.customLetterLabel.slateRef>{BASELABEL}: Mengejar [joiner_nameDef]</ThreatReward_Manhunters_Joiner.root.nodes.Delay.node.nodes.ManhunterPack.customLetterLabel.slateRef>
-  <!-- EN: {BASETEXT}\n\n[manhunterArrivalLetterEnd] -->
   <ThreatReward_Manhunters_Joiner.root.nodes.Delay.node.nodes.ManhunterPack.customLetterText.slateRef>{BASETEXT}\n\n[manhunterArrivalLetterEnd]</ThreatReward_Manhunters_Joiner.root.nodes.Delay.node.nodes.ManhunterPack.customLetterText.slateRef>
   <!-- EN:
     <li>questDescription->[introduction] named [joiner_nameDef] is calling from nearby. [joiner_pronoun] is begging to join you at [map_definite].[joiner_relationInfo]\n\nThere's some kind of threat following [joiner_nameDef], but [joiner_pronoun] is unwilling to say what it is or when it might follow. [joiner_pronoun] is also unwilling to tell you more about [joiner_objective]self.</li>
@@ -200,12 +199,12 @@
     <li>introduction(childCount==1,priority=1)-&gt;Seorang anak berusia [joiner_age] tahun</li>
     <li>introduction-&gt;[joiner_age] berusia setahun [joiner_title]</li>
     <li>threat(priority=1,site/Outpost_exists==True)-&gt;[site/enemyFaction_pawnsPlural] dari [site/enemyFaction_name]</li>
-    <li>threat(priority=1,site/MechCluster_exists==True)-&gt;mekanik</li>
-    <li>threat(priority=1,site/SleepingMechanoids_exists==True)-&gt;mekanik</li>
+    <li>threat(priority=1,site/MechCluster_exists==True)-&gt;mekanoid</li>
+    <li>threat(priority=1,site/SleepingMechanoids_exists==True)-&gt;mekanoid</li>
     <li>threat-&gt;musuh [joiner_possessive]</li>
     <li>joinersEnemies(priority=1,site/Outpost_exists==True)-&gt;[site/enemyFaction_name]</li>
-    <li>joinersEnemies(priority=1,site/MechCluster_exists==True)-&gt;mekanik</li>
-    <li>joinersEnemies(priority=1,site/SleepingMechanoids_exists==True)-&gt;mekanik</li>
+    <li>joinersEnemies(priority=1,site/MechCluster_exists==True)-&gt;mekanoid</li>
+    <li>joinersEnemies(priority=1,site/SleepingMechanoids_exists==True)-&gt;mekanoid</li>
     <li>joinersEnemies-&gt;musuh [joiner_possessive]</li>
   </ThreatReward_SiteThreat_Joiner.questDescriptionRules.rulesStrings>
   <!-- EN:

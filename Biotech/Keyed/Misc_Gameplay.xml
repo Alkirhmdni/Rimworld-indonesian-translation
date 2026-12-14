@@ -1,686 +1,686 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <!-- EN: Dorman mengisi daya sendiri -->
+  <!-- EN: Dormant self-charging -->
   <SelfShutdown>Dorman mengisi daya sendiri</SelfShutdown>
-  <!-- EN: Bawa ke pengisi ulang -->
+  <!-- EN: Carry to recharger -->
   <CarryToRecharger>Bawa ke pengisi ulang</CarryToRecharger>
-  <!-- EN: Harus dibawa ke pengisi ulang. -->
+  <!-- EN: Must be carried to recharger. -->
   <MustBeCarriedToRecharger>Harus dibawa ke pengisi ulang.</MustBeCarriedToRecharger>
-  <!-- EN: Bahaya -->
+  <!-- EN: Danger -->
   <Danger>Bahaya</Danger>
-  <!-- EN: Kerusakan {0} -->
+  <!-- EN: {0} damage -->
   <DamageType>Kerusakan {0}</DamageType>
-  <!-- EN: {0_labelPlural} yang tersimpan -->
+  <!-- EN: Contained {0_labelPlural} -->
   <ContainedThings>{0_labelPlural} yang tersimpan</ContainedThings>
-  <!-- EN: Waktu hingga atomisasi berikutnya -->
+  <!-- EN: Time until next atomization -->
   <DurationUntilNextAtomization>Waktu hingga atomisasi berikutnya</DurationUntilNextAtomization>
-  <!-- EN: dengan -->
+  <!-- EN: with -->
   <WithLower>dengan</WithLower>
-  <!-- EN: petak -->
+  <!-- EN: tiles -->
   <TilesLower>petak</TilesLower>
-  <!-- EN: 1 mek -->
+  <!-- EN: 1 mech -->
   <CaravanMech>1 mek</CaravanMech>
-  <!-- EN: {0} mek -->
+  <!-- EN: {0} mechs -->
   <CaravanMechsCount>{0} mek</CaravanMechsCount>
-  <!-- EN: {BOSS} dengan {APPAREL} -->
+  <!-- EN: {BOSS} with {APPAREL} -->
   <BossWithApparel>{BOSS} dengan {APPAREL}</BossWithApparel>
-  <!-- EN: Berasal dari gen -->
+  <!-- EN: Resulting from gene -->
   <ComesFromGene>Berasal dari gen</ComesFromGene>
-  <!-- EN: melepas {0}. -->
+  <!-- EN: removing {0}. -->
   <ReportRemovingMechlink>melepas {0}.</ReportRemovingMechlink>
-  <!-- EN: dari {TEACHER_labelShort} -->
+  <!-- EN: from {TEACHER_labelShort} -->
   <ReportTakingLessonFrom>dari {TEACHER_labelShort}</ReportTakingLessonFrom>
-  <!-- EN: Bersihkan polusi -->
+  <!-- EN: Pollution clear -->
   <PollutionClear>Bersihkan polusi</PollutionClear>
-  <!-- EN: Pengawas -->
+  <!-- EN: Overseer -->
   <Overseer>Pengawas</Overseer>
-  <!-- EN: Tidak ada (tidak terkendali) -->
+  <!-- EN: None (not under control) -->
   <OverseerNone>Tidak ada (tidak terkendali)</OverseerNone>
-  <!-- EN: Bisa menjadi liar kapan saja -->
+  <!-- EN: May go feral at any moment -->
   <MayGoFeral>Bisa menjadi liar kapan saja</MayGoFeral>
-  <!-- EN: Seorang mekanitor hanya dapat mengawasi mek jika bandwidth mencukupi. Setiap mek mengonsumsi jumlah bandwidth yang berbeda.\n\nDapatkan lebih banyak bandwidth dengan membangun node bandwidth dan menyetel mekanitor ke node itu, atau dengan memakai pakaian mekanitor khusus. -->
+  <!-- EN: A mechanitor can only oversee a mech if there is enough bandwidth to do so. Each mech consumes a different amount of bandwidth.\n\nGain more bandwidth by constructing band nodes and tuning the mechanitor to them, or by equipping special mechanitor apparel. -->
   <BandwidthGizmoTip>Seorang mekanitor hanya dapat mengawasi mek jika bandwidth mencukupi. Setiap mek mengonsumsi jumlah bandwidth yang berbeda.\n\nDapatkan lebih banyak bandwidth dengan membangun node bandwidth dan menyetel mekanitor ke node itu, atau dengan memakai pakaian mekanitor khusus.</BandwidthGizmoTip>
-  <!-- EN: Grup kendali -->
+  <!-- EN: Control group -->
   <ControlGroup>Grup kendali</ControlGroup>
-  <!-- EN: Mode saat ini -->
+  <!-- EN: Current mode -->
   <CurrentMechWorkMode>Mode saat ini</CurrentMechWorkMode>
-  <!-- EN: Mek yang ditugaskan -->
+  <!-- EN: Assigned mechs -->
   <AssignedMechs>Mek yang ditugaskan</AssignedMechs>
-  <!-- EN: Disetel ke -->
+  <!-- EN: Tuned to -->
   <BandNodeTunedTo>Disetel ke</BandNodeTunedTo>
-  <!-- EN: Setel ke -->
+  <!-- EN: Tune to -->
   <BandNodeTuneTo>Setel ke</BandNodeTuneTo>
-  <!-- EN: Menyetel ke -->
+  <!-- EN: Tuning to -->
   <BandNodeTuningTo>Menyetel ke</BandNodeTuningTo>
-  <!-- EN: Setel ulang -->
+  <!-- EN: Retune -->
   <BandNodeRetuneTo>Setel ulang</BandNodeRetuneTo>
-  <!-- EN: Setel node bandwidth ini ke seorang mekanitor. Penyetelan akan memakan waktu {0}. -->
+  <!-- EN: Tune this band node to a mechanitor. Tuning will take {0} to complete. -->
   <BandNodeTuningDesc>Setel node bandwidth ini ke seorang mekanitor. Penyetelan akan memakan waktu {0}.</BandNodeTuningDesc>
-  <!-- EN: Setel ulang node bandwidth ini ke mekanitor lain. Penyetelan ulang akan memakan waktu {0}. -->
+  <!-- EN: Retune this band node to another mechanitor. Retuning will take {0} to complete. -->
   <BandNodeRetuningDesc>Setel ulang node bandwidth ini ke mekanitor lain. Penyetelan ulang akan memakan waktu {0}.</BandNodeRetuningDesc>
-  <!-- EN: Melepas {0} akan mengubah bandwidth {1_labelShort} dari {2} menjadi {3}. Akibatnya, mek berikut tidak akan terkendali lagi -->
+  <!-- EN: Removing {0} will change {1_labelShort}'s bandwidth from {2} to {3}. This will mean the following mechs will no longer be under control -->
   <DropThingBandwidthApparel>Melepas {0} akan mengubah bandwidth {1_labelShort} dari {2} menjadi {3}. Akibatnya, mek berikut tidak akan terkendali lagi</DropThingBandwidthApparel>
-  <!-- EN: tidak ada mek -->
+  <!-- EN: no mechs -->
   <NoMechs>tidak ada mek</NoMechs>
-  <!-- EN: Grup -->
+  <!-- EN: Group -->
   <Group>Grup</Group>
-  <!-- EN: Grup -->
+  <!-- EN: Groups -->
   <Groups>Grup</Groups>
-  <!-- EN: Memuat sumber daya gestasi mek -->
+  <!-- EN: Loading mech gestation resources -->
   <LoadingMechGestator>Memuat sumber daya gestasi mek</LoadingMechGestator>
-  <!-- EN: Sisa waktu siklus ini -->
+  <!-- EN: Time left this cycle -->
   <GestatingInspect>Sisa waktu siklus ini</GestatingInspect>
-  <!-- EN: Memulai siklus gestasi mek -->
+  <!-- EN: Initiating mech gestation cycle -->
   <InitMechGestationCycle>Memulai siklus gestasi mek</InitMechGestationCycle>
-  <!-- EN: Memulai kelahiran mek -->
+  <!-- EN: Initiating mech birth -->
   <InitMechBirth>Memulai kelahiran mek</InitMechBirth>
-  <!-- EN: Energi mek -->
+  <!-- EN: Mech energy -->
   <MechEnergy>Energi mek</MechEnergy>
-  <!-- EN: Energi -->
+  <!-- EN: Energy -->
   <Energy>Energi</Energy>
-  <!-- EN: energi -->
+  <!-- EN: energy -->
   <EnergyLower>energi</EnergyLower>
-  <!-- EN: Penggunaan bandwidth -->
+  <!-- EN: Bandwidth usage -->
   <BandwidthUsage>Penggunaan bandwidth</BandwidthUsage>
-  <!-- EN: Bandwidth gestasi mek -->
+  <!-- EN: Mech gestation bandwidth -->
   <MechGestationBandwidthUsed>Bandwidth gestasi mek</MechGestationBandwidthUsed>
-  <!-- EN: Tidak dapat memanggil ancaman {0} -->
+  <!-- EN: Cannot summon {0} threat -->
   <CannotSummon>Tidak dapat memanggil ancaman {0}</CannotSummon>
-  <!-- EN: Ancaman {0} siap dipanggil -->
+  <!-- EN: {0} threat ready to summon -->
   <ReadyToSummonThreat>Ancaman {0} siap dipanggil</ReadyToSummonThreat>
-  <!-- EN: Panggil ancaman {0} -->
+  <!-- EN: Summon {0} threat -->
   <Summon>Panggil ancaman {0}</Summon>
-  <!-- EN: Mekanoid dinonaktifkan -->
+  <!-- EN: Mechanoids disabled -->
   <MechsDisabled>Mekanoid dinonaktifkan</MechsDisabled>
-  <!-- EN: Tidak ada {0} yang dapat dijangkau -->
+  <!-- EN: No reachable {0} -->
   <NoReachableBossgroupCaller>Tidak ada {0} yang dapat dijangkau</NoReachableBossgroupCaller>
-  <!-- EN: Tidak ada {0} yang dapat dipesan -->
+  <!-- EN: No reservable {0} -->
   <NoReservableBossgroupCaller>Tidak ada {0} yang dapat dipesan</NoReservableBossgroupCaller>
-  <!-- EN: Tidak ada {0} yang mendapat daya -->
+  <!-- EN: No powered {0} -->
   <NoPoweredBossgroupCaller>Tidak ada {0} yang mendapat daya</NoPoweredBossgroupCaller>
-  <!-- EN: sudah digunakan -->
+  <!-- EN: already used -->
   <AlreadyUsed>sudah digunakan</AlreadyUsed>
-  <!-- EN: Sedang digesta -->
+  <!-- EN: Gestating -->
   <Gestating>Sedang digesta</Gestating>
-  <!-- EN: Mengawal {TARGET_labelShort}. -->
+  <!-- EN: Escorting {TARGET_labelShort}. -->
   <Escorting>Mengawal {TARGET_labelShort}.</Escorting>
-  <!-- EN: Pekerja -->
+  <!-- EN: Worker -->
   <Worker>Pekerja</Worker>
-  <!-- EN: Menunggu -->
+  <!-- EN: Waiting for -->
   <WaitingFor>Menunggu</WaitingFor>
-  <!-- EN: Tidak terkendali -->
+  <!-- EN: Uncontrolled -->
   <Uncontrolled>Tidak terkendali</Uncontrolled>
-  <!-- EN: {0} mendekat -->
+  <!-- EN: incoming {0} -->
   <BossgroupIncoming>{0} mendekat</BossgroupIncoming>
-  <!-- EN: Hemogen adalah sumber energi biologis yang berasal dari senyawa dalam darah manusia. Manusia dasar memproduksinya secara endogen dan menggunakannya seiring waktu dalam keseimbangan internal mereka sendiri. Beberapa xenotipe manusia menggunakannya sebagai semacam bahan bakar untuk kemampuan tertentu, sementara yang lain harus mengonsumsinya agar dapat bertahan hidup. -->
+  <!-- EN: Hemogen is a biological energy source derived from compounds in human blood. Baseliner humans produce it endogenously and consume it over time in their own internal balance. Some human xenotypes use it as a kind of fuel for specific abilities, while others must consume it to survive at all. -->
   <HemogenDesc>Hemogen adalah sumber energi biologis yang berasal dari senyawa dalam darah manusia. Manusia dasar memproduksinya secara endogen dan menggunakannya seiring waktu dalam keseimbangan internal mereka sendiri. Beberapa xenotipe manusia menggunakannya sebagai semacam bahan bakar untuk kemampuan tertentu, sementara yang lain harus mengonsumsinya agar dapat bertahan hidup.</HemogenDesc>
-  <!-- EN: kapasitas deathrest -->
+  <!-- EN: deathrest capacity -->
   <DeathrestCapacity>kapasitas deathrest</DeathrestCapacity>
-  <!-- EN: Ini menentukan berapa banyak bangunan deathrest yang dapat dihubungkan seseorang saat deathrest. Setiap bangunan deathrest memberikan manfaat tertentu, jadi lebih baik dapat terhubung ke lebih banyak bangunan.\n\nKapasitas deathrest dapat ditingkatkan dengan serum kapasitas deathrest. Serum ini dapat dibeli dari pedagang. -->
+  <!-- EN: This determines how many deathrest buildings a person can connect to while deathresting. Each deathrest building confers a specific benefit, so it's better to be able to connect to more of them.\n\nDeathrest capacity can be increased using deathrest capacity serums. These serums can be purchased from traders. -->
   <DeathrestCapacityDesc>Ini menentukan berapa banyak bangunan deathrest yang dapat dihubungkan seseorang saat deathrest. Setiap bangunan deathrest memberikan manfaat tertentu, jadi lebih baik dapat terhubung ke lebih banyak bangunan.\n\nKapasitas deathrest dapat ditingkatkan dengan serum kapasitas deathrest. Serum ini dapat dibeli dari pedagang.</DeathrestCapacityDesc>
-  <!-- EN: {PAWN_nameDef} terhubung ke {CURRENT} / {MAX} (maks) bangunan deathrest. -->
+  <!-- EN: {PAWN_nameDef} is connected to {CURRENT} / {MAX} (max) deathrest buildings. -->
   <PawnIsConnectedToBuildings>{PAWN_nameDef} terhubung ke {CURRENT} / {MAX} (maks) bangunan deathrest.</PawnIsConnectedToBuildings>
-  <!-- EN: bangunkan sekarang -->
+  <!-- EN: wake now -->
   <Wake>bangunkan sekarang</Wake>
-  <!-- EN: Bangun dari deathrest.\n\n{PAWN_nameDef} telah deathrest selama {DURATION}. -->
+  <!-- EN: Wake up from deathrest.\n\n{PAWN_nameDef} has been in deathrest for {DURATION}. -->
   <WakeDesc>Bangun dari deathrest.\n\n{PAWN_nameDef} telah deathrest selama {DURATION}.</WakeDesc>
-  <!-- EN: {PAWN_nameDef} perlu deathrest setidaknya selama {TOTAL}. Membangunkan {PAWN_objective} terlalu awal akan membuat {PAWN_objective} sakit, dan {PAWN_pronoun} tidak akan mendapat manfaat dari bangunan deathrest mana pun. -->
+  <!-- EN: {PAWN_nameDef} needs to deathrest for at least {TOTAL}. Waking {PAWN_objective} early will make {PAWN_objective} ill, and {PAWN_pronoun} will not benefit from any deathrest buildings. -->
   <WakeExtraDesc_Exhaustion>{PAWN_nameDef} perlu deathrest setidaknya selama {TOTAL}. Membangunkan {PAWN_objective} terlalu awal akan membuat {PAWN_objective} sakit, dan {PAWN_pronoun} tidak akan mendapat manfaat dari bangunan deathrest mana pun.</WakeExtraDesc_Exhaustion>
-  <!-- EN: {PAWN_nameDef} sekarang dapat bangun dengan aman. -->
+  <!-- EN: {PAWN_nameDef} can now wake safely. -->
   <WakeExtraDesc_Safe>{PAWN_nameDef} sekarang dapat bangun dengan aman.</WakeExtraDesc_Safe>
-  <!-- EN: Tidak dapat membangunkan. Butuh setidaknya {0} hemogen. -->
+  <!-- EN: Cannot wake. Need at least {0} hemogen. -->
   <CannotWakeNotEnoughHemogen>Tidak dapat membangunkan. Butuh setidaknya {0} hemogen.</CannotWakeNotEnoughHemogen>
-  <!-- EN: Bangun otomatis -->
+  <!-- EN: Auto-wake -->
   <AutoWake>Bangun otomatis</AutoWake>
-  <!-- EN: Jika aktif, {PAWN_nameDef} akan otomatis bangun setelah deathrest {PAWN_possessive} selesai.\n\nJika nonaktif, {PAWN_pronoun} akan terus deathrest sampai kamu membangunkan {PAWN_objective} secara manual. -->
+  <!-- EN: When on, {PAWN_nameDef} will automatically wake once {PAWN_possessive} deathrest is complete.\n\nWhile off, {PAWN_pronoun} will continue deathresting until you wake {PAWN_objective} manually. -->
   <AutoWakeDesc>Jika aktif, {PAWN_nameDef} akan otomatis bangun setelah deathrest {PAWN_possessive} selesai.\n\nJika nonaktif, {PAWN_pronoun} akan terus deathrest sampai kamu membangunkan {PAWN_objective} secara manual.</AutoWakeDesc>
-  <!-- EN: {PAWN_nameDef} sedang deathrest. -->
+  <!-- EN: {PAWN_nameDef} is deathresting. -->
   <IsDeathresting>{PAWN_nameDef} sedang deathrest.</IsDeathresting>
-  <!-- EN: tidak dapat deathrest -->
+  <!-- EN: cannot deathrest -->
   <CannotDeathrest>tidak dapat deathrest</CannotDeathrest>
-  <!-- EN: Mulai deathrest -->
+  <!-- EN: Start deathrest -->
   <StartDeathrest>Mulai deathrest</StartDeathrest>
-  <!-- EN: Menyelesaikan deathrest dengan aman membutuhkan {MINDURATION}, tetapi {PAWN_nameDef} baru deathrest selama {CURDURATION}.\n\nMembangunkan {PAWN_nameDef} sekarang akan menghentikan deathrest {PAWN_possessive}, mengacaukan metabolisme {PAWN_possessive}, dan membuat {PAWN_objective} sakit selama beberapa hari ke depan.\n\nApakah kamu yakin ingin membangunkan {PAWN_objective}? -->
+  <!-- EN: Safely completing deathrest takes {MINDURATION}, but {PAWN_nameDef} has only been deathresting for {CURDURATION}.\n\nWaking {PAWN_nameDef} now would interrupt {PAWN_possessive} deathrest, throwing {PAWN_possessive} metabolism out of balance and making {PAWN_objective} sick for days to come.\n\nAre you sure you wish to wake {PAWN_objective}? -->
   <ConfirmExitDeathrestUnderMinDays>Menyelesaikan deathrest dengan aman membutuhkan {MINDURATION}, tetapi {PAWN_nameDef} baru deathrest selama {CURDURATION}.\n\nMembangunkan {PAWN_nameDef} sekarang akan menghentikan deathrest {PAWN_possessive}, mengacaukan metabolisme {PAWN_possessive}, dan membuat {PAWN_objective} sakit selama beberapa hari ke depan.\n\nApakah kamu yakin ingin membangunkan {PAWN_objective}?</ConfirmExitDeathrestUnderMinDays>
-  <!-- EN: deathrest -->
+  <!-- EN: deathresting -->
   <Deathresting>deathrest</Deathresting>
-  <!-- EN: sekarang dapat bangun dengan aman. -->
+  <!-- EN: can wake safely now. -->
   <CanWakeSafely>sekarang dapat bangun dengan aman.</CanWakeSafely>
-  <!-- EN: Dinonaktifkan oleh gen -->
+  <!-- EN: Disabled by gene -->
   <DisabledByGene>Dinonaktifkan oleh gen</DisabledByGene>
-  <!-- EN: {PAWN_nameDef} dalam kondisi kritis. -->
+  <!-- EN: {PAWN_nameDef} is in critical condition. -->
   <WakeDisabledCriticalCondition>{PAWN_nameDef} dalam kondisi kritis.</WakeDisabledCriticalCondition>
-  <!-- EN: Laju pengurasan -->
+  <!-- EN: Drain rate -->
   <DrainRate>Laju pengurasan</DrainRate>
-  <!-- EN: Laju regenerasi -->
+  <!-- EN: Regeneration rate -->
   <RegenerationRate>Laju regenerasi</RegenerationRate>
-  <!-- EN: {PAWN_nameDef} harus deathrest dalam {DURATION} untuk menghindari kelelahan. -->
+  <!-- EN: {PAWN_nameDef} should deathrest in {DURATION} to avoid exhaustion. -->
   <NextDeathrestNeed>{PAWN_nameDef} harus deathrest dalam {DURATION} untuk menghindari kelelahan.</NextDeathrestNeed>
-  <!-- EN: {PAWN_nameDef} harus segera deathrest untuk menghindari kelelahan. -->
+  <!-- EN: {PAWN_nameDef} should deathrest soon to avoid exhaustion. -->
   <PawnShouldDeathrestNow>{PAWN_nameDef} harus segera deathrest untuk menghindari kelelahan.</PawnShouldDeathrestNow>
-  <!-- EN: Ini menentukan apakah {PAWN_nameDef} akan otomatis mengonsumsi paket hemogen saat hemogen {PAWN_possessive} di bawah {MIN}.\n\nKonsumsi otomatis saat ini {ONOFF}. -->
+  <!-- EN: This determines whether {PAWN_nameDef} will automatically ingest hemogen packs when {PAWN_possessive} hemogen is below {MIN}.\n\nAutomatic ingestion is currently {ONOFF}. -->
   <AutoTakeHemogenDesc>Ini menentukan apakah {PAWN_nameDef} akan otomatis mengonsumsi paket hemogen saat hemogen {PAWN_possessive} di bawah {MIN}.\n\nKonsumsi otomatis saat ini {ONOFF}.</AutoTakeHemogenDesc>
-  <!-- EN: Konsumsi hemogen di bawah -->
+  <!-- EN: Consume hemogen below -->
   <ConsumeHemogenBelow>Konsumsi hemogen di bawah</ConsumeHemogenBelow>
-  <!-- EN: Jangan pernah mengonsumsi hemogen. -->
+  <!-- EN: Never consume hemogen. -->
   <NeverConsumeHemogen>Jangan pernah mengonsumsi hemogen.</NeverConsumeHemogen>
-  <!-- EN: Akan membunuh -->
+  <!-- EN: Will kill -->
   <WillKill>Akan membunuh</WillKill>
-  <!-- EN: Akan menyebabkan kehilangan darah besar -->
+  <!-- EN: Will cause major blood loss -->
   <WillCauseSeriousBloodloss>Akan menyebabkan kehilangan darah besar</WillCauseSeriousBloodloss>
-  <!-- EN: terlalu kecil -->
+  <!-- EN: too small -->
   <TooSmall>terlalu kecil</TooSmall>
-  <!-- EN: Terikat pada -->
+  <!-- EN: Bound to -->
   <BoundTo>Terikat pada</BoundTo>
-  <!-- EN: Akan terikat permanen saat pertama kali digunakan. -->
+  <!-- EN: Will bind permanently on first use. -->
   <WillBindOnFirstUse>Akan terikat permanen saat pertama kali digunakan.</WillBindOnFirstUse>
-  <!-- EN: Waktu aktif deathrest ini -->
+  <!-- EN: Time active this deathrest -->
   <TimeActiveThisDeathrest>Waktu aktif deathrest ini</TimeActiveThisDeathrest>
-  <!-- EN: Minimum {0} agar berlaku -->
+  <!-- EN: Minimum is {0} to apply -->
   <MinimumNeededToApply>Minimum {0} agar berlaku</MinimumNeededToApply>
-  <!-- EN: Tidak dapat deathrest -->
+  <!-- EN: Cannot deathrest -->
   <CannotAssignBedCannotDeathrest>Tidak dapat deathrest</CannotAssignBedCannotDeathrest>
-  <!-- EN: Sudah terikat pada {0_nameDef} -->
+  <!-- EN: Already bound to {0_nameDef} -->
   <CannotAssignAlreadyBound>Sudah terikat pada {0_nameDef}</CannotAssignAlreadyBound>
-  <!-- EN: Tidak dapat terikat ke lebih banyak {BUILDING_labelPlural} -->
+  <!-- EN: Cannot bind to more {BUILDING_labelPlural} -->
   <CannotAssignBedCannotBindToMoreBuildings>Tidak dapat terikat ke lebih banyak {BUILDING_labelPlural}</CannotAssignBedCannotBindToMoreBuildings>
-  <!-- EN: bakat -->
+  <!-- EN: aptitude -->
   <Aptitude>bakat</Aptitude>
-  <!-- EN: bakat -->
+  <!-- EN: aptitudes -->
   <Aptitudes>bakat</Aptitudes>
-  <!-- EN: bakat -->
+  <!-- EN: aptitudes -->
   <AptitudePlural>bakat</AptitudePlural>
-  <!-- EN: Bakat membuat seseorang tampil pada tingkat yang lebih tinggi atau lebih rendah daripada keterampilan yang dipelajarinya.\n\nMisalnya, bakat +1 untuk suatu keterampilan berarti orang dengan tingkat 5 dalam keterampilan itu akan tampil seolah-olah berada di tingkat 6.\n\nNilai total tidak dapat melebihi tingkat 20 atau turun di bawah tingkat 1. -->
+  <!-- EN: Aptitude makes an individual perform at a higher or lower level than their learned skill.\n\nFor example, an aptitude of +1 for a skill means that a person with level 5 in that skill will perform as though they were at level 6.\n\nThe total value cannot exceed level 20 or fall below level 1. -->
   <AptitudesDesc>Bakat membuat seseorang tampil pada tingkat yang lebih tinggi atau lebih rendah daripada keterampilan yang dipelajarinya.\n\nMisalnya, bakat +1 untuk suatu keterampilan berarti orang dengan tingkat 5 dalam keterampilan itu akan tampil seolah-olah berada di tingkat 6.\n\nNilai total tidak dapat melebihi tingkat 20 atau turun di bawah tingkat 1.</AptitudesDesc>
-  <!-- EN: Ayah -->
+  <!-- EN: Father -->
   <FatherTip>Ayah</FatherTip>
-  <!-- EN: Ibu genetik -->
+  <!-- EN: Genetic mother -->
   <MotherTip>Ibu genetik</MotherTip>
-  <!-- EN: tempat tidur yang kosong -->
+  <!-- EN: an unoccupied bed -->
   <RitualTargetChildBirth>tempat tidur yang kosong</RitualTargetChildBirth>
-  <!-- EN: Tidak ada tempat tidur yang sesuai untuk melahirkan. -->
+  <!-- EN: No appropriate bed for giving birth. -->
   <NoAppropriateBedChildBirth>Tidak ada tempat tidur yang sesuai untuk melahirkan.</NoAppropriateBedChildBirth>
-  <!-- EN: Tidak ada dokter di sekitar. -->
+  <!-- EN: No doctor around. -->
   <NoDoctorChildBirth>Tidak ada dokter di sekitar.</NoDoctorChildBirth>
-  <!-- EN: Tidak dapat menggunakan tempat tidur ini. -->
+  <!-- EN: Can't use this bed. -->
   <CantUseThisBed>Tidak dapat menggunakan tempat tidur ini.</CantUseThisBed>
-  <!-- EN: Tidak dalam persalinan. -->
+  <!-- EN: Not in labor. -->
   <NotInLabor>Tidak dalam persalinan.</NotInLabor>
-  <!-- EN: persalinan -->
+  <!-- EN: labor -->
   <Labor>persalinan</Labor>
-  <!-- EN: pelebaran -->
+  <!-- EN: dilation -->
   <LaborDilation>pelebaran</LaborDilation>
-  <!-- EN: hindari kehamilan -->
+  <!-- EN: avoid pregnancy -->
   <PregnancyApproach_AvoidPregnancy>hindari kehamilan</PregnancyApproach_AvoidPregnancy>
-  <!-- EN: berusaha punya anak -->
+  <!-- EN: try for baby -->
   <PregnancyApproach_TryForBaby>berusaha punya anak</PregnancyApproach_TryForBaby>
-  <!-- EN: peluang kehamilan -->
+  <!-- EN: pregnancy chance -->
   <PregnancyChance>peluang kehamilan</PregnancyChance>
-  <!-- EN: Pendekatan kehamilan -->
+  <!-- EN: Pregnancy approach -->
   <PregnancyApproach>Pendekatan kehamilan</PregnancyApproach>
-  <!-- EN: Klik untuk mengubah pendekatan kehamilan. -->
+  <!-- EN: Click to change pregnancy approach. -->
   <ClickToChangePregnancyApproach>Klik untuk mengubah pendekatan kehamilan.</ClickToChangePregnancyApproach>
-  <!-- EN: Kehamilan tidak memungkinkan -->
+  <!-- EN: Pregnancy is not possible -->
   <PregnancyNotPossible>Kehamilan tidak memungkinkan</PregnancyNotPossible>
-  <!-- EN: Peluang kelahiran sehat pada tingkat kualitas ini adalah {0_percentage}. -->
+  <!-- EN: The chance of a healthy birth at this quality level was {0_percentage}. -->
   <BirthRitualHealthyBabyChance>Peluang kelahiran sehat pada tingkat kualitas ini adalah {0_percentage}.</BirthRitualHealthyBabyChance>
-  <!-- EN: Sedang melahirkan. -->
+  <!-- EN: Giving birth. -->
   <GivingBirth>Sedang melahirkan.</GivingBirth>
-  <!-- EN: gen -->
+  <!-- EN: genes -->
   <Genes>gen</Genes>
-  <!-- EN: Gen yang terkait dengan xenotipe ini. -->
+  <!-- EN: The genes associated with this xenotype. -->
   <GenesDesc>Gen yang terkait dengan xenotipe ini.</GenesDesc>
-  <!-- EN: ditekan -->
+  <!-- EN: suppressed -->
   <Suppressed>ditekan</Suppressed>
-  <!-- EN: aktif -->
+  <!-- EN: active -->
   <Active>aktif</Active>
-  <!-- EN: Sifat ini telah ditekan oleh sifat genetik paksa atau gen yang bertentangan. Sifat ini tidak akan aktif sampai semua konflik dihilangkan -->
+  <!-- EN: This trait has been suppressed by a conflicting forced genetic trait or gene. It will not be active until all conflicts are removed -->
   <SuppressedDesc>Sifat ini telah ditekan oleh sifat genetik paksa atau gen yang bertentangan. Sifat ini tidak akan aktif sampai semua konflik dihilangkan</SuppressedDesc>
-  <!-- EN: sifat -->
+  <!-- EN: trait -->
   <Trait>sifat</Trait>
-  <!-- EN: gen -->
+  <!-- EN: gene -->
   <Gene>gen</Gene>
-  <!-- EN: Ditambahkan oleh gen -->
+  <!-- EN: Added by gene -->
   <AddedByGene>Ditambahkan oleh gen</AddedByGene>
-  <!-- EN: Keluarkan semua -->
+  <!-- EN: Eject all -->
   <EjectAll>Keluarkan semua</EjectAll>
-  <!-- EN: Jatuhkan semua paket gen yang tersimpan ke tanah. -->
+  <!-- EN: Drop all contained genepacks onto the ground. -->
   <EjectAllDesc>Jatuhkan semua paket gen yang tersimpan ke tanah.</EjectAllDesc>
-  <!-- EN: Paket gen tersimpan -->
+  <!-- EN: Genepacks stored -->
   <GenepacksStored>Paket gen tersimpan</GenepacksStored>
-  <!-- EN: Muat otomatis -->
+  <!-- EN: Auto-load -->
   <GenepackAutoLoad>Muat otomatis</GenepackAutoLoad>
-  <!-- EN: Jika aktif, pengangkut akan otomatis menyimpan paket gen ini di bank gen. -->
+  <!-- EN: If active, haulers will automatically store this genepack in a gene bank. -->
   <GenepackAutoLoadDesc>Jika aktif, pengangkut akan otomatis menyimpan paket gen ini di bank gen.</GenepackAutoLoadDesc>
-  <!-- EN: Sifat paksa -->
+  <!-- EN: Forced traits -->
   <ForcedTraits>Sifat paksa</ForcedTraits>
-  <!-- EN: Sifat yang ditekan -->
+  <!-- EN: Suppressed traits -->
   <SuppressedTraits>Sifat yang ditekan</SuppressedTraits>
-  <!-- EN: Sifat-sifat ini akan ditambahkan. Semua sifat yang bertentangan akan ditekan. -->
+  <!-- EN: These traits will be added. All conflicting traits will become suppressed. -->
   <ForcedTraitsDesc>Sifat-sifat ini akan ditambahkan. Semua sifat yang bertentangan akan ditekan.</ForcedTraitsDesc>
-  <!-- EN: Kompleksitas -->
+  <!-- EN: Complexity -->
   <Complexity>Kompleksitas</Complexity>
-  <!-- EN: Seberapa besar kompleksitas yang ditambahkan ke proses perakitan gen. -->
+  <!-- EN: How much complexity this adds to the process of gene assembly. -->
   <ComplexityDesc>Seberapa besar kompleksitas yang ditambahkan ke proses perakitan gen.</ComplexityDesc>
-  <!-- EN: Kompleksitas maksimum dapat ditingkatkan dengan membangun pemroses gen di dekat perakit gen. -->
+  <!-- EN: Maximum complexity can be increased by building gene processors near the gene assembler. -->
   <MaxComplexityDesc>Kompleksitas maksimum dapat ditingkatkan dengan membangun pemroses gen di dekat perakit gen.</MaxComplexityDesc>
-  <!-- EN: Total kompleksitas -->
+  <!-- EN: Total complexity -->
   <ComplexityTotal>Total kompleksitas</ComplexityTotal>
-  <!-- EN: Total kompleksitas semua gen yang digunakan. -->
+  <!-- EN: The total complexity of all the genes in use. -->
   <ComplexityTotalDesc>Total kompleksitas semua gen yang digunakan.</ComplexityTotalDesc>
-  <!-- EN: efisiensi metabolisme -->
+  <!-- EN: metabolic efficiency -->
   <Metabolism>efisiensi metabolisme</Metabolism>
-  <!-- EN: Total efisiensi metabolisme gen-gen ini saat dirakit. Efisiensi tinggi berarti seseorang membutuhkan lebih sedikit makanan; efisiensi rendah berarti mereka harus makan lebih banyak. -->
+  <!-- EN: The total metabolic efficiency of these genes when assembled. High efficiency means a person needs less food; low efficiency means they must eat more. -->
   <MetabolismDesc>Total efisiensi metabolisme gen-gen ini saat dirakit. Efisiensi tinggi berarti seseorang membutuhkan lebih sedikit makanan; efisiensi rendah berarti mereka harus makan lebih banyak.</MetabolismDesc>
-  <!-- EN: Efisiensi metabolisme -->
+  <!-- EN: Metabolic efficiency -->
   <MetabolismTotal>Efisiensi metabolisme</MetabolismTotal>
-  <!-- EN: Total efisiensi metabolisme semua gen dalam genom. Efisiensi tinggi berarti seseorang membutuhkan lebih sedikit makanan; efisiensi rendah berarti mereka harus makan lebih banyak. -->
+  <!-- EN: The total metabolic efficiency of all genes in the genome. High efficiency means a person needs less food; low efficiency means they must eat more. -->
   <MetabolismTotalDesc>Total efisiensi metabolisme semua gen dalam genom. Efisiensi tinggi berarti seseorang membutuhkan lebih sedikit makanan; efisiensi rendah berarti mereka harus makan lebih banyak.</MetabolismTotalDesc>
-  <!-- EN: Jumlah gen -->
+  <!-- EN: Number of genes -->
   <NumberOfGenes>Jumlah gen</NumberOfGenes>
-  <!-- EN: Faktor harga gen -->
+  <!-- EN: Gene price factors -->
   <GenePriceFactors>Faktor harga gen</GenePriceFactors>
-  <!-- EN: apa saja -->
+  <!-- EN: any -->
   <AnyLower>apa saja</AnyLower>
-  <!-- EN: Total arkit -->
+  <!-- EN: Archite total -->
   <ArchitesTotal>Total arkit</ArchitesTotal>
-  <!-- EN: Kapsul arkit -->
+  <!-- EN: Archite capsules -->
   <ArchitesRequired>Kapsul arkit</ArchitesRequired>
-  <!-- EN: Arkit adalah mechanite archotech - perangkat mikroskopis yang dapat beroperasi langsung pada sel dan molekul, diciptakan oleh archotech supercerdas. Mereka mampu melakukan prestasi yang tidak dapat dijelaskan, dan beberapa gen hanya berfungsi bila didukung oleh mesin dari dunia lain milik archotech. Manusia tidak dapat membuat arkit - hanya menemukannya ketika archotech kebetulan memproduksinya untuk alasan yang tidak dapat diketahui. -->
+  <!-- EN: Archites are archotech mechanites - microscopic devices which can operate directly on cells and molecules, created by superintelligent archotechs. They are capable of unexplainable feats, and some genes only function when supported by the otherworldly machinery of the archotechs. Humans cannot create archites - only find them when an archotech happens to produce some for its own unknowable reason. -->
   <ArchitesRequiredDesc>Arkit adalah mechanite archotech - perangkat mikroskopis yang dapat beroperasi langsung pada sel dan molekul, diciptakan oleh archotech supercerdas. Mereka mampu melakukan prestasi yang tidak dapat dijelaskan, dan beberapa gen hanya berfungsi bila didukung oleh mesin dari dunia lain milik archotech. Manusia tidak dapat membuat arkit - hanya menemukannya ketika archotech kebetulan memproduksinya untuk alasan yang tidak dapat diketahui.</ArchitesRequiredDesc>
-  <!-- EN: Batalkan xenogerm -->
+  <!-- EN: Cancel xenogerm -->
   <CancelXenogerm>Batalkan xenogerm</CancelXenogerm>
-  <!-- EN: Hentikan semua pekerjaan pada xenogerm saat ini. -->
+  <!-- EN: Stop all work on the current xenogerm. -->
   <CancelXenogermDesc>Hentikan semua pekerjaan pada xenogerm saat ini.</CancelXenogermDesc>
-  <!-- EN: Izinkan semua paket gen -->
+  <!-- EN: Allow all genepacks -->
   <AllowAllGenepacks>Izinkan semua paket gen</AllowAllGenepacks>
-  <!-- EN: Apakah kolonis diizinkan menyimpan paket gen apa pun secara otomatis ke wadah ini. Matikan ini jika kamu ingin menentukan paket gen tertentu yang harus disimpan di sini. -->
+  <!-- EN: Whether or not colonists are allowed to automatically store any genepack into this container. Turn this off if you want to specify which specific genepacks should be stored here. -->
   <AllowAllGenepacksDesc>Apakah kolonis diizinkan menyimpan paket gen apa pun secara otomatis ke wadah ini. Matikan ini jika kamu ingin menentukan paket gen tertentu yang harus disimpan di sini.</AllowAllGenepacksDesc>
-  <!-- EN: Paket gen yang saat ini berada di dalam wadah ini. -->
+  <!-- EN: The genepacks currently inside this container. -->
   <ContainedGenepacksDesc>Paket gen yang saat ini berada di dalam wadah ini.</ContainedGenepacksDesc>
-  <!-- EN: Paket gen yang ditentukan untuk dimuat ke wadah ini. -->
+  <!-- EN: The genepacks designated to be loaded into this container. -->
   <GenepacksToLoadDesc>Paket gen yang ditentukan untuk dimuat ke wadah ini.</GenepacksToLoadDesc>
-  <!-- EN: Paket gen yang tidak tersimpan dan tidak ditentukan untuk dimuat ke wadah ini. -->
+  <!-- EN: Unstored genepacks that are not designated to be loaded into this container. -->
   <GenepacksIgnoredDesc>Paket gen yang tidak tersimpan dan tidak ditentukan untuk dimuat ke wadah ini.</GenepacksIgnoredDesc>
-  <!-- EN: Paket gen untuk dimuat -->
+  <!-- EN: Genepacks to load -->
   <GenepacksToLoad>Paket gen untuk dimuat</GenepacksToLoad>
-  <!-- EN: Paket gen untuk diabaikan -->
+  <!-- EN: Genepacks to ignore -->
   <GenepacksToIgnore>Paket gen untuk diabaikan</GenepacksToIgnore>
-  <!-- EN: Keluarkan paket gen ini dari wadah. -->
+  <!-- EN: Eject this genepack from the container. -->
   <EjectGenepackDesc>Keluarkan paket gen ini dari wadah.</EjectGenepackDesc>
-  <!-- EN: Apakah kamu benar-benar ingin mengeluarkan {0}? Paket gen akan langsung dikeluarkan ke tanah di dekat sini. -->
+  <!-- EN: Do you really want to eject {0}? It will be immediately ejected onto the ground nearby. -->
   <ConfirmRemoveGenepack>Apakah kamu benar-benar ingin mengeluarkan {0}? Paket gen akan langsung dikeluarkan ke tanah di dekat sini.</ConfirmRemoveGenepack>
-  <!-- EN: Penelitian yang dibutuhkan belum ada -->
+  <!-- EN: Missing required research -->
   <MissingRequiredResearch>Penelitian yang dibutuhkan belum ada</MissingRequiredResearch>
-  <!-- EN: Tidak ada paket gen di bank gen terdekat. -->
+  <!-- EN: No genepacks available in nearby gene banks. -->
   <NoGenepacksAvailable>Tidak ada paket gen di bank gen terdekat.</NoGenepacksAvailable>
-  <!-- EN: Izinkan paket gen ini dimuat ke wadah ini. -->
+  <!-- EN: Allow this genepack to be loaded into this container. -->
   <AddToLoadingListDesc>Izinkan paket gen ini dimuat ke wadah ini.</AddToLoadingListDesc>
-  <!-- EN: Hapus paket gen ini dari daftar muat. -->
+  <!-- EN: Remove this genepack from the loading list. -->
   <RemoveFromLoadingListDesc>Hapus paket gen ini dari daftar muat.</RemoveFromLoadingListDesc>
-  <!-- EN: Rekombinasi -->
+  <!-- EN: Recombine -->
   <Recombine>Rekombinasi</Recombine>
-  <!-- EN: Buat xenogerm baru yang dapat ditanamkan menggunakan data dari paket gen di perpustakaan genmu. -->
+  <!-- EN: Create a new implantable xenogerm using data from genepacks in your gene library. -->
   <RecombineDesc>Buat xenogerm baru yang dapat ditanamkan menggunakan data dari paket gen di perpustakaan genmu.</RecombineDesc>
-  <!-- EN: Gen -->
+  <!-- EN: Genes -->
   <ContainedGenesDesc>Gen</ContainedGenesDesc>
-  <!-- EN: Perintahkan penanaman -->
+  <!-- EN: Order implantation -->
   <ImplantXenogerm>Perintahkan penanaman</ImplantXenogerm>
-  <!-- EN: Tanamkan ini ke seseorang untuk menimpa sebagian kode genetiknya.\n\nIni adalah operasi bedah, jadi memerlukan dokter, tempat tidur medis, dan {MEDICINEAMOUNT} obat. -->
+  <!-- EN: Implant this into a person to partially override their genetic code.\n\nThis is a surgical operation, so it requires a doctor, medical bed and {MEDICINEAMOUNT} medicine. -->
   <ImplantXenogermDesc>Tanamkan ini ke seseorang untuk menimpa sebagian kode genetiknya.\n\nIni adalah operasi bedah, jadi memerlukan dokter, tempat tidur medis, dan {MEDICINEAMOUNT} obat.</ImplantXenogermDesc>
-  <!-- EN: Menanamkan xenogerm akan membuat {PAWN_nameDef} koma saat xenogerm berintegrasi. Rata-rata, ini berlangsung selama {COMADURATION}. Lama koma bergantung pada keterampilan medis dokter dan kualitas fasilitas medismu. -->
+  <!-- EN: Implanting a xenogerm will put {PAWN_nameDef} in a coma as the xenogerm integrates itself. On average, this lasts for {COMADURATION}. The length of the coma is dependent on the doctor's medical skill and the quality of your medical facilities. -->
   <ImplantXenogermWarningDesc>Menanamkan xenogerm akan membuat {PAWN_nameDef} koma saat xenogerm berintegrasi. Rata-rata, ini berlangsung selama {COMADURATION}. Lama koma bergantung pada keterampilan medis dokter dan kualitas fasilitas medismu.</ImplantXenogermWarningDesc>
-  <!-- EN: Selain itu, menanamkan xenogerm akan menimpa xenogen yang sudah ada. Xenotipe {PAWN_nameDef} saat ini adalah '{XENOTYPE}'. {PAWN_pronoun} memiliki xenogen berikut:\n{XENOGENES} -->
+  <!-- EN: Additionally, implanting a xenogerm will overwrite existing xenogenes. {PAWN_nameDef}'s current xenotype is '{XENOTYPE}'. {PAWN_pronoun} has the following xenogenes:\n{XENOGENES} -->
   <ImplantXenogermWarningOverwriteXenogenes>Selain itu, menanamkan xenogerm akan menimpa xenogen yang sudah ada. Xenotipe {PAWN_nameDef} saat ini adalah '{XENOTYPE}'. {PAWN_pronoun} memiliki xenogen berikut:\n{XENOGENES}</ImplantXenogermWarningOverwriteXenogenes>
-  <!-- EN: Setelah penanaman, {PAWN_nameDef} akan memiliki nilai metabolisme {MET} dan pengali konsumsi makanan {CONSUMPTION}. -->
+  <!-- EN: After implantation, {PAWN_nameDef} will have a metabolism value of {MET} and a food consumption multiplier of {CONSUMPTION}. -->
   <ImplantXenogermWarningNewMetabolism>Setelah penanaman, {PAWN_nameDef} akan memiliki nilai metabolisme {MET} dan pengali konsumsi makanan {CONSUMPTION}.</ImplantXenogermWarningNewMetabolism>
-  <!-- EN: Apakah kamu ingin melanjutkan? -->
+  <!-- EN: Would you like to continue? -->
   <WouldYouLikeToContinue>Apakah kamu ingin melanjutkan?</WouldYouLikeToContinue>
-  <!-- EN: Batalkan penanaman -->
+  <!-- EN: Cancel implanting -->
   <CancelImplanting>Batalkan penanaman</CancelImplanting>
-  <!-- EN: Batalkan penanaman xenogerm ini ke {PAWN_nameDef}. -->
+  <!-- EN: Cancel implanting this xenogerm into {PAWN_nameDef}. -->
   <CancelImplantingDesc>Batalkan penanaman xenogerm ini ke {PAWN_nameDef}.</CancelImplantingDesc>
-  <!-- EN: Xenotipe -->
+  <!-- EN: Xenotype -->
   <Xenotype>Xenotipe</Xenotype>
-  <!-- EN: unik -->
+  <!-- EN: unique -->
   <Unique>unik</Unique>
-  <!-- EN: Varian manusia unik dengan serangkaian xenogen yang tidak termasuk dalam xenotipe yang dikenal. -->
+  <!-- EN: A unique human variant with a set of xenogenes that do not fall into any known xenotype. -->
   <UniqueXenotypeDesc>Varian manusia unik dengan serangkaian xenogen yang tidak termasuk dalam xenotipe yang dikenal.</UniqueXenotypeDesc>
-  <!-- EN: Faktor metabolisme genetik -->
+  <!-- EN: Factor for genetic metabolism -->
   <FactorForMetabolism>Faktor metabolisme genetik</FactorForMetabolism>
-  <!-- EN: Kemajuan -->
+  <!-- EN: Progress -->
   <Progress>Kemajuan</Progress>
-  <!-- EN: Di bawah sinar matahari -->
+  <!-- EN: In sunlight -->
   <InSunlight>Di bawah sinar matahari</InSunlight>
-  <!-- EN: {0_labelShort} terpapar langit. -->
+  <!-- EN: {0_labelShort} is exposed to the sky. -->
   <ThingIsSkyExposed>{0_labelShort} terpapar langit.</ThingIsSkyExposed>
-  <!-- EN: Masukkan orang -->
+  <!-- EN: Insert person -->
   <InsertPerson>Masukkan orang</InsertPerson>
-  <!-- EN: Masukkan seseorang ke ekstraktor gen. Materi genetiknya akan diekstrak dan digunakan untuk membuat paket gen yang berisi pilihan gennya secara acak.\n\nEkstraksi gen menyakitkan dan akan membuat subjek lemah serta mengantuk selama beberapa hari. Proses ini mematikan bagi mereka yang gennya sedang tumbuh kembali. -->
+  <!-- EN: Insert a person into the gene extractor. Their genetic material will be extracted and used to create a genepack containing a random selection of their genes.\n\nGene extraction is painful and will leave the subject weak and drowsy for a number of days. The process is lethal for those whose genes are currently regrowing. -->
   <InsertPersonGeneExtractorDesc>Masukkan seseorang ke ekstraktor gen. Materi genetiknya akan diekstrak dan digunakan untuk membuat paket gen yang berisi pilihan gennya secara acak.\n\nEkstraksi gen menyakitkan dan akan membuat subjek lemah serta mengantuk selama beberapa hari. Proses ini mematikan bagi mereka yang gennya sedang tumbuh kembali.</InsertPersonGeneExtractorDesc>
-  <!-- EN: Peringatan: gen {PAWN_nameDef} sedang tumbuh kembali. Mengekstrak gen {PAWN_possessive} sebelum tumbuh kembali akan membunuh {PAWN_objective}.\n\nApakah kamu yakin ingin melanjutkan? -->
+  <!-- EN: Warning: {PAWN_nameDef}'s genes are regrowing. Extracting {PAWN_possessive} genes before they are regrown will kill {PAWN_objective}.\n\nAre you sure you wish to continue? -->
   <ConfirmExtractXenogermWillKill>Peringatan: gen {PAWN_nameDef} sedang tumbuh kembali. Mengekstrak gen {PAWN_possessive} sebelum tumbuh kembali akan membunuh {PAWN_objective}.\n\nApakah kamu yakin ingin melanjutkan?</ConfirmExtractXenogermWillKill>
-  <!-- EN: Ekstraksi gen selesai untuk {PAWN_nameDef}. Diekstrak -->
+  <!-- EN: Gene extraction complete for {PAWN_nameDef}. Extracted -->
   <GeneExtractionComplete>Ekstraksi gen selesai untuk {PAWN_nameDef}. Diekstrak</GeneExtractionComplete>
-  <!-- EN: Masukkan xenogerm -->
+  <!-- EN: Insert xenogerm -->
   <InsertXenogerm>Masukkan xenogerm</InsertXenogerm>
-  <!-- EN: Masukkan xenogerm untuk diterapkan selama pertumbuhan. -->
+  <!-- EN: Insert a xenogerm to apply during growth. -->
   <InsertXenogermDesc>Masukkan xenogerm untuk diterapkan selama pertumbuhan.</InsertXenogermDesc>
-  <!-- EN: Menunggu {PAWN_nameDef}. -->
+  <!-- EN: Waiting for {PAWN_nameDef}. -->
   <WaitingForPawn>Menunggu {PAWN_nameDef}.</WaitingForPawn>
-  <!-- EN: Mengekstrak gen dari {PAWN_nameDef}. -->
+  <!-- EN: Extracting genes from {PAWN_nameDef}. -->
   <ExtractingXenogermFrom>Mengekstrak gen dari {PAWN_nameDef}.</ExtractingXenogermFrom>
-  <!-- EN: Ekstraksi dijeda: Tidak ada daya (terputus dalam {TIME}) -->
+  <!-- EN: Extraction paused: No power (interrupt in {TIME}) -->
   <ExtractionPausedNoPower>Ekstraksi dijeda: Tidak ada daya (terputus dalam {TIME})</ExtractionPausedNoPower>
-  <!-- EN: Terakhir mengonsumsi {CHEMICAL_label} {DURATION} lalu. -->
+  <!-- EN: Last ingested {CHEMICAL_label} {DURATION} ago. -->
   <LastIngestedDurationAgo>Terakhir mengonsumsi {CHEMICAL_label} {DURATION} lalu.</LastIngestedDurationAgo>
-  <!-- EN: xenogerm {NAME} -->
+  <!-- EN: {NAME} xenogerm -->
   <NamedXenogerm>xenogerm {NAME}</NamedXenogerm>
-  <!-- EN: {0} yang dimasukkan -->
+  <!-- EN: Inserted {0} -->
   <InsertedThing>{0} yang dimasukkan</InsertedThing>
-  <!-- EN: Perakitan dijeda -->
+  <!-- EN: Assembly paused -->
   <AssemblyPaused>Perakitan dijeda</AssemblyPaused>
-  <!-- EN: Bank gen yang dibutuhkan tidak mendapat daya -->
+  <!-- EN: Required gene bank unpowered -->
   <GenebankUnpowered>Bank gen yang dibutuhkan tidak mendapat daya</GenebankUnpowered>
-  <!-- EN: tanpa kematian -->
+  <!-- EN: deathless -->
   <Deathless>tanpa kematian</Deathless>
-  <!-- EN: {PAWN_nameDef} perlu mengonsumsi {0} secara rutin untuk bertahan hidup. Setelah {DEFICIENCYDURATION} tanpa {0}, {PAWN_pronoun} akan menderita kekurangan {0}. Setelah {COMADURATION}, {PAWN_pronoun} akan jatuh koma. Setelah {DEATHDURATION}, {PAWN_pronoun} akan mati. -->
+  <!-- EN: {PAWN_nameDef} needs to ingest {0} on a regular basis to survive. After {DEFICIENCYDURATION} without {0}, {PAWN_pronoun} will suffer from {0} deficiency. After {COMADURATION}, {PAWN_pronoun} will fall into a coma. After {DEATHDURATION}, {PAWN_pronoun} will die. -->
   <GeneDefChemicalNeedDurationDesc>{PAWN_nameDef} perlu mengonsumsi {0} secara rutin untuk bertahan hidup. Setelah {DEFICIENCYDURATION} tanpa {0}, {PAWN_pronoun} akan menderita kekurangan {0}. Setelah {COMADURATION}, {PAWN_pronoun} akan jatuh koma. Setelah {DEATHDURATION}, {PAWN_pronoun} akan mati.</GeneDefChemicalNeedDurationDesc>
-  <!-- EN: Ketergantungan {CHEMICAL_label} -->
+  <!-- EN: {CHEMICAL_label} dependency -->
   <ChemicalDependency>Ketergantungan {CHEMICAL_label}</ChemicalDependency>
-  <!-- EN: {PAWN_nameDef} akan terus deathrest selama {PAWN_pronoun} memiliki luka mematikan. -->
+  <!-- EN: {PAWN_nameDef} will continue deathresting so long as {PAWN_pronoun} has lethal injuries. -->
   <PawnWillKeepDeathrestingLethalInjuries>{PAWN_nameDef} akan terus deathrest selama {PAWN_pronoun} memiliki luka mematikan.</PawnWillKeepDeathrestingLethalInjuries>
-  <!-- EN: {PAWN_nameDef} akan tetap dalam koma regenerasi selama {PAWN_pronoun} memiliki luka mematikan. -->
+  <!-- EN: {PAWN_nameDef} will remain in a regeneration coma so long as {PAWN_pronoun} has lethal injuries. -->
   <PawnWillKeepRegeneratingLethalInjuries>{PAWN_nameDef} akan tetap dalam koma regenerasi selama {PAWN_pronoun} memiliki luka mematikan.</PawnWillKeepRegeneratingLethalInjuries>
-  <!-- EN: Deathrest berhenti -->
+  <!-- EN: Deathrest stopped -->
   <DeathrestPaused>Deathrest berhenti</DeathrestPaused>
-  <!-- EN: Luka mematikan -->
+  <!-- EN: Lethal injuries -->
   <LethalInjuries>Luka mematikan</LethalInjuries>
-  <!-- EN: kapasitas -->
+  <!-- EN: capacity -->
   <Capacity>kapasitas</Capacity>
-  <!-- EN: Peluang asmara non-{GENE} -->
+  <!-- EN: Non-{GENE} romance chance -->
   <MissingGeneRomanceChance>Peluang asmara non-{GENE}</MissingGeneRomanceChance>
-  <!-- EN: Tidak di bank gen -->
+  <!-- EN: Not in gene bank -->
   <NotInGeneBank>Tidak di bank gen</NotInGeneBank>
-  <!-- EN: Berkumpul untuk membantu seorang ibu melahirkan. Seorang dokter dapat membantu persalinan. -->
+  <!-- EN: Gather to help a mother give birth. A doctor can help deliver the baby. -->
   <ChildBirthAlwaysHealthy_Desc>Berkumpul untuk membantu seorang ibu melahirkan. Seorang dokter dapat membantu persalinan.</ChildBirthAlwaysHealthy_Desc>
-  <!-- EN: sampai bayi lahir -->
+  <!-- EN: until the baby is born -->
   <UntilBabyIsBorn>sampai bayi lahir</UntilBabyIsBorn>
-  <!-- EN: Anak-anak ingin belajar dari aktivitas yang berbeda pada waktu yang berbeda. -->
+  <!-- EN: Children want to learn from different activities at different times. -->
   <LearningDesireTooltip>Anak-anak ingin belajar dari aktivitas yang berbeda pada waktu yang berbeda.</LearningDesireTooltip>
-  <!-- EN: Kesehatan perkembangan adalah rata-rata kebutuhan belajar anak sejak ulang tahun terakhirnya.\n\nAnak-anak dengan kesehatan perkembangan lebih tinggi akan memiliki lebih banyak pilihan selama momen pertumbuhan dan akan mendapatkan lebih banyak minat untuk keterampilan. -->
+  <!-- EN: Development health is the average of a child's learning need since their last birthday.\n\nChildren with higher development health will have more options during growth moments and will gain more passions for skills. -->
   <DevelopmentHealthGizmoTooltip>Kesehatan perkembangan adalah rata-rata kebutuhan belajar anak sejak ulang tahun terakhirnya.\n\nAnak-anak dengan kesehatan perkembangan lebih tinggi akan memiliki lebih banyak pilihan selama momen pertumbuhan dan akan mendapatkan lebih banyak minat untuk keterampilan.</DevelopmentHealthGizmoTooltip>
-  <!-- EN: Tidak boleh ditempatkan dekat dengan {0_label} lain -->
+  <!-- EN: Must not be placed close to another {0_label} -->
   <MustNotBePlacedCloseToAnother>Tidak boleh ditempatkan dekat dengan {0_label} lain</MustNotBePlacedCloseToAnother>
-  <!-- EN: Polusi tanah berikutnya dalam -->
+  <!-- EN: Next terrain pollution in -->
   <PollutingTerrainProgress>Polusi tanah berikutnya dalam</PollutingTerrainProgress>
-  <!-- EN: {0} beracun -->
+  <!-- EN: Poisoned {0} -->
   <PoisonedTerrain>{0} beracun</PoisonedTerrain>
-  <!-- EN: Tetapkan ke grup kendali {0} -->
+  <!-- EN: Assign to control group {0} -->
   <AssignMechToControlGroup>Tetapkan ke grup kendali {0}</AssignMechToControlGroup>
-  <!-- EN: Penurunan per hari -->
+  <!-- EN: Fall per day -->
   <CurrentMechEnergyFallPerDay>Penurunan per hari</CurrentMechEnergyFallPerDay>
-  <!-- EN: Tidak dapat menetapkan ke grup kendali {0} -->
+  <!-- EN: Cannot assign to control group {0} -->
   <CannotAssignMechToControlGroup>Tidak dapat menetapkan ke grup kendali {0}</CannotAssignMechToControlGroup>
-  <!-- EN: Sudah ditetapkan -->
+  <!-- EN: Already assigned -->
   <AssignMechAlreadyAssigned>Sudah ditetapkan</AssignMechAlreadyAssigned>
-  <!-- EN: Mengonsumsi tambahan {0} nutrisi per hari untuk memproduksi susu (kecepatan produksi susu {1_percentage} karena tingkat makanan saat ini). -->
+  <!-- EN: Consuming an extra {0} nutrition per day to produce milk (milk production speed is {1_percentage} because of the current food level). -->
   <LactatingAddedNutritionPerDay>Mengonsumsi tambahan {0} nutrisi per hari untuk memproduksi susu (kecepatan produksi susu {1_percentage} karena tingkat makanan saat ini).</LactatingAddedNutritionPerDay>
-  <!-- EN: Laktasi dijeda karena penuh susu 100% -->
+  <!-- EN: Lactation is paused because milk fullness is 100% -->
   <LactatingStoppedBecauseFull>Laktasi dijeda karena penuh susu 100%</LactatingStoppedBecauseFull>
-  <!-- EN: Laktasi dijeda karena kelaparan. -->
+  <!-- EN: Lactation is paused due to starvation. -->
   <LactatingStoppedBecauseHungry>Laktasi dijeda karena kelaparan.</LactatingStoppedBecauseHungry>
-  <!-- EN: Siklus gestasi saat ini -->
+  <!-- EN: Current gestation cycle -->
   <CurrentGestationCycle>Siklus gestasi saat ini</CurrentGestationCycle>
-  <!-- EN: Siklus gestasi tersisa -->
+  <!-- EN: Gestation cycles remaining -->
   <RemainingGestationCycles>Siklus gestasi tersisa</RemainingGestationCycles>
-  <!-- EN: Siklus gestasi -->
+  <!-- EN: Gestation cycles -->
   <GestationCycles>Siklus gestasi</GestationCycles>
-  <!-- EN: Menggestasi {0} -->
+  <!-- EN: Gestating {0} -->
   <GestatingMech>Menggestasi {0}</GestatingMech>
-  <!-- EN: Selesai menggestasi {0} -->
+  <!-- EN: Gestated {0} -->
   <GestatedMech>Selesai menggestasi {0}</GestatedMech>
-  <!-- EN: Memerlukan {PAWN_nameDef} untuk melanjutkan gestasi -->
+  <!-- EN: Requires {PAWN_nameDef} to continue gestating -->
   <GestatingMechRequiresMechanitor>Memerlukan {PAWN_nameDef} untuk melanjutkan gestasi</GestatingMechRequiresMechanitor>
-  <!-- EN: Memerlukan {PAWN_nameDef} untuk menyelesaikan -->
+  <!-- EN: Requires {PAWN_nameDef} to complete -->
   <GestatedMechRequiresMechanitor>Memerlukan {PAWN_nameDef} untuk menyelesaikan</GestatedMechRequiresMechanitor>
-  <!-- EN: Gestasi selesai -->
+  <!-- EN: Gestation complete -->
   <GestationComplete>Gestasi selesai</GestationComplete>
-  <!-- EN: Menghidupkan kembali {0} -->
+  <!-- EN: Resurrecting {0} -->
   <ResurrectingMech>Menghidupkan kembali {0}</ResurrectingMech>
-  <!-- EN: {0} dihidupkan kembali -->
+  <!-- EN: Resurrected {0} -->
   <ResurrectedMech>{0} dihidupkan kembali</ResurrectedMech>
-  <!-- EN: Lepaskan {0} -->
+  <!-- EN: Release {0} -->
   <MechCarrierRelease>Lepaskan {0}</MechCarrierRelease>
-  <!-- EN: Lepaskan kawanan hingga {0} {1}. Setiap {2} membutuhkan {3} {4} untuk dibuat. Jika induknya hancur, semua {1} yang terhubung akan mati. {1} tidak dapat diisi ulang dan akan mati setelah sumber dayanya habis. -->
+  <!-- EN: Release a swarm of up to {0} {1}. Each {2} costs {3} {4} to build. If the parent is destroyed then all the linked {1} will die. {1} cannot be recharged and will die once their power source runs out. -->
   <MechCarrierDesc>Lepaskan kawanan hingga {0} {1}. Setiap {2} membutuhkan {3} {4} untuk dibuat. Jika induknya hancur, semua {1} yang terhubung akan mati. {1} tidak dapat diisi ulang dan akan mati setelah sumber dayanya habis.</MechCarrierDesc>
-  <!-- EN: Sumber daya tidak cukup -->
+  <!-- EN: Not enough resources -->
   <MechCarrierNotEnoughResources>Sumber daya tidak cukup</MechCarrierNotEnoughResources>
-  <!-- EN: Isi otomatis -->
+  <!-- EN: Autofill -->
   <MechCarrierAutofillResources>Isi otomatis</MechCarrierAutofillResources>
-  <!-- EN: Klik untuk mengatur jumlah isi otomatis yang diinginkan. -->
+  <!-- EN: Click to set the desired autofill amount. -->
   <MechCarrierClickToSetAutofillAmount>Klik untuk mengatur jumlah isi otomatis yang diinginkan.</MechCarrierClickToSetAutofillAmount>
-  <!-- EN: Jumlah isi otomatis ini menentukan jumlah maksimum sumber daya yang akan ditempatkan kolonismu secara otomatis ke dalam {0} ini. Sumber daya dapat digunakan untuk membuat {1}. -->
+  <!-- EN: This autofill amount determines the maximum amount of resources your colonists will automatically place in this {0}. Resources can be used to create {1}. -->
   <MechCarrierAutofillDesc>Jumlah isi otomatis ini menentukan jumlah maksimum sumber daya yang akan ditempatkan kolonismu secara otomatis ke dalam {0} ini. Sumber daya dapat digunakan untuk membuat {1}.</MechCarrierAutofillDesc>
-  <!-- EN: Sel daya -->
+  <!-- EN: Power cell -->
   <MechPowerCell>Sel daya</MechPowerCell>
-  <!-- EN: Urchin perang memiliki sumber daya sekali pakai. Saat sel daya habis, mekanoid itu mati. -->
+  <!-- EN: War urchins have a one-time power source. When the power cell runs out, the mechanoid dies. -->
   <MechPowerCellTip>Urchin perang memiliki sumber daya sekali pakai. Saat sel daya habis, mekanoid itu mati.</MechPowerCellTip>
-  <!-- EN: tersedia dalam {0}. -->
+  <!-- EN: available in {0}. -->
   <BossgroupAvailableIn>tersedia dalam {0}.</BossgroupAvailableIn>
-  <!-- EN: memerlukan mekanitor -->
+  <!-- EN: requires mechanitor -->
   <RequiresMechanitor>memerlukan mekanitor</RequiresMechanitor>
-  <!-- EN: {0_labelShort} bukan hemogenik. -->
+  <!-- EN: {0_labelShort} is not hemogenic. -->
   <AbilityDisabledNoHemogenGene>{0_labelShort} bukan hemogenik.</AbilityDisabledNoHemogenGene>
-  <!-- EN: {0_labelShort} tidak memiliki cukup hemogen. -->
+  <!-- EN: {0_labelShort} does not have enough hemogen. -->
   <AbilityDisabledNoHemogen>{0_labelShort} tidak memiliki cukup hemogen.</AbilityDisabledNoHemogen>
-  <!-- EN: anak-anak tidak dapat melakukan ini. -->
+  <!-- EN: children cannot do this. -->
   <AbilityStartRitualDisabledChild>anak-anak tidak dapat melakukan ini.</AbilityStartRitualDisabledChild>
-  <!-- EN: butuh {0}. -->
+  <!-- EN: need a {0}. -->
   <AbilityStartRitualNoMembersOfIdeo>butuh {0}.</AbilityStartRitualNoMembersOfIdeo>
-  <!-- EN: Biaya hemogen -->
+  <!-- EN: Hemogen cost -->
   <AbilityHemogenCost>Biaya hemogen</AbilityHemogenCost>
-  <!-- EN: Perolehan hemogen dasar -->
+  <!-- EN: Base hemogen gain -->
   <AbilityHemogenGain>Perolehan hemogen dasar</AbilityHemogenGain>
-  <!-- EN: Asap pop siap -->
+  <!-- EN: Smokepop charged -->
   <AbilityMechSmokepopCharged>Asap pop siap</AbilityMechSmokepopCharged>
-  <!-- EN: Asap pop siap dalam {0} -->
+  <!-- EN: Smokepop recharged in {0} -->
   <AbilityMechSmokepopRecharging>Asap pop siap dalam {0}</AbilityMechSmokepopRecharging>
-  <!-- EN: Pop busa api siap -->
+  <!-- EN: Firefoam pop charged -->
   <AbilityMechFirefoampopCharged>Pop busa api siap</AbilityMechFirefoampopCharged>
-  <!-- EN: Pop busa api siap dalam {0} -->
+  <!-- EN: Firefoam pop recharged in {0} -->
   <AbilityMechFirefoampopRecharging>Pop busa api siap dalam {0}</AbilityMechFirefoampopRecharging>
-  <!-- EN: {0} terpolusi -->
+  <!-- EN: Polluted {0} -->
   <PollutedTerrain>{0} terpolusi</PollutedTerrain>
-  <!-- EN: Biokelaparan -->
+  <!-- EN: Biostarvation -->
   <Biostarvation>Biokelaparan</Biostarvation>
-  <!-- EN: Satu atau lebih tabung pertumbuhan mengalami biokelaparan akibat kekurangan nutrisi atau daya.\n\nJika biokelaparan mencapai 100%, orang-orang di dalamnya akan mati. -->
+  <!-- EN: One or more growth vats are experiencing biostarvation from lack of nutrition or power.\n\nIf biostarvation reaches 100%, the contained people will die. -->
   <BiostarvationExplanation>Satu atau lebih tabung pertumbuhan mengalami biokelaparan akibat kekurangan nutrisi atau daya.\n\nJika biokelaparan mencapai 100%, orang-orang di dalamnya akan mati.</BiostarvationExplanation>
-  <!-- EN: Masukkan seseorang ke tabung pertumbuhan. Mereka akan menua 20 kali lebih cepat dari normal. -->
+  <!-- EN: Insert a person into the growth vat. They will age 20 times as fast as normal. -->
   <InsertPersonGrowthVatDesc>Masukkan seseorang ke tabung pertumbuhan. Mereka akan menua 20 kali lebih cepat dari normal.</InsertPersonGrowthVatDesc>
-  <!-- EN: Tanamkan embrio ke tabung pertumbuhan. Setelah digesta selama {0}, tabung akan menghasilkan bayi yang terbentuk sepenuhnya, semoga dalam keadaan sehat. -->
+  <!-- EN: Implant an embryo into the growth vat. After gestating for {0} a fully formed baby will be produced by the vat, hopefully in good health. -->
   <InsertEmbryoGrowthVatDesc>Tanamkan embrio ke tabung pertumbuhan. Setelah digesta selama {0}, tabung akan menghasilkan bayi yang terbentuk sepenuhnya, semoga dalam keadaan sehat.</InsertEmbryoGrowthVatDesc>
-  <!-- EN: Masukkan embrio -->
+  <!-- EN: Insert embryo -->
   <ImplantEmbryo>Masukkan embrio</ImplantEmbryo>
-  <!-- EN: Tidak dapat memasukkan embrio -->
+  <!-- EN: Cannot insert embryo -->
   <CannotInsertEmbryo>Tidak dapat memasukkan embrio</CannotInsertEmbryo>
-  <!-- EN: Sudah berisi embrio. -->
+  <!-- EN: Already contains embryo. -->
   <EmbryoAlreadyInside>Sudah berisi embrio.</EmbryoAlreadyInside>
-  <!-- EN: Tidak ada embrio -->
+  <!-- EN: No embryos -->
   <ImplantNoEmbryos>Tidak ada embrio</ImplantNoEmbryos>
-  <!-- EN: Waktu hingga kelahiran -->
+  <!-- EN: Time until birth -->
   <EmbryoTimeUntilBirth>Waktu hingga kelahiran</EmbryoTimeUntilBirth>
-  <!-- EN: Kualitas kelahiran -->
+  <!-- EN: Birth quality -->
   <EmbryoBirthQuality>Kualitas kelahiran</EmbryoBirthQuality>
-  <!-- EN: Embrio dipilih -->
+  <!-- EN: Embryo selected -->
   <EmbryoSelected>Embrio dipilih</EmbryoSelected>
-  <!-- EN: Orang dipilih -->
+  <!-- EN: Person selected -->
   <PersonSelected>Orang dipilih</PersonSelected>
-  <!-- EN: Tidak ada orang yang tidak mengalami biokelaparan pada usia yang sesuai. Untuk masuk ke tabung pertumbuhan, orang tersebut harus berusia di bawah {0} tahun dan saat ini tidak mengalami biokelaparan. -->
+  <!-- EN: No non-biostarving people of acceptable age. To enter the growth vat, the person must be below {0} years old and not currently biostarving. -->
   <NoPawnsCanEnterGrowthVat>Tidak ada orang yang tidak mengalami biokelaparan pada usia yang sesuai. Untuk masuk ke tabung pertumbuhan, orang tersebut harus berusia di bawah {0} tahun dan saat ini tidak mengalami biokelaparan.</NoPawnsCanEnterGrowthVat>
-  <!-- EN: Kecepatan penuaan -->
+  <!-- EN: Aging speed -->
   <AgingSpeed>Kecepatan penuaan</AgingSpeed>
-  <!-- EN: Limbah -->
+  <!-- EN: Waste -->
   <WasteLevel>Limbah</WasteLevel>
-  <!-- EN: di dalam ruangan -->
+  <!-- EN: indoors -->
   <DissolutionRateIndoors>di dalam ruangan</DissolutionRateIndoors>
-  <!-- EN: saat hujan -->
+  <!-- EN: raining -->
   <DissolutionRain>saat hujan</DissolutionRain>
-  <!-- EN: Satu paket limbah terurai setiap {0} -->
+  <!-- EN: One wastepack dissolves every {0} -->
   <DissolvesEvery>Satu paket limbah terurai setiap {0}</DissolvesEvery>
-  <!-- EN: Membeku (tidak akan terurai). -->
+  <!-- EN: Frozen (won't dissolve). -->
   <DissolutionFrozen>Membeku (tidak akan terurai).</DissolutionFrozen>
-  <!-- EN: {0} sel / hari -->
+  <!-- EN: {0} cells / day -->
   <CellsPerDay>{0} sel / hari</CellsPerDay>
-  <!-- EN: {0} tidak dapat memakai pakaian untuk {1} -->
+  <!-- EN: {0} cannot wear clothing for {1} -->
   <WrongDevelopmentalStageForClothing>{0} tidak dapat memakai pakaian untuk {1}</WrongDevelopmentalStageForClothing>
-  <!-- EN: Mulai pemindai -->
+  <!-- EN: Start scanner -->
   <SubcoreScannerStart>Mulai pemindai</SubcoreScannerStart>
-  <!-- EN: Menghasilkan -->
+  <!-- EN: Produces -->
   <SubcoreScannerProduces>Menghasilkan</SubcoreScannerProduces>
-  <!-- EN: Setelah {0} diisi dengan bahan yang dibutuhkan, {1}, pilih seorang kolonis dan klik kanan pada {0} atau pada orang yang tumbang untuk memulai pemindai. -->
+  <!-- EN: Once the {0} is filled with the required ingredients, {1}, select a colonist and right-click on the {0} or on a downed person to start the scanner. -->
   <SubcoreScannerStartDesc>Setelah {0} diisi dengan bahan yang dibutuhkan, {1}, pilih seorang kolonis dan klik kanan pada {0} atau pada orang yang tumbang untuk memulai pemindai.</SubcoreScannerStartDesc>
-  <!-- EN: Selesai dalam -->
+  <!-- EN: Completes in -->
   <SubcoreScannerCompletesIn>Selesai dalam</SubcoreScannerCompletesIn>
-  <!-- EN: Menunggu penghuni -->
+  <!-- EN: Waiting for occupant -->
   <SubcoreScannerWaitingForOccupant>Menunggu penghuni</SubcoreScannerWaitingForOccupant>
-  <!-- EN: Menunggu bahan -->
+  <!-- EN: Waiting for ingredients -->
   <SubcoreScannerWaitingForIngredients>Menunggu bahan</SubcoreScannerWaitingForIngredients>
-  <!-- EN: Bahan berikut harus dimuat terlebih dahulu -->
+  <!-- EN: The following ingredients must be loaded first -->
   <SubcoreScannerWaitingForIngredientsDesc>Bahan berikut harus dimuat terlebih dahulu</SubcoreScannerWaitingForIngredientsDesc>
-  <!-- EN: Menderita {0} -->
+  <!-- EN: Has {0} -->
   <SubcoreScannerPawnHasSickness>Menderita {0}</SubcoreScannerPawnHasSickness>
-  <!-- EN: Bayi tidak diizinkan -->
+  <!-- EN: Babies are not allowed -->
   <SubcoreScannerBabyNotAllowed>Bayi tidak diizinkan</SubcoreScannerBabyNotAllowed>
-  <!-- EN: Masukkan seseorang ke {0}. -->
+  <!-- EN: Insert a person into the {0}. -->
   <InsertPersonSubcoreScannerDesc>Masukkan seseorang ke {0}.</InsertPersonSubcoreScannerDesc>
-  <!-- EN: Durasi (jam) -->
+  <!-- EN: Duration (hours) -->
   <DurationHours>Durasi (jam)</DurationHours>
-  <!-- EN: dewasa -->
+  <!-- EN: adult -->
   <Adult>dewasa</Adult>
-  <!-- EN: orang dewasa -->
+  <!-- EN: adults -->
   <Adults>orang dewasa</Adults>
-  <!-- EN: anak -->
+  <!-- EN: child -->
   <Child>anak</Child>
-  <!-- EN: anak-anak -->
+  <!-- EN: children -->
   <Children>anak-anak</Children>
-  <!-- EN: bayi -->
+  <!-- EN: baby -->
   <Baby>bayi</Baby>
-  <!-- EN: bayi -->
+  <!-- EN: babies -->
   <Babies>bayi</Babies>
-  <!-- EN: anak liar -->
+  <!-- EN: feral child -->
   <FeralChild>anak liar</FeralChild>
-  <!-- EN: Dapat dipakai oleh -->
+  <!-- EN: Wearable by -->
   <WearableBy>Dapat dipakai oleh</WearableBy>
-  <!-- EN: Penanaman xenogerm -->
+  <!-- EN: Xenogerm implantation -->
   <Reward_ReimplantXenogerm_Label>Penanaman xenogerm</Reward_ReimplantXenogerm_Label>
-  <!-- EN: Salah satu anggota kelompok akan menanamkan kembali xenogerm mereka ke kolonis pilihanmu, sehingga mengubah kolonismu menjadi salah satu dari mereka. Kolonismu akan tetap menjadi bagian dari faksimu dan dalam kendalimu. -->
+  <!-- EN: One member of the group will reimplant their xenogerm into a colonist of your choice, thus turning your colonist into one of them. Your colonist will remain part of your faction and under your control. -->
   <Reward_ReimplantXenogerm_Desc>Salah satu anggota kelompok akan menanamkan kembali xenogerm mereka ke kolonis pilihanmu, sehingga mengubah kolonismu menjadi salah satu dari mereka. Kolonismu akan tetap menjadi bagian dari faksimu dan dalam kendalimu.</Reward_ReimplantXenogerm_Desc>
-  <!-- EN: Isi kebangkitan mek -->
+  <!-- EN: Mech resurrection charges -->
   <MechResurrectionCharges>Isi kebangkitan mek</MechResurrectionCharges>
-  <!-- EN: Pulsa stun mek saat mati -->
+  <!-- EN: Mech stun pulse on death -->
   <MechStunPulseWarning>Pulsa stun mek saat mati</MechStunPulseWarning>
-  <!-- EN: {PAWN_nameDef} dalam mode mati sendiri karena energi rendah. -->
+  <!-- EN: {PAWN_nameDef} is in self-shutdown from low energy. -->
   <IsLowEnergySelfShutdown>{PAWN_nameDef} dalam mode mati sendiri karena energi rendah.</IsLowEnergySelfShutdown>
-  <!-- EN: Alihkan tampilan polusi. Ini menampilkan area tanah yang terpolusi.\n\nPaparan tanah terpolusi menyebabkan penumpukan racun yang dapat berujung kematian. Sebagian besar tanaman tidak dapat hidup di tanah terpolusi. -->
+  <!-- EN: Toggle pollution overlay. This displays which areas of terrain are polluted.\n\nExposure to polluted terrain causes toxic buildup which can lead to death. Most plants cannot live on polluted terrain. -->
   <ShowPollutionOverlayToggleButton>Alihkan tampilan polusi. Ini menampilkan area tanah yang terpolusi.\n\nPaparan tanah terpolusi menyebabkan penumpukan racun yang dapat berujung kematian. Sebagian besar tanaman tidak dapat hidup di tanah terpolusi.</ShowPollutionOverlayToggleButton>
-  <!-- EN: Tidak ada -->
+  <!-- EN: None -->
   <TilePollutionNone>Tidak ada</TilePollutionNone>
-  <!-- EN: Ringan -->
+  <!-- EN: Light -->
   <TilePollutionLight>Ringan</TilePollutionLight>
-  <!-- EN: Sedang -->
+  <!-- EN: Moderate -->
   <TilePollutionModerate>Sedang</TilePollutionModerate>
-  <!-- EN: Ekstrem -->
+  <!-- EN: Extreme -->
   <TilePollutionExtreme>Ekstrem</TilePollutionExtreme>
-  <!-- EN: Polusi -->
+  <!-- EN: Pollution -->
   <TilePollution>Polusi</TilePollution>
-  <!-- EN: Polusi di sekitar -->
+  <!-- EN: Nearby pollution -->
   <TilePollutionNearby>Polusi di sekitar</TilePollutionNearby>
-  <!-- EN: Jumlah tingkat polusi semua petak dalam radius {0} petak. Semakin jauh jarak dari petak ini, kontribusi polusi semakin berkurang:\n\n{1}\n\nSemakin tinggi polusi di sekitar, semakin besar peluang terjadinya kabut asap asam. -->
+  <!-- EN: The sum of pollution levels of all tiles within a {0} tile radius. As the distance from this tile increases, the pollution contribution decreases:\n\n{1}\n\nThe higher the nearby pollution the greater the chance of acidic smog occurring. -->
   <NearbyPollutionTip>Jumlah tingkat polusi semua petak dalam radius {0} petak. Semakin jauh jarak dari petak ini, kontribusi polusi semakin berkurang:\n\n{1}\n\nSemakin tinggi polusi di sekitar, semakin besar peluang terjadinya kabut asap asam.</NearbyPollutionTip>
-  <!-- EN: Petak ini akan mengalami kabut asap asam setiap {0} hari secara rata-rata. -->
+  <!-- EN: This tile will have acidic smog every {0} days on average. -->
   <NoxiousHazeInterval>Petak ini akan mengalami kabut asap asam setiap {0} hari secara rata-rata.</NoxiousHazeInterval>
-  <!-- EN: Petak ini tidak akan pernah mengalami kabut asap asam. -->
+  <!-- EN: This tile will never have acidic smog. -->
   <NoxiousHazeNeverOccurring>Petak ini tidak akan pernah mengalami kabut asap asam.</NoxiousHazeNeverOccurring>
-  <!-- EN: petak jauhnya -->
+  <!-- EN: tiles away -->
   <NearbyPollutionTilesAway>petak jauhnya</NearbyPollutionTilesAway>
-  <!-- EN: polusi -->
+  <!-- EN: pollution -->
   <PollutionLower>polusi</PollutionLower>
-  <!-- EN: Tidak dapat menyerap polusi: Bangunan terlalu dekat -->
+  <!-- EN: Cannot absorb pollution: Buildings too close -->
   <CannotAbsorbPollution>Tidak dapat menyerap polusi: Bangunan terlalu dekat</CannotAbsorbPollution>
-  <!-- EN: Dapat menyerap polusi dari tanah di sekitar -->
+  <!-- EN: Can absorb pollution from nearby terrain -->
   <CanAbsorbPollution>Dapat menyerap polusi dari tanah di sekitar</CanAbsorbPollution>
-  <!-- EN: Menyerap polusi: Berikutnya dalam {0} -->
+  <!-- EN: Absorbing pollution: Next in {0} -->
   <AbsorbingPollutionNext>Menyerap polusi: Berikutnya dalam {0}</AbsorbingPollutionNext>
-  <!-- EN: Seberapa terpolusi tanah di petak ini.\n\nPaparan tanah terpolusi menyebabkan penumpukan racun yang dapat berujung kematian. Sebagian besar tanaman pangan tidak dapat hidup di tanah terpolusi. -->
+  <!-- EN: How polluted the terrain is on this tile.\n\nExposure to polluted terrain causes toxic buildup which can lead to death. Most crops cannot live on polluted terrain. -->
   <TerrainPollutionTip>Seberapa terpolusi tanah di petak ini.\n\nPaparan tanah terpolusi menyebabkan penumpukan racun yang dapat berujung kematian. Sebagian besar tanaman pangan tidak dapat hidup di tanah terpolusi.</TerrainPollutionTip>
-  <!-- EN: Memerlukan studi tentang -->
+  <!-- EN: Requires study of -->
   <StudyRequirementTip>Memerlukan studi tentang</StudyRequirementTip>
-  <!-- EN: Radius pemicu -->
+  <!-- EN: Trigger radius -->
   <TriggerRadius>Radius pemicu</TriggerRadius>
-  <!-- EN: Membuka -->
+  <!-- EN: Opening -->
   <DormantCompOpening>Membuka</DormantCompOpening>
-  <!-- EN: ovum baru saja diekstrak -->
+  <!-- EN: ova extracted recently -->
   <SurgeryDisableReasonOvumExtracted>ovum baru saja diekstrak</SurgeryDisableReasonOvumExtracted>
-  <!-- EN: Buahi -->
+  <!-- EN: Fertilize -->
   <Fertilize>Buahi</Fertilize>
-  <!-- EN: Buahi {0_label} -->
+  <!-- EN: Fertilize {0_label} -->
   <FertilizeThing>Buahi {0_label}</FertilizeThing>
-  <!-- EN: Tidak dapat membuahi -->
+  <!-- EN: Cannot fertilize -->
   <FertilizeCannotFloatOption>Tidak dapat membuahi</FertilizeCannotFloatOption>
-  <!-- EN: Pilih seorang pria untuk membuahi ovum ini agar terbentuk embrio. Embrio kemudian dapat ditanamkan ke seorang ibu untuk memulai kehamilan, atau ke tabung pertumbuhan. Orang tua biologis dari anak yang dihasilkan adalah wanita yang menyediakan ovum dan pria yang membuahinya. -->
+  <!-- EN: Choose a man to fertilize this ovum to create an embryo. The embryo can then be implanted in a mother to start a pregnancy, or in a growth vat. The biological parents of the resulting child will be the woman who provided the ovum and man who fertilized it. -->
   <FertilizeGizmoDescription>Pilih seorang pria untuk membuahi ovum ini agar terbentuk embrio. Embrio kemudian dapat ditanamkan ke seorang ibu untuk memulai kehamilan, atau ke tabung pertumbuhan. Orang tua biologis dari anak yang dihasilkan adalah wanita yang menyediakan ovum dan pria yang membuahinya.</FertilizeGizmoDescription>
-  <!-- EN: Batalkan pembuahan oleh {0} -->
+  <!-- EN: Cancel fertilization by {0} -->
   <FertilizeCancel>Batalkan pembuahan oleh {0}</FertilizeCancel>
-  <!-- EN: mandul -->
+  <!-- EN: sterile -->
   <CannotSterile>mandul</CannotSterile>
-  <!-- EN: hamil -->
+  <!-- EN: pregnant -->
   <CannotPregnant>hamil</CannotPregnant>
-  <!-- EN: harus berusia {0} -->
+  <!-- EN: must be {0} -->
   <CannotMustBeAge>harus berusia {0}</CannotMustBeAge>
-  <!-- EN: sudah memiliki embrio yang ditanamkan -->
+  <!-- EN: already having embryo implanted -->
   <CannotImplantingOtherEmbryo>sudah memiliki embrio yang ditanamkan</CannotImplantingOtherEmbryo>
-  <!-- EN: Tidak ada pria yang dapat membuahi ovum ini. -->
+  <!-- EN: No men can fertilize this ovum. -->
   <FertilizeDisabledNoMales>Tidak ada pria yang dapat membuahi ovum ini.</FertilizeDisabledNoMales>
-  <!-- EN: Tanamkan embrio -->
+  <!-- EN: Implant embryo -->
   <ImplantLabel>Tanamkan embrio</ImplantLabel>
-  <!-- EN: Tanamkan embrio ini ke ibu pengganti untuk memulai kehamilan. -->
+  <!-- EN: Implant this embryo in a surrogate mother to begin a pregnancy. -->
   <ImplantDescription>Tanamkan embrio ini ke ibu pengganti untuk memulai kehamilan.</ImplantDescription>
-  <!-- EN: Masukkan ke tabung pertumbuhan -->
+  <!-- EN: Insert in growth vat -->
   <InsertGrowthVatLabel>Masukkan ke tabung pertumbuhan</InsertGrowthVatLabel>
-  <!-- EN: Tidak dapat menanamkan -->
+  <!-- EN: Cannot implant -->
   <ImplantCannotFloatOption>Tidak dapat menanamkan</ImplantCannotFloatOption>
-  <!-- EN: Tidak ada wanita yang dapat menjadi ibu pengganti. -->
+  <!-- EN: No woman can be a surrogate mother. -->
   <ImplantDisabledNoWomen>Tidak ada wanita yang dapat menjadi ibu pengganti.</ImplantDisabledNoWomen>
-  <!-- EN: Tidak ada tabung pertumbuhan yang tersedia. -->
+  <!-- EN: No available growth vats. -->
   <ImplantDisabledNoVats>Tidak ada tabung pertumbuhan yang tersedia.</ImplantDisabledNoVats>
-  <!-- EN: Tanamkan {0} -->
+  <!-- EN: Implant {0} -->
   <ImplantSurgeryLabel>Tanamkan {0}</ImplantSurgeryLabel>
-  <!-- EN: Peluang keberhasilan penanaman {0} di {1} adalah {2}.\n\nPeluang keberhasilan penanaman bergantung pada kesuburan ibu pengganti. Peluangnya lebih rendah jika ibu terlalu tua atau terlalu muda. -->
+  <!-- EN: The implantation success chance for the {0} in {1} is {2}.\n\nThe implantation success chance is dependent on the fertility of the surrogate mother. It will be lower if the mother is too old or too young. -->
   <ImplantSurgeryConfirm>Peluang keberhasilan penanaman {0} di {1} adalah {2}.\n\nPeluang keberhasilan penanaman bergantung pada kesuburan ibu pengganti. Peluangnya lebih rendah jika ibu terlalu tua atau terlalu muda.</ImplantSurgeryConfirm>
-  <!-- EN: Mengeluarkan {0} dari tabung pertumbuhan sekarang akan menghancurkannya sebelum bayi terbentuk.\n\nApakah kamu ingin melanjutkan? -->
+  <!-- EN: Ejecting the {0} from the growth vat right now will destroy it before a baby is formed.\n\nWould you like to continue? -->
   <ImplantEmbryoCancelVat>Mengeluarkan {0} dari tabung pertumbuhan sekarang akan menghancurkannya sebelum bayi terbentuk.\n\nApakah kamu ingin melanjutkan?</ImplantEmbryoCancelVat>
-  <!-- EN: Penanaman {0} di {1} tidak berhasil. -->
+  <!-- EN: Implanting the {0} in {1} was unsuccessful. -->
   <ImplantFailedMessage>Penanaman {0} di {1} tidak berhasil.</ImplantFailedMessage>
-  <!-- EN: Batalkan pemasukan embrio -->
+  <!-- EN: Cancel embryo insertion -->
   <ImplantEmbryoCancel>Batalkan pemasukan embrio</ImplantEmbryoCancel>
-  <!-- EN: {0} dikeluarkan dari tabung pertumbuhan dan dihancurkan. -->
+  <!-- EN: The {0} was ejected from a growth vat and destroyed. -->
   <EmbryoEjectedFromGrowthVat>{0} dikeluarkan dari tabung pertumbuhan dan dihancurkan.</EmbryoEjectedFromGrowthVat>
-  <!-- EN: {0} dihancurkan di tabung pertumbuhan akibat biokelaparan. -->
+  <!-- EN: The {0} was destroyed in a growth vat due to biostarvation. -->
   <EmbryoEjectedFromGrowthVatBiostarvation>{0} dihancurkan di tabung pertumbuhan akibat biokelaparan.</EmbryoEjectedFromGrowthVatBiostarvation>
-  <!-- EN: {0} berhasil hamil dari penanaman embrio! -->
+  <!-- EN: {0} has successfully become pregnant from embryo implantation! -->
   <IvfPregnancyLetterText>{0} berhasil hamil dari penanaman embrio!</IvfPregnancyLetterText>
-  <!-- EN: Bayi akan memiliki susunan genetik {0} dan {1}. -->
+  <!-- EN: The baby will have the genetic makeup of {0} and {1}. -->
   <IvfPregnancyLetterParents>Bayi akan memiliki susunan genetik {0} dan {1}.</IvfPregnancyLetterParents>
-  <!-- EN: Perisai jarak jauh yang diproyeksikan oleh mekanitor. Perisai ini akan berusaha menghentikan proyektil atau serpihan yang datang, tetapi tidak berpengaruh terhadap serangan jarak dekat atau panas. Perisai mencegah pemakainya menembak keluar, dan langsung mati jika terkena EMP -->
+  <!-- EN: A remote shield projected by a mechanitor. It will attempt to stop incoming projectiles or shrapnel, but does nothing against melee attacks or heat. It prevents the wearer from firing out, and shuts down instantly if hit by EMP -->
   <RemoteMechShieldTip>Perisai jarak jauh yang diproyeksikan oleh mekanitor. Perisai ini akan berusaha menghentikan proyektil atau serpihan yang datang, tetapi tidak berpengaruh terhadap serangan jarak dekat atau panas. Perisai mencegah pemakainya menembak keluar, dan langsung mati jika terkena EMP</RemoteMechShieldTip>
-  <!-- EN: anakku bahagia -->
+  <!-- EN: my child is happy -->
   <MyChildIsHappy>anakku bahagia</MyChildIsHappy>
-  <!-- EN: anakku sedih -->
+  <!-- EN: my child is sad -->
   <MyChildIsSad>anakku sedih</MyChildIsSad>
-  <!-- EN: Ketergantungan {CHEMICAL_label} genetik -->
+  <!-- EN: Genetic {CHEMICAL_label} dependency -->
   <GeneticChemicalDependency_Label>Ketergantungan {CHEMICAL_label} genetik</GeneticChemicalDependency_Label>
-  <!-- EN: Aku membutuhkan {CHEMICAL_label} karena defisiensi genetikku. Sudah lama sekali sejak terakhir aku mengonsumsinya. -->
+  <!-- EN: I need {CHEMICAL_label} because of my genetic deficiency. It's been so long since I've had any. -->
   <GeneticChemicalDependency_Desc>Aku membutuhkan {CHEMICAL_label} karena defisiensi genetikku. Sudah lama sekali sejak terakhir aku mengonsumsinya.</GeneticChemicalDependency_Desc>
   <Bandwidth>Bandwidth</Bandwidth>
   <BandwidthLower>bandwidth</BandwidthLower>

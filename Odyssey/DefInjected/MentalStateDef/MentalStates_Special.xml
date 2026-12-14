@@ -1,13 +1,13 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <!-- EN: teror -->
+  <!-- EN: terror -->
   <Terror.label>teror</Terror.label>
-  <!-- EN: Kondisi mental: Melarikan diri karena ketakutan -->
+  <!-- EN: Mental state: Fleeing in terror -->
   <Terror.baseInspectLine>Kondisi mental: Melarikan diri karena ketakutan</Terror.baseInspectLine>
-  <!-- EN: {0} melarikan diri ketakutan. -->
+  <!-- EN: {0} is fleeing in terror. -->
   <Terror.beginLetter>{0} melarikan diri ketakutan.</Terror.beginLetter>
-  <!-- EN: melarikan diri karena ketakutan -->
+  <!-- EN: fleeing in terror -->
   <Terror.beginLetterLabel>melarikan diri karena ketakutan</Terror.beginLetterLabel>
-  <!-- EN: {0} tidak lagi lari ketakutan. -->
+  <!-- EN: {0} is no longer fleeing in terror. -->
   <Terror.recoveryMessage>{0} tidak lagi lari ketakutan.</Terror.recoveryMessage>
 </LanguageData>

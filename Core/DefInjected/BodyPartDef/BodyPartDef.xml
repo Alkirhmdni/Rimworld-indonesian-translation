@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
   <Arm.label>lengan</Arm.label>
-  <Body.label>body</Body.label>
+  <Body.label>tubuh</Body.label>
   <Brain.label>otak</Brain.label>
   <Clavicle.label>tulang selangka</Clavicle.label>
   <Ear.label>telinga</Ear.label>
@@ -9,7 +9,7 @@
   <Femur.label>tulang paha</Femur.label>
   <Finger.label>jari</Finger.label>
   <Foot.label>telapak kaki</Foot.label>
-  <FrontClaw.labelShort>claw</FrontClaw.labelShort>
+  <FrontClaw.labelShort>cakar</FrontClaw.labelShort>
   <Hand.label>tangan</Hand.label>
   <Head.label>kepala</Head.label>
   <Heart.label>jantung</Heart.label>
@@ -50,9 +50,9 @@
   <MechanicalFinger.label>jari</MechanicalFinger.label>
   <MechanicalLeg.label>kaki</MechanicalLeg.label>
   <MechanicalFoot.label>kaki</MechanicalFoot.label>
-  <MechanicalThorax.label>thorax</MechanicalThorax.label>
+  <MechanicalThorax.label>toraks</MechanicalThorax.label>
   <MechanicalThoraxCanManipulate.label>thorax</MechanicalThoraxCanManipulate.label>
-  <Blade.label>blade</Blade.label>
+  <Blade.label>bilah</Blade.label>
   <MechanicalCentipedeBodyFirstRing.label>cincin tubuh pertama</MechanicalCentipedeBodyFirstRing.label>
   <MechanicalCentipedeBodyFirstRing.labelShort>cincin tubuh</MechanicalCentipedeBodyFirstRing.labelShort>
   <MechanicalCentipedeBodySecondRing.label>cincin tubuh kedua</MechanicalCentipedeBodySecondRing.label>
@@ -80,7 +80,7 @@
   <Antenna.label>antena</Antenna.label>
   <Pronotum.label>pronotum</Pronotum.label>
   <Shell.label>cangkang</Shell.label>
-  <Elytra.label>elytra</Elytra.label>
+  <Elytra.label>elitra</Elytra.label>
   <Tusk.label>taring</Tusk.label>
   <Trunk.label>belalai</Trunk.label>
   <Horn.label>tanduk</Horn.label>

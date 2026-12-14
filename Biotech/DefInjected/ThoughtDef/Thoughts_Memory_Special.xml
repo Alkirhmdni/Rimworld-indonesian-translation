@@ -1,28 +1,16 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <!-- EN: {0} lahir dengan sehat -->
   <BabyBorn.stages.was_born_healthy.label>{0} lahir dengan sehat</BabyBorn.stages.was_born_healthy.label>
-  <!-- EN: Bayiku membawa begitu banyak kebahagiaan. Demi si kecil, aku rela melakukan apa saja. -->
   <BabyBorn.stages.was_born_healthy.description>Bayiku membawa begitu banyak kebahagiaan. Demi si kecil, aku rela melakukan apa saja.</BabyBorn.stages.was_born_healthy.description>
-  <!-- EN: darahku diisap oleh {0} -->
   <FedOn.stages.fed_on_by.label>darahku diisap oleh {0}</FedOn.stages.fed_on_by.label>
-  <!-- EN: Aku diperlakukan seperti ternak oleh seorang sanguofag. -->
   <FedOn.stages.fed_on_by.description>Aku diperlakukan seperti ternak oleh seorang sanguofag.</FedOn.stages.fed_on_by.description>
-  <!-- EN: memakan paket hemogen -->
   <IngestedHemogenPack.stages.ingested_hemogen_pack.label>memakan paket hemogen</IngestedHemogenPack.stages.ingested_hemogen_pack.label>
-  <!-- EN: Aku memakan paket hemogen. Mungkin ini akan membuatku tetap hidup, tetapi rasanya sangat menjijikkan. -->
   <IngestedHemogenPack.stages.ingested_hemogen_pack.description>Aku memakan paket hemogen. Mungkin ini akan membuatku tetap hidup, tetapi rasanya sangat menjijikkan.</IngestedHemogenPack.stages.ingested_hemogen_pack.description>
-  <!-- EN: keguguran -->
   <Miscarried.stages.miscarried.label>keguguran</Miscarried.stages.miscarried.label>
-  <!-- EN: Aku kehilangan anakku. -->
   <Miscarried.stages.miscarried.description>Aku kehilangan anakku.</Miscarried.stages.miscarried.description>
-  <!-- EN: {0} mengalami keguguran -->
   <PartnerMiscarried.stages.miscarried.label>{0} mengalami keguguran</PartnerMiscarried.stages.miscarried.label>
-  <!-- EN: Kisah hidup anakku berakhir sebelum dimulai. -->
   <PartnerMiscarried.stages.miscarried.description>Kisah hidup anakku berakhir sebelum dimulai.</PartnerMiscarried.stages.miscarried.description>
-  <!-- EN: kehamilan berakhir -->
   <PregnancyEnded.stages.pregnancy_ended.label>kehamilan berakhir</PregnancyEnded.stages.pregnancy_ended.label>
-  <!-- EN: Aku lega karena tidak hamil lagi. -->
   <PregnancyEnded.stages.pregnancy_ended.description>Aku lega karena tidak hamil lagi.</PregnancyEnded.stages.pregnancy_ended.description>
   <!-- EN: kehamilan dihentikan -->
   <PregnancyTerminated.stages.pregnancy_terminated-0.label>kehamilan dihentikan</PregnancyTerminated.stages.pregnancy_terminated-0.label>
@@ -38,14 +26,9 @@
   <PregnancyTerminated.stages.pregnancy_terminated-2.description>Kehamilanku dihentikan.</PregnancyTerminated.stages.pregnancy_terminated-2.description>
   <!-- EN: ikatan psikis terputus ({0}) -->
   <PsychicBondTorn.stages.psychic_bond_torn.label>ikatan psikis terputus ({0})</PsychicBondTorn.stages.psychic_bond_torn.label>
-  <!-- EN: Ikatan psisku dengan {OTHERPAWN} terputus. Rasanya sebagian pikiranku dan emosiku hilang. -->
   <PsychicBondTorn.stages.psychic_bond_torn.description>Ikatan psisku dengan {OTHERPAWN} terputus. Rasanya sebagian pikiranku dan emosiku hilang.</PsychicBondTorn.stages.psychic_bond_torn.description>
-  <!-- EN: bayi lahir mati -->
   <Stillbirth.stages.stillbirth.label>bayi lahir mati</Stillbirth.stages.stillbirth.label>
-  <!-- EN: Anakku meninggal saat persalinan. -->
   <Stillbirth.stages.stillbirth.description>Anakku meninggal saat persalinan.</Stillbirth.stages.stillbirth.description>
-  <!-- EN: gen diekstrak -->
   <XenogermHarvested_Prisoner.stages.genes_harvested.label>gen diekstrak</XenogermHarvested_Prisoner.stages.genes_harvested.label>
-  <!-- EN: Gen-genku diekstrak seolah-olah aku makhluk percobaan di laboratorium. -->
   <XenogermHarvested_Prisoner.stages.genes_harvested.description>Gen-genku diekstrak seolah-olah aku makhluk percobaan di laboratorium.</XenogermHarvested_Prisoner.stages.genes_harvested.description>
 </LanguageData>

@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <Impressiveness.label>impressiveness</Impressiveness.label>
+  <Impressiveness.label>kesan</Impressiveness.label>
   <Impressiveness.scoreStages.0.label>buruk</Impressiveness.scoreStages.0.label>
   <Impressiveness.scoreStages.1.label>membosankan</Impressiveness.scoreStages.1.label>
   <Impressiveness.scoreStages.2.label>sedang</Impressiveness.scoreStages.2.label>

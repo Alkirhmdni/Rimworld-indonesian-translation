@@ -32,19 +32,7 @@
   <AimingDelayFactor.label>waktu membidik</AimingDelayFactor.label>
   <AnimalsLearningFactor.description>Pengali laju belajar keterampilan hewan.</AnimalsLearningFactor.description>
   <AnimalsLearningFactor.label>faktor pembelajaran hewan</AnimalsLearningFactor.label>
-  <ArmorRating_Sharp.description>Perlindungan yang diberikan terhadap kerusakan tajam seperti peluru, tusukan pisau, ledakan, dan gigitan hewan.
-
-Saat menerima kerusakan, pertama peringkat armor ini dikurangi dengan nilai penetrasi armor serangan.
-
-Peringkat armor yang tersisa kemudian dibandingkan dengan nomor acak dari 0 hingga 100.
-
- - Jika nomor acak berada di bawah setengah rating armor, kerusakan akan dibelokkan tanpa membahayakan.
- - Jika nomor acak lebih dari setengah rating armor, namun tidak lebih tinggi dari rating armor, damage akan berkurang setengahnya dan diubah menjadi tumpul.
- - Jika nomor acak lebih besar dari peringkat armor, armor tersebut tidak berpengaruh.
-
-Misalnya, pada rating armor 90% terhadap serangan dengan penetrasi armor 10%, terdapat 40% peluang untuk menangkis serangan tanpa membahayakan, dan 40% peluang untuk mengurangi kerusakan.
-
-setiap lapisan pelindung diterapkan secara terpisah, dari luar ke dalam.</ArmorRating_Sharp.description>
+  <ArmorRating_Sharp.description>Perlindungan yang diberikan terhadap kerusakan tajam seperti peluru, tusukan pisau, ledakan, dan gigitan hewan.\n\nSaat menerima kerusakan, pertama peringkat armor ini dikurangi dengan nilai penetrasi armor serangan.\n\nPeringkat armor yang tersisa kemudian dibandingkan dengan nomor acak dari 0 hingga 100.\n\n - Jika nomor acak berada di bawah setengah rating armor, kerusakan akan dibelokkan tanpa membahayakan.\n - Jika nomor acak lebih dari setengah rating armor, namun tidak lebih tinggi dari rating armor, kerusakan akan berkurang setengahnya dan diubah menjadi tumpul.\n - Jika nomor acak lebih besar dari peringkat armor, armor tersebut tidak berpengaruh.\n\nMisalnya, pada rating armor 90% terhadap serangan dengan penetrasi armor 10%, terdapat 40% peluang untuk menangkis serangan tanpa membahayakan, dan 40% peluang untuk mengurangi kerusakan.\n\nsetiap lapisan pelindung diterapkan secara terpisah, dari luar ke dalam.</ArmorRating_Sharp.description>
   <ArmorRating_Sharp.labelForFullStatList>Pelindung - Tajam (stat pelindung)</ArmorRating_Sharp.labelForFullStatList>
   <ArrestSuccessChance.description>Kemampuan orang ini dalam menangkap orang lain. Ini memengaruhi peluangnya menangkap seseorang tanpa perlawanan.</ArrestSuccessChance.description>
   <ArrestSuccessChance.label>peluang keberhasilan penangkapan</ArrestSuccessChance.label>
@@ -248,7 +236,7 @@ setiap lapisan pelindung diterapkan secara terpisah, dari luar ke dalam.</ArmorR
   <ShootingAccuracyTurret.label>akurasi menembak</ShootingAccuracyTurret.label>
   <ShootingAccuracyTurret.labelForFullStatList>akurasi menembak (turret)</ShootingAccuracyTurret.labelForFullStatList>
   <SmeltingSpeed.description>Kecepatan orang ini mencium sesuatu.\n\nKarena peleburan adalah pekerjaan bodoh, kecepatan peleburan tidak dipengaruhi oleh keterampilan apa saja.</SmeltingSpeed.description>
-  <SmeltingSpeed.label>smelting speed</SmeltingSpeed.label>
+  <SmeltingSpeed.label>kecepatan peleburan</SmeltingSpeed.label>
   <SocialImpact.description>Pengali besarnya pengaruh interaksi sosial orang ini terhadap orang lain.</SocialImpact.description>
   <SocialImpact.label>pengaruh sosial</SocialImpact.label>
   <StaggerDurationFactor.description>Pengali durasi perlambatan akibat sempoyongan saat menerima kerusakan.</StaggerDurationFactor.description>
@@ -269,7 +257,7 @@ setiap lapisan pelindung diterapkan secara terpisah, dari luar ke dalam.</ArmorR
   <StuffPower_Insulation_Heat.description>Seberapa besar pakaian dari bahan ini memungkinkan pemakainya bertahan pada suhu yang lebih panas.</StuffPower_Insulation_Heat.description>
   <StuffPower_Insulation_Heat.label>Insulasi - Panas</StuffPower_Insulation_Heat.label>
   <StuffPower_Insulation_Heat.labelForFullStatList>Insulasi - Panas (faktor bahan)</StuffPower_Insulation_Heat.labelForFullStatList>
-  <SurgerySuccessChanceFactor.parts.0.customLabel>kamar cleanliness</SurgerySuccessChanceFactor.parts.0.customLabel>
+  <SurgerySuccessChanceFactor.parts.0.customLabel>kebersihan kamar</SurgerySuccessChanceFactor.parts.0.customLabel>
   <TameAnimalChance.description>Peluang dasar orang ini berhasil menjinakkan hewan pada setiap percobaan.\n\nPeluang sebenarnya juga dipengaruhi keliaran hewan.\nPercobaan menjinakkan yang gagal dapat memicu serangan hewan, terutama hewan yang ganas.</TameAnimalChance.description>
   <TameAnimalChance.label>peluang menjinakkan hewan</TameAnimalChance.label>
   <ToxicEnvironmentResistance.description>Ketahanan makhluk ini terhadap racun lingkungan. Ini melindunginya dari hujan beracun dan paparan bau busuk, tetapi tidak dari serangan langsung dengan bisa atau racun suntik.</ToxicEnvironmentResistance.description>
@@ -289,7 +277,7 @@ setiap lapisan pelindung diterapkan secara terpisah, dari luar ke dalam.</ArmorR
   <WorkToBuild.label>kerja untuk membangun</WorkToBuild.label>
   <WorkToMake.description>Jumlah pekerjaan dasar untuk membuat benda setelah semua bahan terkumpul.</WorkToMake.description>
   <WorkToMake.label>waktu pembuatan</WorkToMake.label>
-  <GeneralLaborSpeed.description>Kecepatan seseorang melakukan pekerjaan umum seperti membuat blok batu, membuat bahan bakar kimia dan sebagainya.</GeneralLaborSpeed.description>
+  <GeneralLaborSpeed.description>Kecepatan seseorang melakukan pekerjaan umum seperti membuat blok batu, membuat bahan bakar kimia di kilang, membakar barang, menjahit pakaian, membuat karya seni, menempa armor dan senjata, atau melebur terak. Stat ini berlaku baik untuk aktivitas yang tidak membutuhkan keahlian maupun aktivitas yang keahliannya memengaruhi kualitas produk, bukan kecepatan produksi.</GeneralLaborSpeed.description>
   <GeneralLaborSpeed.label>kecepatan pekerjaan umum</GeneralLaborSpeed.label>
   <DrugSynthesisSpeed.description>Seberapa cepat karakter ini menyintesis obat kimia kompleks.</DrugSynthesisSpeed.description>
   <DrugSynthesisSpeed.label>kecepatan sintesis obat</DrugSynthesisSpeed.label>
@@ -310,12 +298,10 @@ setiap lapisan pelindung diterapkan secara terpisah, dari luar ke dalam.</ArmorR
   <StuffEffectMultiplierInsulation_Cold.label>Pengali efek insulasi - Dingin - Material</StuffEffectMultiplierInsulation_Cold.label>
   <StuffEffectMultiplierInsulation_Heat.label>Pengali efek insulasi - Panas - Material</StuffEffectMultiplierInsulation_Heat.label>
   <ArmorRating_Sharp.label>Armor - Tajam</ArmorRating_Sharp.label>
-  <ArmorRating_Blunt.description>Perlindungan yang diberikan terhadap kerusakan tumpul seperti pukulan tangan, pukulan palu, dan rontok batu.
-
-Setelah menerima dama</ArmorRating_Blunt.description>
+  <ArmorRating_Blunt.description>Perlindungan yang diberikan terhadap kerusakan tumpul seperti pukulan tangan, benturan gada, dan runtuhan batu.\n\nSaat menerima kerusakan, nilai armor ini pertama-tama dikurangi oleh nilai penetrasi armor serangan.\n\nSisa nilai armor kemudian dibandingkan dengan angka acak dari 0 hingga 100.\n\n    - Jika angka acak di bawah setengah nilai armor, kerusakan dipantulkan tanpa efek.\n    - Jika angka acak di atas setengah nilai armor tetapi tidak lebih tinggi dari nilai armor, kerusakan dikurangi setengahnya dan diubah menjadi tumpul.\n    - Jika angka acak lebih besar dari nilai armor, armor tidak berpengaruh.\n\nSebagai contoh, pada nilai armor 90% terhadap serangan dengan penetrasi armor 10%, ada peluang 40% untuk memantulkan serangan tanpa efek, dan peluang 40% untuk mengurangi kerusakan.\n\nSetiap lapisan armor diterapkan secara terpisah, dari luar ke dalam.</ArmorRating_Blunt.description>
   <ArmorRating_Blunt.label>Armor - Tumpul</ArmorRating_Blunt.label>
   <ArmorRating_Blunt.labelForFullStatList>Pelindung - Tumpul (stat pelindung)</ArmorRating_Blunt.labelForFullStatList>
-  <ArmorRating_Heat.description>Perlindungan yang diberikan terhadap kerusakan terkait suhu seperti bakar.</ArmorRating_Heat.description>
+  <ArmorRating_Heat.description>Perlindungan yang diberikan terhadap kerusakan terkait suhu seperti luka bakar.\n\nSaat menerima kerusakan, nilai armor ini pertama-tama dikurangi oleh nilai penetrasi armor serangan.\n\nSisa nilai armor kemudian dibandingkan dengan angka acak dari 0 hingga 100.\n\n    - Jika angka acak di bawah setengah nilai armor, kerusakan dipantulkan tanpa efek.\n    - Jika angka acak di atas setengah nilai armor tetapi tidak lebih tinggi dari nilai armor, kerusakan dikurangi setengahnya dan diubah menjadi tumpul.\n    - Jika angka acak lebih besar dari nilai armor, armor tidak berpengaruh.\n\nSebagai contoh, pada nilai armor 90% terhadap serangan dengan penetrasi armor 10%, ada peluang 40% untuk memantulkan serangan tanpa efek, dan peluang 40% untuk mengurangi kerusakan.\n\nSetiap lapisan armor diterapkan secara terpisah, dari luar ke dalam.</ArmorRating_Heat.description>
   <ArmorRating_Heat.label>Armor - Panas</ArmorRating_Heat.label>
   <ArmorRating_Heat.labelForFullStatList>Pelindung - Panas (stat pelindung)</ArmorRating_Heat.labelForFullStatList>
   <Insulation_Cold.description>Seberapa banyak pakaian ini meningkatkan suhu minimum nyaman pemakainya.\n\nNilai lebih besar memungkinkan s</Insulation_Cold.description>
@@ -356,9 +342,9 @@ Setelah menerima dama</ArmorRating_Blunt.description>
   <WorkTableEfficiencyFactor.label>faktor efisiensi kerja</WorkTableEfficiencyFactor.label>
   <JoyGainFactor.description>Seberapa efektif barang ini menghibur orang dan memenuhi kebutuhan rekreasi.</JoyGainFactor.description>
   <JoyGainFactor.label>daya rekreasi</JoyGainFactor.label>
-  <SurgerySuccessChanceFactor.description>Pengali ke peluang bahwa operasi akan berhasil saat dilakukan di sini.\n\nPeluang keberhasilan operasi</SurgerySuccessChanceFactor.description>
+  <SurgerySuccessChanceFactor.description>Pengali peluang keberhasilan operasi saat dilakukan di sini.\n\nPeluang keberhasilan operasi juga dipengaruhi banyak faktor lain, termasuk kemampuan dokter bedah dan obat yang digunakan.</SurgerySuccessChanceFactor.description>
   <SurgerySuccessChanceFactor.label>faktor peluang keberhasilan operasi</SurgerySuccessChanceFactor.label>
-  <RoomReadingBonus.description>Memberikan bonus pada kecepatan penelitian, XP yang didapat dari membaca, dan rekreasi yang didapat dari membaca di th</RoomReadingBonus.description>
+  <RoomReadingBonus.description>Memberikan bonus pada kecepatan penelitian, XP yang didapat dari membaca, dan rekreasi yang didapat dari membaca di ruangan yang sama dengan lemari buku. Bonus ini meningkat dengan menempatkan lebih banyak buku berkualitas tinggi di lemari buku.</RoomReadingBonus.description>
   <RoomReadingBonus.label>bonus membaca</RoomReadingBonus.label>
   <RoomReadingBonus.parts.0.customLabel>bonus membaca</RoomReadingBonus.parts.0.customLabel>
   <AnimalGatherSpeed.label>kecepatan mengumpulkan dari hewan</AnimalGatherSpeed.label>

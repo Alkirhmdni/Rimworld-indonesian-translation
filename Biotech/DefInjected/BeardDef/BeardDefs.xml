@@ -1,23 +1,23 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <!-- EN: simpul -->
+  <!-- EN: knots -->
   <BeardFurskinKnots.label>simpul</BeardFurskinKnots.label>
-  <!-- EN: kepang mega -->
+  <!-- EN: megabraid -->
   <BeardFurskinMegabraid.label>kepang mega</BeardFurskinMegabraid.label>
-  <!-- EN: monyet -->
+  <!-- EN: monkey -->
   <BeardFurskinMonkey.label>monyet</BeardFurskinMonkey.label>
-  <!-- EN: kumis panjang -->
+  <!-- EN: long stache -->
   <BeardFurskinMoustache.label>kumis panjang</BeardFurskinMoustache.label>
-  <!-- EN: berantakan -->
+  <!-- EN: scruffy -->
   <BeardFurskinScruffy.label>berantakan</BeardFurskinScruffy.label>
-  <!-- EN: pikun -->
+  <!-- EN: senile -->
   <BeardFurskinSenile.label>pikun</BeardFurskinSenile.label>
-  <!-- EN: cambang tebal -->
+  <!-- EN: thick chops -->
   <BeardFurskinSideChops.label>cambang tebal</BeardFurskinSideChops.label>
-  <!-- EN: jambul -->
+  <!-- EN: tufts -->
   <BeardFurskinSideTufts.label>jambul</BeardFurskinSideTufts.label>
-  <!-- EN: cambang kuat -->
+  <!-- EN: strong chops -->
   <BeardFurskinStrongChops.label>cambang kuat</BeardFurskinStrongChops.label>
-  <!-- EN: kumis keriting -->
+  <!-- EN: curly moustache -->
   <FurskinCurlyMoustache.label>kumis keriting</FurskinCurlyMoustache.label>
 </LanguageData>

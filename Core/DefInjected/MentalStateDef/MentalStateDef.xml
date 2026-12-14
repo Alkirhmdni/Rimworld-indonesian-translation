@@ -2,7 +2,7 @@
 <LanguageData>
   <Berserk.baseInspectLine>Kondisi mental: Mengamuk</Berserk.baseInspectLine>
   <Berserk.beginLetter>{0} mengamuk.\n\n[PAWN_pronoun] akan menyerang siapa pun yang dilihat [PAWN_pronoun].</Berserk.beginLetter>
-  <Berserk.label>berserk</Berserk.label>
+  <Berserk.label>mengamuk</Berserk.label>
   <Berserk.recoveryMessage>Kemarahan {0} telah berakhir.</Berserk.recoveryMessage>
   <Jailbreaker.beginLetterLabel>jailbreaker</Jailbreaker.beginLetterLabel>
   <WanderConfused.baseInspectLine>Kondisi mental: Sibuk dan mengembara</WanderConfused.baseInspectLine>
@@ -17,7 +17,7 @@
   <PanicFlee.recoveryMessage>{0} tidak lagi melarikan diri dalam panik.</PanicFlee.recoveryMessage>
   <Manhunter.baseInspectLine>Gila: Manhunter</Manhunter.baseInspectLine>
   <Manhunter.beginLetter>{0} telah menjadi manhunter!</Manhunter.beginLetter>
-  <Manhunter.label>manhunter</Manhunter.label>
+  <Manhunter.label>pemburu manusia</Manhunter.label>
   <Manhunter.recoveryMessage>darah manhunter {0} telah berakhir.</Manhunter.recoveryMessage>
   <ManhunterPermanent.baseInspectLine>Gila: Manhunter</ManhunterPermanent.baseInspectLine>
   <ManhunterPermanent.beginLetter>{0} telah menjadi manhunter!</ManhunterPermanent.beginLetter>

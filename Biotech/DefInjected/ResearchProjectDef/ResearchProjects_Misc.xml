@@ -1,17 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <!-- EN: arkogenetika -->
+  <!-- EN: archogenetics -->
   <Archogenetics.label>arkogenetika</Archogenetics.label>
-  <!-- EN: Dengan kapsul arkite, perakit gen dapat menciptakan gen yang seolah mustahil. Gen arkite dan kapsul arkite bisa diperoleh dari pedagang. -->
+  <!-- EN: Allows a gene assembler to use archite capsules to create seemingly impossible genes. Archite genes and archite capsules can be obtained from traders. -->
   <Archogenetics.description>Dengan kapsul arkite, perakit gen dapat menciptakan gen yang seolah mustahil. Gen arkite dan kapsul arkite bisa diperoleh dari pedagang.</Archogenetics.description>
-  <!-- EN:
-    <li>subject->arkogenetika</li>
-    <li>subject_story->menggali gen arkite dari bulan transenden Ix</li>
-    <li>subject_story->mencari nafkah dengan baik sebagai pedagang gen arkite</li>
-    <li>subject_story->memimpin ekspedisi penelitian ke monolit kuno dan pulang dalam keadaan berubah</li>
-    <li>subject_gerund->merakit gen arkite</li>
-    <li>subject_gerund->menciptakan gen yang seolah mustahil</li>
-  -->
   <Archogenetics.generalRules.rulesStrings>
     <li>subject-&gt;arkogenetika</li>
     <li>subject_story-&gt;menggali gen arkite dari bulan transenden Ix</li>
@@ -20,151 +12,40 @@
     <li>subject_gerund-&gt;merakit gen arkite</li>
     <li>subject_gerund-&gt;menciptakan gen yang seolah mustahil</li>
   </Archogenetics.generalRules.rulesStrings>
-  <!-- EN: Mereka yang memiliki gen deathrest harus menjalani koma deathrest khusus selama beberapa hari secara berkala. Proyek penelitian ini memungkinkanmu membangun gedung yang mempercepat koma deathrest dan memberi bonus tertentu kepada orang yang menjalaninya. Seiring waktu, kamu bisa membangun kuil deathrest yang megah. -->
+  <!-- EN: Those with the deathrest gene must periodically undergo a special deathrest coma that lasts several days. This research project allows you to construct buildings which accelerate the deathrest coma and confer specific bonuses on the deathrester. Over time, you can build a grand deathrest temple. -->
   <Deathrest.description>Mereka yang memiliki gen deathrest harus menjalani koma deathrest khusus selama beberapa hari secara berkala. Proyek penelitian ini memungkinkanmu membangun gedung yang mempercepat koma deathrest dan memberi bonus tertentu kepada orang yang menjalaninya. Seiring waktu, kamu bisa membangun kuil deathrest yang megah.</Deathrest.description>
   <!-- EN:
-    <li>subject->deathrest</li>
-    <li>subject_story->membedah mayat dari kuil deathrest dan akhirnya memahami cara kerjanya</li>
-    <li>subject_story->mewawancarai selebritas yang tampaknya tak pernah menua hingga akhirnya mengetahui rahasianya</li>
-    <li>subject_story->mencoba meniru teknologinya lalu koma, tetapi terbangun beberapa minggu kemudian</li>
-    <li>subject_gerund->membangun fasilitas deathrest</li>
-    <li>subject_gerund->menyempurnakan deathrest</li>
-  -->
-  <Deathrest.generalRules.rulesStrings>
-    <li>subject-&gt;deathrest</li>
-    <li>subject_story-&gt;membedah mayat dari kuil deathrest dan akhirnya memahami cara kerjanya</li>
-    <li>subject_story-&gt;mewawancarai selebritas yang tampaknya tak pernah menua hingga akhirnya mengetahui rahasianya</li>
-    <li>subject_story-&gt;mencoba meniru teknologinya lalu koma, tetapi terbangun beberapa minggu kemudian</li>
-    <li>subject_gerund-&gt;membangun fasilitas deathrest</li>
-    <li>subject_gerund-&gt;menyempurnakan deathrest</li>
-  </Deathrest.generalRules.rulesStrings>
-  <!-- EN: prosedur kesuburan -->
+    fertility procedures -->
   <FertilityProcedures.label>prosedur kesuburan</FertilityProcedures.label>
-  <!-- EN: Lakukan operasi untuk membuat embrio tabung uji dari pria dan wanita yang subur, lalu tanamkan embrio itu pada ibu pengganti atau di tabung pertumbuhan. Kamu juga bisa melakukan operasi sterilisasi pada pria dan wanita. -->
+  <!-- EN: Perform the surgeries necessary to create a test tube embryo from a fertile man and woman, then implant the embryo in a surrogate mother or growth vat. Also, perform sterilization surgeries on men and women. -->
   <FertilityProcedures.description>Lakukan operasi untuk membuat embrio tabung uji dari pria dan wanita yang subur, lalu tanamkan embrio itu pada ibu pengganti atau di tabung pertumbuhan. Kamu juga bisa melakukan operasi sterilisasi pada pria dan wanita.</FertilityProcedures.description>
-  <!-- EN:
-    <li>subject->prosedur kesuburan</li>
-    <li>subject_story->membantu keluarga di dunia inti mewujudkan impian menjadi orang tua dengan embrio tabung uji</li>
-    <li>subject_story->menyelamatkan boomrat Callopia yang langka dari kepunahan dengan teknik pembuahan manual yang berbahaya</li>
-    <li>subject_story->mengatasi krisis populasi di dunia urban dengan intervensi kesuburan dan tabung pertumbuhan</li>
-    <li>subject_gerund->mengubah kesuburan manusia</li>
-    <li>subject_gerund->meningkatkan atau menghambat kesuburan manusia</li>
-  -->
-  <FertilityProcedures.generalRules.rulesStrings>
-    <li>subject-&gt;prosedur kesuburan</li>
-    <li>subject_story-&gt;membantu keluarga di dunia inti mewujudkan impian menjadi orang tua dengan embrio tabung uji</li>
-    <li>subject_story-&gt;menyelamatkan boomrat Callopia yang langka dari kepunahan dengan teknik pembuahan manual yang berbahaya</li>
-    <li>subject_story-&gt;mengatasi krisis populasi di dunia urban dengan intervensi kesuburan dan tabung pertumbuhan</li>
-    <li>subject_gerund-&gt;mengubah kesuburan manusia</li>
-    <li>subject_gerund-&gt;meningkatkan atau menghambat kesuburan manusia</li>
-  </FertilityProcedures.generalRules.rulesStrings>
-  <!-- EN: pemroses gen -->
   <GeneProcessor.label>pemroses gen</GeneProcessor.label>
-  <!-- EN: Bangun pemroses gen agar perakit gen dapat membuat xenogerm dengan kompleksitas genetik yang lebih tinggi. -->
+  <!-- EN: Build gene processors, which allow a gene assembler to create xenogerms of higher genetic complexity. -->
   <GeneProcessor.description>Bangun pemroses gen agar perakit gen dapat membuat xenogerm dengan kompleksitas genetik yang lebih tinggi.</GeneProcessor.description>
   <!-- EN:
-    <li>subject->pemroses gen</li>
-    <li>subject_story->mengekstrak gen Dunia Gemerlap dari bangkai kapal terlantar yang hanyut</li>
-    <li>subject_story->memproses seluruh desa demi membuat satu set gen tingkat tinggi</li>
-    <li>subject_story->memulai proses peningkatan genetik secara perlahan dengan menanamkan xenogerm pada suku primitif</li>
-    <li>subject_gerund->membangun pemroses gen</li>
-    <li>subject_gerund->memproses gen</li>
-  -->
-  <GeneProcessor.generalRules.rulesStrings>
-    <li>subject-&gt;pemroses gen</li>
-    <li>subject_story-&gt;mengekstrak gen Dunia Gemerlap dari bangkai kapal terlantar yang hanyut</li>
-    <li>subject_story-&gt;memproses seluruh desa demi membuat satu set gen tingkat tinggi</li>
-    <li>subject_story-&gt;memulai proses peningkatan genetik secara perlahan dengan menanamkan xenogerm pada suku primitif</li>
-    <li>subject_gerund-&gt;membangun pemroses gen</li>
-    <li>subject_gerund-&gt;memproses gen</li>
-  </GeneProcessor.generalRules.rulesStrings>
-  <!-- EN: tabung pertumbuhan -->
+    growth vats -->
   <GrowthVats.label>tabung pertumbuhan</GrowthVats.label>
-  <!-- EN: Bangun tabung pertumbuhan untuk menggestasikan embrio atau mempercepat pertumbuhan anak. -->
+  <!-- EN: Construct growth vats which can gestate an embryo or accelerate a child's growth. -->
   <GrowthVats.description>Bangun tabung pertumbuhan untuk menggestasikan embrio atau mempercepat pertumbuhan anak.</GrowthVats.description>
   <!-- EN:
-    <li>subject->gestasi tingkat lanjut</li>
-    <li>subject->rahim buatan</li>
-    <li>subject_story->mengelola fasilitas kloning untuk memasok pelayan bagi dunia inti</li>
-    <li>subject_story->menciptakan pasukan baru bagi junta dunia perang</li>
-    <li>subject_story->membantu keluarga dari segala latar belakang memiliki anak</li>
-    <li>subject_gerund->menggestasikan embrio dalam rahim buatan</li>
-    <li>subject_gerund->mempercepat pertumbuhan manusia</li>
-    <li>subject_gerund->membangun tabung pertumbuhan</li>
-  -->
-  <GrowthVats.generalRules.rulesStrings>
-    <li>subject-&gt;gestasi tingkat lanjut</li>
-    <li>subject-&gt;rahim buatan</li>
-    <li>subject_story-&gt;mengelola fasilitas kloning untuk memasok pelayan bagi dunia inti</li>
-    <li>subject_story-&gt;menciptakan pasukan baru bagi junta dunia perang</li>
-    <li>subject_story-&gt;membantu keluarga dari segala latar belakang memiliki anak</li>
-    <li>subject_gerund-&gt;menggestasikan embrio dalam rahim buatan</li>
-    <li>subject_gerund-&gt;mempercepat pertumbuhan manusia</li>
-    <li>subject_gerund-&gt;membangun tabung pertumbuhan</li>
-  </GrowthVats.generalRules.rulesStrings>
-  <!-- EN: penyaringan toksin -->
+    toxin filtration -->
   <ToxFiltration.label>penyaringan toksin</ToxFiltration.label>
-  <!-- EN: Buat dan pasang organ bionik yang dapat menyaring toksin dari lingkungan dan serangan musuh. -->
+  <!-- EN: Craft and install bionic organs that can filter out toxins from the environment and from enemy attacks. -->
   <ToxFiltration.description>Buat dan pasang organ bionik yang dapat menyaring toksin dari lingkungan dan serangan musuh.</ToxFiltration.description>
   <!-- EN:
-    <li>subject->penyaringan toksin</li>
-    <li>subject->metabolisme toksin</li>
-    <li>subject_story->membantu penyintas perang di milworld bernapas kembali</li>
-    <li>subject_story->melewatkan praktikum kimia demi mengikuti kelas etika tambahan</li>
-    <li>subject_story->bergabung dengan perusahaan tambang sebagai spesialis penyaringan</li>
-    <li>subject_gerund->memetabolisme toksin</li>
-    <li>subject_gerund->membuat organ antitoksin</li>
-  -->
-  <ToxFiltration.generalRules.rulesStrings>
-    <li>subject-&gt;penyaringan toksin</li>
-    <li>subject-&gt;metabolisme toksin</li>
-    <li>subject_story-&gt;membantu penyintas perang di milworld bernapas kembali</li>
-    <li>subject_story-&gt;melewatkan praktikum kimia demi mengikuti kelas etika tambahan</li>
-    <li>subject_story-&gt;bergabung dengan perusahaan tambang sebagai spesialis penyaringan</li>
-    <li>subject_gerund-&gt;memetabolisme toksin</li>
-    <li>subject_gerund-&gt;membuat organ antitoksin</li>
-  </ToxFiltration.generalRules.rulesStrings>
-  <!-- EN: gas toksik -->
+    tox gas -->
   <ToxGas.label>gas toksik</ToxGas.label>
-  <!-- EN: Buat senjata yang menggunakan gas toksik kaustik. -->
+  <!-- EN: Produce weapons that utilize caustic tox gas. -->
   <ToxGas.description>Buat senjata yang menggunakan gas toksik kaustik.</ToxGas.description>
   <!-- EN:
-    <li>subject->persenjataan gas</li>
-    <li>subject->perang kimia</li>
-    <li>subject_story->memimpikan senjata yang dapat mengakhiri semua perang</li>
-    <li>subject_story->melewatkan kelas etika demi latihan kimia tambahan</li>
-    <li>subject_story->meneliti teknologi pengendalian awan untuk tiranokrasi di dunia maut</li>
-    <li>subject_gerund->membuat senjata gas beracun</li>
-  -->
-  <ToxGas.generalRules.rulesStrings>
-    <li>subject-&gt;persenjataan gas</li>
-    <li>subject-&gt;perang kimia</li>
-    <li>subject_story-&gt;memimpikan senjata yang dapat mengakhiri semua perang</li>
-    <li>subject_story-&gt;melewatkan kelas etika demi latihan kimia tambahan</li>
-    <li>subject_story-&gt;meneliti teknologi pengendalian awan untuk tiranokrasi di dunia maut</li>
-    <li>subject_gerund-&gt;membuat senjata gas beracun</li>
-  </ToxGas.generalRules.rulesStrings>
-  <!-- EN: generator toksifier -->
+    toxifier generator -->
   <ToxifierGenerator.label>generator toksifier</ToxifierGenerator.label>
-  <!-- EN: Buat generator toksifier yang menghasilkan listrik sekaligus menyebarkan polusi di sekitarnya. -->
+  <!-- EN: Create toxifier generators which generate electricity, but also spread pollution around themselves. -->
   <ToxifierGenerator.description>Buat generator toksifier yang menghasilkan listrik sekaligus menyebarkan polusi di sekitarnya.</ToxifierGenerator.description>
   <!-- EN:
-    <li>subject->generator toksifier</li>
-    <li>subject_story->memimpin regu pembersih ke planetoid beracun</li>
-    <li>subject_story->mempelajari toksifier di dasar sumur dalam skyripper</li>
-    <li>subject_story->meneliti sumber daya murah dan kotor untuk perusahaan kota</li>
-    <li>subject_gerund->membangun generator toksifier</li>
-  -->
-  <ToxifierGenerator.generalRules.rulesStrings>
-    <li>subject-&gt;generator toksifier</li>
-    <li>subject_story-&gt;memimpin regu pembersih ke planetoid beracun</li>
-    <li>subject_story-&gt;mempelajari toksifier di dasar sumur dalam skyripper</li>
-    <li>subject_story-&gt;meneliti sumber daya murah dan kotor untuk perusahaan kota</li>
-    <li>subject_gerund-&gt;membangun generator toksifier</li>
-  </ToxifierGenerator.generalRules.rulesStrings>
-  <!-- EN: xenogenetika -->
+    xenogenetics -->
   <Xenogermination.label>xenogenetika</Xenogermination.label>
-  <!-- EN: Buat xenogerm untuk ditanamkan pada seseorang agar susunan genetiknya berubah. Ekstrak paket gen dari orang hidup menggunakan ekstraktor gen agar gen itu dapat ditanamkan pada orang lain. -->
+  <!-- EN: Create xenogerms which can be implanted in a person to genetically modify them. Extract genepacks from living people using a gene extractor so you can reimplant their genes into someone else. -->
   <Xenogermination.description>Buat xenogerm untuk ditanamkan pada seseorang agar susunan genetiknya berubah. Ekstrak paket gen dari orang hidup menggunakan ekstraktor gen agar gen itu dapat ditanamkan pada orang lain.</Xenogermination.description>
   <!-- EN:
     <li>subject->xenogerminasi</li>
@@ -182,5 +63,5 @@
     <li>subject_story-&gt;mengelola klinik transfer gen untuk kaum elite Dunia Gemerlap</li>
     <li>subject_gerund-&gt;membuat xenogerm</li>
   </Xenogermination.generalRules.rulesStrings>
-  <Deathrest.label>istirahat kematian</Deathrest.label>
+  <Deathrest.label>deathrest</Deathrest.label>
 </LanguageData>

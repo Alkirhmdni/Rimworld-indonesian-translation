@@ -24,7 +24,6 @@
   <RoyalTitleTooltipTitlesEarnable>Gelar yang dapat diperoleh dari {FACTION_name}</RoyalTitleTooltipTitlesEarnable>
   <!-- EN: Other titles of {FACTION_name} -->
   <RoyalTitleTooltipTitlesNonEarnable>Gelar lain dari {FACTION_name}</RoyalTitleTooltipTitlesNonEarnable>
-  <!-- EN: {0} {1} -->
   <RoyalTitleTooltipRoyalFavorAmount>{0} {1}</RoyalTitleTooltipRoyalFavorAmount>
   <!-- EN: {0} total -->
   <RoyalTitleTooltipRoyalFavorTotal>{0} totalnya</RoyalTitleTooltipRoyalFavorTotal>

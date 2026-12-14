@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <!-- EN: apokriton -->
+  <!-- EN: apocriton -->
   <Mech_Apocriton.label>apokriton</Mech_Apocriton.label>
-  <!-- EN: senturion -->
+  <!-- EN: centurion -->
   <Mech_Centurion.label>senturion</Mech_Centurion.label>
-  <!-- EN: ratu perang -->
+  <!-- EN: war queen -->
   <Mech_Warqueen.label>ratu perang</Mech_Warqueen.label>
-  <!-- EN: ratu perang -->
+  <!-- EN: war queens -->
   <Mech_Warqueen.labelPlural>ratu perang</Mech_Warqueen.labelPlural>
 </LanguageData>

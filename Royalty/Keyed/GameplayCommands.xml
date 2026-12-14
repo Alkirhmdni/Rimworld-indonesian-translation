@@ -52,9 +52,7 @@
   <CommandPsycastLowPsyfocus>Butuh setidaknya {0} fokus psi untuk melemparkan ini.</CommandPsycastLowPsyfocus>
   <!-- EN: Psychic insanity immune. -->
   <CommandPsycastInsanityImmune>Kebal kegilaan psikis.</CommandPsycastInsanityImmune>
-  <!-- EN: H -->
   <NeuralHeatLetter>H</NeuralHeatLetter>
-  <!-- EN: P -->
   <PsyfocusLetter>P</PsyfocusLetter>
   <!-- EN: Psychic insanity immune -->
   <IneffectivePsychicImmune>Kebal kegilaan psikis</IneffectivePsychicImmune>

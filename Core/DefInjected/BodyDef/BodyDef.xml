@@ -11,82 +11,82 @@
   <Bird.corePart.parts.9.parts.0.parts.1.customLabel>mata kiri</Bird.corePart.parts.9.parts.0.parts.1.customLabel>
   <Bird.corePart.parts.9.parts.0.parts.2.customLabel>mata kanan</Bird.corePart.parts.9.parts.0.parts.2.customLabel>
   <Bird.label>burung</Bird.label>
-  <Human.corePart.parts.11.parts.0.parts.1.customLabel>left mata</Human.corePart.parts.11.parts.0.parts.1.customLabel>
-  <Human.corePart.parts.11.parts.0.parts.2.customLabel>benar mata</Human.corePart.parts.11.parts.0.parts.2.customLabel>
-  <Human.corePart.parts.11.parts.0.parts.3.customLabel>left telinga</Human.corePart.parts.11.parts.0.parts.3.customLabel>
-  <Human.corePart.parts.11.parts.0.parts.4.customLabel>benar telinga</Human.corePart.parts.11.parts.0.parts.4.customLabel>
-  <Human.corePart.parts.12.customLabel>left bahu</Human.corePart.parts.12.customLabel>
-  <Human.corePart.parts.12.parts.0.customLabel>left clavicle</Human.corePart.parts.12.parts.0.customLabel>
-  <Human.corePart.parts.12.parts.1.customLabel>left lengan</Human.corePart.parts.12.parts.1.customLabel>
-  <Human.corePart.parts.12.parts.1.parts.0.customLabel>left humerus</Human.corePart.parts.12.parts.1.parts.0.customLabel>
-  <Human.corePart.parts.12.parts.1.parts.1.customLabel>left radius</Human.corePart.parts.12.parts.1.parts.1.customLabel>
-  <Human.corePart.parts.12.parts.1.parts.2.customLabel>left tangan</Human.corePart.parts.12.parts.1.parts.2.customLabel>
-  <Human.corePart.parts.12.parts.1.parts.2.parts.0.customLabel>left pinky</Human.corePart.parts.12.parts.1.parts.2.parts.0.customLabel>
+  <Human.corePart.parts.11.parts.0.parts.1.customLabel>mata kiri</Human.corePart.parts.11.parts.0.parts.1.customLabel>
+  <Human.corePart.parts.11.parts.0.parts.2.customLabel>mata kanan</Human.corePart.parts.11.parts.0.parts.2.customLabel>
+  <Human.corePart.parts.11.parts.0.parts.3.customLabel>telinga kiri</Human.corePart.parts.11.parts.0.parts.3.customLabel>
+  <Human.corePart.parts.11.parts.0.parts.4.customLabel>telinga kanan</Human.corePart.parts.11.parts.0.parts.4.customLabel>
+  <Human.corePart.parts.12.customLabel>bahu kiri</Human.corePart.parts.12.customLabel>
+  <Human.corePart.parts.12.parts.0.customLabel>klavikula kiri</Human.corePart.parts.12.parts.0.customLabel>
+  <Human.corePart.parts.12.parts.1.customLabel>lengan kiri</Human.corePart.parts.12.parts.1.customLabel>
+  <Human.corePart.parts.12.parts.1.parts.0.customLabel>humerus kiri</Human.corePart.parts.12.parts.1.parts.0.customLabel>
+  <Human.corePart.parts.12.parts.1.parts.1.customLabel>radius kiri</Human.corePart.parts.12.parts.1.parts.1.customLabel>
+  <Human.corePart.parts.12.parts.1.parts.2.customLabel>tangan kiri</Human.corePart.parts.12.parts.1.parts.2.customLabel>
+  <Human.corePart.parts.12.parts.1.parts.2.parts.0.customLabel>kelingking kiri</Human.corePart.parts.12.parts.1.parts.2.parts.0.customLabel>
   <Human.corePart.parts.12.parts.1.parts.2.parts.1.customLabel>jari manis kiri</Human.corePart.parts.12.parts.1.parts.2.parts.1.customLabel>
   <Human.corePart.parts.12.parts.1.parts.2.parts.2.customLabel>jari tengah kiri</Human.corePart.parts.12.parts.1.parts.2.parts.2.customLabel>
-  <Human.corePart.parts.12.parts.1.parts.2.parts.3.customLabel>left indeks jari</Human.corePart.parts.12.parts.1.parts.2.parts.3.customLabel>
-  <Human.corePart.parts.12.parts.1.parts.2.parts.4.customLabel>left thumb</Human.corePart.parts.12.parts.1.parts.2.parts.4.customLabel>
-  <Human.corePart.parts.13.customLabel>benar bahu</Human.corePart.parts.13.customLabel>
-  <Human.corePart.parts.13.parts.0.customLabel>benar clavicle</Human.corePart.parts.13.parts.0.customLabel>
-  <Human.corePart.parts.13.parts.1.customLabel>benar lengan</Human.corePart.parts.13.parts.1.customLabel>
-  <Human.corePart.parts.13.parts.1.parts.0.customLabel>benar humerus</Human.corePart.parts.13.parts.1.parts.0.customLabel>
-  <Human.corePart.parts.13.parts.1.parts.1.customLabel>benar radius</Human.corePart.parts.13.parts.1.parts.1.customLabel>
-  <Human.corePart.parts.13.parts.1.parts.2.customLabel>benar tangan</Human.corePart.parts.13.parts.1.parts.2.customLabel>
-  <Human.corePart.parts.13.parts.1.parts.2.parts.0.customLabel>benar pinky</Human.corePart.parts.13.parts.1.parts.2.parts.0.customLabel>
-  <Human.corePart.parts.13.parts.1.parts.2.parts.1.customLabel>benar ring jari</Human.corePart.parts.13.parts.1.parts.2.parts.1.customLabel>
-  <Human.corePart.parts.13.parts.1.parts.2.parts.2.customLabel>benar middle jari</Human.corePart.parts.13.parts.1.parts.2.parts.2.customLabel>
-  <Human.corePart.parts.13.parts.1.parts.2.parts.3.customLabel>benar indeks jari</Human.corePart.parts.13.parts.1.parts.2.parts.3.customLabel>
-  <Human.corePart.parts.13.parts.1.parts.2.parts.4.customLabel>benar thumb</Human.corePart.parts.13.parts.1.parts.2.parts.4.customLabel>
-  <Human.corePart.parts.15.customLabel>left kaki</Human.corePart.parts.15.customLabel>
-  <Human.corePart.parts.15.parts.0.customLabel>left femur</Human.corePart.parts.15.parts.0.customLabel>
-  <Human.corePart.parts.15.parts.1.customLabel>left tibia</Human.corePart.parts.15.parts.1.customLabel>
-  <Human.corePart.parts.15.parts.2.customLabel>left kaki</Human.corePart.parts.15.parts.2.customLabel>
-  <Human.corePart.parts.15.parts.2.parts.0.customLabel>left sedikit jari kaki</Human.corePart.parts.15.parts.2.parts.0.customLabel>
-  <Human.corePart.parts.15.parts.2.parts.1.customLabel>jari kaki keempat kiri</Human.corePart.parts.15.parts.2.parts.1.customLabel>
-  <Human.corePart.parts.15.parts.2.parts.2.customLabel>jari kaki tengah kiri</Human.corePart.parts.15.parts.2.parts.2.customLabel>
-  <Human.corePart.parts.15.parts.2.parts.3.customLabel>jari kaki kedua kiri</Human.corePart.parts.15.parts.2.parts.3.customLabel>
-  <Human.corePart.parts.15.parts.2.parts.4.customLabel>left besar jari kaki</Human.corePart.parts.15.parts.2.parts.4.customLabel>
-  <Human.corePart.parts.16.customLabel>benar kaki</Human.corePart.parts.16.customLabel>
-  <Human.corePart.parts.16.parts.0.customLabel>benar femur</Human.corePart.parts.16.parts.0.customLabel>
-  <Human.corePart.parts.16.parts.1.customLabel>benar tibia</Human.corePart.parts.16.parts.1.customLabel>
-  <Human.corePart.parts.16.parts.2.customLabel>benar kaki</Human.corePart.parts.16.parts.2.customLabel>
-  <Human.corePart.parts.16.parts.2.parts.0.customLabel>benar sedikit jari kaki</Human.corePart.parts.16.parts.2.parts.0.customLabel>
-  <Human.corePart.parts.16.parts.2.parts.1.customLabel>benar fourth jari kaki</Human.corePart.parts.16.parts.2.parts.1.customLabel>
-  <Human.corePart.parts.16.parts.2.parts.2.customLabel>benar middle jari kaki</Human.corePart.parts.16.parts.2.parts.2.customLabel>
-  <Human.corePart.parts.16.parts.2.parts.3.customLabel>benar second jari kaki</Human.corePart.parts.16.parts.2.parts.3.customLabel>
-  <Human.corePart.parts.16.parts.2.parts.4.customLabel>benar besar jari kaki</Human.corePart.parts.16.parts.2.parts.4.customLabel>
-  <Human.corePart.parts.6.customLabel>left paru-paru</Human.corePart.parts.6.customLabel>
-  <Human.corePart.parts.7.customLabel>benar paru-paru</Human.corePart.parts.7.customLabel>
-  <Human.corePart.parts.8.customLabel>left ginjal</Human.corePart.parts.8.customLabel>
-  <Human.corePart.parts.9.customLabel>benar ginjal</Human.corePart.parts.9.customLabel>
+  <Human.corePart.parts.12.parts.1.parts.2.parts.3.customLabel>jari telunjuk kiri</Human.corePart.parts.12.parts.1.parts.2.parts.3.customLabel>
+  <Human.corePart.parts.12.parts.1.parts.2.parts.4.customLabel>jempol kiri</Human.corePart.parts.12.parts.1.parts.2.parts.4.customLabel>
+  <Human.corePart.parts.13.customLabel>bahu kanan</Human.corePart.parts.13.customLabel>
+  <Human.corePart.parts.13.parts.0.customLabel>klavikula kanan</Human.corePart.parts.13.parts.0.customLabel>
+  <Human.corePart.parts.13.parts.1.customLabel>lengan kanan</Human.corePart.parts.13.parts.1.customLabel>
+  <Human.corePart.parts.13.parts.1.parts.0.customLabel>humerus kanan</Human.corePart.parts.13.parts.1.parts.0.customLabel>
+  <Human.corePart.parts.13.parts.1.parts.1.customLabel>radius kanan</Human.corePart.parts.13.parts.1.parts.1.customLabel>
+  <Human.corePart.parts.13.parts.1.parts.2.customLabel>tangan kanan</Human.corePart.parts.13.parts.1.parts.2.customLabel>
+  <Human.corePart.parts.13.parts.1.parts.2.parts.0.customLabel>kelingking kanan</Human.corePart.parts.13.parts.1.parts.2.parts.0.customLabel>
+  <Human.corePart.parts.13.parts.1.parts.2.parts.1.customLabel>jari manis kanan</Human.corePart.parts.13.parts.1.parts.2.parts.1.customLabel>
+  <Human.corePart.parts.13.parts.1.parts.2.parts.2.customLabel>jari tengah kanan</Human.corePart.parts.13.parts.1.parts.2.parts.2.customLabel>
+  <Human.corePart.parts.13.parts.1.parts.2.parts.3.customLabel>jari telunjuk kanan</Human.corePart.parts.13.parts.1.parts.2.parts.3.customLabel>
+  <Human.corePart.parts.13.parts.1.parts.2.parts.4.customLabel>jempol kanan</Human.corePart.parts.13.parts.1.parts.2.parts.4.customLabel>
+  <Human.corePart.parts.15.customLabel>kaki kiri</Human.corePart.parts.15.customLabel>
+  <Human.corePart.parts.15.parts.0.customLabel>femur kiri</Human.corePart.parts.15.parts.0.customLabel>
+  <Human.corePart.parts.15.parts.1.customLabel>tibia kiri</Human.corePart.parts.15.parts.1.customLabel>
+  <Human.corePart.parts.15.parts.2.customLabel>kaki kiri</Human.corePart.parts.15.parts.2.customLabel>
+  <Human.corePart.parts.15.parts.2.parts.0.customLabel>kelingking kaki kiri</Human.corePart.parts.15.parts.2.parts.0.customLabel>
+  <Human.corePart.parts.15.parts.2.parts.1.customLabel>jari keempat kaki kiri</Human.corePart.parts.15.parts.2.parts.1.customLabel>
+  <Human.corePart.parts.15.parts.2.parts.2.customLabel>jari tengah kaki kiri</Human.corePart.parts.15.parts.2.parts.2.customLabel>
+  <Human.corePart.parts.15.parts.2.parts.3.customLabel>jari kedua kaki kiri</Human.corePart.parts.15.parts.2.parts.3.customLabel>
+  <Human.corePart.parts.15.parts.2.parts.4.customLabel>jempol kaki kiri</Human.corePart.parts.15.parts.2.parts.4.customLabel>
+  <Human.corePart.parts.16.customLabel>kaki kanan</Human.corePart.parts.16.customLabel>
+  <Human.corePart.parts.16.parts.0.customLabel>femur kanan</Human.corePart.parts.16.parts.0.customLabel>
+  <Human.corePart.parts.16.parts.1.customLabel>tibia kanan</Human.corePart.parts.16.parts.1.customLabel>
+  <Human.corePart.parts.16.parts.2.customLabel>kaki kanan</Human.corePart.parts.16.parts.2.customLabel>
+  <Human.corePart.parts.16.parts.2.parts.0.customLabel>kelingking kaki kanan</Human.corePart.parts.16.parts.2.parts.0.customLabel>
+  <Human.corePart.parts.16.parts.2.parts.1.customLabel>jari keempat kaki kanan</Human.corePart.parts.16.parts.2.parts.1.customLabel>
+  <Human.corePart.parts.16.parts.2.parts.2.customLabel>jari tengah kaki kanan</Human.corePart.parts.16.parts.2.parts.2.customLabel>
+  <Human.corePart.parts.16.parts.2.parts.3.customLabel>jari kedua kaki kanan</Human.corePart.parts.16.parts.2.parts.3.customLabel>
+  <Human.corePart.parts.16.parts.2.parts.4.customLabel>jempol kaki kanan</Human.corePart.parts.16.parts.2.parts.4.customLabel>
+  <Human.corePart.parts.6.customLabel>paru-paru kiri</Human.corePart.parts.6.customLabel>
+  <Human.corePart.parts.7.customLabel>paru-paru kanan</Human.corePart.parts.7.customLabel>
+  <Human.corePart.parts.8.customLabel>ginjal kiri</Human.corePart.parts.8.customLabel>
+  <Human.corePart.parts.9.customLabel>ginjal kanan</Human.corePart.parts.9.customLabel>
   <Human.label>manusia</Human.label>
   <Lancer.corePart.parts.0.parts.0.parts.1.customLabel>sensor penglihatan kiri</Lancer.corePart.parts.0.parts.0.parts.1.customLabel>
   <Lancer.corePart.parts.0.parts.0.parts.2.customLabel>sensor penglihatan kanan</Lancer.corePart.parts.0.parts.0.parts.2.customLabel>
   <Lancer.corePart.parts.0.parts.0.parts.3.customLabel>sensor pendengaran kiri</Lancer.corePart.parts.0.parts.0.parts.3.customLabel>
-  <Lancer.corePart.parts.0.parts.0.parts.4.customLabel>benar sidang sensor</Lancer.corePart.parts.0.parts.0.parts.4.customLabel>
+  <Lancer.corePart.parts.0.parts.0.parts.4.customLabel>klaster sensor kanan</Lancer.corePart.parts.0.parts.0.parts.4.customLabel>
   <Lancer.corePart.parts.1.customLabel>bahu mekanis kiri</Lancer.corePart.parts.1.customLabel>
-  <Lancer.corePart.parts.1.parts.0.customLabel>left lengan</Lancer.corePart.parts.1.parts.0.customLabel>
-  <Lancer.corePart.parts.1.parts.0.parts.0.customLabel>left tangan</Lancer.corePart.parts.1.parts.0.parts.0.customLabel>
-  <Lancer.corePart.parts.1.parts.0.parts.0.parts.0.customLabel>left pinky</Lancer.corePart.parts.1.parts.0.parts.0.parts.0.customLabel>
+  <Lancer.corePart.parts.1.parts.0.customLabel>lengan kiri</Lancer.corePart.parts.1.parts.0.customLabel>
+  <Lancer.corePart.parts.1.parts.0.parts.0.customLabel>tangan kiri</Lancer.corePart.parts.1.parts.0.parts.0.customLabel>
+  <Lancer.corePart.parts.1.parts.0.parts.0.parts.0.customLabel>kelingking kiri</Lancer.corePart.parts.1.parts.0.parts.0.parts.0.customLabel>
   <Lancer.corePart.parts.1.parts.0.parts.0.parts.1.customLabel>jari tengah kiri</Lancer.corePart.parts.1.parts.0.parts.0.parts.1.customLabel>
-  <Lancer.corePart.parts.1.parts.0.parts.0.parts.2.customLabel>left indeks jari</Lancer.corePart.parts.1.parts.0.parts.0.parts.2.customLabel>
-  <Lancer.corePart.parts.1.parts.0.parts.0.parts.3.customLabel>left thumb</Lancer.corePart.parts.1.parts.0.parts.0.parts.3.customLabel>
-  <Lancer.corePart.parts.2.customLabel>benar mechanical bahu</Lancer.corePart.parts.2.customLabel>
-  <Lancer.corePart.parts.2.parts.0.customLabel>benar lengan</Lancer.corePart.parts.2.parts.0.customLabel>
-  <Lancer.corePart.parts.2.parts.0.parts.0.customLabel>benar tangan</Lancer.corePart.parts.2.parts.0.parts.0.customLabel>
-  <Lancer.corePart.parts.2.parts.0.parts.0.parts.0.customLabel>benar pinky</Lancer.corePart.parts.2.parts.0.parts.0.parts.0.customLabel>
-  <Lancer.corePart.parts.2.parts.0.parts.0.parts.1.customLabel>benar middle jari</Lancer.corePart.parts.2.parts.0.parts.0.parts.1.customLabel>
-  <Lancer.corePart.parts.2.parts.0.parts.0.parts.2.customLabel>benar indeks jari</Lancer.corePart.parts.2.parts.0.parts.0.parts.2.customLabel>
-  <Lancer.corePart.parts.2.parts.0.parts.0.parts.3.customLabel>benar thumb</Lancer.corePart.parts.2.parts.0.parts.0.parts.3.customLabel>
-  <Lancer.corePart.parts.3.customLabel>left kaki</Lancer.corePart.parts.3.customLabel>
-  <Lancer.corePart.parts.3.parts.0.customLabel>left kaki</Lancer.corePart.parts.3.parts.0.customLabel>
-  <Lancer.corePart.parts.4.customLabel>benar kaki</Lancer.corePart.parts.4.customLabel>
-  <Lancer.corePart.parts.4.parts.0.customLabel>benar kaki</Lancer.corePart.parts.4.parts.0.customLabel>
+  <Lancer.corePart.parts.1.parts.0.parts.0.parts.2.customLabel>jari telunjuk kiri</Lancer.corePart.parts.1.parts.0.parts.0.parts.2.customLabel>
+  <Lancer.corePart.parts.1.parts.0.parts.0.parts.3.customLabel>jempol kiri</Lancer.corePart.parts.1.parts.0.parts.0.parts.3.customLabel>
+  <Lancer.corePart.parts.2.customLabel>bahu mekanis kanan</Lancer.corePart.parts.2.customLabel>
+  <Lancer.corePart.parts.2.parts.0.customLabel>lengan kanan</Lancer.corePart.parts.2.parts.0.customLabel>
+  <Lancer.corePart.parts.2.parts.0.parts.0.customLabel>tangan kanan</Lancer.corePart.parts.2.parts.0.parts.0.customLabel>
+  <Lancer.corePart.parts.2.parts.0.parts.0.parts.0.customLabel>kelingking kanan</Lancer.corePart.parts.2.parts.0.parts.0.parts.0.customLabel>
+  <Lancer.corePart.parts.2.parts.0.parts.0.parts.1.customLabel>jari tengah kanan</Lancer.corePart.parts.2.parts.0.parts.0.parts.1.customLabel>
+  <Lancer.corePart.parts.2.parts.0.parts.0.parts.2.customLabel>jari telunjuk kanan</Lancer.corePart.parts.2.parts.0.parts.0.parts.2.customLabel>
+  <Lancer.corePart.parts.2.parts.0.parts.0.parts.3.customLabel>jempol kanan</Lancer.corePart.parts.2.parts.0.parts.0.parts.3.customLabel>
+  <Lancer.corePart.parts.3.customLabel>kaki kiri</Lancer.corePart.parts.3.customLabel>
+  <Lancer.corePart.parts.3.parts.0.customLabel>kaki kiri</Lancer.corePart.parts.3.parts.0.customLabel>
+  <Lancer.corePart.parts.4.customLabel>kaki kanan</Lancer.corePart.parts.4.customLabel>
+  <Lancer.corePart.parts.4.parts.0.customLabel>kaki kanan</Lancer.corePart.parts.4.parts.0.customLabel>
   <MechanicalCentipede.corePart.parts.0.parts.1.customLabel>sensor penglihatan kiri</MechanicalCentipede.corePart.parts.0.parts.1.customLabel>
   <MechanicalCentipede.corePart.parts.0.parts.2.customLabel>sensor penglihatan kanan</MechanicalCentipede.corePart.parts.0.parts.2.customLabel>
   <MechanicalCentipede.corePart.parts.0.parts.3.customLabel>sensor pendengaran kiri</MechanicalCentipede.corePart.parts.0.parts.3.customLabel>
-  <MechanicalCentipede.corePart.parts.0.parts.4.customLabel>benar sidang sensor</MechanicalCentipede.corePart.parts.0.parts.4.customLabel>
-  <MechanicalCentipede.label>mechanical centipede</MechanicalCentipede.label>
+  <MechanicalCentipede.corePart.parts.0.parts.4.customLabel>klaster sensor kanan</MechanicalCentipede.corePart.parts.0.parts.4.customLabel>
+  <MechanicalCentipede.label>kelabang mekanis</MechanicalCentipede.label>
   <Monkey.corePart.parts.1.customLabel>tulang selangka kiri</Monkey.corePart.parts.1.customLabel>
   <Monkey.corePart.parts.10.customLabel>paru-paru kanan</Monkey.corePart.parts.10.customLabel>
   <Monkey.corePart.parts.11.customLabel>ginjal kiri</Monkey.corePart.parts.11.customLabel>
@@ -120,18 +120,18 @@
   <Monkey.corePart.parts.17.parts.1.customLabel>tulang kering kiri</Monkey.corePart.parts.17.parts.1.customLabel>
   <Monkey.corePart.parts.17.parts.2.customLabel>telapak kaki kiri</Monkey.corePart.parts.17.parts.2.customLabel>
   <Monkey.corePart.parts.17.parts.2.parts.0.customLabel>jari kelingking kaki kiri</Monkey.corePart.parts.17.parts.2.parts.0.customLabel>
-  <Monkey.corePart.parts.17.parts.2.parts.1.customLabel>jari kaki keempat kiri</Monkey.corePart.parts.17.parts.2.parts.1.customLabel>
+  <Monkey.corePart.parts.17.parts.2.parts.1.customLabel>jari keempat kaki kiri</Monkey.corePart.parts.17.parts.2.parts.1.customLabel>
   <Monkey.corePart.parts.17.parts.2.parts.2.customLabel>jari tengah kaki kiri</Monkey.corePart.parts.17.parts.2.parts.2.customLabel>
-  <Monkey.corePart.parts.17.parts.2.parts.3.customLabel>jari kaki kedua kiri</Monkey.corePart.parts.17.parts.2.parts.3.customLabel>
+  <Monkey.corePart.parts.17.parts.2.parts.3.customLabel>jari kedua kaki kiri</Monkey.corePart.parts.17.parts.2.parts.3.customLabel>
   <Monkey.corePart.parts.17.parts.2.parts.4.customLabel>ibu jari kaki kiri</Monkey.corePart.parts.17.parts.2.parts.4.customLabel>
   <Monkey.corePart.parts.18.customLabel>kaki kanan</Monkey.corePart.parts.18.customLabel>
   <Monkey.corePart.parts.18.parts.0.customLabel>tulang paha kanan</Monkey.corePart.parts.18.parts.0.customLabel>
   <Monkey.corePart.parts.18.parts.1.customLabel>tulang kering kanan</Monkey.corePart.parts.18.parts.1.customLabel>
   <Monkey.corePart.parts.18.parts.2.customLabel>telapak kaki kanan</Monkey.corePart.parts.18.parts.2.customLabel>
   <Monkey.corePart.parts.18.parts.2.parts.0.customLabel>jari kelingking kaki kanan</Monkey.corePart.parts.18.parts.2.parts.0.customLabel>
-  <Monkey.corePart.parts.18.parts.2.parts.1.customLabel>jari kaki keempat kanan</Monkey.corePart.parts.18.parts.2.parts.1.customLabel>
+  <Monkey.corePart.parts.18.parts.2.parts.1.customLabel>jari keempat kaki kanan</Monkey.corePart.parts.18.parts.2.parts.1.customLabel>
   <Monkey.corePart.parts.18.parts.2.parts.2.customLabel>jari tengah kaki kanan</Monkey.corePart.parts.18.parts.2.parts.2.customLabel>
-  <Monkey.corePart.parts.18.parts.2.parts.3.customLabel>jari kaki kedua kanan</Monkey.corePart.parts.18.parts.2.parts.3.customLabel>
+  <Monkey.corePart.parts.18.parts.2.parts.3.customLabel>jari kedua kaki kanan</Monkey.corePart.parts.18.parts.2.parts.3.customLabel>
   <Monkey.corePart.parts.18.parts.2.parts.4.customLabel>ibu jari kaki kanan</Monkey.corePart.parts.18.parts.2.parts.4.customLabel>
   <Monkey.corePart.parts.2.customLabel>tulang selangka kanan</Monkey.corePart.parts.2.customLabel>
   <Monkey.corePart.parts.9.customLabel>paru-paru kiri</Monkey.corePart.parts.9.customLabel>
@@ -292,16 +292,16 @@
   <QuadrupedAnimalWithPawsAndTail.corePart.parts.9.parts.0.parts.3.customLabel>telinga kiri</QuadrupedAnimalWithPawsAndTail.corePart.parts.9.parts.0.parts.3.customLabel>
   <QuadrupedAnimalWithPawsAndTail.corePart.parts.9.parts.0.parts.4.customLabel>telinga kanan</QuadrupedAnimalWithPawsAndTail.corePart.parts.9.parts.0.parts.4.customLabel>
   <QuadrupedAnimalWithPawsAndTail.label>hewan berkaki empat</QuadrupedAnimalWithPawsAndTail.label>
-  <Scyther.corePart.parts.1.parts.0.parts.1.customLabel>left tangan</Scyther.corePart.parts.1.parts.0.parts.1.customLabel>
-  <Scyther.corePart.parts.1.parts.0.parts.1.parts.0.customLabel>left pinky</Scyther.corePart.parts.1.parts.0.parts.1.parts.0.customLabel>
+  <Scyther.corePart.parts.1.parts.0.parts.1.customLabel>tangan kiri</Scyther.corePart.parts.1.parts.0.parts.1.customLabel>
+  <Scyther.corePart.parts.1.parts.0.parts.1.parts.0.customLabel>kelingking kiri</Scyther.corePart.parts.1.parts.0.parts.1.parts.0.customLabel>
   <Scyther.corePart.parts.1.parts.0.parts.1.parts.1.customLabel>jari tengah kiri</Scyther.corePart.parts.1.parts.0.parts.1.parts.1.customLabel>
-  <Scyther.corePart.parts.1.parts.0.parts.1.parts.2.customLabel>left indeks jari</Scyther.corePart.parts.1.parts.0.parts.1.parts.2.customLabel>
-  <Scyther.corePart.parts.1.parts.0.parts.1.parts.3.customLabel>left thumb</Scyther.corePart.parts.1.parts.0.parts.1.parts.3.customLabel>
-  <Scyther.corePart.parts.2.parts.0.parts.1.customLabel>benar tangan</Scyther.corePart.parts.2.parts.0.parts.1.customLabel>
-  <Scyther.corePart.parts.2.parts.0.parts.1.parts.0.customLabel>benar pinky</Scyther.corePart.parts.2.parts.0.parts.1.parts.0.customLabel>
-  <Scyther.corePart.parts.2.parts.0.parts.1.parts.1.customLabel>benar middle jari</Scyther.corePart.parts.2.parts.0.parts.1.parts.1.customLabel>
-  <Scyther.corePart.parts.2.parts.0.parts.1.parts.2.customLabel>benar indeks jari</Scyther.corePart.parts.2.parts.0.parts.1.parts.2.customLabel>
-  <Scyther.corePart.parts.2.parts.0.parts.1.parts.3.customLabel>benar thumb</Scyther.corePart.parts.2.parts.0.parts.1.parts.3.customLabel>
+  <Scyther.corePart.parts.1.parts.0.parts.1.parts.2.customLabel>jari telunjuk kiri</Scyther.corePart.parts.1.parts.0.parts.1.parts.2.customLabel>
+  <Scyther.corePart.parts.1.parts.0.parts.1.parts.3.customLabel>jempol kiri</Scyther.corePart.parts.1.parts.0.parts.1.parts.3.customLabel>
+  <Scyther.corePart.parts.2.parts.0.parts.1.customLabel>tangan kanan</Scyther.corePart.parts.2.parts.0.parts.1.customLabel>
+  <Scyther.corePart.parts.2.parts.0.parts.1.parts.0.customLabel>kelingking kanan</Scyther.corePart.parts.2.parts.0.parts.1.parts.0.customLabel>
+  <Scyther.corePart.parts.2.parts.0.parts.1.parts.1.customLabel>jari tengah kanan</Scyther.corePart.parts.2.parts.0.parts.1.parts.1.customLabel>
+  <Scyther.corePart.parts.2.parts.0.parts.1.parts.2.customLabel>jari telunjuk kanan</Scyther.corePart.parts.2.parts.0.parts.1.parts.2.customLabel>
+  <Scyther.corePart.parts.2.parts.0.parts.1.parts.3.customLabel>jempol kanan</Scyther.corePart.parts.2.parts.0.parts.1.parts.3.customLabel>
   <Snake.corePart.parts.2.customLabel>paru-paru kiri</Snake.corePart.parts.2.customLabel>
   <Snake.corePart.parts.3.customLabel>paru-paru kanan</Snake.corePart.parts.3.customLabel>
   <Snake.corePart.parts.4.customLabel>ginjal kiri</Snake.corePart.parts.4.customLabel>

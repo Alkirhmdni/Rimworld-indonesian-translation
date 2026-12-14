@@ -29,15 +29,15 @@
   <CremateCorpse.jobString>Mengkremasi.</CremateCorpse.jobString>
   <CremateCorpse.label>kremasikan mayat</CremateCorpse.label>
   <CureScaria.description>Operasi medis khusus ini menyembuhkan skaria.</CureScaria.description>
-  <CureScaria.jobString>Curing scaria.</CureScaria.jobString>
-  <CureScaria.label>cure scaria</CureScaria.label>
+  <CureScaria.jobString>Menyembuhkan skaria.</CureScaria.jobString>
+  <CureScaria.label>sembuhkan skaria</CureScaria.label>
   <CureScaria.successfullyRemovedHediffMessage>{0} berhasil menyembuhkan skaria milik {1}.</CureScaria.successfullyRemovedHediffMessage>
   <Euthanize.description>Lakukan eutanasia pada makhluk dengan sayatan.</Euthanize.description>
   <Euthanize.jobString>melakukan eutanasia dengan sayatan.</Euthanize.jobString>
   <Euthanize.label>eutanasia dengan sayatan</Euthanize.label>
-  <ExciseCarcinoma.description>Excise a carcinoma.</ExciseCarcinoma.description>
-  <ExciseCarcinoma.jobString>Excising carcinoma.</ExciseCarcinoma.jobString>
-  <ExciseCarcinoma.label>excise carcinoma</ExciseCarcinoma.label>
+  <ExciseCarcinoma.description>Mengangkat karsinoma.</ExciseCarcinoma.description>
+  <ExciseCarcinoma.jobString>Mengangkat karsinoma.</ExciseCarcinoma.jobString>
+  <ExciseCarcinoma.label>angkat karsinoma</ExciseCarcinoma.label>
   <ExciseCarcinoma.successfullyRemovedHediffMessage>{0} telah berhasil mengeksisi karsinoma {1}.</ExciseCarcinoma.successfullyRemovedHediffMessage>
   <InstallBionicEye.description>Pasang mata bionik.</InstallBionicEye.description>
   <InstallBionicEye.jobString>Memasang mata bionik.</InstallBionicEye.jobString>
@@ -64,8 +64,8 @@
   <Make_StoneBlocksSandstone.jobString>memotong balok batu dari bongkahan</Make_StoneBlocksSandstone.jobString>
   <Make_StoneBlocksSandstone.label>buat blok batupasir</Make_StoneBlocksSandstone.label>
   <Make_Wort.description>Buat wort dari hop.</Make_Wort.description>
-  <Make_Wort.jobString>Making wort.</Make_Wort.jobString>
-  <Make_Wort.label>make wort</Make_Wort.label>
+  <Make_Wort.jobString>Membuat wort.</Make_Wort.jobString>
+  <Make_Wort.label>buat wort</Make_Wort.label>
   <RemoveBodyPart.description>Angkat bagian tubuh.</RemoveBodyPart.description>
   <RemoveBodyPart.jobString>mengangkat bagian tubuh.</RemoveBodyPart.jobString>
   <RemoveBodyPart.label>angkat bagian tubuh</RemoveBodyPart.label>

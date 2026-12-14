@@ -98,7 +98,7 @@
   <HighlightStyleMode_Silhouettes>Siluet</HighlightStyleMode_Silhouettes>
   <VisibleMood>Suasana hati terlihat</VisibleMood>
   <VisibleMoodDesc>Jika diaktifkan, indikator visual akan muncul pada potret karakter saat ia berisiko mengalami gangguan mental.</VisibleMoodDesc>
-  <ShowMechNames>Tampilkan nama mekaanoid pemain</ShowMechNames>
+  <ShowMechNames>Tampilkan nama mekanoid pemain</ShowMechNames>
   <MechNameDisplayMode_WhileDrafted>Saat diperintah bertempur</MechNameDisplayMode_WhileDrafted>
   <MechNameDisplayMode_Always>selalu</MechNameDisplayMode_Always>
   <ShowWeaponsUnderPortrait>Senjata di bawah potret</ShowWeaponsUnderPortrait>

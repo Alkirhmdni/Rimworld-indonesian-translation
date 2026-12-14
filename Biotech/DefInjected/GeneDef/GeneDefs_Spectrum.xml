@@ -1,224 +1,221 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <!-- EN: pemarah -->
+  <!-- EN: aggressive -->
   <Aggression_Aggressive.label>pemarah</Aggression_Aggressive.label>
-  <!-- EN: Pembawa gen ini mudah marah. Peluang mereka memulai pertengkaran sosial dua kali lebih besar. Saat mengalami gangguan mental, peluang mereka memilih jenis gangguan agresif juga dua kali lebih besar. -->
+  <!-- EN: Carriers of this gene are quick to anger. They are twice as likely to start social fights. When they have mental breaks, they are twice as likely to choose an aggressive kind of break. -->
   <Aggression_Aggressive.description>Pembawa gen ini mudah marah. Peluang mereka memulai pertengkaran sosial dua kali lebih besar. Saat mengalami gangguan mental, peluang mereka memilih jenis gangguan agresif juga dua kali lebih besar.</Aggression_Aggressive.description>
-  <!-- EN: sangat tenang -->
+  <!-- EN: dead calm -->
   <Aggression_DeadCalm.label>sangat tenang</Aggression_DeadCalm.label>
-  <!-- EN: Pembawa gen ini merasa tenang dalam segala situasi dan bersikap sangat kalem. Mereka tidak akan pernah memulai pertengkaran sosial atau mengalami gangguan mental yang agresif. -->
+  <!-- EN: Carriers of this gene feel calm in every situation and have a very placid demeanor. They will never start social fights or have aggressive mental breaks. -->
   <Aggression_DeadCalm.description>Pembawa gen ini merasa tenang dalam segala situasi dan bersikap sangat kalem. Mereka tidak akan pernah memulai pertengkaran sosial atau mengalami gangguan mental yang agresif.</Aggression_DeadCalm.description>
-  <!-- EN: tenang -->
+  <!-- EN: calm -->
   <Aggression_DeadCalm.labelShortAdj>tenang</Aggression_DeadCalm.labelShortAdj>
-  <!-- EN: sangat agresif -->
+  <!-- EN: hyper-aggressive -->
   <Aggression_HyperAggressive.label>sangat agresif</Aggression_HyperAggressive.label>
-  <!-- EN: Hormon pembawa gen ini mudah terpancing dan membuat mereka sangat agresif. Peluang mereka memulai pertengkaran sosial tiga kali lebih besar. Setiap gangguan mental yang mereka alami akan bersifat agresif. -->
+  <!-- EN: Carriers of this gene are hormonally high-strung and very aggressive. They are three times as likely to start social fights. Any mental break they have will be of an aggressive type. -->
   <Aggression_HyperAggressive.description>Hormon pembawa gen ini mudah terpancing dan membuat mereka sangat agresif. Peluang mereka memulai pertengkaran sosial tiga kali lebih besar. Setiap gangguan mental yang mereka alami akan bersifat agresif.</Aggression_HyperAggressive.description>
-  <!-- EN: sangat menarik -->
+  <!-- EN: very attractive -->
   <Beauty_Beautiful.label>sangat menarik</Beauty_Beautiful.label>
-  <!-- EN: Wajah pembawa gen ini sangat simetris dan terbentuk dengan presisi. Raut wajah mereka tegas dan khas tanpa berlebihan, serta kulitnya nyaris sempurna. Mereka umumnya dianggap cantik atau tampan. -->
+  <!-- EN: Carriers of this gene have remarkably precise and symmetrical faces. Their features are distinctive and strong without being exaggerated, and their skin is nearly perfect. They are generally seen as beautiful. -->
   <Beauty_Beautiful.description>Wajah pembawa gen ini sangat simetris dan terbentuk dengan presisi. Raut wajah mereka tegas dan khas tanpa berlebihan, serta kulitnya nyaris sempurna. Mereka umumnya dianggap cantik atau tampan.</Beauty_Beautiful.description>
-  <!-- EN: menarik -->
+  <!-- EN: attractive -->
   <Beauty_Pretty.label>menarik</Beauty_Pretty.label>
-  <!-- EN: Pembawa gen ini memiliki fitur wajah yang sangat simetris dan seimbang, serta kulit yang lebih bersih sehingga penampilannya sedap dipandang. -->
+  <!-- EN: Carriers of this gene have unusually symmetrical, balanced facial features and extra-clear skin which gives them a pleasing appearance. -->
   <Beauty_Pretty.description>Pembawa gen ini memiliki fitur wajah yang sangat simetris dan seimbang, serta kulit yang lebih bersih sehingga penampilannya sedap dipandang.</Beauty_Pretty.description>
-  <!-- EN: tidak menarik -->
+  <!-- EN: unattractive -->
   <Beauty_Ugly.label>tidak menarik</Beauty_Ugly.label>
-  <!-- EN: Fitur wajah pembawa gen ini berlebihan dan kulitnya kurang terawat, sehingga mereka umumnya dianggap buruk rupa. -->
+  <!-- EN: Carriers of this gene have exaggerated facial features and poor skin that are generally considered ugly. -->
   <Beauty_Ugly.description>Fitur wajah pembawa gen ini berlebihan dan kulitnya kurang terawat, sehingga mereka umumnya dianggap buruk rupa.</Beauty_Ugly.description>
-  <!-- EN: sangat buruk rupa -->
+  <!-- EN: very unattractive -->
   <Beauty_VeryUgly.label>sangat buruk rupa</Beauty_VeryUgly.label>
-  <!-- EN: Pembawa gen ini memiliki bentuk wajah yang cacat dan tidak simetris, serta kulit berbintik. Penampilan mereka sulit dipandang. -->
+  <!-- EN: Carriers of this gene have misshapen, asymmetrical facial structures and blotchy skin. They're hard to look at. -->
   <Beauty_VeryUgly.description>Pembawa gen ini memiliki bentuk wajah yang cacat dan tidak simetris, serta kulit berbintik. Penampilan mereka sulit dipandang.</Beauty_VeryUgly.description>
-  <!-- EN: buruk rupa -->
+  <!-- EN: hideous -->
   <Beauty_VeryUgly.labelShortAdj>buruk rupa</Beauty_VeryUgly.labelShortAdj>
-  <!-- EN: rapuh -->
+  <!-- EN: delicate -->
   <Delicate.label>rapuh</Delicate.label>
-  <!-- EN: Pembawa gen ini mengalami luka lebih parah daripada orang lain dari kerusakan yang sama. Tulang mereka tipis dan rapuh, serta molekul pengikat pada sendi dan jaringan tubuh lebih sedikit. -->
+  <!-- EN: Carriers of this gene take greater injuries than others from the same damage. They have thin, brittle bones and less binding molecules in joints and flesh. -->
   <Delicate.description>Pembawa gen ini mengalami luka lebih parah daripada orang lain dari kerusakan yang sama. Tulang mereka tipis dan rapuh, serta molekul pengikat pada sendi dan jaringan tubuh lebih sedikit.</Delicate.description>
-  <!-- EN: cepat belajar -->
+  <!-- EN: quick study -->
   <Learning_Fast.label>cepat belajar</Learning_Fast.label>
-  <!-- EN: Pembawa gen ini memiliki ingatan yang sangat baik dan cepat memahami gagasan baru. Mereka belajar lebih cepat daripada orang lain. -->
+  <!-- EN: Carriers of this gene have excellent memories and grasp new ideas quickly. They learn faster than others. -->
   <Learning_Fast.description>Pembawa gen ini memiliki ingatan yang sangat baik dan cepat memahami gagasan baru. Mereka belajar lebih cepat daripada orang lain.</Learning_Fast.description>
-  <!-- EN: lambat belajar -->
+  <!-- EN: slow study -->
   <Learning_Slow.label>lambat belajar</Learning_Slow.label>
-  <!-- EN: Ingatan jangka panjang pembawa gen ini lemah dan mereka lambat memahami gagasan baru. Mereka lambat mempelajari keterampilan dan pengetahuan baru. -->
+  <!-- EN: Carriers of this gene have deficient long-term memories and don't understand new ideas quickly. They are slow at learning new skills and knowledge. -->
   <Learning_Slow.description>Ingatan jangka panjang pembawa gen ini lemah dan mereka lambat memahami gagasan baru. Mereka lambat mempelajari keterampilan dan pengetahuan baru.</Learning_Slow.description>
-  <!-- EN: libido tinggi -->
+  <!-- EN: high libido -->
   <Libido_High.label>libido tinggi</Libido_High.label>
-  <!-- EN: Pembawa gen ini lebih mungkin bercinta dengan pasangannya. -->
+  <!-- EN: Carriers of this gene are more likely to engage in lovin' with their partner. -->
   <Libido_High.description>Pembawa gen ini lebih mungkin bercinta dengan pasangannya.</Libido_High.description>
-  <!-- EN: Meningkatkan peluang bercinta. -->
   <Libido_High.customEffectDescriptions.0>Meningkatkan peluang bercinta.</Libido_High.customEffectDescriptions.0>
-  <!-- EN: libido rendah -->
+  <!-- EN: low libido -->
   <Libido_Low.label>libido rendah</Libido_Low.label>
-  <!-- EN: Pembawa gen ini lebih jarang bercinta dengan pasangannya. -->
+  <!-- EN: Carriers of this gene are less likely to engage in lovin' with their partner. -->
   <Libido_Low.description>Pembawa gen ini lebih jarang bercinta dengan pasangannya.</Libido_Low.description>
-  <!-- EN: Mengurangi peluang bercinta. -->
   <Libido_Low.customEffectDescriptions.0>Mengurangi peluang bercinta.</Libido_Low.customEffectDescriptions.0>
-  <!-- EN: sedikit tidur -->
+  <!-- EN: low sleep -->
   <LowSleep.label>sedikit tidur</LowSleep.label>
-  <!-- EN: Pembawa gen ini lebih lambat merasa lelah daripada orang lain. -->
+  <!-- EN: Carriers of this gene get tired less quickly than others. -->
   <LowSleep.description>Pembawa gen ini lebih lambat merasa lelah daripada orang lain.</LowSleep.description>
-  <!-- EN: sangat tahan panas -->
+  <!-- EN: heat super-tolerant -->
   <MaxTemp_LargeIncrease.label>sangat tahan panas</MaxTemp_LargeIncrease.label>
-  <!-- EN: Pembawa gen ini lebih nyaman berada di suhu panas. -->
+  <!-- EN: Carriers of this gene are more comfortable in warm temperatures. -->
   <MaxTemp_LargeIncrease.description>Pembawa gen ini lebih nyaman berada di suhu panas.</MaxTemp_LargeIncrease.description>
-  <!-- EN: tahan panas -->
+  <!-- EN: hot -->
   <MaxTemp_LargeIncrease.labelShortAdj>tahan panas</MaxTemp_LargeIncrease.labelShortAdj>
-  <!-- EN: sensitif panas -->
+  <!-- EN: heat weakness -->
   <MaxTemp_SmallDecrease.label>sensitif panas</MaxTemp_SmallDecrease.label>
-  <!-- EN: Pembawa gen ini sedikit kurang nyaman berada di suhu panas. -->
+  <!-- EN: Carriers of this gene are slightly less comfortable in warm temperatures. -->
   <MaxTemp_SmallDecrease.description>Pembawa gen ini sedikit kurang nyaman berada di suhu panas.</MaxTemp_SmallDecrease.description>
-  <!-- EN: sejuk -->
+  <!-- EN: cool -->
   <MaxTemp_SmallDecrease.labelShortAdj>sejuk</MaxTemp_SmallDecrease.labelShortAdj>
-  <!-- EN: tahan panas -->
+  <!-- EN: heat tolerant -->
   <MaxTemp_SmallIncrease.label>tahan panas</MaxTemp_SmallIncrease.label>
-  <!-- EN: Pembawa gen ini sedikit lebih nyaman berada di suhu panas. -->
+  <!-- EN: Carriers of this gene are slightly more comfortable in warm temperatures. -->
   <MaxTemp_SmallIncrease.description>Pembawa gen ini sedikit lebih nyaman berada di suhu panas.</MaxTemp_SmallIncrease.description>
-  <!-- EN: hangat -->
+  <!-- EN: warm -->
   <MaxTemp_SmallIncrease.labelShortAdj>hangat</MaxTemp_SmallIncrease.labelShortAdj>
-  <!-- EN: daya serang jarak dekat kuat -->
+  <!-- EN: strong melee damage -->
   <MeleeDamage_Strong.label>daya serang jarak dekat kuat</MeleeDamage_Strong.label>
-  <!-- EN: Pembawa gen ini menghasilkan lebih banyak kerusakan dalam pertarungan jarak dekat. Serat otot kedut cepat yang sangat kuat membuat serangan mereka akurat dan bertenaga. -->
+  <!-- EN: Carriers of this gene do more damage in close-quarters combat. Extra-strong fast-twitch muscle fibers make their strikes accurate and powerful. -->
   <MeleeDamage_Strong.description>Pembawa gen ini menghasilkan lebih banyak kerusakan dalam pertarungan jarak dekat. Serat otot kedut cepat yang sangat kuat membuat serangan mereka akurat dan bertenaga.</MeleeDamage_Strong.description>
-  <!-- EN: kuat -->
+  <!-- EN: strong -->
   <MeleeDamage_Strong.labelShortAdj>kuat</MeleeDamage_Strong.labelShortAdj>
-  <!-- EN: daya serang jarak dekat lemah -->
+  <!-- EN: weak melee damage -->
   <MeleeDamage_Weak.label>daya serang jarak dekat lemah</MeleeDamage_Weak.label>
-  <!-- EN: Pembawa gen ini menghasilkan lebih sedikit kerusakan dalam pertarungan jarak dekat. Serat otot kedut cepat yang lemah membuat serangan mereka goyah dan tidak bertenaga. -->
+  <!-- EN: Carriers of this gene do less damage in close-quarters combat. Weak fast-twitch muscle fibers make their strikes shaky and weak. -->
   <MeleeDamage_Weak.description>Pembawa gen ini menghasilkan lebih sedikit kerusakan dalam pertarungan jarak dekat. Serat otot kedut cepat yang lemah membuat serangan mereka goyah dan tidak bertenaga.</MeleeDamage_Weak.description>
-  <!-- EN: lemah -->
+  <!-- EN: weak -->
   <MeleeDamage_Weak.labelShortAdj>lemah</MeleeDamage_Weak.labelShortAdj>
-  <!-- EN: sangat tahan dingin -->
+  <!-- EN: cold super-tolerant -->
   <MinTemp_LargeDecrease.label>sangat tahan dingin</MinTemp_LargeDecrease.label>
-  <!-- EN: Pembawa gen ini jauh lebih nyaman berada di suhu dingin. -->
+  <!-- EN: Carriers of this gene are much more comfortable in cold temperatures. -->
   <MinTemp_LargeDecrease.description>Pembawa gen ini jauh lebih nyaman berada di suhu dingin.</MinTemp_LargeDecrease.description>
-  <!-- EN: tahan dingin -->
+  <!-- EN: cold -->
   <MinTemp_LargeDecrease.labelShortAdj>tahan dingin</MinTemp_LargeDecrease.labelShortAdj>
-  <!-- EN: tahan dingin -->
+  <!-- EN: cold tolerant -->
   <MinTemp_SmallDecrease.label>tahan dingin</MinTemp_SmallDecrease.label>
-  <!-- EN: Pembawa gen ini sedikit lebih nyaman berada di suhu dingin. -->
+  <!-- EN: Carriers of this gene are slightly more comfortable in cold temperatures. -->
   <MinTemp_SmallDecrease.description>Pembawa gen ini sedikit lebih nyaman berada di suhu dingin.</MinTemp_SmallDecrease.description>
-  <!-- EN: sejuk -->
+  <!-- EN: cool -->
   <MinTemp_SmallDecrease.labelShortAdj>sejuk</MinTemp_SmallDecrease.labelShortAdj>
-  <!-- EN: sensitif dingin -->
+  <!-- EN: cold weakness -->
   <MinTemp_SmallIncrease.label>sensitif dingin</MinTemp_SmallIncrease.label>
-  <!-- EN: Pembawa gen ini sedikit kurang nyaman berada di suhu dingin. -->
+  <!-- EN: Carriers of this gene are slightly less comfortable in cold temperatures. -->
   <MinTemp_SmallIncrease.description>Pembawa gen ini sedikit kurang nyaman berada di suhu dingin.</MinTemp_SmallIncrease.description>
-  <!-- EN: hangat -->
+  <!-- EN: warm -->
   <MinTemp_SmallIncrease.labelShortAdj>hangat</MinTemp_SmallIncrease.labelShortAdj>
-  <!-- EN: sangat tidak bahagia -->
+  <!-- EN: very unhappy -->
   <Mood_Depressive.label>sangat tidak bahagia</Mood_Depressive.label>
-  <!-- EN: Pembawa gen ini sangat rentan terhadap emosi negatif. Mereka melihat sisi buruk dalam setiap keadaan dan suasana hatinya jauh lebih buruk daripada orang lain. -->
+  <!-- EN: Carriers of this gene are highly predisposed to negative emotion. They'll see the bad in every situation and have a much lower mood than others. -->
   <Mood_Depressive.description>Pembawa gen ini sangat rentan terhadap emosi negatif. Mereka melihat sisi buruk dalam setiap keadaan dan suasana hatinya jauh lebih buruk daripada orang lain.</Mood_Depressive.description>
-  <!-- EN: bahagia -->
+  <!-- EN: happy -->
   <Mood_Optimist.label>bahagia</Mood_Optimist.label>
-  <!-- EN: Pembawa gen ini cenderung merasa optimistis. Suasana hati mereka lebih baik daripada orang lain. -->
+  <!-- EN: Carriers of this gene are predisposed to optimistic feelings. They'll have higher mood than others. -->
   <Mood_Optimist.description>Pembawa gen ini cenderung merasa optimistis. Suasana hati mereka lebih baik daripada orang lain.</Mood_Optimist.description>
-  <!-- EN: tidak bahagia -->
+  <!-- EN: unhappy -->
   <Mood_Pessimist.label>tidak bahagia</Mood_Pessimist.label>
-  <!-- EN: Pembawa gen ini cenderung berpandangan pesimistis. Mereka sering menafsirkan keadaan secara negatif dan suasana hatinya lebih buruk daripada orang lain. -->
+  <!-- EN: Carriers of this gene are predisposed to pessimistic perceptions. They'll tend to interpret things negatively and have lower mood than others. -->
   <Mood_Pessimist.description>Pembawa gen ini cenderung berpandangan pesimistis. Mereka sering menafsirkan keadaan secara negatif dan suasana hatinya lebih buruk daripada orang lain.</Mood_Pessimist.description>
-  <!-- EN: sangat bahagia -->
+  <!-- EN: very happy -->
   <Mood_Sanguine.label>sangat bahagia</Mood_Sanguine.label>
-  <!-- EN: Pembawa gen ini sangat optimistis dan sama sekali tidak cenderung berpikir negatif. Suasana hati mereka jauh lebih baik daripada orang lain. -->
+  <!-- EN: Carriers of this gene are highly predisposed to optimism and not at all inclined to think negatively. They'll have much higher mood than others. -->
   <Mood_Sanguine.description>Pembawa gen ini sangat optimistis dan sama sekali tidak cenderung berpikir negatif. Suasana hati mereka jauh lebih baik daripada orang lain.</Mood_Sanguine.description>
-  <!-- EN: pelari cepat -->
+  <!-- EN: fast runner -->
   <MoveSpeed_Quick.label>pelari cepat</MoveSpeed_Quick.label>
-  <!-- EN: Pembawa gen ini bergerak lebih cepat daripada biasanya. -->
+  <!-- EN: Carriers of this gene move more quickly than normal. -->
   <MoveSpeed_Quick.description>Pembawa gen ini bergerak lebih cepat daripada biasanya.</MoveSpeed_Quick.description>
-  <!-- EN: cepat -->
+  <!-- EN: quick -->
   <MoveSpeed_Quick.labelShortAdj>cepat</MoveSpeed_Quick.labelShortAdj>
-  <!-- EN: pelari lambat -->
+  <!-- EN: slow runner -->
   <MoveSpeed_Slow.label>pelari lambat</MoveSpeed_Slow.label>
-  <!-- EN: Pembawa gen ini bergerak lebih lambat daripada biasanya. -->
+  <!-- EN: Carriers of this gene move more slowly than normal. -->
   <MoveSpeed_Slow.description>Pembawa gen ini bergerak lebih lambat daripada biasanya.</MoveSpeed_Slow.description>
-  <!-- EN: lambat -->
+  <!-- EN: slow -->
   <MoveSpeed_Slow.labelShortAdj>lambat</MoveSpeed_Slow.labelShortAdj>
-  <!-- EN: pelari sangat cepat -->
+  <!-- EN: very fast runner -->
   <MoveSpeed_VeryQuick.label>pelari sangat cepat</MoveSpeed_VeryQuick.label>
-  <!-- EN: Pembawa gen ini bergerak jauh lebih cepat daripada biasanya. -->
+  <!-- EN: Carriers of this gene move much more quickly than normal. -->
   <MoveSpeed_VeryQuick.description>Pembawa gen ini bergerak jauh lebih cepat daripada biasanya.</MoveSpeed_VeryQuick.description>
-  <!-- EN: sangat cepat -->
+  <!-- EN: fast -->
   <MoveSpeed_VeryQuick.labelShortAdj>sangat cepat</MoveSpeed_VeryQuick.labelShortAdj>
-  <!-- EN: tak pernah tidur -->
+  <!-- EN: never sleep -->
   <Neversleep.label>tak pernah tidur</Neversleep.label>
-  <!-- EN: Pembawa gen ini memiliki proses metabolisme unik yang memungkinkan sekelompok neuron tidur sementara bagian otak lainnya tetap terjaga. Mereka tidak pernah perlu tidur. -->
+  <!-- EN: Carriers of this gene have a unique metabolic process which allows clusters of neurons to sleep while the rest of the brain stays awake. They never need to sleep. -->
   <Neversleep.description>Pembawa gen ini memiliki proses metabolisme unik yang memungkinkan sekelompok neuron tidur sementara bagian otak lainnya tetap terjaga. Mereka tidak pernah perlu tidur.</Neversleep.description>
-  <!-- EN: nyeri berlebih -->
+  <!-- EN: extra pain -->
   <Pain_Extra.label>nyeri berlebih</Pain_Extra.label>
-  <!-- EN: Pembawa gen ini merasakan nyeri lebih kuat daripada orang lain dari luka yang sama. Aktivitas neuron di pusat nosisepsi otak diperkuat, sehingga nyeri terasa jauh lebih intens dan membakar. Hal ini kadang melindungi mereka, tetapi secara keseluruhan dianggap merugikan dan membuat situasi sulit lebih sukar dihadapi. -->
+  <!-- EN: Carriers of this gene feel more pain than others given the same injuries. Neuron activity in the brain's nociception center is amplified, so pain feels extra-intense and fiery. This can be protective, but overall it's considered a negative and makes it hard to push through difficult situations. -->
   <Pain_Extra.description>Pembawa gen ini merasakan nyeri lebih kuat daripada orang lain dari luka yang sama. Aktivitas neuron di pusat nosisepsi otak diperkuat, sehingga nyeri terasa jauh lebih intens dan membakar. Hal ini kadang melindungi mereka, tetapi secara keseluruhan dianggap merugikan dan membuat situasi sulit lebih sukar dihadapi.</Pain_Extra.description>
-  <!-- EN: cengeng -->
+  <!-- EN: wimpy -->
   <Pain_Extra.labelShortAdj>cengeng</Pain_Extra.labelShortAdj>
-  <!-- EN: nyeri berkurang -->
+  <!-- EN: reduced pain -->
   <Pain_Reduced.label>nyeri berkurang</Pain_Reduced.label>
-  <!-- EN: Pembawa gen ini hanya merasakan separuh nyeri dibandingkan manusia biasa. Aktivitas neuron di pusat nosisepsi otak berkurang, sehingga nyeri terasa samar dan tumpul. Hal ini kadang menguntungkan, tetapi di lain waktu berbahaya. -->
+  <!-- EN: Carriers of this gene feel half as much pain compared to a baseliner. Reduced neuron activity in the brain's nociception centers makes pain dull and faint. This can be advantageous sometimes, and dangerous other times. -->
   <Pain_Reduced.description>Pembawa gen ini hanya merasakan separuh nyeri dibandingkan manusia biasa. Aktivitas neuron di pusat nosisepsi otak berkurang, sehingga nyeri terasa samar dan tumpul. Hal ini kadang menguntungkan, tetapi di lain waktu berbahaya.</Pain_Reduced.description>
-  <!-- EN: kebal nyeri -->
+  <!-- EN: pain-dull -->
   <Pain_Reduced.labelShortAdj>kebal nyeri</Pain_Reduced.labelShortAdj>
-  <!-- EN: tuli psikis -->
+  <!-- EN: psychically deaf -->
   <PsychicAbility_Deaf.label>tuli psikis</PsychicAbility_Deaf.label>
-  <!-- EN: Pembawa gen ini tidak dapat merasakan energi atau pengaruh psikis dari luar pikirannya sendiri. Mereka tidak dapat dipengaruhi kekuatan psikis dan tidak akan pernah bisa menggunakan kekuatan psikis. -->
+  <!-- EN: Carriers of this gene are deaf to all psychic energy and influence outside their own minds. They cannot be affected by psychic influence, nor can they ever wield psychic power. -->
   <PsychicAbility_Deaf.description>Pembawa gen ini tidak dapat merasakan energi atau pengaruh psikis dari luar pikirannya sendiri. Mereka tidak dapat dipengaruhi kekuatan psikis dan tidak akan pernah bisa menggunakan kekuatan psikis.</PsychicAbility_Deaf.description>
-  <!-- EN: tuli psikis -->
+  <!-- EN: psy-deaf -->
   <PsychicAbility_Deaf.labelShortAdj>tuli psikis</PsychicAbility_Deaf.labelShortAdj>
-  <!-- EN: psikis tumpul -->
+  <!-- EN: psychically dull -->
   <PsychicAbility_Dull.label>psikis tumpul</PsychicAbility_Dull.label>
-  <!-- EN: Pembawa gen ini kurang peka terhadap kekuatan psikis dibandingkan orang lain. -->
+  <!-- EN: Carriers of this gene are less psychically-sensitive than others. -->
   <PsychicAbility_Dull.description>Pembawa gen ini kurang peka terhadap kekuatan psikis dibandingkan orang lain.</PsychicAbility_Dull.description>
-  <!-- EN: psikis tumpul -->
+  <!-- EN: psy-dull -->
   <PsychicAbility_Dull.labelShortAdj>psikis tumpul</PsychicAbility_Dull.labelShortAdj>
-  <!-- EN: peka psikis -->
+  <!-- EN: psy-sensitive -->
   <PsychicAbility_Enhanced.label>peka psikis</PsychicAbility_Enhanced.label>
-  <!-- EN: Pembawa gen ini lebih peka terhadap kekuatan psikis daripada kebanyakan orang. -->
+  <!-- EN: Carriers of this gene are more psychically-sensitive than average. -->
   <PsychicAbility_Enhanced.description>Pembawa gen ini lebih peka terhadap kekuatan psikis daripada kebanyakan orang.</PsychicAbility_Enhanced.description>
-  <!-- EN: peka psikis -->
+  <!-- EN: psy-enhanced -->
   <PsychicAbility_Enhanced.labelShortAdj>peka psikis</PsychicAbility_Enhanced.labelShortAdj>
-  <!-- EN: sangat peka psikis -->
+  <!-- EN: super psy-sensitive -->
   <PsychicAbility_Extreme.label>sangat peka psikis</PsychicAbility_Extreme.label>
-  <!-- EN: Pembawa gen ini jauh lebih peka terhadap kekuatan psikis daripada kebanyakan orang. -->
+  <!-- EN: Carriers of this gene are much more psychically-sensitive than most. -->
   <PsychicAbility_Extreme.description>Pembawa gen ini jauh lebih peka terhadap kekuatan psikis daripada kebanyakan orang.</PsychicAbility_Extreme.description>
-  <!-- EN: sangat peka psikis -->
+  <!-- EN: psy-extreme -->
   <PsychicAbility_Extreme.labelShortAdj>sangat peka psikis</PsychicAbility_Extreme.labelShortAdj>
-  <!-- EN: tangguh -->
+  <!-- EN: robust -->
   <Robust.label>tangguh</Robust.label>
-  <!-- EN: Pembawa gen ini mengalami luka lebih ringan daripada orang lain dari kerusakan yang sama. Tulang mereka menebal dan memadat, tulang rusuk hampir padat sepenuhnya, serta faktor pengikat pada sendi dan jaringan tubuh menguat. -->
+  <!-- EN: Carriers of this gene take less injuries than others from the same damage. They have thickened, densified bones, nearly-solid ribcages, and strengthened binding factors in joints and flesh. -->
   <Robust.description>Pembawa gen ini mengalami luka lebih ringan daripada orang lain dari kerusakan yang sama. Tulang mereka menebal dan memadat, tulang rusuk hampir padat sepenuhnya, serta faktor pengikat pada sendi dan jaringan tubuh menguat.</Robust.description>
-  <!-- EN: mudah mengantuk -->
+  <!-- EN: sleepy -->
   <Sleepy.label>mudah mengantuk</Sleepy.label>
-  <!-- EN: Pembawa gen ini agak lebih cepat merasa lelah daripada orang lain. -->
+  <!-- EN: Carriers of this gene get tired somewhat faster than others. -->
   <Sleepy.description>Pembawa gen ini agak lebih cepat merasa lelah daripada orang lain.</Sleepy.description>
-  <!-- EN: tahan toksin -->
+  <!-- EN: tox resistance -->
   <ToxResist_Partial.label>tahan toksin</ToxResist_Partial.label>
-  <!-- EN: Pembawa gen ini tahan terhadap penumpukan toksin dari sumber apa pun, termasuk polusi, hujan toksik, gas toksik, serta serangan langsung dengan bisa atau racun suntik. Mereka hanya menumpuk setengah jumlah toksin dibandingkan orang lain.\n\nPenyaring seluler di paru-paru dan kulit mengurangi dosis toksin yang masuk ke aliran darah. -->
+  <!-- EN: Carriers of this gene are resistant to toxic buildup from any source. This includes pollution, toxic fallout, tox gas, and direct attacks with venom or injected poison. They'll gain half the amount of toxic buildup compared to others.\n\nCellular filters in the lung and skin reduce the dose of toxins entering the bloodstream. -->
   <ToxResist_Partial.description>Pembawa gen ini tahan terhadap penumpukan toksin dari sumber apa pun, termasuk polusi, hujan toksik, gas toksik, serta serangan langsung dengan bisa atau racun suntik. Mereka hanya menumpuk setengah jumlah toksin dibandingkan orang lain.\n\nPenyaring seluler di paru-paru dan kulit mengurangi dosis toksin yang masuk ke aliran darah.</ToxResist_Partial.description>
-  <!-- EN: tahan toksin -->
+  <!-- EN: tox-resistant -->
   <ToxResist_Partial.labelShortAdj>tahan toksin</ToxResist_Partial.labelShortAdj>
-  <!-- EN: kebal toksin -->
+  <!-- EN: tox immunity -->
   <ToxResist_Total.label>kebal toksin</ToxResist_Total.label>
-  <!-- EN: Pembawa gen ini sepenuhnya kebal terhadap penumpukan toksin dari semua sumber, termasuk medan tercemar, hujan toksik, gas toksik, serta serangan langsung dengan bisa atau racun suntik. Mereka juga tidak terganggu oleh kabut asam.\n\nJalur biokimia pembawa gen ini telah dimodifikasi agar hampir semua toksin yang diketahui tidak dapat mengganggunya. Perubahan pada ginjal dan hati juga membuat mereka nyaman bahkan di lingkungan yang paling beracun. -->
+  <!-- EN: Carriers of this gene are totally immune to toxic buildup from all sources including polluted terrain, toxic fallout, tox gas, and direct attacks with venom or injected poison. They are also not bothered by acidic smog.\n\nThe carrier's biochemical pathways are modified to route around interference from nearly all known toxins. Along with enhancements to the kidneys and liver, this keeps carriers comfortable in even the most toxic of environments. -->
   <ToxResist_Total.description>Pembawa gen ini sepenuhnya kebal terhadap penumpukan toksin dari semua sumber, termasuk medan tercemar, hujan toksik, gas toksik, serta serangan langsung dengan bisa atau racun suntik. Mereka juga tidak terganggu oleh kabut asam.\n\nJalur biokimia pembawa gen ini telah dimodifikasi agar hampir semua toksin yang diketahui tidak dapat mengganggunya. Perubahan pada ginjal dan hati juga membuat mereka nyaman bahkan di lingkungan yang paling beracun.</ToxResist_Total.description>
-  <!-- EN: Kebal terhadap gas toksik -->
   <ToxResist_Total.customEffectDescriptions.0>Kebal terhadap gas toksik</ToxResist_Total.customEffectDescriptions.0>
-  <!-- EN: kebal toksin -->
+  <!-- EN: tox-immune -->
   <ToxResist_Total.labelShortAdj>kebal toksin</ToxResist_Total.labelShortAdj>
-  <!-- EN: sangat sensitif terhadap UV -->
+  <!-- EN: intense UV sensitivity -->
   <UVSensitivity_Intense.label>sangat sensitif terhadap UV</UVSensitivity_Intense.label>
-  <!-- EN: Senyawa biologis dalam kulit pembawa gen ini bereaksi berbahaya terhadap radiasi UV. Mereka sangat sensitif terhadap sinar matahari. -->
+  <!-- EN: Carriers of this gene have biological compounds in their skin that react dangerously to UV radiation. They are intensely sensitive to sunlight. -->
   <UVSensitivity_Intense.description>Senyawa biologis dalam kulit pembawa gen ini bereaksi berbahaya terhadap radiasi UV. Mereka sangat sensitif terhadap sinar matahari.</UVSensitivity_Intense.description>
-  <!-- EN: rentan terhadap UV -->
+  <!-- EN: UV-vulnerable -->
   <UVSensitivity_Intense.labelShortAdj>rentan terhadap UV</UVSensitivity_Intense.labelShortAdj>
-  <!-- EN: sedikit sensitif terhadap UV -->
+  <!-- EN: mild UV sensitivity -->
   <UVSensitivity_Mild.label>sedikit sensitif terhadap UV</UVSensitivity_Mild.label>
-  <!-- EN: Senyawa biologis dalam kulit pembawa gen ini bereaksi menyakitkan terhadap radiasi UV. Mereka lebih sensitif terhadap sinar matahari daripada biasanya. -->
+  <!-- EN: Carriers of this gene have biological compounds in their skin that react painfully to UV radiation. They are unusually sensitive to sunlight. -->
   <UVSensitivity_Mild.description>Senyawa biologis dalam kulit pembawa gen ini bereaksi menyakitkan terhadap radiasi UV. Mereka lebih sensitif terhadap sinar matahari daripada biasanya.</UVSensitivity_Mild.description>
-  <!-- EN: sensitif terhadap UV -->
+  <!-- EN: UV-sensitive -->
   <UVSensitivity_Mild.labelShortAdj>sensitif terhadap UV</UVSensitivity_Mild.labelShortAdj>
-  <!-- EN: sangat mudah mengantuk -->
+  <!-- EN: very sleepy -->
   <VerySleepy.label>sangat mudah mengantuk</VerySleepy.label>
-  <!-- EN: Pembawa gen ini jauh lebih cepat merasa lelah daripada orang lain. -->
+  <!-- EN: Carriers of this gene get tired much faster than others. -->
   <VerySleepy.description>Pembawa gen ini jauh lebih cepat merasa lelah daripada orang lain.</VerySleepy.description>
   <MinTemp_SmallIncrease.symbolPack.prefixSymbols.0.symbol>warm</MinTemp_SmallIncrease.symbolPack.prefixSymbols.0.symbol>
   <MinTemp_SmallDecrease.symbolPack.prefixSymbols.0.symbol>cold</MinTemp_SmallDecrease.symbolPack.prefixSymbols.0.symbol>

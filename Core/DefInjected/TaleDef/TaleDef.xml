@@ -60,7 +60,7 @@
   <MentalStateBerserk.label>mengamuk liar</MentalStateBerserk.label>
   <MentalStateGaveUp.label>menyerah</MentalStateGaveUp.label>
   <MeteoriteImpact.label>jatuhnya meteorit</MeteoriteImpact.label>
-  <MinedValuable.label>mined valuable</MinedValuable.label>
+  <MinedValuable.label>menambang barang berharga</MinedValuable.label>
   <PlayedGame.label>bermain gim</PlayedGame.label>
   <Prayed.label>berdoa</Prayed.label>
   <PutIntoCryptosleep.label>dimasukkan ke tidur krio</PutIntoCryptosleep.label>
@@ -1441,7 +1441,7 @@
     <li>tale_noun-&gt;[JOINER_nameDef] direkrut oleh [RECRUITER_nameDef]</li>
     <li>tale_noun-&gt;perekrutan [JOINER_nameDef]</li>
     <li>image-&gt;[RECRUITER_nameFull] merekrut [JOINER_nameFull] [circumstance_group]</li>
-    <li>image-&gt;[RECRUITER_nameFull] menyambut [JOINER_nameFull] saat [JOINER_pronoun] menjadi penjajah [circumstance_group]</li>
+    <li>image-&gt;[RECRUITER_nameFull] menyambut [JOINER_nameFull] saat [JOINER_pronoun] menjadi kolonis [circumstance_group]</li>
     <li>image-&gt;[RECRUITER_nameFull] berbicara dengan meyakinkan kepada [JOINER_nameFull] [circumstance_group]</li>
     <li>circumstance_phrase-&gt;dengan niat baik yang jelas</li>
     <li>circumstance_phrase-&gt;dengan jabat tangan yang hangat</li>
@@ -1524,7 +1524,7 @@
     <li>tale_noun-&gt;[PRISONER_nameDef] dijual sebagai budak oleh [SELLER_nameDef]</li>
     <li>image-&gt;[TRADER_nameFull] membeli [PRISONER_nameFull] dari [SELLER_nameFull] [circumstance_group]</li>
     <li>image-&gt;[SELLER_nameFull] menjual [PRISONER_nameFull] ke [TRADER_nameFull] [circumstance_group]</li>
-    <li>circumstance_phrase-&gt;seperti yang dilihat oleh penjajah lainnya dengan ketidaksetujuan</li>
+    <li>circumstance_phrase-&gt;seperti yang dilihat oleh kolonis lainnya dengan ketidaksetujuan</li>
     <li>circumstance_phrase-&gt;sedangkan [SELLER_nameDef] menghitung uang [TRADER_possessive]</li>
     <li>circumstance_phrase-&gt;sementara [PRISONER_nameDef] mengerang sedih</li>
     <li>circumstance_phrase-&gt;membuat [PRISONER_nameDef] kecewa</li>
@@ -1709,7 +1709,7 @@
     <li>circumstance_phrase-&gt;saat [Animal] liar terlihat jijik</li>
     <li>circumstance_phrase-&gt;seperti yang dipikirkan [ANIMAL_nameDef] tentang hari-hari sederhana ketika [ANIMAL_pronoun] masih menjadi binatang buas</li>
     <li>circumstance_phrase-&gt;saat [TRAINER_nameDef] memikirkan menu makan siangnya apa</li>
-    <li>circumstance_phrase-&gt;saat penjajah lainnya melakukan pekerjaan nyata</li>
+    <li>circumstance_phrase-&gt;saat kolonis lainnya melakukan pekerjaan nyata</li>
     <li>desc_sentence-&gt;[TRAINER_nameDef] menunjukkan kesenangan.</li>
     <li>desc_sentence-&gt;[TRAINER_nameDef] tersenyum.</li>
     <li>desc_sentence-&gt;[TRAINER_nameDef] terlihat bosan.</li>

@@ -18,8 +18,8 @@
   <RandomDrop.textEnemy>Sebelompok {0} dari {1} telah tiba dalam kapsul pengiriman. Kapsul mereka rusak dan mendarat sekedar</RandomDrop.textEnemy>
   <RandomDrop.textFriendly>Sebelompok {0} yang ramah dari {1} telah tiba dalam kapsul pengiriman. Kapsul mereka rusak dan mendarat sekedar</RandomDrop.textFriendly>
   <RandomDrop.textWillArrive>{0_pawnsPluralDef} akan tiba dalam kapsul pengiriman.</RandomDrop.textWillArrive>
-  <MechClusterDrop.textEnemy>Sebuah kluster {0} telah mendarat dalam kapsul pengiriman di dekat sini.</MechClusterDrop.textEnemy>
-  <MechClusterDrop.textWillArrive>Kluster meka akan tiba dalam kapsul pengiriman.</MechClusterDrop.textWillArrive>
+  <MechClusterDrop.textEnemy>Sebuah klaster mekanoid {0} telah mendarat dalam kapsul pengiriman di dekat sini.</MechClusterDrop.textEnemy>
+  <MechClusterDrop.textWillArrive>Klaster mekanoid akan tiba dalam kapsul pengiriman.</MechClusterDrop.textWillArrive>
   <EmergeFromWater.textEnemy>Beberapa {0} muncul dari air.</EmergeFromWater.textEnemy>
   <EmergeFromWater.textWillArrive>{0_pawnsPluralDef} akan muncul dari air.</EmergeFromWater.textWillArrive>
   <EdgeWalkInDistributed.textEnemy>Sebelompok {0} dari {1} telah tiba dari segala arah.</EdgeWalkInDistributed.textEnemy>

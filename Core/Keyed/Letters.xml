@@ -23,7 +23,7 @@
   <ShortCircuitRain>{1_label} mengalami korsleting akibat hujan dan memicu kebakaran.</ShortCircuitRain>
   <LetterLabelAreaRevealed>Area ditemukan</LetterLabelAreaRevealed>
   <AreaRevealed>Sebuah area baru telah ditemukan.</AreaRevealed>
-  <AreaRevealedWithMechanoids>Sebuah area baru telah ditemukan. Di dalamnya terdapat mekaanoid kuno yang bermusuhan.</AreaRevealedWithMechanoids>
+  <AreaRevealedWithMechanoids>Sebuah area baru telah ditemukan. Di dalamnya terdapat mekanoid kuno yang bermusuhan.</AreaRevealedWithMechanoids>
   <RoofCollapsed>Atap runtuh karena terlalu jauh dari penyangga mana pun.</RoofCollapsed>
   <TheseThingsCrushed>Benda-benda ini tertimpa:</TheseThingsCrushed>
   <NothingCrushed>Tidak ada yang tertimpa.</NothingCrushed>
@@ -218,8 +218,8 @@
   <LetterQuestCompletedConcluded>Kamu mengakhiri misi “{0}”.</LetterQuestCompletedConcluded>
   <LetterBladelinkWeaponBondedLabel>Ikatan persona: {PAWN_labelShort}</LetterBladelinkWeaponBondedLabel>
   <LetterBladelinkWeaponBonded>{PAWN_labelShort} telah menjalin ikatan dengan persona {WEAPON_labelShort}.\nMulai sekarang, {WEAPON_labelShort} hanya bersedia digunakan oleh {PAWN_labelShort}.</LetterBladelinkWeaponBonded>
-  <LetterLabelMechClusterArrived>Mekaanoid tiba</LetterLabelMechClusterArrived>
-  <LetterMechClusterArrived>Mekaanoid telah tiba.</LetterMechClusterArrived>
+  <LetterLabelMechClusterArrived>Mekanoid tiba</LetterLabelMechClusterArrived>
+  <LetterMechClusterArrived>Mekanoid telah tiba.</LetterMechClusterArrived>
   <LetterLabelSiteCountdownStarted>Karavan terdeteksi</LetterLabelSiteCountdownStarted>
   <LetterTextSiteCountdownStarted>Karavanmu telah terdeteksi. Dalam {0}, pasukan bantuan untuk {1} dari {2} akan mulai tiba di area ini.\n\nBentuk ulang karavan dan segera bergerak untuk menghindari {1}. Penghitung waktu mundur menuju kedatangan mereka kini terlihat.</LetterTextSiteCountdownStarted>
   <LetterLabelUnrecruitablePawnCaptured>Tahanan sangat setia</LetterLabelUnrecruitablePawnCaptured>

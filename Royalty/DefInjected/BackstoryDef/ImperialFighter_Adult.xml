@@ -8,7 +8,7 @@
   <Artilleryman28.titleFemale>wanita artileri</Artilleryman28.titleFemale>
   <!-- EN: artilleer -->
   <Artilleryman28.titleShort>artileri</Artilleryman28.titleShort>
-  <!-- EN: [PAWN_pronoun] was a strong soldier in a long war of succession. In [PAWN_possessive] final battle, [PAWN_possessive] unit was sacrified to cover a retreat. [PAWN_nameDef] watched [PAWN_possessive] comrades die and was the only survivor.\n\nThe experience broke [PAWN_objective] inside, leaving [PAWN_objective] without the coping strategies to moderate [PAWN_possessive] emotions.\n\n[PAWN_nameDef] learned to draw in the hospital. -->
+  <!-- EN: [PAWN_pronoun] was a strong soldier in a long war of succession. In [PAWN_possessive] final battle, [PAWN_possessive] unit was sacrificed to cover a retreat. [PAWN_nameDef] watched [PAWN_possessive] comrades die and was the only survivor.\n\nThe experience broke [PAWN_objective] inside, leaving [PAWN_objective] without the coping strategies to moderate [PAWN_possessive] emotions.\n\n[PAWN_nameDef] learned to draw in the hospital. -->
   <BrokenSoldier29.description>[PAWN_pronoun] adalah prajurit yang kuat dalam perang suksesi yang panjang. Dalam pertempuran terakhir [PAWN_possessive], unit [PAWN_possessive] dikorbankan untuk menutupi kemunduran. [PAWN_nameDef] menyaksikan kawan-kawan [PAWN_possessive] mati dan merupakan satu-satunya yang selamat. \n\nPengalaman ini menghancurkan batin [PAWN_objective], meninggalkan [PAWN_objective] tanpa strategi penanggulangan untuk memoderasi [PAWN_possessive] emosi.\n\n[PAWN_nameDef] belajar menggambar di rumah sakit.</BrokenSoldier29.description>
   <!-- EN: broken soldier -->
   <BrokenSoldier29.title>prajurit yang rusak</BrokenSoldier29.title>
@@ -60,7 +60,6 @@
   <IntelligenceAgent21.description>[PAWN_nameDef] adalah agen kontra intelijen tingkat tinggi yang bertugas menggagalkan mata-mata musuh.</IntelligenceAgent21.description>
   <!-- EN: intelligence agent -->
   <IntelligenceAgent21.title>agen intelijen</IntelligenceAgent21.title>
-  <!-- EN: intel -->
   <IntelligenceAgent21.titleShort>intel</IntelligenceAgent21.titleShort>
   <!-- EN: [PAWN_nameDef] was an ordinary infanteer in an imperial battalion.\n\nConscripted at a young age to add bodies the army, [PAWN_nameDef] learned the methods of fighting well enough to satisfy [PAWN_possessive] officers. However, [PAWN_pronoun] never quite understood what was going on around [PAWN_objective] enough to really believe in it. -->
   <LineInfanteer20.description>[PAWN_nameDef] adalah seorang infanteri biasa di batalion kekaisaran. \n\nDiwajibkan pada usia muda untuk menambah badan tentara, [PAWN_nameDef] mempelajari metode pertempuran dengan cukup baik untuk memuaskan perwira [PAWN_possessive]. Namun, [PAWN_pronoun] tidak pernah cukup memahami apa yang terjadi di sekitar [PAWN_objective] untuk benar-benar mempercayainya.</LineInfanteer20.description>

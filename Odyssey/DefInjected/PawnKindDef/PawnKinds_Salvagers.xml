@@ -1,31 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <!-- EN: elit penyelamat -->
+  <!-- EN: salvager elite -->
   <Salvager_Elite.label>elit penyelamat</Salvager_Elite.label>
-  <!-- EN: elit penyelamat -->
   <Salvager_Elite.labelFemale>elit penyelamat</Salvager_Elite.labelFemale>
-  <!-- EN: elit penyelamat -->
   <Salvager_Elite.labelFemalePlural>elit penyelamat</Salvager_Elite.labelFemalePlural>
-  <!-- EN: elit penyelamat -->
   <Salvager_Elite.labelMale>elit penyelamat</Salvager_Elite.labelMale>
-  <!-- EN: elit penyelamat -->
   <Salvager_Elite.labelMalePlural>elit penyelamat</Salvager_Elite.labelMalePlural>
-  <!-- EN: elit penyelamat -->
+  <!-- EN: salvager elites -->
   <Salvager_Elite.labelPlural>elit penyelamat</Salvager_Elite.labelPlural>
-  <!-- EN: bajak laut penyelamat -->
+  <!-- EN: salvager pirate -->
   <Salvager_Pirate.label>bajak laut penyelamat</Salvager_Pirate.label>
-  <!-- EN: bajak laut penyelamat -->
   <Salvager_Pirate.labelPlural>bajak laut penyelamat</Salvager_Pirate.labelPlural>
-  <!-- EN: peninju -->
+  <!-- EN: scrapper -->
   <Salvager_Scrapper.label>peninju</Salvager_Scrapper.label>
-  <!-- EN: peninju -->
   <Salvager_Scrapper.labelFemale>peninju</Salvager_Scrapper.labelFemale>
-  <!-- EN: peninju -->
   <Salvager_Scrapper.labelFemalePlural>peninju</Salvager_Scrapper.labelFemalePlural>
-  <!-- EN: peninju -->
   <Salvager_Scrapper.labelMale>peninju</Salvager_Scrapper.labelMale>
-  <!-- EN: peninju -->
   <Salvager_Scrapper.labelMalePlural>peninju</Salvager_Scrapper.labelMalePlural>
-  <!-- EN: peninju -->
   <Salvager_Scrapper.labelPlural>peninju</Salvager_Scrapper.labelPlural>
 </LanguageData>

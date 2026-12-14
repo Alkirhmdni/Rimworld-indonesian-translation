@@ -1,150 +1,149 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <!-- EN: jenggot tanpa batas gender -->
+  <!-- EN: unisex beards -->
   <Beard_Always.label>jenggot tanpa batas gender</Beard_Always.label>
-  <!-- EN: Pembawa gen ini selalu memiliki rambut wajah yang lebat, termasuk perempuan. -->
+  <!-- EN: Carriers of this gene always have thick facial hair, even women. -->
   <Beard_Always.description>Pembawa gen ini selalu memiliki rambut wajah yang lebat, termasuk perempuan.</Beard_Always.description>
-  <!-- EN: berjenggot -->
+  <!-- EN: bearded -->
   <Beard_Always.labelShortAdj>berjenggot</Beard_Always.labelShortAdj>
-  <!-- EN: jenggot lebat -->
+  <!-- EN: only bushy beards -->
   <Beard_BushyOnly.label>jenggot lebat</Beard_BushyOnly.label>
-  <!-- EN: Pembawa gen laki-laki menumbuhkan jenggot dengan cepat dan merasa tidak nyaman jika jenggotnya dipotong. -->
+  <!-- EN: Male carriers of this gene experience rapid beard growth and are uncomfortable cutting their beards. -->
   <Beard_BushyOnly.description>Pembawa gen laki-laki menumbuhkan jenggot dengan cepat dan merasa tidak nyaman jika jenggotnya dipotong.</Beard_BushyOnly.description>
-  <!-- EN: lebat -->
+  <!-- EN: bushy -->
   <Beard_BushyOnly.labelShortAdj>lebat</Beard_BushyOnly.labelShortAdj>
-  <!-- EN: tanpa rambut wajah -->
+  <!-- EN: beardless -->
   <Beard_NoBeardOnly.label>tanpa rambut wajah</Beard_NoBeardOnly.label>
-  <!-- EN: Pembawa gen ini tidak menumbuhkan rambut wajah. -->
+  <!-- EN: Carriers of this gene grow no facial hair. -->
   <Beard_NoBeardOnly.description>Pembawa gen ini tidak menumbuhkan rambut wajah.</Beard_NoBeardOnly.description>
-  <!-- EN: tanpa jenggot -->
+  <!-- EN: beardless -->
   <Beard_NoBeardOnly.labelShortAdj>tanpa jenggot</Beard_NoBeardOnly.labelShortAdj>
-  <!-- EN: dahi menonjol -->
+  <!-- EN: heavy brow -->
   <Brow_Heavy.label>dahi menonjol</Brow_Heavy.label>
-  <!-- EN: Pembawa gen ini memiliki tulang alis yang menonjol. -->
+  <!-- EN: Carriers of this gene have a prominent brow. -->
   <Brow_Heavy.description>Pembawa gen ini memiliki tulang alis yang menonjol.</Brow_Heavy.description>
-  <!-- EN: mata abu-abu -->
+  <!-- EN: gray eyes -->
   <Eyes_Gray.label>mata abu-abu</Eyes_Gray.label>
-  <!-- EN: Pembawa gen ini memiliki mata berwarna putih keabu-abuan yang pucat. -->
+  <!-- EN: Carriers of this gene have pale white-gray eyes. -->
   <Eyes_Gray.description>Pembawa gen ini memiliki mata berwarna putih keabu-abuan yang pucat.</Eyes_Gray.description>
-  <!-- EN: bermata abu-abu -->
+  <!-- EN: gray-eyed -->
   <Eyes_Gray.labelShortAdj>bermata abu-abu</Eyes_Gray.labelShortAdj>
-  <!-- EN: mata merah -->
+  <!-- EN: red eyes -->
   <Eyes_Red.label>mata merah</Eyes_Red.label>
-  <!-- EN: Pembawa gen ini memiliki mata dengan pigmen merah pekat. -->
+  <!-- EN: Carriers of this gene have deeply red-pigmented eyes. -->
   <Eyes_Red.description>Pembawa gen ini memiliki mata dengan pigmen merah pekat.</Eyes_Red.description>
-  <!-- EN: bermata merah -->
+  <!-- EN: red-eyed -->
   <Eyes_Red.labelShortAdj>bermata merah</Eyes_Red.labelShortAdj>
-  <!-- EN: tonjolan wajah -->
+  <!-- EN: facial ridges -->
   <FacialRidges.label>tonjolan wajah</FacialRidges.label>
-  <!-- EN: Pembawa gen ini menumbuhkan tonjolan kulit di wajah. -->
+  <!-- EN: Carriers of this gene grow raised ridges of skin on their face. -->
   <FacialRidges.description>Pembawa gen ini menumbuhkan tonjolan kulit di wajah.</FacialRidges.description>
-  <!-- EN: kulit berbulu -->
+  <!-- EN: furskin -->
   <Furskin.label>kulit berbulu</Furskin.label>
-  <!-- EN: Pembawa gen ini menumbuhkan bulu tebal di seluruh tubuh yang melindunginya dari suhu dingin. -->
+  <!-- EN: Carriers of this gene grow thick fur all over their body, which protects them from cold temperatures. -->
   <Furskin.description>Pembawa gen ini menumbuhkan bulu tebal di seluruh tubuh yang melindunginya dari suhu dingin.</Furskin.description>
-  <!-- EN: berbulu -->
+  <!-- EN: furskinned -->
   <Furskin.labelShortAdj>berbulu</Furskin.labelShortAdj>
-  <!-- EN: tanpa rambut -->
+  <!-- EN: no hair -->
   <Hair_BaldOnly.label>tanpa rambut</Hair_BaldOnly.label>
-  <!-- EN: Pembawa gen ini tidak menumbuhkan rambut di kepala. -->
+  <!-- EN: Carriers of this gene grow no hair on the head. -->
   <Hair_BaldOnly.description>Pembawa gen ini tidak menumbuhkan rambut di kepala.</Hair_BaldOnly.description>
-  <!-- EN: botak -->
+  <!-- EN: bald -->
   <Hair_BaldOnly.labelShortAdj>botak</Hair_BaldOnly.labelShortAdj>
-  <!-- EN: rambut tak beruban -->
+  <!-- EN: grayless hair -->
   <Hair_Grayless.label>rambut tak beruban</Hair_Grayless.label>
-  <!-- EN: Pembawa gen ini mempertahankan warna alami rambutnya seiring bertambahnya usia. -->
+  <!-- EN: Carriers of this gene keep their natural hair color as they age. -->
   <Hair_Grayless.description>Pembawa gen ini mempertahankan warna alami rambutnya seiring bertambahnya usia.</Hair_Grayless.description>
-  <!-- EN: Tidak mengalami uban karena usia. -->
   <Hair_Grayless.customEffectDescriptions.0>Tidak mengalami uban karena usia.</Hair_Grayless.customEffectDescriptions.0>
-  <!-- EN: rambut panjang -->
+  <!-- EN: long-haired -->
   <Hair_LongOnly.label>rambut panjang</Hair_LongOnly.label>
-  <!-- EN: Rambut kepala pembawa gen ini tumbuh sangat cepat. -->
+  <!-- EN: Carriers of this gene grow hair on the head very quickly. -->
   <Hair_LongOnly.description>Rambut kepala pembawa gen ini tumbuh sangat cepat.</Hair_LongOnly.description>
-  <!-- EN: rambut pendek -->
+  <!-- EN: short-haired -->
   <Hair_ShortOnly.label>rambut pendek</Hair_ShortOnly.label>
-  <!-- EN: Rambut pembawa gen ini hanya bisa tumbuh pendek. -->
+  <!-- EN: Carriers of this gene can only grow short hair. -->
   <Hair_ShortOnly.description>Rambut pembawa gen ini hanya bisa tumbuh pendek.</Hair_ShortOnly.description>
-  <!-- EN: cepak -->
+  <!-- EN: crop -->
   <Hair_ShortOnly.labelShortAdj>cepak</Hair_ShortOnly.labelShortAdj>
-  <!-- EN: kulit biru -->
+  <!-- EN: blue skin -->
   <Skin_Blue.label>kulit biru</Skin_Blue.label>
-  <!-- EN: Pembawa gen ini menghasilkan pigmen yang membuat kulitnya berwarna biru. -->
+  <!-- EN: Carriers of this gene produce a pigment that turns their skin a blue color. -->
   <Skin_Blue.description>Pembawa gen ini menghasilkan pigmen yang membuat kulitnya berwarna biru.</Skin_Blue.description>
-  <!-- EN: biru -->
+  <!-- EN: blue -->
   <Skin_Blue.labelShortAdj>biru</Skin_Blue.labelShortAdj>
-  <!-- EN: kulit merah tua -->
+  <!-- EN: deep red skin -->
   <Skin_DeepRed.label>kulit merah tua</Skin_DeepRed.label>
-  <!-- EN: Pembawa gen ini menghasilkan pigmen merah tua yang membuat kulitnya tampak hampir seperti darah. -->
+  <!-- EN: Carriers of this gene produce a deep-red pigment that gives their skin an almost bloody appearance. -->
   <Skin_DeepRed.description>Pembawa gen ini menghasilkan pigmen merah tua yang membuat kulitnya tampak hampir seperti darah.</Skin_DeepRed.description>
-  <!-- EN: merah tua -->
+  <!-- EN: red -->
   <Skin_DeepRed.labelShortAdj>merah tua</Skin_DeepRed.labelShortAdj>
-  <!-- EN: kulit kuning tua -->
+  <!-- EN: deep yellow skin -->
   <Skin_DeepYellow.label>kulit kuning tua</Skin_DeepYellow.label>
-  <!-- EN: Pembawa gen ini menghasilkan pigmen yang membuat kulitnya berwarna kuning tua. -->
+  <!-- EN: Carriers of this gene produce a pigment that gives their skin a deep yellow color. -->
   <Skin_DeepYellow.description>Pembawa gen ini menghasilkan pigmen yang membuat kulitnya berwarna kuning tua.</Skin_DeepYellow.description>
-  <!-- EN: kuning tua -->
+  <!-- EN: yellow -->
   <Skin_DeepYellow.labelShortAdj>kuning tua</Skin_DeepYellow.labelShortAdj>
-  <!-- EN: kulit hijau -->
+  <!-- EN: green skin -->
   <Skin_Green.label>kulit hijau</Skin_Green.label>
-  <!-- EN: Pembawa gen ini menghasilkan pigmen yang membuat kulitnya berwarna hijau. -->
+  <!-- EN: Carriers of this gene produce a pigment that gives their skin a green color. -->
   <Skin_Green.description>Pembawa gen ini menghasilkan pigmen yang membuat kulitnya berwarna hijau.</Skin_Green.description>
-  <!-- EN: hijau -->
+  <!-- EN: green -->
   <Skin_Green.labelShortAdj>hijau</Skin_Green.labelShortAdj>
-  <!-- EN: kulit hitam pekat -->
+  <!-- EN: ink black skin -->
   <Skin_InkBlack.label>kulit hitam pekat</Skin_InkBlack.label>
-  <!-- EN: Pembawa gen ini menghasilkan pigmen yang membuat kulitnya berwarna hitam pekat, hampir segelap tinta. -->
+  <!-- EN: Carriers of this gene produce a pigment that turns their skin a pale black color almost as dark as ink. -->
   <Skin_InkBlack.description>Pembawa gen ini menghasilkan pigmen yang membuat kulitnya berwarna hitam pekat, hampir segelap tinta.</Skin_InkBlack.description>
-  <!-- EN: hitam -->
+  <!-- EN: noir -->
   <Skin_InkBlack.labelShortAdj>hitam</Skin_InkBlack.labelShortAdj>
-  <!-- EN: kulit abu-abu muda -->
+  <!-- EN: light gray skin -->
   <Skin_LightGray.label>kulit abu-abu muda</Skin_LightGray.label>
-  <!-- EN: Pembawa gen ini menghasilkan pigmen abu-abu muda di kulitnya. -->
+  <!-- EN: Carriers of this produce a light-gray pigment in their skin. -->
   <Skin_LightGray.description>Pembawa gen ini menghasilkan pigmen abu-abu muda di kulitnya.</Skin_LightGray.description>
-  <!-- EN: abu-abu -->
+  <!-- EN: gray -->
   <Skin_LightGray.labelShortAdj>abu-abu</Skin_LightGray.labelShortAdj>
-  <!-- EN: kulit jingga -->
+  <!-- EN: orange skin -->
   <Skin_Orange.label>kulit jingga</Skin_Orange.label>
-  <!-- EN: Pembawa gen ini menghasilkan pigmen yang membuat kulitnya berwarna jingga. -->
+  <!-- EN: Carriers of this gene produce a pigment that gives their skin an orange color. -->
   <Skin_Orange.description>Pembawa gen ini menghasilkan pigmen yang membuat kulitnya berwarna jingga.</Skin_Orange.description>
-  <!-- EN: jingga -->
+  <!-- EN: orange -->
   <Skin_Orange.labelShortAdj>jingga</Skin_Orange.labelShortAdj>
-  <!-- EN: kulit merah muda -->
+  <!-- EN: pale red skin -->
   <Skin_PaleRed.label>kulit merah muda</Skin_PaleRed.label>
-  <!-- EN: Pembawa gen ini menghasilkan pigmen yang membuat kulitnya berwarna merah sedang. -->
+  <!-- EN: Carriers of this gene produce a pigment that turns their skin a moderate red color. -->
   <Skin_PaleRed.description>Pembawa gen ini menghasilkan pigmen yang membuat kulitnya berwarna merah sedang.</Skin_PaleRed.description>
-  <!-- EN: merah muda -->
+  <!-- EN: pink -->
   <Skin_PaleRed.labelShortAdj>merah muda</Skin_PaleRed.labelShortAdj>
-  <!-- EN: kulit kuning pucat -->
+  <!-- EN: pale yellow skin -->
   <Skin_PaleYellow.label>kulit kuning pucat</Skin_PaleYellow.label>
-  <!-- EN: Pembawa gen ini menghasilkan pigmen yang membuat kulitnya berwarna kuning keabu-abuan. -->
+  <!-- EN: Carriers of this gene produce a pigment that turns their skin a grayish yellow color. -->
   <Skin_PaleYellow.description>Pembawa gen ini menghasilkan pigmen yang membuat kulitnya berwarna kuning keabu-abuan.</Skin_PaleYellow.description>
-  <!-- EN: krem -->
+  <!-- EN: cream -->
   <Skin_PaleYellow.labelShortAdj>krem</Skin_PaleYellow.labelShortAdj>
-  <!-- EN: kulit ungu -->
+  <!-- EN: purple skin -->
   <Skin_Purple.label>kulit ungu</Skin_Purple.label>
-  <!-- EN: Pembawa gen ini menghasilkan pigmen yang membuat kulitnya berwarna ungu. -->
+  <!-- EN: Carriers of this gene produce a pigment that gives their skin a purple color. -->
   <Skin_Purple.description>Pembawa gen ini menghasilkan pigmen yang membuat kulitnya berwarna ungu.</Skin_Purple.description>
-  <!-- EN: ungu -->
+  <!-- EN: purple -->
   <Skin_Purple.labelShortAdj>ungu</Skin_Purple.labelShortAdj>
-  <!-- EN: kulit putih bersih -->
+  <!-- EN: sheer white skin -->
   <Skin_SheerWhite.label>kulit putih bersih</Skin_SheerWhite.label>
-  <!-- EN: Pembawa gen ini memiliki kulit putih bersih yang berbeda dari warna kulit alami, berkat lapisan sel reflektif hasil rekayasa khusus. -->
+  <!-- EN: Carriers of this gene have sheer white skin, unlike natural skin tones, due to a special engineered reflective cell covering. -->
   <Skin_SheerWhite.description>Pembawa gen ini memiliki kulit putih bersih yang berbeda dari warna kulit alami, berkat lapisan sel reflektif hasil rekayasa khusus.</Skin_SheerWhite.description>
-  <!-- EN: pucat -->
+  <!-- EN: pale -->
   <Skin_SheerWhite.labelShortAdj>pucat</Skin_SheerWhite.labelShortAdj>
-  <!-- EN: kulit abu-abu batu sabak -->
+  <!-- EN: slate gray skin -->
   <Skin_SlateGray.label>kulit abu-abu batu sabak</Skin_SlateGray.label>
-  <!-- EN: Pembawa gen ini menghasilkan pigmen yang membuat kulitnya berwarna abu-abu batu sabak. -->
+  <!-- EN: Carriers of this gene produce a pigment that turns their skin slate gray. -->
   <Skin_SlateGray.description>Pembawa gen ini menghasilkan pigmen yang membuat kulitnya berwarna abu-abu batu sabak.</Skin_SlateGray.description>
-  <!-- EN: kelabu -->
+  <!-- EN: slate -->
   <Skin_SlateGray.labelShortAdj>kelabu</Skin_SlateGray.labelShortAdj>
-  <!-- EN: ekor berbulu -->
+  <!-- EN: furry tail -->
   <Tail_Furry.label>ekor berbulu</Tail_Furry.label>
-  <!-- EN: Pembawa gen ini menumbuhkan ekor lebat yang sebagian melindunginya dari suhu dingin. -->
+  <!-- EN: Carriers of this gene grow a fluffy tail which partially protects them from cold temperatures. -->
   <Tail_Furry.description>Pembawa gen ini menumbuhkan ekor lebat yang sebagian melindunginya dari suhu dingin.</Tail_Furry.description>
-  <!-- EN: ekor ramping -->
+  <!-- EN: smooth tail -->
   <Tail_Smooth.label>ekor ramping</Tail_Smooth.label>
-  <!-- EN: Pembawa gen ini menumbuhkan ekor ramping yang dapat berfungsi sebagai anggota gerak kelima yang luwes. -->
+  <!-- EN: Carriers of this gene grow a slender tail that can act as a dexterous fifth limb. -->
   <Tail_Smooth.description>Pembawa gen ini menumbuhkan ekor ramping yang dapat berfungsi sebagai anggota gerak kelima yang luwes.</Tail_Smooth.description>
   <Hair_BaldOnly.symbolPack.prefixSymbols.0.symbol>bald</Hair_BaldOnly.symbolPack.prefixSymbols.0.symbol>
   <Hair_BaldOnly.symbolPack.prefixSymbols.1.symbol>chrome</Hair_BaldOnly.symbolPack.prefixSymbols.1.symbol>

@@ -1,47 +1,47 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <!-- EN: spora bercahaya -->
+  <!-- EN: bioluminescent spores -->
   <BioluminescentSpores.label>spora bercahaya</BioluminescentSpores.label>
-  <!-- EN: Spora bercahaya -->
+  <!-- EN: Bioluminescent spores -->
   <BioluminescentSpores.letterLabel>Spora bercahaya</BioluminescentSpores.letterLabel>
-  <!-- EN: Beberapa jenis jamur sedang berkembang, melepaskan spora bercahaya! Sporanya sangat indah dan tidak menimbulkan bahaya. -->
+  <!-- EN: Some variety of fungus is blossoming, releasing bioluminescent spores! The spores are strangely beautiful and pose no danger. -->
   <BioluminescentSpores.letterText>Beberapa jenis jamur sedang berkembang, melepaskan spora bercahaya! Sporanya sangat indah dan tidak menimbulkan bahaya.</BioluminescentSpores.letterText>
-  <!-- EN: tunas boomshroom -->
+  <!-- EN: boomshroom sprout -->
   <BoomshroomSprout.label>tunas boomshroom</BoomshroomSprout.label>
-  <!-- EN: Tunas boomshroom -->
+  <!-- EN: Boomshroom sprout -->
   <BoomshroomSprout.letterLabel>Tunas boomshroom</BoomshroomSprout.letterLabel>
-  <!-- EN: Sekelompok boomshroom yang dapat meledak telah tumbuh di dekatnya!\n\nJamur ini hanya tumbuh dalam kegelapan. Setelah matang, dapat dipanen untuk bahan bakar kimia. \n\nHati-hati – boomshroom yang sudah matang akan meledak jika rusak. -->
+  <!-- EN: A cluster of explosive boomshrooms has sprouted nearby!\n\nThese mushrooms only grow in darkness. Once they mature, they can be harvested for chemfuel.\n\nBe careful - mature boomshrooms explode if damaged. -->
   <BoomshroomSprout.letterText>Sekelompok boomshroom yang dapat meledak telah tumbuh di dekatnya!\n\nJamur ini hanya tumbuh dalam kegelapan. Setelah matang, dapat dipanen untuk bahan bakar kimia. \n\nHati-hati – boomshroom yang sudah matang akan meledak jika rusak.</BoomshroomSprout.letterText>
-  <!-- EN: kekeringan -->
+  <!-- EN: drought -->
   <Drought.label>kekeringan</Drought.label>
-  <!-- EN: kekeringan -->
+  <!-- EN: drought -->
   <Drought.letterLabel>kekeringan</Drought.letterLabel>
-  <!-- EN: kondisi kekeringan awal -->
+  <!-- EN: initial drought conditions -->
   <DroughtInitial.label>kondisi kekeringan awal</DroughtInitial.label>
-  <!-- EN: busuk insang -->
+  <!-- EN: gill rot -->
   <GillRot.label>busuk insang</GillRot.label>
-  <!-- EN: busuk insang -->
+  <!-- EN: gill rot -->
   <GillRot.letterLabel>busuk insang</GillRot.letterLabel>
-  <!-- EN: kemunculan lava -->
+  <!-- EN: lava emergence -->
   <LavaEmergence.label>kemunculan lava</LavaEmergence.label>
-  <!-- EN: aliran lahar -->
+  <!-- EN: lava flow -->
   <LavaFlow.label>aliran lahar</LavaFlow.label>
-  <!-- EN: puing-puing orbital -->
+  <!-- EN: orbital debris -->
   <OrbitalDebris.label>puing-puing orbital</OrbitalDebris.label>
-  <!-- EN: Puing-puing orbital -->
+  <!-- EN: Orbital debris -->
   <OrbitalDebris.letterLabel>Puing-puing orbital</OrbitalDebris.letterLabel>
-  <!-- EN: Awan puing orbital meluncur menuju posisi kamu dan akan berdampak dalam hitungan detik. Dapatkan penjajah kamu di bawah atap. -->
-  <OrbitalDebris.letterText>Awan puing orbital meluncur menuju posisi kamu dan akan berdampak dalam hitungan detik. Dapatkan penjajah kamu di bawah atap.</OrbitalDebris.letterText>
-  <!-- EN: banjir musiman -->
+  <!-- EN: A cloud of orbital debris is hurtling towards your position and will impact within seconds. Get your colonists under a roof. -->
+  <OrbitalDebris.letterText>Awan puing orbital meluncur menuju posisi kamu dan akan berdampak dalam hitungan detik. Dapatkan kolonis kamu di bawah atap.</OrbitalDebris.letterText>
+  <!-- EN: seasonal flooding -->
   <SeasonalFlooding.label>banjir musiman</SeasonalFlooding.label>
-  <!-- EN: abu vulkanik -->
+  <!-- EN: volcanic ash -->
   <VolcanicAsh.label>abu vulkanik</VolcanicAsh.label>
-  <!-- EN: Abu vulkanik -->
+  <!-- EN: Volcanic ash -->
   <VolcanicAsh.letterLabel>Abu vulkanik</VolcanicAsh.letterLabel>
-  <!-- EN: puing-puing vulkanik -->
+  <!-- EN: volcanic debris -->
   <VolcanicDebris.label>puing-puing vulkanik</VolcanicDebris.label>
-  <!-- EN: Puing-puing vulkanik -->
+  <!-- EN: Volcanic debris -->
   <VolcanicDebris.letterLabel>Puing-puing vulkanik</VolcanicDebris.letterLabel>
-  <!-- EN: Letusan gunung berapi di dekatnya menghujani wilayah tersebut dengan lava cair! -->
+  <!-- EN: A nearby volcanic eruption is showering the region with molten lava! -->
   <VolcanicDebris.letterText>Letusan gunung berapi di dekatnya menghujani wilayah tersebut dengan lava cair!</VolcanicDebris.letterText>
 </LanguageData>

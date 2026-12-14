@@ -1,17 +1,15 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <!-- EN: peluru menara bek kuno -->
+  <!-- EN: ancient defender turret bullet -->
   <Bullet_AncientArmoredTurret.label>peluru menara bek kuno</Bullet_AncientArmoredTurret.label>
-  <!-- EN: senjata menara pembela kuno -->
+  <!-- EN: ancient defender turret gun -->
   <Gun_AncientArmoredTurret.label>senjata menara pembela kuno</Gun_AncientArmoredTurret.label>
-  <!-- EN: Senapan otomatis sederhana yang dibuat untuk dipasang di menara. -->
+  <!-- EN: A simple automatic gun made to be mounted on a turret. -->
   <Gun_AncientArmoredTurret.description>Senapan otomatis sederhana yang dibuat untuk dipasang di menara.</Gun_AncientArmoredTurret.description>
-  <!-- EN: senjata menara pembela kuno -->
   <Gun_AncientArmoredTurret.verbs.Verb_Shoot.label>senjata menara pembela kuno</Gun_AncientArmoredTurret.verbs.Verb_Shoot.label>
-  <!-- EN: menara bek kuno -->
+  <!-- EN: ancient defender turret -->
   <Turret_AncientArmoredTurret.label>menara bek kuno</Turret_AncientArmoredTurret.label>
-  <!-- EN: Menara keamanan lapis baja yang berisi baterai tahan lama. -->
+  <!-- EN: An armored security turret containing a long-lasting battery. -->
   <Turret_AncientArmoredTurret.description>Menara keamanan lapis baja yang berisi baterai tahan lama.</Turret_AncientArmoredTurret.description>
-  <!-- EN: Dengan disabilitas -->
   <Turret_AncientArmoredTurret.comps.CompHackable.hackedInspectString>Dengan disabilitas</Turret_AncientArmoredTurret.comps.CompHackable.hackedInspectString>
 </LanguageData>

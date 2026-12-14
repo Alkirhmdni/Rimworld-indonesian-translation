@@ -67,7 +67,7 @@
     <li>paralyzedInfo-&gt;[lodgersLabelSingOrPluralDef] [areIs] menderita abasia paralitik dan harus dirawat di tempat tidur.</li>
     <li>bloodRotInfo-&gt;[lodgersLabelSingOrPluralDef] [areIs] sakit busuk darah dan memerlukan perawatan harian. Penyakit ini dapat diperlambat dengan perawatan dan obat-obatan berkualitas tinggi, namun umumnya tidak dapat disembuhkan secara langsung. Jika penyakitnya menjadi parah, [lodgersLabelSingOrPluralDef] akan mati, jadi pastikan kamu memiliki persediaan medis yang diperlukan.</li>
     <li>minMoodInfo-&gt;</li>
-    <li>minMoodInfo(lodgersCountWithMoodThreshold&gt;0,priority=1)-&gt;\n\nkamu harus menjaga mood [lodgersLabelSingOrPluralDef] di atas [lodgersMoodThreshold_percent].</li>
+    <li>minMoodInfo(lodgersCountWithMoodThreshold&gt;0,priority=1)-&gt;\n\nkamu harus menjaga suasana hati [lodgersLabelSingOrPluralDef] di atas [lodgersMoodThreshold_percent].</li>
     <li>workInfo-&gt;</li>
     <li>workInfo(lodgersWillNotWork==true,priority=1)-&gt;\n\n[lodgersLabelSingOrPluralDef] tidak akan melakukan pekerjaan apa pun.</li>
     <li>commonDescEnding-&gt;[helpersParagraph]</li>
@@ -76,10 +76,10 @@
     <li>threatDescriptionParagraph(threatType==Raids,threatCount==1,threatSize&gt;1)-&gt;akan ada (*Ancaman)serangan(/Ancaman) kekuatan [threatSize]x dan kira-kira sebesar ini:\n\n[threatExample]</li>
     <li>threatDescriptionParagraph(threatType==Raids,threatCount&gt;1,threatSize==1)-&gt;akan ada (* Ancaman) penggerebekan [threatCount] (/ Ancaman) kira-kira sebesar ini: \n\n[threatExample]</li>
     <li>threatDescriptionParagraph(threatType==Raids,threatCount&gt;1,threatSize&gt;1)-&gt;akan ada (*Ancaman)serangan [threatCount](/Ancaman) kekuatan [threatSize]x dan kira-kira sebesar ini:\n\n[threatExample]</li>
-    <li>threatDescriptionParagraph(threatType==MechClusters,threatCount==1,threatSize==1)-&gt;(*Ancaman)kluster mekanisme(/Ancaman) akan diterapkan di sekitar.</li>
-    <li>threatDescriptionParagraph(threatType==MechClusters,threatCount==2,threatSize==1)-&gt;(*Ancaman)dua cluster mekanisme(/Ancaman) akan diterapkan di dekatnya.</li>
-    <li>threatDescriptionParagraph(threatType==MechClusters,threatCount==1,threatSize&gt;1)-&gt;(*Ancaman)kluster mekanisme(/Ancaman) berukuran [threatSize]x akan diterapkan di dekatnya.</li>
-    <li>threatDescriptionParagraph(threatType==MechClusters,threatCount==2,threatSize&gt;1)-&gt;(*Ancaman)dua cluster mekanisme(/Ancaman) berukuran [threatSize]x akan diterapkan di dekatnya.</li>
+    <li>threatDescriptionParagraph(threatType==MechClusters,threatCount==1,threatSize==1)-&gt;(*Ancaman)klaster mekanoid(/Ancaman) akan diterapkan di sekitar.</li>
+    <li>threatDescriptionParagraph(threatType==MechClusters,threatCount==2,threatSize==1)-&gt;(*Ancaman)dua klaster mekanoid(/Ancaman) akan diterapkan di dekatnya.</li>
+    <li>threatDescriptionParagraph(threatType==MechClusters,threatCount==1,threatSize&gt;1)-&gt;(*Ancaman)klaster mekanoid(/Ancaman) berukuran [threatSize]x akan diterapkan di dekatnya.</li>
+    <li>threatDescriptionParagraph(threatType==MechClusters,threatCount==2,threatSize&gt;1)-&gt;(*Ancaman)dua klaster mekanoid(/Ancaman) berukuran [threatSize]x akan diterapkan di dekatnya.</li>
     <li>threatsInfoMechClustersSingleHuman-&gt;[lodgers0_nameDef] baru-baru ini [mechViolation], dan telah ditargetkan oleh kawanan mekanoid yang mengorbit.</li>
     <li>threatsInfoMechClustersMultiPrisoners-&gt;Para tahanan baru-baru ini [mechViolation], dan telah menjadi sasaran gerombolan mekanoid yang mengorbit.</li>
     <li>threatsInfoMechRaidsSingleHuman-&gt;[lodgers0_nameDef] baru-baru ini [mechViolation], dan telah menjadi sasaran sarang mekanoid.</li>

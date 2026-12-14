@@ -1,27 +1,27 @@
 <?xml version='1.0' encoding='utf-8'?>
 <LanguageData>
-  <!-- EN: instal asisten pilot -->
+  <!-- EN: install pilot assistant -->
   <InstallPilotAssistant.label>instal asisten pilot</InstallPilotAssistant.label>
-  <!-- EN: Instal asisten pilot. -->
+  <!-- EN: Install a pilot assistant. -->
   <InstallPilotAssistant.description>Instal asisten pilot.</InstallPilotAssistant.description>
-  <!-- EN: memasang asisten pilot -->
+  <!-- EN: Installing pilot assistant. -->
   <InstallPilotAssistant.jobString>memasang asisten pilot</InstallPilotAssistant.jobString>
-  <!-- EN: pasang kelenjar vakum -->
+  <!-- EN: install vacskin gland -->
   <InstallVacskinGland.label>pasang kelenjar vakum</InstallVacskinGland.label>
-  <!-- EN: Pasang kelenjar vakum. -->
+  <!-- EN: Install a vacskin gland. -->
   <InstallVacskinGland.description>Pasang kelenjar vakum.</InstallVacskinGland.description>
-  <!-- EN: memasang kelenjar vakum -->
+  <!-- EN: Installing vacskin gland. -->
   <InstallVacskinGland.jobString>memasang kelenjar vakum</InstallVacskinGland.jobString>
-  <!-- EN: hapus asisten pilot -->
+  <!-- EN: remove pilot assistant -->
   <RemovePilotAssistant.label>hapus asisten pilot</RemovePilotAssistant.label>
-  <!-- EN: Hapus asisten pilot. -->
+  <!-- EN: Remove pilot assistant. -->
   <RemovePilotAssistant.description>Hapus asisten pilot.</RemovePilotAssistant.description>
-  <!-- EN: menghapus asisten pilot -->
+  <!-- EN: Removing pilot assistant. -->
   <RemovePilotAssistant.jobString>menghapus asisten pilot</RemovePilotAssistant.jobString>
-  <!-- EN: menghilangkan kelenjar vakum -->
+  <!-- EN: remove vacskin gland -->
   <RemoveVacskinGland.label>menghilangkan kelenjar vakum</RemoveVacskinGland.label>
-  <!-- EN: Hapus kelenjar vakum. -->
+  <!-- EN: Remove vacskin gland. -->
   <RemoveVacskinGland.description>Hapus kelenjar vakum.</RemoveVacskinGland.description>
-  <!-- EN: mengeluarkan kelenjar kulit vakum -->
+  <!-- EN: Removing vacskin gland. -->
   <RemoveVacskinGland.jobString>mengeluarkan kelenjar kulit vakum</RemoveVacskinGland.jobString>
 </LanguageData>

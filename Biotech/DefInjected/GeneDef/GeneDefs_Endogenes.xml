@@ -1,96 +1,96 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <!-- EN: tubuh gemuk -->
+  <!-- EN: fat body -->
   <Body_Fat.label>tubuh gemuk</Body_Fat.label>
-  <!-- EN: Pembawa gen ini dapat memiliki tubuh gemuk. Seseorang bisa memiliki lebih dari satu gen tipe tubuh; satu tipe tubuh akan dipilih dari yang tersedia. -->
+  <!-- EN: Carriers can have fat bodies. A person can have more than one body type gene; one body type will be chosen among those that are allowed. -->
   <Body_Fat.description>Pembawa gen ini dapat memiliki tubuh gemuk. Seseorang bisa memiliki lebih dari satu gen tipe tubuh; satu tipe tubuh akan dipilih dari yang tersedia.</Body_Fat.description>
-  <!-- EN: tubuh besar -->
+  <!-- EN: hulk body -->
   <Body_Hulk.label>tubuh besar</Body_Hulk.label>
-  <!-- EN: Pembawa gen ini dapat memiliki tubuh besar. Seseorang bisa memiliki lebih dari satu gen tipe tubuh; satu tipe tubuh akan dipilih dari yang tersedia. -->
+  <!-- EN: Carriers can have large bodies. A person can have more than one body type gene; one body type will be chosen among those that are allowed. -->
   <Body_Hulk.description>Pembawa gen ini dapat memiliki tubuh besar. Seseorang bisa memiliki lebih dari satu gen tipe tubuh; satu tipe tubuh akan dipilih dari yang tersedia.</Body_Hulk.description>
-  <!-- EN: tubuh standar -->
+  <!-- EN: standard body -->
   <Body_Standard.label>tubuh standar</Body_Standard.label>
-  <!-- EN: Pembawa gen ini dapat memiliki bentuk tubuh rata-rata. Seseorang bisa memiliki lebih dari satu gen tipe tubuh; satu tipe tubuh akan dipilih dari yang tersedia. -->
+  <!-- EN: Carriers can have average-shaped bodies. A person can have more than one body type gene; one body type will be chosen among those that are allowed. -->
   <Body_Standard.description>Pembawa gen ini dapat memiliki bentuk tubuh rata-rata. Seseorang bisa memiliki lebih dari satu gen tipe tubuh; satu tipe tubuh akan dipilih dari yang tersedia.</Body_Standard.description>
-  <!-- EN: tubuh kurus -->
+  <!-- EN: thin body -->
   <Body_Thin.label>tubuh kurus</Body_Thin.label>
-  <!-- EN: Pembawa gen ini dapat memiliki tubuh kurus. Seseorang bisa memiliki lebih dari satu gen tipe tubuh; satu tipe tubuh akan dipilih dari yang tersedia. -->
+  <!-- EN: Carriers can have thin bodies. A person can have more than one body type gene; one body type will be chosen among those that are allowed. -->
   <Body_Thin.description>Pembawa gen ini dapat memiliki tubuh kurus. Seseorang bisa memiliki lebih dari satu gen tipe tubuh; satu tipe tubuh akan dipilih dari yang tersedia.</Body_Thin.description>
-  <!-- EN: telinga kucing -->
+  <!-- EN: cat ears -->
   <Ears_Cat.label>telinga kucing</Ears_Cat.label>
-  <!-- EN: Pembawa gen ini memiliki telinga menyerupai kucing. -->
+  <!-- EN: Carriers of this gene have cat-like ears. -->
   <Ears_Cat.description>Pembawa gen ini memiliki telinga menyerupai kucing.</Ears_Cat.description>
-  <!-- EN: telinga terkulai -->
+  <!-- EN: floppy ears -->
   <Ears_Floppy.label>telinga terkulai</Ears_Floppy.label>
-  <!-- EN: Pembawa gen ini menumbuhkan telinga panjang dan terkulai seperti anjing pemburu. -->
+  <!-- EN: Carriers of this gene grow long, floppy hound-like ears. -->
   <Ears_Floppy.description>Pembawa gen ini menumbuhkan telinga panjang dan terkulai seperti anjing pemburu.</Ears_Floppy.description>
-  <!-- EN: telinga manusia -->
+  <!-- EN: human ears -->
   <Ears_Human.label>telinga manusia</Ears_Human.label>
-  <!-- EN: Pembawa gen ini memiliki telinga manusia biasa. -->
+  <!-- EN: Carriers of this gene have regular human ears. -->
   <Ears_Human.description>Pembawa gen ini memiliki telinga manusia biasa.</Ears_Human.description>
-  <!-- EN: telinga babi -->
+  <!-- EN: pig ears -->
   <Ears_Pig.label>telinga babi</Ears_Pig.label>
-  <!-- EN: Pembawa gen ini menumbuhkan telinga runcing seperti babi. -->
+  <!-- EN: Carriers of this gene will grow pointed pig-like ears. -->
   <Ears_Pig.description>Pembawa gen ini menumbuhkan telinga runcing seperti babi.</Ears_Pig.description>
-  <!-- EN: telinga runcing -->
+  <!-- EN: pointed ears -->
   <Ears_Pointed.label>telinga runcing</Ears_Pointed.label>
-  <!-- EN: Pembawa gen ini memiliki telinga yang runcing. -->
+  <!-- EN: Carriers of this gene have pointed ears. -->
   <Ears_Pointed.description>Pembawa gen ini memiliki telinga yang runcing.</Ears_Pointed.description>
-  <!-- EN: jari panjang -->
+  <!-- EN: elongated fingers -->
   <ElongatedFingers.label>jari panjang</ElongatedFingers.label>
-  <!-- EN: Jari panjang dan ramping meningkatkan kemampuan manipulasi pembawa gen ini. Hal ini membantu banyak tugas, terutama kerajinan dan konstruksi. -->
+  <!-- EN: Long, delicate fingers improve the carrier's manipulation capacity. This aids with many tasks, especially crafting and construction. -->
   <ElongatedFingers.description>Jari panjang dan ramping meningkatkan kemampuan manipulasi pembawa gen ini. Hal ini membantu banyak tugas, terutama kerajinan dan konstruksi.</ElongatedFingers.description>
-  <!-- EN: tangan manusia -->
+  <!-- EN: human hands -->
   <Hands_Human.label>tangan manusia</Hands_Human.label>
-  <!-- EN: Pembawa gen ini memiliki tangan manusia biasa. -->
+  <!-- EN: Carriers of this gene have regular human hands. -->
   <Hands_Human.description>Pembawa gen ini memiliki tangan manusia biasa.</Hands_Human.description>
-  <!-- EN: tangan berkuku belah -->
+  <!-- EN: trotter hands -->
   <Hands_Pig.label>tangan berkuku belah</Hands_Pig.label>
-  <!-- EN: Tangan pembawa gen ini sebagian menyerupai kaki babi. Hal ini mengurangi kemampuannya memanipulasi benda. -->
+  <!-- EN: Carriers of this gene have hands that partially resemble pig trotters. This reduces their ability to manipulate objects. -->
   <Hands_Pig.description>Tangan pembawa gen ini sebagian menyerupai kaki babi. Hal ini mengurangi kemampuannya memanipulasi benda.</Hands_Pig.description>
-  <!-- EN: wajah cekung -->
+  <!-- EN: gaunt head -->
   <Head_Gaunt.label>wajah cekung</Head_Gaunt.label>
-  <!-- EN: Wajah dan kepala pembawa gen ini tampak tirus dan cekung. -->
+  <!-- EN: Carriers of this gene have a pinched, gaunt appearance in their face and head. -->
   <Head_Gaunt.description>Wajah dan kepala pembawa gen ini tampak tirus dan cekung.</Head_Gaunt.description>
-  <!-- EN: tanduk tengah -->
+  <!-- EN: center-horn -->
   <Headbone_CenterHorn.label>tanduk tengah</Headbone_CenterHorn.label>
-  <!-- EN: Pembawa gen ini menumbuhkan satu tanduk yang mencuat dari tengah dahi. -->
+  <!-- EN: Carriers of this gene grow a single horn protruding from the center of the forehead. -->
   <Headbone_CenterHorn.description>Pembawa gen ini menumbuhkan satu tanduk yang mencuat dari tengah dahi.</Headbone_CenterHorn.description>
-  <!-- EN: tulang kepala manusia -->
+  <!-- EN: human headbone -->
   <Headbone_Human.label>tulang kepala manusia</Headbone_Human.label>
-  <!-- EN: Pembawa gen ini memiliki tengkorak manusia biasa. -->
+  <!-- EN: Carriers of this gene have regular human skulls. -->
   <Headbone_Human.description>Pembawa gen ini memiliki tengkorak manusia biasa.</Headbone_Human.description>
-  <!-- EN: tanduk mini -->
+  <!-- EN: mini-horns -->
   <Headbone_MiniHorns.label>tanduk mini</Headbone_MiniHorns.label>
-  <!-- EN: Pembawa gen ini menumbuhkan dua tanduk kecil yang mencuat dari dahi. -->
+  <!-- EN: Carriers of this gene grow two small horns protruding from the forehead. -->
   <Headbone_MiniHorns.description>Pembawa gen ini menumbuhkan dua tanduk kecil yang mencuat dari dahi.</Headbone_MiniHorns.description>
-  <!-- EN: rahang manusia -->
+  <!-- EN: human jaw -->
   <Jaw_Baseline.label>rahang manusia</Jaw_Baseline.label>
-  <!-- EN: Pembawa gen ini memiliki bentuk rahang yang biasa. -->
+  <!-- EN: Carriers of this gene have regularly-shaped jaws. -->
   <Jaw_Baseline.description>Pembawa gen ini memiliki bentuk rahang yang biasa.</Jaw_Baseline.description>
-  <!-- EN: rahang besar -->
+  <!-- EN: heavy jaw -->
   <Jaw_Heavy.label>rahang besar</Jaw_Heavy.label>
-  <!-- EN: Pembawa gen ini memiliki rahang yang besar. -->
+  <!-- EN: Carriers of this gene have large jaws. -->
   <Jaw_Heavy.description>Pembawa gen ini memiliki rahang yang besar.</Jaw_Heavy.description>
-  <!-- EN: hidung manusia -->
+  <!-- EN: human nose -->
   <Nose_Human.label>hidung manusia</Nose_Human.label>
-  <!-- EN: Pembawa gen ini memiliki hidung manusia biasa. -->
+  <!-- EN: Carriers of this gene have regular human noses. -->
   <Nose_Human.description>Pembawa gen ini memiliki hidung manusia biasa.</Nose_Human.description>
-  <!-- EN: moncong babi -->
+  <!-- EN: pig nose -->
   <Nose_Pig.label>moncong babi</Nose_Pig.label>
-  <!-- EN: Pembawa gen ini memiliki moncong menyerupai babi. -->
+  <!-- EN: Carriers of this gene have pig-like snouts. -->
   <Nose_Pig.description>Pembawa gen ini memiliki moncong menyerupai babi.</Nose_Pig.description>
-  <!-- EN: suara manusia -->
+  <!-- EN: human voice -->
   <Voice_Human.label>suara manusia</Voice_Human.label>
-  <!-- EN: Pembawa gen ini memiliki pita suara manusia biasa. -->
+  <!-- EN: Carriers of this gene have regular human vocal cords. -->
   <Voice_Human.description>Pembawa gen ini memiliki pita suara manusia biasa.</Voice_Human.description>
-  <!-- EN: suara babi -->
+  <!-- EN: pig voice -->
   <VoicePig.label>suara babi</VoicePig.label>
-  <!-- EN: Pembawa gen ini memiliki suara melengking seperti babi. -->
+  <!-- EN: Carriers have a squealing voice like that of a pig. -->
   <VoicePig.description>Pembawa gen ini memiliki suara melengking seperti babi.</VoicePig.description>
-  <!-- EN: suara auman -->
+  <!-- EN: roar voice -->
   <VoiceRoar.label>suara auman</VoiceRoar.label>
-  <!-- EN: Pembawa gen ini memiliki suara mengaum seperti hewan. -->
+  <!-- EN: Carriers have an animal-like roaring voice. -->
   <VoiceRoar.description>Pembawa gen ini memiliki suara mengaum seperti hewan.</VoiceRoar.description>
   <Body_Fat.symbolPack.prefixSymbols.0.symbol>fat</Body_Fat.symbolPack.prefixSymbols.0.symbol>
   <Body_Fat.symbolPack.prefixSymbols.1.symbol>blub</Body_Fat.symbolPack.prefixSymbols.1.symbol>

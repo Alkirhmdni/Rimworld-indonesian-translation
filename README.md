@@ -2,10 +2,10 @@
 
 ![RimWorld](https://img.shields.io/badge/RimWorld-1.6_%2F_1.7-blue)
 ![Status terjemahan](https://img.shields.io/badge/Terjemahan-Core%20%C2%B7%20Royalty%20%C2%B7%20Biotech%20%C2%B7%20Odyssey-brightgreen)
-![Translation report](https://img.shields.io/badge/Translation%20Report-0%20error-brightgreen)
+![Validasi statis](https://img.shields.io/badge/Validasi%20statis-XML%20valid-brightgreen)
 ![Bahasa Indonesia](https://img.shields.io/badge/Bahasa-Indonesia-redwhite)
 
-Terjemahan Bahasa Indonesia lengkap untuk game inti **RimWorld (Core)** dan DLC
+Terjemahan Bahasa Indonesia untuk game inti **RimWorld (Core)** dan DLC
 **Royalty**, **Biotech**, serta **Odyssey**, disusun dalam struktur folder per-DLC
 mengikuti format repo lokalisasi resmi Ludeon.
 
@@ -34,39 +34,49 @@ Halaman resmi permainan: <https://rimworldgame.com>
 
 ## Status dan verifikasi
 
-Terverifikasi pada **14 Desember 2026** di RimWorld 1.6/1.7 dengan DLC
-Royalty, Biotech, dan Odyssey aktif, menggunakan **Generate translation report**
-bawaan game:
+Repo ini diverifikasi secara **statis** pada **14 Desember 2026**:
 
-| Pemeriksaan | Hasil |
+| Pemeriksaan statis | Hasil |
 |---|---|
-| General load errors | 0 |
-| Def-injected load errors | 0 |
-| Missing keyed translations | 0 |
-| Def-injected translations missing | 0 |
-| Argument count mismatches | 0 |
-| Unnecessary translations | 0 |
+| File XML dapat di-parse | 727 / 727 |
+| Key duplikat dalam satu file | 0 |
+| Newline/tab literal di nilai | 0 |
+| Kurung kurawal `{ }` dan token `[ ]` tidak valid | 0 |
+| Komentar `<!-- EN: ... -->` bermasalah | 0 |
 
-104 entri *“Keyed translations matching English”* adalah string yang memang identik
-dalam Bahasa Indonesia (format seperti `{0} {1}`, singkatan, nama diri, dan kata serapan
-seperti *normal*, *total*, *ultra*) — bukan kekurangan terjemahan.
+Jalankan sendiri dengan:
+
+```bash
+python3 tools/validate.py
+```
+
+Laporan **Generate translation report** bawaan game tidak diklaim di sini karena
+hasilnya bergantung pada versi game, DLC yang aktif, dan mod lain. Jalankan di
+dalam game untuk memeriksa hasil akhir.
+
+### String yang identik dengan bahasa Inggris
+
+Sebagian entri memang sama dengan bahasa Inggris dan bukan kekurangan terjemahan:
+format seperti `{0} {1}`, singkatan, nama diri, nama model mekanoid, dan kata serapan
+seperti *normal*, *total*, *ultra*. Jumlahnya dapat dihitung ulang dari repo:
+**104 entri Keyed** dan **291 entri DefInjected**.
 
 ### Progres per DLC dan Core
 
-Angka entri adalah jumlah entri terjemahan yang ada di repo ini. Persentase dihitung
-dari string teks yang benar-benar tampil di game (aturan token, fragmen nama, nama diri,
-dan kata serapan yang sama ejaannya tidak dihitung sebagai kekurangan).
+Angka di bawah adalah jumlah entri terjemahan yang ada di repo ini, bukan klaim
+bahwa semua varian opsional sudah diterjemahkan.
 
-| Bagian | DefInjected | Keyed | Strings | Progres teks |
-|---|---:|---:|---:|---|
-| **Core** | 10.889 | 4.895 | 70 file | ✅ 100% |
-| **Royalty** | 1.571 | 307 | — | ✅ 100% (2.606/2.606 string) |
-| **Biotech** | 2.812 | 974 | 1 file | ✅ 100% (3.863/3.863 string) |
-| **Odyssey** | 2.488 | 359 | — | ✅ 100% (4.217/4.217 string) |
+| Bagian | File XML | DefInjected | Keyed | Strings |
+|---|---:|---:|---:|---:|
+| **Core** | 181 | 10.889 | 4.897 | 70 file |
+| **Royalty** | 146 | 1.571 | 307 | — |
+| **Biotech** | 206 | 2.806 | 975 | 1 file |
+| **Odyssey** | 193 | 2.488 | 360 | — |
 
-String yang sengaja dipertahankan apa adanya (bukan kekurangan): Royalty 227 string,
-Biotech 1.086 string, Odyssey 312 string — isinya aturan token, fragmen suku kata nama,
-nama diri, istilah teknis/rekaan, dan kata serapan yang sama ejaannya.
+Varian opsional yang belum semuanya diterjemahkan antara lain `titleFemale` /
+`titleShortFemale` pada backstory, label `Blueprint_` / `Frame_` / `Corpse_` implisit,
+resep `Administer_*` / `Make_Apparel_*` implisit, serta `labelPlural` dan life stage
+hewan. Game akan memakai fallback untuk entri yang tidak ada.
 
 ### DLC yang belum dikerjakan
 
@@ -91,8 +101,12 @@ nama diri, istilah teknis/rekaan, dan kata serapan yang sama ejaannya.
 ├── Royalty/         # DefInjected/  Keyed/
 ├── Biotech/         # DefInjected/  Keyed/  Strings/
 ├── Odyssey/         # DefInjected/  Keyed/
+├── About/           # About.xml  Preview.png (metadata mod)
+├── tools/           # validate.py  build_pack.py
+├── .github/         # workflow validasi
 ├── LanguageInfo.xml
 ├── LangIcon.png
+├── README-ID.txt
 └── README.md
 ```
 
@@ -107,10 +121,14 @@ atau **manual** per folder DLC. Keduanya menghasilkan terjemahan yang sama persi
 > memasang terjemahan secara manual. Hasil terjemahannya sama persis dengan cara
 > manual — pasang **salah satu saja**, jangan keduanya sekaligus.
 
-1. Unduh `RimWorld-Indonesian-Language-Pack-v1.7.1.zip` dari halaman
-   [**Releases**](../../releases) repo ini.
+1. Unduh `RimWorld-Indonesian-Language-Pack.zip` dari halaman
+   [**Releases**](../../releases) repo ini, atau bangun sendiri dari repo:
+   ```bash
+   python3 tools/build_pack.py --zip
+   ```
+   Hasilnya ada di `build/RimWorld-Indonesian-Language-Pack.zip`.
 2. Ekstrak zip tersebut supaya kamu mendapatkan folder `RimWorld-Indonesian-Language-Pack/`.
-3. Salin folder itu ke folder **Mods** RimWorld kamu
+3. Salin folder itu ke folder **Mods** RimWorld kamu.
 4. Buka game → **Mods** → aktifkan **RimWorld Indonesian Language Pack**, lalu tutup dan restart game.
 5. Pilih **Bahasa Indonesia** di *Options > Language*.
 
@@ -147,8 +165,9 @@ placeholder ada di [**GLOSSARY.md**](GLOSSARY.md).
 - Istilah teknis, nama diri, fragmen suku kata nama, dan aturan yang hanya berisi token
   dipertahankan apa adanya (misalnya *bandwidth*, *hemogen*, *deathrest*, *xenogerm*),
   karena padanannya memang sama dalam Bahasa Indonesia atau berfungsi sebagai nama.
-- Terjemahan awal dibantu machine translation, kemudian dipoles manual dan divalidasi
-  dengan laporan terjemahan bawaan game hingga bersih total.
+- Terjemahan awal dibantu machine translation, kemudian dipoles manual. Validasi
+  statis dijalankan dengan `tools/validate.py`; laporan terjemahan bawaan game
+  dapat dijalankan sendiri di dalam game sesuai versi dan DLC yang aktif.
 
 ## Kontribusi
 
@@ -188,6 +207,7 @@ cipta Ludeon Studios.
 | Tanggal | Perubahan |
 |---|---|
 | 14 Desember 2026 | Rilis awal terjemahan Bahasa Indonesia untuk Core, Royalty, Biotech, dan Odyssey |
-| 14 Desember 2026 | Verifikasi TranslationReport bersih total (0 error, 0 missing) dan poles kualitas menyeluruh, termasuk dukungan RimWorld 1.6/1.7 |
+| 14 Desember 2026 | Poles kualitas menyeluruh dan dukungan RimWorld 1.6/1.7 |
 | 14 Desember 2026 | Konversi ke struktur folder per-DLC dan publikasi di GitHub |
 | 14 Desember 2026 | Rilis v1.7.1: perbaikan istilah Odyssey dan dokumentasi cakupan |
+| 14 Desember 2026 | Perbaikan hasil audit: 11 backstory dan 10 deskripsi Core terpotong, 70 label BodyDef, istilah mekanoid/klaster/deathrest, 4 key hilang, token placeholder, newline literal, komentar sumber Inggris, serta validasi statis dan build script |

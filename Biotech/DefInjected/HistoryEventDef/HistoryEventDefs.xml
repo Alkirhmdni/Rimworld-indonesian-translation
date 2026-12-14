@@ -1,13 +1,13 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <!-- EN: menyerap xenogerm -->
+  <!-- EN: absorbed xenogerm -->
   <AbsorbedXenogerm.label>menyerap xenogerm</AbsorbedXenogerm.label>
-  <!-- EN: mengekstrak hemogen dari anggota -->
+  <!-- EN: extracted hemogen from member -->
   <ExtractedHemogenPack.label>mengekstrak hemogen dari anggota</ExtractedHemogenPack.label>
-  <!-- EN: pangkalan terpolusi -->
+  <!-- EN: polluted base -->
   <PollutedBase.label>pangkalan terpolusi</PollutedBase.label>
-  <!-- EN: situs terdekat terpolusi -->
+  <!-- EN: polluted nearby site -->
   <PollutedNearbySite.label>situs terdekat terpolusi</PollutedNearbySite.label>
-  <!-- EN: pembuangan limbah beracun -->
+  <!-- EN: toxic waste dumping -->
   <ToxicWasteDumping.label>pembuangan limbah beracun</ToxicWasteDumping.label>
 </LanguageData>

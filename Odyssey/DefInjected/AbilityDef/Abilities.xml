@@ -1,35 +1,35 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <!-- EN: panggilan drop pod -->
+  <!-- EN: call drop pods -->
   <CallDropPods.label>panggilan drop pod</CallDropPods.label>
-  <!-- EN: Panggil drop pod yang dapat kamu gunakan untuk bepergian ke lokasi lain. -->
+  <!-- EN: Summon drop pods that you can use to travel to another location. -->
   <CallDropPods.description>Panggil drop pod yang dapat kamu gunakan untuk bepergian ke lokasi lain.</CallDropPods.description>
-  <!-- EN: sebut mekanoid -->
+  <!-- EN: call mechanoids -->
   <CallMechanoids.label>sebut mekanoid</CallMechanoids.label>
-  <!-- EN: Panggil mekanoid musuh ke suatu lokasi menggunakan drop pod. Mereka akan menyerang semua manusia di dekatnya - teman atau musuh. -->
+  <!-- EN: Summon hostile mechanoids to a location using drop pods. They will attack all nearby humans - friend or foe. -->
   <CallMechanoids.description>Panggil mekanoid musuh ke suatu lokasi menggunakan drop pod. Mereka akan menyerang semua manusia di dekatnya - teman atau musuh.</CallMechanoids.description>
-  <!-- EN: menonaktifkan mekanoid -->
+  <!-- EN: deactivate mechanoid -->
   <DeactivateMechanoid.label>menonaktifkan mekanoid</DeactivateMechanoid.label>
-  <!-- EN: Nonaktifkan mekanoid musuh secara permanen. -->
+  <!-- EN: Permanently disable a hostile mechanoid. -->
   <DeactivateMechanoid.description>Nonaktifkan mekanoid musuh secara permanen.</DeactivateMechanoid.description>
-  <!-- EN: muntahan telur -->
+  <!-- EN: egg spew -->
   <EggSpew.label>muntahan telur</EggSpew.label>
-  <!-- EN: Luncurkan kantung telur dan semprotkan lumpur asam ke area target. Lumpur tersebut akan menempel pada sasaran dan membakarnya. -->
+  <!-- EN: Launch an egg sac and a spray of acidic sludge at the target area. The sludge will stick to targets and burn them. -->
   <EggSpew.description>Luncurkan kantung telur dan semprotkan lumpur asam ke area target. Lumpur tersebut akan menempel pada sasaran dan membakarnya.</EggSpew.description>
-  <!-- EN: semburan lumpur -->
+  <!-- EN: sludge spew -->
   <SludgeSpew.label>semburan lumpur</SludgeSpew.label>
-  <!-- EN: Semprotkan lumpur asam ke seluruh area target. Lumpur tersebut akan menempel pada sasaran dan membakarnya. -->
+  <!-- EN: Spray an acidic sludge all over the target area. The sludge will stick to targets and burn them. -->
   <SludgeSpew.description>Semprotkan lumpur asam ke seluruh area target. Lumpur tersebut akan menempel pada sasaran dan membakarnya.</SludgeSpew.description>
-  <!-- EN: raungan teror -->
+  <!-- EN: terror roar -->
   <TerrorRoar.label>raungan teror</TerrorRoar.label>
-  <!-- EN: Melepaskan raungan mengerikan yang berpeluang membuat manusia dan hewan di dekatnya lari ketakutan. -->
+  <!-- EN: Release a terrifying roar which has a chance to send nearby hostile humans and animals fleeing in terror. -->
   <TerrorRoar.description>Melepaskan raungan mengerikan yang berpeluang membuat manusia dan hewan di dekatnya lari ketakutan.</TerrorRoar.description>
-  <!-- EN: suara gemuruh -->
+  <!-- EN: thrumbo roar -->
   <ThrumboRoar.label>suara gemuruh</ThrumboRoar.label>
-  <!-- EN: Melepaskan raungan kuat yang berpeluang menyebabkan manusia dan hewan musuh gemetar ketakutan, mengurangi kecepatan gerakan dan manipulasi mereka. -->
+  <!-- EN: Command the thrumbo to release a deafening roar. This has a chance to cause hostile humans and animals to tremble in fear, reducing their movement speed and manipulation. -->
   <ThrumboRoar.description>Melepaskan raungan kuat yang berpeluang menyebabkan manusia dan hewan musuh gemetar ketakutan, mengurangi kecepatan gerakan dan manipulasi mereka.</ThrumboRoar.description>
-  <!-- EN: terompet perang -->
+  <!-- EN: war trumpet -->
   <WarTrumpet.label>terompet perang</WarTrumpet.label>
-  <!-- EN: Melepaskan raungan kuat yang berpeluang menyebabkan manusia dan hewan musuh gemetar ketakutan, mengurangi kecepatan gerakan dan manipulasi mereka. -->
+  <!-- EN: Command the animal to release a powerful roar. This has a chance to cause hostile humans and animals to tremble in fear, reducing their movement speed and manipulation. -->
   <WarTrumpet.description>Melepaskan raungan kuat yang berpeluang menyebabkan manusia dan hewan musuh gemetar ketakutan, mengurangi kecepatan gerakan dan manipulasi mereka.</WarTrumpet.description>
 </LanguageData>

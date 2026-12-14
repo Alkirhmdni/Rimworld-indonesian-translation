@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <!-- EN: kepompong serangga -->
+  <!-- EN: insect cocoon -->
   <CocoonSpawner.label>kepompong serangga</CocoonSpawner.label>
-  <!-- EN: perisai mek -->
+  <!-- EN: mech shield -->
   <MechShield.label>perisai mek</MechShield.label>
 </LanguageData>

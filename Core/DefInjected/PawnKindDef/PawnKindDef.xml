@@ -26,7 +26,7 @@
   <Chicken.lifeStages.1.labelMale>cockerel</Chicken.lifeStages.1.labelMale>
   <Cobra.label>kobra</Cobra.label>
   <Colonist.label>kolonis</Colonist.label>
-  <Cougar.label>cougar</Cougar.label>
+  <Cougar.label>puma</Cougar.label>
   <Cow.label>sapi</Cow.label>
   <Cow.labelMale>sapi jantan</Cow.labelMale>
   <Cow.lifeStages.0.label>anak sapi</Cow.lifeStages.0.label>
@@ -48,8 +48,8 @@
   <Goat.label>kambing</Goat.label>
   <Goat.labelFemale>kambing betina</Goat.labelFemale>
   <Goat.lifeStages.0.label>anak kambing</Goat.lifeStages.0.label>
-  <Goose.labelPlural>geese</Goose.labelPlural>
-  <Grenadier_Destructive.label>grenadier</Grenadier_Destructive.label>
+  <Goose.labelPlural>angsa</Goose.labelPlural>
+  <Grenadier_Destructive.label>grenadir</Grenadier_Destructive.label>
   <Grenadier_EMP.label>pelempar granat EMP</Grenadier_EMP.label>
   <Grenadier_Smoke.label>pelempar granat asap</Grenadier_Smoke.label>
   <GuineaPig.label>marmot guinea</GuineaPig.label>
@@ -62,7 +62,7 @@
   <Husky.labelPlural>husky</Husky.labelPlural>
   <Husky.lifeStages.0.label>anak anjing husky</Husky.lifeStages.0.label>
   <Husky.lifeStages.0.labelPlural>anak-anak anjing husky</Husky.lifeStages.0.labelPlural>
-  <Ibex.labelMale>ibex ram</Ibex.labelMale>
+  <Ibex.labelMale>ibex jantan</Ibex.labelMale>
   <Ibex.labelPlural>ibexes</Ibex.labelPlural>
   <LabradorRetriever.label>labrador retriever</LabradorRetriever.label>
   <LabradorRetriever.lifeStages.0.label>anak anjing labrador</LabradorRetriever.lifeStages.0.label>
@@ -70,8 +70,8 @@
   <Lynx.label>lynx</Lynx.label>
   <Lynx.labelPlural>lynx</Lynx.labelPlural>
   <Lynx.lifeStages.0.label>lynx kitten</Lynx.lifeStages.0.label>
-  <Mech_CentipedeBlaster.label>centipede blaster</Mech_CentipedeBlaster.label>
-  <Mech_Pikeman.labelPlural>pikemen</Mech_Pikeman.labelPlural>
+  <Mech_CentipedeBlaster.label>kelabang blaster</Mech_CentipedeBlaster.label>
+  <Mech_Pikeman.labelPlural>pikeman</Mech_Pikeman.labelPlural>
   <Mech_Termite_Breach.label>rayap</Mech_Termite_Breach.label>
   <Megascarab.label>megascarab</Megascarab.label>
   <Megaspider.label>megaspider</Megaspider.label>
@@ -82,7 +82,7 @@
   <Mercenary_Gunner.label>penembak tentara bayaran</Mercenary_Gunner.label>
   <Mercenary_Gunner_Acidifier.label>penembak tentara bayaran</Mercenary_Gunner_Acidifier.label>
   <Mercenary_Heavy.label>tentara bayaran berat</Mercenary_Heavy.label>
-  <Mercenary_Heavy.labelPlural>heavy mercenaries</Mercenary_Heavy.labelPlural>
+  <Mercenary_Heavy.labelPlural>tentara bayaran berat</Mercenary_Heavy.labelPlural>
   <Mercenary_Slasher.label>petarung jarak dekat tentara bayaran</Mercenary_Slasher.label>
   <Mercenary_Slasher_Acidifier.label>petarung jarak dekat tentara bayaran</Mercenary_Slasher_Acidifier.label>
   <Mercenary_Sniper.label>penembak runduk tentara bayaran</Mercenary_Sniper.label>
@@ -92,8 +92,8 @@
   <Muffalo.labelPlural>muffalo</Muffalo.labelPlural>
   <Muffalo.lifeStages.0.label>anak muffalo</Muffalo.lifeStages.0.label>
   <Muffalo.lifeStages.0.labelPlural>anak muffalo</Muffalo.lifeStages.0.labelPlural>
-  <Ostrich.label>ostrich</Ostrich.label>
-  <Ostrich.labelPlural>ostriches</Ostrich.labelPlural>
+  <Ostrich.label>burung unta</Ostrich.label>
+  <Ostrich.labelPlural>burung unta</Ostrich.labelPlural>
   <Panther.label>macan kumbang</Panther.label>
   <Pig.label>babi</Pig.label>
   <Pig.labelFemale>sow</Pig.labelFemale>
@@ -115,7 +115,7 @@
   <SpaceRefugee.label>pengungsi antariksa</SpaceRefugee.label>
   <SpaceRefugee_Clothed.label>pengungsi antariksa</SpaceRefugee_Clothed.label>
   <Spelopede.label>spelopede</Spelopede.label>
-  <Squirrel.label>squirrel</Squirrel.label>
+  <Squirrel.label>tupai</Squirrel.label>
   <StrangerInBlack.label>orang asing berpakaian hitam</StrangerInBlack.label>
   <StrangerInBlack.labelFemale>perempuan berpakaian hitam</StrangerInBlack.labelFemale>
   <StrangerInBlack.labelMale>laki-laki berpakaian hitam</StrangerInBlack.labelMale>
@@ -149,7 +149,7 @@
   <WildMan.labelFemalePlural>para wanita liar</WildMan.labelFemalePlural>
   <WildMan.labelPlural>para pria liar</WildMan.labelPlural>
   <Wolf_Timber.label>timber serigala</Wolf_Timber.label>
-  <Wolf_Timber.labelPlural>timber wolves</Wolf_Timber.labelPlural>
+  <Wolf_Timber.labelPlural>serigala kayu</Wolf_Timber.labelPlural>
   <Wolf_Timber.lifeStages.0.label>anak serigala kayu</Wolf_Timber.lifeStages.0.label>
   <Wolf_Timber.lifeStages.0.labelPlural>anak-anak serigala kayu</Wolf_Timber.lifeStages.0.labelPlural>
   <Yak.label>yak</Yak.label>
@@ -163,9 +163,9 @@
   <Duck.lifeStages.0.label>anak bebek</Duck.lifeStages.0.label>
   <Goose.label>angsa</Goose.label>
   <Turkey.label>peru</Turkey.label>
-  <Alpaca.label>alpaca</Alpaca.label>
+  <Alpaca.label>alpaka</Alpaca.label>
   <Megasloth.label>megasloth</Megasloth.label>
-  <Capybara.label>capybara</Capybara.label>
+  <Capybara.label>kapibara</Capybara.label>
   <Fox_Arctic.label>rubah arktik</Fox_Arctic.label>
   <Fox_Arctic.labelPlural>rubah arktik</Fox_Arctic.labelPlural>
   <Fox_Arctic.lifeStages.0.label>anak rubah arktik</Fox_Arctic.lifeStages.0.label>
@@ -187,7 +187,7 @@
   <Deer.labelFemale>rusa betina</Deer.labelFemale>
   <Deer.labelMale>rusa jantan</Deer.labelMale>
   <Deer.labelPlural>rusa</Deer.labelPlural>
-  <Gazelle.label>gazelle</Gazelle.label>
+  <Gazelle.label>gazel</Gazelle.label>
   <Ibex.label>ibex</Ibex.label>
   <Ibex.labelFemale>ibex betina</Ibex.labelFemale>
   <WildBoar.label>babi hutan</WildBoar.label>

@@ -1,86 +1,83 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <!-- EN: betah di dalam ruangan -->
+  <!-- EN: indoor dweller -->
   <CaveDweller.label>betah di dalam ruangan</CaveDweller.label>
-  <!-- EN: Pembawa gen ini tidak membutuhkan alam terbuka dan tidak akan merasa sesak, selama apa pun mereka berada di dalam ruangan. -->
+  <!-- EN: Carriers of this gene have no need for the outdoors and will never feel cooped up no matter how long they stay inside. -->
   <CaveDweller.description>Pembawa gen ini tidak membutuhkan alam terbuka dan tidak akan merasa sesak, selama apa pun mereka berada di dalam ruangan.</CaveDweller.description>
-  <!-- EN: penglihatan malam -->
+  <!-- EN: dark vision -->
   <DarkVision.label>penglihatan malam</DarkVision.label>
-  <!-- EN: Pembawa gen ini dapat melihat dengan baik dalam cahaya redup dan tidak terkena penalti suasana hati akibat kegelapan. Lapisan reflektif di belakang retinanya memperkuat penglihatan dalam gelap. -->
+  <!-- EN: Carriers of this gene see well in low light and are unaffected by mood penalties related to darkness. They have a reflective layer behind the retina that amplifies their ability to see in the dark. -->
   <DarkVision.description>Pembawa gen ini dapat melihat dengan baik dalam cahaya redup dan tidak terkena penalti suasana hati akibat kegelapan. Lapisan reflektif di belakang retinanya memperkuat penglihatan dalam gelap.</DarkVision.description>
-  <!-- EN: tahan api -->
+  <!-- EN: fire resistant -->
   <FireResistant.label>tahan api</FireResistant.label>
-  <!-- EN: Pembawa gen ini memiliki kelenjar keringat yang bekerja cepat dan kulit tahan panas. Mereka hanya menerima 25% kerusakan normal dari api. Peluang mereka terbakar juga jauh lebih rendah. -->
+  <!-- EN: Carriers of this gene have special fast-acting sweat glands and heat-resistant skin. They only take 25% of the normal damage from fire. The chance of them catching on fire is also drastically reduced. -->
   <FireResistant.description>Pembawa gen ini memiliki kelenjar keringat yang bekerja cepat dan kulit tahan panas. Mereka hanya menerima 25% kerusakan normal dari api. Peluang mereka terbakar juga jauh lebih rendah.</FireResistant.description>
-  <!-- EN: tahan api -->
+  <!-- EN: fireproof -->
   <FireResistant.labelShortAdj>tahan api</FireResistant.labelShortAdj>
-  <!-- EN: hasil kawin sedarah -->
+  <!-- EN: inbred -->
   <Inbred.label>hasil kawin sedarah</Inbred.label>
-  <!-- EN: Kondisi genetik ini memengaruhi kesuburan, kekebalan, dan kemampuan mental seseorang. -->
+  <!-- EN: This genetic condition affects a person's fertility, immunity, and mental capacity. -->
   <Inbred.description>Kondisi genetik ini memengaruhi kesuburan, kekebalan, dan kemampuan mental seseorang.</Inbred.description>
-  <!-- EN: ketidakstabilan sel berat -->
+  <!-- EN: major cell instability -->
   <Instability_Major.label>ketidakstabilan sel berat</Instability_Major.label>
-  <!-- EN: Pembawa gen ini membutuhkan jauh lebih sedikit energi metabolisme untuk bertahan hidup, tetapi kestabilan mesin replikasi sel mereka sangat berkurang. -->
+  <!-- EN: Carriers of this gene need much less metabolic energy to stay alive, at the cost of greatly-reduced stability in their cell-replication machinery. -->
   <Instability_Major.description>Pembawa gen ini membutuhkan jauh lebih sedikit energi metabolisme untuk bertahan hidup, tetapi kestabilan mesin replikasi sel mereka sangat berkurang.</Instability_Major.description>
-  <!-- EN: ketidakstabilan sel ringan -->
+  <!-- EN: mild cell instability -->
   <Instability_Mild.label>ketidakstabilan sel ringan</Instability_Mild.label>
-  <!-- EN: Pembawa gen ini membutuhkan lebih sedikit energi metabolisme untuk bertahan hidup, tetapi kestabilan mesin replikasi sel mereka berkurang. -->
+  <!-- EN: Carriers of this gene need less metabolic energy to stay alive, at the cost of reduced stability in their cell-replication machinery. -->
   <Instability_Mild.description>Pembawa gen ini membutuhkan lebih sedikit energi metabolisme untuk bertahan hidup, tetapi kestabilan mesin replikasi sel mereka berkurang.</Instability_Mild.description>
-  <!-- EN: haus membunuh -->
+  <!-- EN: kill thirst -->
   <KillThirst.label>haus membunuh</KillThirst.label>
-  <!-- EN: Pembawa gen ini mendambakan sensasi mengakhiri hidup orang lain. Mereka akan gelisah jika terlalu lama tidak membunuh seseorang dalam pertarungan jarak dekat. -->
+  <!-- EN: Carriers of this gene lust for the feeling of ending another's life. They will become irritated if they go for too long without killing someone in close combat. -->
   <KillThirst.description>Pembawa gen ini mendambakan sensasi mengakhiri hidup orang lain. Mereka akan gelisah jika terlalu lama tidak membunuh seseorang dalam pertarungan jarak dekat.</KillThirst.description>
-  <!-- EN: haus membunuh -->
+  <!-- EN: kill-thirsty -->
   <KillThirst.labelShortAdj>haus membunuh</KillThirst.labelShortAdj>
-  <!-- EN: naluri baik -->
+  <!-- EN: kind instinct -->
   <KindInstinct.label>naluri baik</KindInstinct.label>
-  <!-- EN: Pembawa gen ini sangat mudah bergaul dan penuh tanggung jawab. Mereka jarang menghina orang lain dan terkadang mengucapkan kata-kata baik untuk memperbaiki suasana hati orang di sekitarnya. Mereka juga tidak pernah menilai orang dari penampilannya. -->
+  <!-- EN: Carriers of this gene are high in trait agreeableness and are very conscientious. They rarely insult others and will sometimes offer kind words to brighten the moods of those around them. They also never judge people by their appearance. -->
   <KindInstinct.description>Pembawa gen ini sangat mudah bergaul dan penuh tanggung jawab. Mereka jarang menghina orang lain dan terkadang mengucapkan kata-kata baik untuk memperbaiki suasana hati orang di sekitarnya. Mereka juga tidak pernah menilai orang dari penampilannya.</KindInstinct.description>
-  <!-- EN: baik hati -->
+  <!-- EN: kind -->
   <KindInstinct.labelShortAdj>baik hati</KindInstinct.labelShortAdj>
-  <!-- EN: kecepatan tanpa pakaian -->
+  <!-- EN: naked speed -->
   <NakedSpeed.label>kecepatan tanpa pakaian</NakedSpeed.label>
-  <!-- EN: Pembawa gen ini bergerak lebih lambat saat berpakaian dan lebih cepat saat telanjang. -->
+  <!-- EN: Carriers of this gene move slower while clothed, and faster while naked. -->
   <NakedSpeed.description>Pembawa gen ini bergerak lebih lambat saat berpakaian dan lebih cepat saat telanjang.</NakedSpeed.description>
-  <!-- EN: rabun jauh -->
+  <!-- EN: nearsighted -->
   <Nearsighted.label>rabun jauh</Nearsighted.label>
-  <!-- EN: Pembawa gen ini kesulitan melihat benda dari kejauhan. Akurasi tembakan jarak jauh mereka berkurang. -->
+  <!-- EN: Carriers of this gene have difficulty seeing at a distance. Their shooting accuracy at long ranges is reduced. -->
   <Nearsighted.description>Pembawa gen ini kesulitan melihat benda dari kejauhan. Akurasi tembakan jarak jauh mereka berkurang.</Nearsighted.description>
-  <!-- EN: stimulan polusi -->
+  <!-- EN: pollution stimulus -->
   <PollutionRush.label>stimulan polusi</PollutionRush.label>
-  <!-- EN: Pembawa gen ini mendapat dorongan kimiawi saat terpapar polusi. Mereka bergerak lebih cepat dan berpikir lebih jernih. Gen serupa ditemukan pada serangga raksasa hasil rekayasa tempur. -->
+  <!-- EN: Carriers of this gene get a chemical rush from being exposed to pollution. This makes them move faster and helps them think clearer. A similar gene is found in combat-engineered mega-insects. -->
   <PollutionRush.description>Pembawa gen ini mendapat dorongan kimiawi saat terpapar polusi. Mereka bergerak lebih cepat dan berpikir lebih jernih. Gen serupa ditemukan pada serangga raksasa hasil rekayasa tempur.</PollutionRush.description>
-  <!-- EN: Mendapat bonus statistik saat terpapar polusi. -->
   <PollutionRush.customEffectDescriptions.0>Mendapat bonus statistik saat terpapar polusi.</PollutionRush.customEffectDescriptions.0>
-  <!-- EN: ikatan psikis -->
+  <!-- EN: psychic bonding -->
   <PsychicBonding.label>ikatan psikis</PsychicBonding.label>
-  <!-- EN: Pembawa gen ini memiliki organ saraf khusus yang membuatnya terikat secara psikis seumur hidup dengan kekasihnya. Selama mereka bersama, keduanya akan bahagia. Jika terpisah secara fisik, jarak itu akan mengusik mereka. Jika salah satu meninggal, pikiran yang lain akan sangat terguncang. -->
+  <!-- EN: Carriers of this gene have a special neural organ that makes them psychically bond with a lover for life. As long as the lovers are together, they will be happy. If they are physically separated, they will be disturbed by the distance. If one dies, the other's mind will be badly disrupted. -->
   <PsychicBonding.description>Pembawa gen ini memiliki organ saraf khusus yang membuatnya terikat secara psikis seumur hidup dengan kekasihnya. Selama mereka bersama, keduanya akan bahagia. Jika terpisah secara fisik, jarak itu akan mengusik mereka. Jika salah satu meninggal, pikiran yang lain akan sangat terguncang.</PsychicBonding.description>
-  <!-- EN: Upaya romantis selalu berhasil. -->
   <PsychicBonding.customEffectDescriptions.0>Upaya romantis selalu berhasil.</PsychicBonding.customEffectDescriptions.0>
-  <!-- EN: Mendapat ikatan psikis dengan pasangan romantis pertama. -->
   <PsychicBonding.customEffectDescriptions.1>Mendapat ikatan psikis dengan pasangan romantis pertama.</PsychicBonding.customEffectDescriptions.1>
-  <!-- EN: pencernaan kuat -->
+  <!-- EN: robust digestion -->
   <RobustDigestion.label>pencernaan kuat</RobustDigestion.label>
-  <!-- EN: Pembawa gen ini menumbuhkan lambung berlipat-lipat sehingga dapat mencerna makanan mentah lebih efisien daripada manusia biasa. Secara umum, makanan mentah memberi mereka nutrisi sebanyak makanan yang dimasak. Mereka juga sama sekali tidak keberatan dengan rasa makanan mentah. -->
+  <!-- EN: Carriers of this gene grow a multi-fold stomach, allowing them to digest raw foods more efficiently than baseline humans. In general, they get the same nutrition from raw food as from if it is cooked. They also don't mind the taste of raw food at all. -->
   <RobustDigestion.description>Pembawa gen ini menumbuhkan lambung berlipat-lipat sehingga dapat mencerna makanan mentah lebih efisien daripada manusia biasa. Secara umum, makanan mentah memberi mereka nutrisi sebanyak makanan yang dimasak. Mereka juga sama sekali tidak keberatan dengan rasa makanan mentah.</RobustDigestion.description>
-  <!-- EN: lambung kuat -->
+  <!-- EN: strong stomach -->
   <StrongStomach.label>lambung kuat</StrongStomach.label>
-  <!-- EN: Pembawa gen ini memiliki organ penyaring toksin tambahan di lambung dan tidak akan keracunan makanan, bahkan setelah memakan makanan busuk. -->
+  <!-- EN: Carriers of this gene have an extra toxin-filtering organ in their stomach and will never suffer from food poisoning even after eating rotten food. -->
   <StrongStomach.description>Pembawa gen ini memiliki organ penyaring toksin tambahan di lambung dan tidak akan keracunan makanan, bahkan setelah memakan makanan busuk.</StrongStomach.description>
-  <!-- EN: tak terhentikan -->
+  <!-- EN: unstoppable -->
   <Unstoppable.label>tak terhentikan</Unstoppable.label>
-  <!-- EN: Pembawa gen ini tidak melambat saat menerima kerusakan. -->
+  <!-- EN: Carriers of this gene are not slowed down when taking damage. -->
   <Unstoppable.description>Pembawa gen ini tidak melambat saat menerima kerusakan.</Unstoppable.description>
-  <!-- EN: tak mampu melakukan kekerasan -->
+  <!-- EN: violence disabled -->
   <ViolenceDisabled.label>tak mampu melakukan kekerasan</ViolenceDisabled.label>
-  <!-- EN: Pembawa gen ini secara emosional dan mental tidak mampu melakukan kekerasan. Mereka sangat menolak dan merasa ngeri terhadap gagasan menyakiti orang lain. -->
+  <!-- EN: Carriers of this gene are emotionally and mentally incapable of engaging in violence. They are overwhelmingly resistant to and horrified by the idea of hurting another. -->
   <ViolenceDisabled.description>Pembawa gen ini secara emosional dan mental tidak mampu melakukan kekerasan. Mereka sangat menolak dan merasa ngeri terhadap gagasan menyakiti orang lain.</ViolenceDisabled.description>
-  <!-- EN: antikekerasan -->
+  <!-- EN: nonviolent -->
   <ViolenceDisabled.labelShortAdj>antikekerasan</ViolenceDisabled.labelShortAdj>
-  <!-- EN: jari berselaput -->
+  <!-- EN: webbed phalanges -->
   <WebbedPhalanges.label>jari berselaput</WebbedPhalanges.label>
-  <!-- EN: Jari tangan dan kaki pembawa gen ini berselaput, sehingga mereka dapat bergerak lebih cepat di air. Selaput pada jari tangan sedikit mengurangi kendali motorik halus. -->
+  <!-- EN: Carriers of this gene have webbed fingers and toes, allowing them to move faster in water. Webbed fingers slightly reduce fine motor control. -->
   <WebbedPhalanges.description>Jari tangan dan kaki pembawa gen ini berselaput, sehingga mereka dapat bergerak lebih cepat di air. Selaput pada jari tangan sedikit mengurangi kendali motorik halus.</WebbedPhalanges.description>
   <KindInstinct.symbolPack.prefixSymbols.0.symbol>kind</KindInstinct.symbolPack.prefixSymbols.0.symbol>
   <KindInstinct.symbolPack.prefixSymbols.1.symbol>nice</KindInstinct.symbolPack.prefixSymbols.1.symbol>

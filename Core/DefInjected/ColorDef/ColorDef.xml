@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <Structure_Red.label>red</Structure_Red.label>
+  <Structure_Red.label>merah</Structure_Red.label>
   <Structure_Auburn.label>merah pirang</Structure_Auburn.label>
   <Structure_Black.label>hitam</Structure_Black.label>
   <Structure_Blue.label>biru</Structure_Blue.label>
@@ -14,7 +14,7 @@
   <Structure_BrownLight.label>cokelat muda</Structure_BrownLight.label>
   <Structure_BrownSubtle.label>cokelat lembut</Structure_BrownSubtle.label>
   <Structure_BrownWood.label>cokelat kayu</Structure_BrownWood.label>
-  <Structure_Burgundy.label>burgundy</Structure_Burgundy.label>
+  <Structure_Burgundy.label>merah anggur</Structure_Burgundy.label>
   <Structure_Cream.label>krem</Structure_Cream.label>
   <Structure_DarkMauve.label>mauve tua</Structure_DarkMauve.label>
   <Structure_Dusk.label>senja</Structure_Dusk.label>
@@ -30,7 +30,7 @@
   <Structure_GreenPine.label>hijau pinus</Structure_GreenPine.label>
   <Structure_GreenSwamp.label>hijau rawa-rawa</Structure_GreenSwamp.label>
   <Structure_GreyDark.label>abu-abu tua</Structure_GreyDark.label>
-  <Structure_Indigo.label>indigo</Structure_Indigo.label>
+  <Structure_Indigo.label>nila</Structure_Indigo.label>
   <Structure_IndigoLight.label>indigo muda</Structure_IndigoLight.label>
   <Structure_LimePale.label>hijau limau pucat</Structure_LimePale.label>
   <Structure_Limestone.label>batu kapur</Structure_Limestone.label>
@@ -59,7 +59,7 @@
   <Structure_Slate.label>batu tulis</Structure_Slate.label>
   <Structure_Teal.label>biru kehijauan</Structure_Teal.label>
   <Structure_UmberBurnt.label>umber terbakar</Structure_UmberBurnt.label>
-  <Structure_Viridian.label>viridian</Structure_Viridian.label>
+  <Structure_Viridian.label>hijau zamrud</Structure_Viridian.label>
   <Structure_ViridianSubtle.label>viridian lembut</Structure_ViridianSubtle.label>
   <Structure_White.label>putih</Structure_White.label>
   <Structure_YellowPastel.label>kuning pastel</Structure_YellowPastel.label>

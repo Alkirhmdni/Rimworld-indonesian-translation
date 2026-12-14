@@ -1,50 +1,32 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <!-- EN: warga serikat -->
+  <!-- EN: guild citizen -->
   <TradersGuild_Citizen.label>warga serikat</TradersGuild_Citizen.label>
-  <!-- EN: warga serikat -->
   <TradersGuild_Citizen.labelPlural>warga serikat</TradersGuild_Citizen.labelPlural>
-  <!-- EN: spesialis serikat -->
   <TradersGuild_Elite.label>spesialis serikat</TradersGuild_Elite.label>
-  <!-- EN: pasukan khusus serikat -->
   <TradersGuild_Elite.labelPlural>pasukan khusus serikat</TradersGuild_Elite.labelPlural>
-  <!-- EN: penembak serikat -->
   <TradersGuild_Gunner.label>penembak serikat</TradersGuild_Gunner.label>
-  <!-- EN: penembak -->
   <TradersGuild_Gunner.labelFemale>penembak</TradersGuild_Gunner.labelFemale>
-  <!-- EN: artileri -->
   <TradersGuild_Gunner.labelFemalePlural>artileri</TradersGuild_Gunner.labelFemalePlural>
-  <!-- EN: penembak -->
   <TradersGuild_Gunner.labelMale>penembak</TradersGuild_Gunner.labelMale>
-  <!-- EN: artileri -->
   <TradersGuild_Gunner.labelMalePlural>artileri</TradersGuild_Gunner.labelMalePlural>
-  <!-- EN: artileri -->
   <TradersGuild_Gunner.labelPlural>artileri</TradersGuild_Gunner.labelPlural>
-  <!-- EN: penembak berat -->
+  <!-- EN: heavy gunner -->
   <TradersGuild_Heavy.label>penembak berat</TradersGuild_Heavy.label>
-  <!-- EN: penembak berat -->
   <TradersGuild_Heavy.labelFemale>penembak berat</TradersGuild_Heavy.labelFemale>
-  <!-- EN: penembak berat -->
   <TradersGuild_Heavy.labelFemalePlural>penembak berat</TradersGuild_Heavy.labelFemalePlural>
-  <!-- EN: penembak berat -->
   <TradersGuild_Heavy.labelMale>penembak berat</TradersGuild_Heavy.labelMale>
-  <!-- EN: penembak berat -->
   <TradersGuild_Heavy.labelMalePlural>penembak berat</TradersGuild_Heavy.labelMalePlural>
-  <!-- EN: penembak berat -->
+  <!-- EN: heavy gunners -->
   <TradersGuild_Heavy.labelPlural>penembak berat</TradersGuild_Heavy.labelPlural>
-  <!-- EN: magister -->
+  <!-- EN: magisters -->
   <TradersGuild_Magister.labelPlural>magister</TradersGuild_Magister.labelPlural>
-  <!-- EN: pedang guild -->
+  <!-- EN: guild slasher -->
   <TradersGuild_Slasher.label>pedang guild</TradersGuild_Slasher.label>
-  <!-- EN: pedang guild -->
   <TradersGuild_Slasher.labelFemale>pedang guild</TradersGuild_Slasher.labelFemale>
-  <!-- EN: pedang guild -->
   <TradersGuild_Slasher.labelFemalePlural>pedang guild</TradersGuild_Slasher.labelFemalePlural>
-  <!-- EN: pedang guild -->
   <TradersGuild_Slasher.labelMale>pedang guild</TradersGuild_Slasher.labelMale>
-  <!-- EN: pedang guild -->
   <TradersGuild_Slasher.labelMalePlural>pedang guild</TradersGuild_Slasher.labelMalePlural>
-  <!-- EN: pedang guild -->
   <TradersGuild_Slasher.labelPlural>pedang guild</TradersGuild_Slasher.labelPlural>
   <TradersGuild_Magister.label>magister</TradersGuild_Magister.label>
 </LanguageData>

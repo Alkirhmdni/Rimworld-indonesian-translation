@@ -4,8 +4,8 @@
   <ExitMapFlying.reportString>melarikan diri.</ExitMapFlying.reportString>
   <GiveSpeech.reportString>berpidato.</GiveSpeech.reportString>
   <GoForWalk.reportString>berjalan-jalan.</GoForWalk.reportString>
-  <HaulToCell.reportString>hauling TargetA.</HaulToCell.reportString>
-  <IdleWhileDespawned.reportString>idling.</IdleWhileDespawned.reportString>
+  <HaulToCell.reportString>mengangkut TargetA.</HaulToCell.reportString>
+  <IdleWhileDespawned.reportString>menganggur.</IdleWhileDespawned.reportString>
   <LayEgg.reportString>bertelur.</LayEgg.reportString>
   <Maintain.reportString>merawat TargetA.</Maintain.reportString>
   <MarryAdjacentPawn.reportString>menikahi TargetA.</MarryAdjacentPawn.reportString>
@@ -30,7 +30,7 @@
   <SocialRelax.reportString>bersantai bersama.</SocialRelax.reportString>
   <SpectateCeremony.reportString>menonton upacara.</SpectateCeremony.reportString>
   <StandAndBeSociallyActive.reportString>bersantai sambil bersosialisasi.</StandAndBeSociallyActive.reportString>
-  <TriggerObject.reportString>triggering TargetA.</TriggerObject.reportString>
+  <TriggerObject.reportString>memicu TargetA.</TriggerObject.reportString>
   <UseTelescope.reportString>menggunakan teleskop.</UseTelescope.reportString>
   <ViewArt.reportString>melihat karya seni.</ViewArt.reportString>
   <VisitGrave.reportString>mengunjungi makam.</VisitGrave.reportString>

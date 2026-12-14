@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <!-- EN: ikan -->
+  <!-- EN: fish -->
   <Fish.label>ikan</Fish.label>
-  <!-- EN: penangkapan ikan -->
+  <!-- EN: fishing -->
   <Fish.gerund>penangkapan ikan</Fish.gerund>
-  <!-- EN: ikan -->
+  <!-- EN: fish -->
   <Fish.verb>ikan</Fish.verb>
 </LanguageData>

@@ -1,227 +1,171 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <!-- EN: jatuhkan pod -->
   <ActiveDropPodAncient.label>jatuhkan pod</ActiveDropPodAncient.label>
-  <!-- EN: pintu ledakan kuno -->
+  <!-- EN: ancient blast door -->
   <AncientBlastDoor.label>pintu ledakan kuno</AncientBlastDoor.label>
-  <!-- EN: Pintu yang sangat diperkuat terbuat dari polimer ultrateknologi. Retas pintu untuk membukanya. -->
+  <!-- EN: A heavily-reinforced door made of an ultratech polymer. Hack the door to open it. -->
   <AncientBlastDoor.description>Pintu yang sangat diperkuat terbuat dari polimer ultrateknologi. Retas pintu untuk membukanya.</AncientBlastDoor.description>
-  <!-- EN: Tidak terkunci. -->
   <AncientBlastDoor.comps.CompHackable.hackedInspectString>Tidak terkunci.</AncientBlastDoor.comps.CompHackable.hackedInspectString>
-  <!-- EN: {HACKER_labelShort} telah selesai meretas {SUBJECT_labelNoParenthesisDef}. -->
   <AncientBlastDoor.comps.CompHackable.hackedMessage>{HACKER_labelShort} telah selesai meretas {SUBJECT_labelNoParenthesisDef}.</AncientBlastDoor.comps.CompHackable.hackedMessage>
-  <!-- EN: Retas untuk membuka. -->
   <AncientBlastDoor.comps.CompHackable.notHackedInspectString>Retas untuk membuka.</AncientBlastDoor.comps.CompHackable.notHackedInspectString>
-  <!-- EN: peti bahan peledak kuno -->
+  <!-- EN: ancient explosives crate -->
   <AncientExplosivesCrate.label>peti bahan peledak kuno</AncientExplosivesCrate.label>
-  <!-- EN: Sebuah wadah berisi muatan penambangan kuno. Ini akan meledak jika rusak. -->
+  <!-- EN: A container of ancient mining charges. It will explode if damaged. -->
   <AncientExplosivesCrate.description>Sebuah wadah berisi muatan penambangan kuno. Ini akan meledak jika rusak.</AncientExplosivesCrate.description>
-  <!-- EN: tembok yang dibentengi -->
+  <!-- EN: fortified wall -->
   <AncientFortifiedWall.label>tembok yang dibentengi</AncientFortifiedWall.label>
-  <!-- EN: Dinding yang sangat diperkuat terbuat dari polimer ultrateknologi. -->
+  <!-- EN: A heavily-reinforced wall made of an ultratech polymer. -->
   <AncientFortifiedWall.description>Dinding yang sangat diperkuat terbuat dari polimer ultrateknologi.</AncientFortifiedWall.description>
-  <!-- EN: mesin gravitasi kuno -->
+  <!-- EN: ancient grav engine -->
   <AncientGravEngine.label>mesin gravitasi kuno</AncientGravEngine.label>
-  <!-- EN: Mesin ultrateknologi yang digunakan untuk membawa struktur besar dan kapal ke orbit. Meskipun sudah tidak berfungsi selama bertahun-tahun, ia berisi gravcore yang berfungsi. -->
+  <!-- EN: An ultratech engine used to bring large structures and ships into orbit. While it has been nonfunctional for many years, it contains a functional gravcore. -->
   <AncientGravEngine.description>Mesin ultrateknologi yang digunakan untuk membawa struktur besar dan kapal ke orbit. Meskipun sudah tidak berfungsi selama bertahun-tahun, ia berisi gravcore yang berfungsi.</AncientGravEngine.description>
-  <!-- EN: berisi: Gravcore -->
   <AncientGravEngine.comps.CompInspectString.inspectString>berisi: Gravcore</AncientGravEngine.comps.CompInspectString.inspectString>
-  <!-- EN: reaktor gravitasi kuno -->
+  <!-- EN: ancient grav reactor -->
   <AncientGravReactor.label>reaktor gravitasi kuno</AncientGravReactor.label>
-  <!-- EN: Generator kuno yang ditenagai oleh gravcore. Dulunya mampu menghasilkan listrik dalam jumlah besar, kini sudah rusak. Pelindung penahan reaktor bocor, menyebabkan dampak racun menyelimuti seluruh wilayah. \n\nRetas atau hancurkan reaktor untuk mendapatkan gravcore. Hati-hati, bisa meledak jika rusak. -->
+  <!-- EN: An ancient generator powered by a gravcore. Once capable of producing massive amounts of power, it has now fallen into disrepair. The reactor containment shield is leaking, causing toxic fallout to blanket the whole region.\n\nHack or destroy the reactor to obtain a gravcore. Be warned, it may explode if damaged. -->
   <AncientGravReactor.description>Generator kuno yang ditenagai oleh gravcore. Dulunya mampu menghasilkan listrik dalam jumlah besar, kini sudah rusak. Pelindung penahan reaktor bocor, menyebabkan dampak racun menyelimuti seluruh wilayah. \n\nRetas atau hancurkan reaktor untuk mendapatkan gravcore. Hati-hati, bisa meledak jika rusak.</AncientGravReactor.description>
-  <!-- EN: Gravcore diperoleh -->
   <AncientGravReactor.comps.CompHackable.destroyedLetterLabel>Gravcore diperoleh</AncientGravReactor.comps.CompHackable.destroyedLetterLabel>
-  <!-- EN: kamu telah memperoleh gravcore dari reaktor kuno.\n\nReaktor sedang dimatikan dan dampak racun sudah mulai hilang. -->
   <AncientGravReactor.comps.CompHackable.destroyedLetterText>kamu telah memperoleh gravcore dari reaktor kuno.\n\nReaktor sedang dimatikan dan dampak racun sudah mulai hilang.</AncientGravReactor.comps.CompHackable.destroyedLetterText>
-  <!-- EN: Gravcore diperoleh -->
   <AncientGravReactor.comps.CompHackable.hackedLetterLabel>Gravcore diperoleh</AncientGravReactor.comps.CompHackable.hackedLetterLabel>
-  <!-- EN: kamu telah memperoleh gravcore dari reaktor kuno.\n\nReaktor sedang dimatikan dan dampak racun sudah mulai hilang. -->
   <AncientGravReactor.comps.CompHackable.hackedLetterText>kamu telah memperoleh gravcore dari reaktor kuno.\n\nReaktor sedang dimatikan dan dampak racun sudah mulai hilang.</AncientGravReactor.comps.CompHackable.hackedLetterText>
-  <!-- EN: {HACKER_labelShort} telah selesai meretas {SUBJECT_definite}. -->
   <AncientGravReactor.comps.CompHackable.hackedMessage>{HACKER_labelShort} telah selesai meretas {SUBJECT_definite}.</AncientGravReactor.comps.CompHackable.hackedMessage>
-  <!-- EN: Retas untuk mendapatkan gravcore. -->
   <AncientGravReactor.comps.CompHackable.notHackedInspectString>Retas untuk mendapatkan gravcore.</AncientGravReactor.comps.CompHackable.notHackedInspectString>
-  <!-- EN: reaktor kuno -->
   <AncientGravReactor.comps.CompLetterOnRevealed.label>reaktor kuno</AncientGravReactor.comps.CompLetterOnRevealed.label>
-  <!-- EN: kamu telah menemukan reaktor gravitasi kuno. Retas atau hancurkan untuk mendapatkan gravcore dan akhiri dampak beracun. \n\nBerhati-hatilah, ini dapat meledak jika rusak. -->
   <AncientGravReactor.comps.CompLetterOnRevealed.text>kamu telah menemukan reaktor gravitasi kuno. Retas atau hancurkan untuk mendapatkan gravcore dan akhiri dampak beracun. \n\nBerhati-hatilah, ini dapat meledak jika rusak.</AncientGravReactor.comps.CompLetterOnRevealed.text>
-  <!-- EN: pintu masuk timbunan kuno -->
+  <!-- EN: ancient stockpile entrance -->
   <AncientHatch.label>pintu masuk timbunan kuno</AncientHatch.label>
-  <!-- EN: Pintu masuk ke fasilitas bawah tanah yang sudah lama ditinggalkan. Retas untuk membuka palka. -->
+  <!-- EN: The entrance to a long-abandoned subterranean facility. Hack it to open the hatch. -->
   <AncientHatch.description>Pintu masuk ke fasilitas bawah tanah yang sudah lama ditinggalkan. Retas untuk membuka palka.</AncientHatch.description>
-  <!-- EN: {HACKER_labelShort} telah selesai meretas {SUBJECT_labelNoParenthesisDef}. -->
   <AncientHatch.comps.CompHackable.hackedMessage>{HACKER_labelShort} telah selesai meretas {SUBJECT_labelNoParenthesisDef}.</AncientHatch.comps.CompHackable.hackedMessage>
-  <!-- EN: Retas untuk membuka. -->
   <AncientHatch.comps.CompHackable.notHackedInspectString>Retas untuk membuka.</AncientHatch.comps.CompHackable.notHackedInspectString>
-  <!-- EN: Tertutup -->
   <AncientHatch.comps.CompSealable.cannotEnterLabel>Tertutup</AncientHatch.comps.CompSealable.cannotEnterLabel>
-  <!-- EN: Tidak bisa menyegel -->
   <AncientHatch.comps.CompSealable.cannotSealLabel>Tidak bisa menyegel</AncientHatch.comps.CompSealable.cannotSealLabel>
-  <!-- EN: Penyegelan pintu masuk timbunan kuno bersifat permanen. Apa pun atau siapa pun yang tertinggal di bawah akan hilang selamanya.{0}\n\nApakah kamu yakin ingin melanjutkan? -->
   <AncientHatch.comps.CompSealable.confirmSealText>Penyegelan pintu masuk timbunan kuno bersifat permanen. Apa pun atau siapa pun yang tertinggal di bawah akan hilang selamanya.{0}\n\nApakah kamu yakin ingin melanjutkan?</AncientHatch.comps.CompSealable.confirmSealText>
-  <!-- EN: Pilih penjajah untuk menutup pintu masuk secara permanen. Apa pun atau siapa pun yang tertinggal di bawah akan hilang selamanya. -->
-  <AncientHatch.comps.CompSealable.sealCommandDesc>Pilih penjajah untuk menutup pintu masuk secara permanen. Apa pun atau siapa pun yang tertinggal di bawah akan hilang selamanya.</AncientHatch.comps.CompSealable.sealCommandDesc>
-  <!-- EN: Tutup pintu masuk -->
+  <AncientHatch.comps.CompSealable.sealCommandDesc>Pilih kolonis untuk menutup pintu masuk secara permanen. Apa pun atau siapa pun yang tertinggal di bawah akan hilang selamanya.</AncientHatch.comps.CompSealable.sealCommandDesc>
   <AncientHatch.comps.CompSealable.sealCommandLabel>Tutup pintu masuk</AncientHatch.comps.CompSealable.sealCommandLabel>
-  <!-- EN: Disegel secara permanen. -->
   <AncientHatch.comps.CompSealable.sealedInspectString>Disegel secara permanen.</AncientHatch.comps.CompSealable.sealedInspectString>
-  <!-- EN: pintu keluar timbunan kuno -->
+  <!-- EN: ancient stockpile exit -->
   <AncientHatchExit.label>pintu keluar timbunan kuno</AncientHatchExit.label>
-  <!-- EN: Sebuah tangga yang menghubungkan ke permukaan palka di atas. -->
+  <!-- EN: A ladder which links to the surface hatch above. -->
   <AncientHatchExit.description>Sebuah tangga yang menghubungkan ke permukaan palka di atas.</AncientHatchExit.description>
-  <!-- EN: biaya penambangan kuno -->
+  <!-- EN: ancient mining charge -->
   <AncientMiningCharge.label>biaya penambangan kuno</AncientMiningCharge.label>
-  <!-- EN: Alat peledak yang digunakan untuk meledakkan batu dengan cepat. Itu terbuat dari bahan bakar kimia olahan. Bahan peledaknya sudah tua, namun masih siap meledak. -->
+  <!-- EN: An explosive device used to quickly blast through rock. It is made from refined chemfuel. The explosive is old, but still ready to detonate. -->
   <AncientMiningCharge.description>Alat peledak yang digunakan untuk meledakkan batu dengan cepat. Itu terbuat dari bahan bakar kimia olahan. Bahan peledaknya sudah tua, namun masih siap meledak.</AncientMiningCharge.description>
-  <!-- EN: terminal keamanan kuno -->
+  <!-- EN: ancient security terminal -->
   <AncientSecurityTerminal.label>terminal keamanan kuno</AncientSecurityTerminal.label>
-  <!-- EN: Terminal kuno. Retas untuk menonaktifkan sistem keamanan terdekat. -->
+  <!-- EN: An ancient terminal. Hack it to disable nearby security systems. -->
   <AncientSecurityTerminal.description>Terminal kuno. Retas untuk menonaktifkan sistem keamanan terdekat.</AncientSecurityTerminal.description>
-  <!-- EN: Pintu ledakan terbuka -->
   <AncientSecurityTerminal.comps.CompAncientSecurityTerminal.letterDoorOpenedLabel>Pintu ledakan terbuka</AncientSecurityTerminal.comps.CompAncientSecurityTerminal.letterDoorOpenedLabel>
-  <!-- EN: {HACKER_nameDef} menggunakan terminal keamanan kuno untuk membuka pintu ledakan. -->
   <AncientSecurityTerminal.comps.CompAncientSecurityTerminal.letterDoorOpenedText>{HACKER_nameDef} menggunakan terminal keamanan kuno untuk membuka pintu ledakan.</AncientSecurityTerminal.comps.CompAncientSecurityTerminal.letterDoorOpenedText>
-  <!-- EN: Menara dinonaktifkan -->
   <AncientSecurityTerminal.comps.CompAncientSecurityTerminal.letterTurretDisabledLabel>Menara dinonaktifkan</AncientSecurityTerminal.comps.CompAncientSecurityTerminal.letterTurretDisabledLabel>
-  <!-- EN: {HACKER_nameDef} menggunakan terminal keamanan kuno untuk menonaktifkan menara. -->
   <AncientSecurityTerminal.comps.CompAncientSecurityTerminal.letterTurretDisabledText>{HACKER_nameDef} menggunakan terminal keamanan kuno untuk menonaktifkan menara.</AncientSecurityTerminal.comps.CompAncientSecurityTerminal.letterTurretDisabledText>
-  <!-- EN: Menara diprogram ulang -->
   <AncientSecurityTerminal.comps.CompAncientSecurityTerminal.letterTurretHackedLabel>Menara diprogram ulang</AncientSecurityTerminal.comps.CompAncientSecurityTerminal.letterTurretHackedLabel>
-  <!-- EN: {HACKER_nameDef} menggunakan terminal keamanan kuno untuk memprogram ulang menara. Turret sekarang hanya akan menargetkan musuh. -->
   <AncientSecurityTerminal.comps.CompAncientSecurityTerminal.letterTurretHackedText>{HACKER_nameDef} menggunakan terminal keamanan kuno untuk memprogram ulang menara. Turret sekarang hanya akan menargetkan musuh.</AncientSecurityTerminal.comps.CompAncientSecurityTerminal.letterTurretHackedText>
-  <!-- EN: {HACKER_nameDef} tidak dapat menemukan sistem keamanan apa pun yang menggunakan terminal keamanan kuno. -->
   <AncientSecurityTerminal.comps.CompAncientSecurityTerminal.messageNoValidTarget>{HACKER_nameDef} tidak dapat menemukan sistem keamanan apa pun yang menggunakan terminal keamanan kuno.</AncientSecurityTerminal.comps.CompAncientSecurityTerminal.messageNoValidTarget>
-  <!-- EN: terraformer kuno -->
+  <!-- EN: ancient terraformer -->
   <AncientTerraformer.label>terraformer kuno</AncientTerraformer.label>
-  <!-- EN: Perangkat terraforming kuno yang ditenagai oleh gravcore. Ini mulai tidak berfungsi, menyebabkan suhu turun drastis.\n\nHancurkan terraformer untuk mendapatkan gravcore. -->
+  <!-- EN: An ancient terraforming device powered by a gravcore. It has begun to malfunction, causing temperatures to plummet.\n\nDestroy the terraformer to obtain a gravcore. -->
   <AncientTerraformer.description>Perangkat terraforming kuno yang ditenagai oleh gravcore. Ini mulai tidak berfungsi, menyebabkan suhu turun drastis.\n\nHancurkan terraformer untuk mendapatkan gravcore.</AncientTerraformer.description>
-  <!-- EN: berisi: Gravcore -->
   <AncientTerraformer.comps.CompInspectString.inspectString>berisi: Gravcore</AncientTerraformer.comps.CompInspectString.inspectString>
-  <!-- EN: terraformer kuno -->
   <AncientTerraformer.comps.CompLetterOnRevealed.label>terraformer kuno</AncientTerraformer.comps.CompLetterOnRevealed.label>
-  <!-- EN: kamu telah menemukan terraformer yang tidak berfungsi. Hancurkan untuk mendapatkan gravcore dan akhiri deep freeze. -->
   <AncientTerraformer.comps.CompLetterOnRevealed.text>kamu telah menemukan terraformer yang tidak berfungsi. Hancurkan untuk mendapatkan gravcore dan akhiri deep freeze.</AncientTerraformer.comps.CompLetterOnRevealed.text>
-  <!-- EN: pod transportasi kuno -->
+  <!-- EN: ancient transport pod -->
   <AncientTransportPod.label>pod transportasi kuno</AncientTransportPod.label>
-  <!-- EN: Pod kargo kuno yang mampu membawa manusia, hewan, dan barang. Kondisinya masih berfungsi. -->
+  <!-- EN: An ancient cargo pod capable of carrying people, animals, and items. It's still in working condition. -->
   <AncientTransportPod.description>Pod kargo kuno yang mampu membawa manusia, hewan, dan barang. Kondisinya masih berfungsi.</AncientTransportPod.description>
-  <!-- EN: tautan naik kuno -->
+  <!-- EN: ancient uplink -->
   <AncientUplink.label>tautan naik kuno</AncientUplink.label>
-  <!-- EN: Pemancar kuno yang digunakan untuk komunikasi aman antara permukaan dan orbit. Retas untuk menentukan lokasi terakhir pengirimannya. -->
+  <!-- EN: An ancient transmitter used for secure communications between the surface and orbit. Hack it to determine the last location it transmitted to. -->
   <AncientUplink.description>Pemancar kuno yang digunakan untuk komunikasi aman antara permukaan dan orbit. Retas untuk menentukan lokasi terakhir pengirimannya.</AncientUplink.description>
-  <!-- EN: Diretas. -->
   <AncientUplink.comps.CompHackable.hackedInspectString>Diretas.</AncientUplink.comps.CompHackable.hackedInspectString>
-  <!-- EN: {HACKER_labelShort} telah selesai meretas {SUBJECT_labelNoParenthesisDef}. -->
   <AncientUplink.comps.CompHackable.hackedMessage>{HACKER_labelShort} telah selesai meretas {SUBJECT_labelNoParenthesisDef}.</AncientUplink.comps.CompHackable.hackedMessage>
-  <!-- EN: Retas untuk mendapatkan informasi. -->
   <AncientUplink.comps.CompHackable.notHackedInspectString>Retas untuk mendapatkan informasi.</AncientUplink.comps.CompHackable.notHackedInspectString>
-  <!-- EN: balok antik -->
+  <!-- EN: anticraft beam -->
   <AnticraftBeam.label>balok antik</AnticraftBeam.label>
-  <!-- EN: Senjata beam anti-kapal yang sangat besar. Senjata ini dimaksudkan untuk menghancurkan pesawat terbang, sehingga tidak dapat membidik cukup rendah untuk mencapai sasaran darat. \n\nKapal yang menggunakan pengacau sinyal ultrateknologi mampu menghindari senjata-senjata tersebut. -->
+  <!-- EN: A massive anti-ship beam weapon. This weapon is intended to destroy flying craft, so it can't aim low enough to hit ground targets.\n\nShips using ultratech signal jammers are capable of evading these weapons. -->
   <AnticraftBeam.description>Senjata beam anti-kapal yang sangat besar. Senjata ini dimaksudkan untuk menghancurkan pesawat terbang, sehingga tidak dapat membidik cukup rendah untuk mencapai sasaran darat. \n\nKapal yang menggunakan pengacau sinyal ultrateknologi mampu menghindari senjata-senjata tersebut.</AnticraftBeam.description>
-  <!-- EN: inti otak kecil -->
+  <!-- EN: cerebrex core -->
   <CerebrexCore.label>inti otak kecil</CerebrexCore.label>
-  <!-- EN: Pikiran berpikir dari gerombolan mekanoid. Inti cerebrex memerintahkan mekanoid di seluruh planet. \n\nPada intinya terdapat inti persona AI yang mengetahui, berpikir, dan percaya bahwa ia harus membunuh setiap manusia di planet ini. Di satu sisi, dorongan ini adalah perintah yang diprogram oleh seorang pemimpin militer manusia beribu-ribu tahun yang lalu. Dalam arti lain, itu adalah kebencian yang mendidih dan dingin. Apa pun yang terjadi, jika kamu membebaskan persona AI, kamu dapat mengatur ulang keinginannya dan menggunakannya untuk tujuan lain. \n\nStruktur dilindungi oleh stabilisator terdekat. Hancurkan semua stabilisator cerebrex untuk mengaksesnya. -->
+  <!-- EN: The thinking mind of the mechanoid swarm. The cerebrex core commands mechanoids across the entire planet.\n\nAt its heart is an AI persona core that knows, thinks, and believes that it must kill every human on this planet. In one sense, this impulse is a command programmed by a human military leader aeons ago. In another sense, it is cold seething hatred. Either way, if you liberate the AI persona you can reset its desire and use it for other purposes.\n\nThe structure is protected by nearby stabilizers. Destroy all cerebrex stabilizers to access it. -->
   <CerebrexCore.description>Pikiran berpikir dari gerombolan mekanoid. Inti cerebrex memerintahkan mekanoid di seluruh planet. \n\nPada intinya terdapat inti persona AI yang mengetahui, berpikir, dan percaya bahwa ia harus membunuh setiap manusia di planet ini. Di satu sisi, dorongan ini adalah perintah yang diprogram oleh seorang pemimpin militer manusia beribu-ribu tahun yang lalu. Dalam arti lain, itu adalah kebencian yang mendidih dan dingin. Apa pun yang terjadi, jika kamu membebaskan persona AI, kamu dapat mengatur ulang keinginannya dan menggunakannya untuk tujuan lain. \n\nStruktur dilindungi oleh stabilisator terdekat. Hancurkan semua stabilisator cerebrex untuk mengaksesnya.</CerebrexCore.description>
-  <!-- EN: Periksa intinya. -->
   <CerebrexCore.comps.CompCerebrexCore.activateDescString>Periksa intinya.</CerebrexCore.comps.CompCerebrexCore.activateDescString>
-  <!-- EN: Memeriksa... -->
   <CerebrexCore.comps.CompCerebrexCore.activateLabelString>Memeriksa...</CerebrexCore.comps.CompCerebrexCore.activateLabelString>
-  <!-- EN: memeriksa inti: {1}s -->
   <CerebrexCore.comps.CompCerebrexCore.activatingString>memeriksa inti: {1}s</CerebrexCore.comps.CompCerebrexCore.activatingString>
-  <!-- EN: memeriksa inti -->
   <CerebrexCore.comps.CompCerebrexCore.activatingStringPending>memeriksa inti</CerebrexCore.comps.CompCerebrexCore.activatingStringPending>
-  <!-- EN: Pilih siapa yang harus melakukan ini -->
   <CerebrexCore.comps.CompCerebrexCore.guiLabelString>Pilih siapa yang harus melakukan ini</CerebrexCore.comps.CompCerebrexCore.guiLabelString>
-  <!-- EN: memeriksa inti -->
   <CerebrexCore.comps.CompCerebrexCore.jobString>memeriksa inti</CerebrexCore.comps.CompCerebrexCore.jobString>
-  <!-- EN: menghancurkan inti otak kecil -->
+  <!-- EN: destroyed cerebrex core -->
   <CerebrexCore_Destroyed.label>menghancurkan inti otak kecil</CerebrexCore_Destroyed.label>
-  <!-- EN: Jaringan saraf yang hancur dari kawanan mekanoid yang pernah memimpin mekanoid di seluruh planet. -->
+  <!-- EN: The smashed neural nexus of the mechanoid swarm that once commanded mechanoids around the planet. -->
   <CerebrexCore_Destroyed.description>Jaringan saraf yang hancur dari kawanan mekanoid yang pernah memimpin mekanoid di seluruh planet.</CerebrexCore_Destroyed.description>
-  <!-- EN: hancurkan untuk mendapatkan sumber daya yang berharga -->
   <CerebrexCore_Destroyed.comps.CompInspectString.inspectString>hancurkan untuk mendapatkan sumber daya yang berharga</CerebrexCore_Destroyed.comps.CompInspectString.inspectString>
-  <!-- EN: penstabil otak kecil -->
+  <!-- EN: cerebrex stabilizer -->
   <CerebrexStabilizer.label>penstabil otak kecil</CerebrexStabilizer.label>
-  <!-- EN: Generator perisai jarak jauh yang membuat inti cerebrex di dekatnya hampir tak terkalahkan. Menghancurkan semua stabilisator akan memungkinkan akses langsung ke inti otak kecil. \n\nHati-hati, menghancurkan stabilisator akan memicu respons defensif. -->
+  <!-- EN: A remote shield generator that makes the nearby cerebrex core nearly invincible. Destroying all stabilizers will allow direct access to the cerebrex core.\n\nBe careful, destroying a stabilizer will prompt a defensive response. -->
   <CerebrexStabilizer.description>Generator perisai jarak jauh yang membuat inti cerebrex di dekatnya hampir tak terkalahkan. Menghancurkan semua stabilisator akan memungkinkan akses langsung ke inti otak kecil. \n\nHati-hati, menghancurkan stabilisator akan memicu respons defensif.</CerebrexStabilizer.description>
-  <!-- EN: kepompong belalang -->
+  <!-- EN: locust cocoon -->
   <CocoonLocust.label>kepompong belalang</CocoonLocust.label>
-  <!-- EN: Kepompong stasis berisi belalang.\n\nKetika kondisi tidak ramah, serangga terkadang membentuk kepompong stasis dan bersembunyi di bawah tanah. Kepompong ini menjaga serangga tetap aman dari api, suhu ekstrem, dan ancaman lainnya selama bertahun-tahun.\n\nPolusi dapat merangsang kepompong dan menyebabkannya muncul kembali, dan polutan yang kuat dapat menarik kepompong dari jarak yang jauh.\n\nKepompong tidak akan melakukan apa pun jika tidak diganggu. Jika kepompong diganggu atau dihancurkan, serangga di dalamnya akan bangkit dan menyerang, sehingga memicu kepompong lain di dekatnya dalam proses tersebut. -->
+  <!-- EN: A stasis cocoon containing a locust.\n\nWhen conditions are inhospitable, insects sometimes form stasis cocoons and burrow underground. These cocoons keep insects safe from fire, extreme temperatures, and other threats for years.\n\nPollutants can stimulate cocoons and cause them to resurface, and strong pollutants can attract cocoons from great distances.\n\nCocoons do nothing if they are not disturbed. If a cocoon is disturbed or destroyed, the insect within will awaken and attack, triggering other nearby cocoons in the process. -->
   <CocoonLocust.description>Kepompong stasis berisi belalang.\n\nKetika kondisi tidak ramah, serangga terkadang membentuk kepompong stasis dan bersembunyi di bawah tanah. Kepompong ini menjaga serangga tetap aman dari api, suhu ekstrem, dan ancaman lainnya selama bertahun-tahun.\n\nPolusi dapat merangsang kepompong dan menyebabkannya muncul kembali, dan polutan yang kuat dapat menarik kepompong dari jarak yang jauh.\n\nKepompong tidak akan melakukan apa pun jika tidak diganggu. Jika kepompong diganggu atau dihancurkan, serangga di dalamnya akan bangkit dan menyerang, sehingga memicu kepompong lain di dekatnya dalam proses tersebut.</CocoonLocust.description>
-  <!-- EN: kantung telur -->
+  <!-- EN: egg sac -->
   <EggSac.label>kantung telur</EggSac.label>
-  <!-- EN: Kantung berlendir berisi larva serangga. Proses kehamilan larva menghasilkan cahaya bercahaya redup. -->
+  <!-- EN: A slimy sac containing an insect larva. The larval gestation process generates a faint bioluminescent glow. -->
   <EggSac.description>Kantung berlendir berisi larva serangga. Proses kehamilan larva menghasilkan cahaya bercahaya redup.</EggSac.description>
-  <!-- EN: meriam gauss -->
+  <!-- EN: gauss cannon -->
   <GaussCannon.label>meriam gauss</GaussCannon.label>
-  <!-- EN: Meriam antikapal besar yang menggunakan elektromagnet untuk meluncurkan anak panah logam besar dengan kecepatan ekstrem. Meriam ini dimaksudkan untuk menghancurkan kapal atau pesawat ulang-alik yang masuk, sehingga tidak dapat membidik sasaran di darat. \n\nKapal yang menggunakan pengacau sinyal ultrateknologi mampu menghindari senjata-senjata tersebut. -->
+  <!-- EN: A massive anti-ship cannon that uses electromagnets to launch large metallic darts at extreme velocities. The cannon is intended to destroy incoming ships or shuttles, so it can't aim at ground targets.\n\nShips using ultratech signal jammers are capable of evading these weapons. -->
   <GaussCannon.description>Meriam antikapal besar yang menggunakan elektromagnet untuk meluncurkan anak panah logam besar dengan kecepatan ekstrem. Meriam ini dimaksudkan untuk menghancurkan kapal atau pesawat ulang-alik yang masuk, sehingga tidak dapat membidik sasaran di darat. \n\nKapal yang menggunakan pengacau sinyal ultrateknologi mampu menghindari senjata-senjata tersebut.</GaussCannon.description>
-  <!-- EN: drop pod mekanoid -->
+  <!-- EN: mechanoid drop pod -->
   <MechanoidDropPod.label>drop pod mekanoid</MechanoidDropPod.label>
-  <!-- EN: Pod kargo yang dapat diluncurkan dimaksudkan untuk membawa mekanoid. Ini juga dapat digunakan untuk manusia, hewan, dan benda. -->
+  <!-- EN: A launchable cargo pod intended to carry mechanoids. It is also usable for people, animals, and items. -->
   <MechanoidDropPod.description>Pod kargo yang dapat diluncurkan dimaksudkan untuk membawa mekanoid. Ini juga dapat digunakan untuk manusia, hewan, dan benda.</MechanoidDropPod.description>
-  <!-- EN: prosesor mekanisoid -->
+  <!-- EN: mechanoid processor -->
   <MechanoidProcessor.label>prosesor mekanisoid</MechanoidProcessor.label>
-  <!-- EN: Komputer mekanoid yang kuat. -->
+  <!-- EN: A powerful mechanoid computer. -->
   <MechanoidProcessor.description>Komputer mekanoid yang kuat.</MechanoidProcessor.description>
-  <!-- EN: melahirkan mechhive -->
+  <!-- EN: mechhive birther -->
   <MechhiveAssembler.label>melahirkan mechhive</MechhiveAssembler.label>
-  <!-- EN: Pabrik mekanoid otomatis. Secara berkala ia melahirkan mekanoid segar. -->
+  <!-- EN: An automated mechanoid factory. It periodically births fresh mechanoids. -->
   <MechhiveAssembler.description>Pabrik mekanoid otomatis. Secara berkala ia melahirkan mekanoid segar.</MechhiveAssembler.description>
-  <!-- EN: tiang mech -->
+  <!-- EN: mech pylon -->
   <MechPylon.label>tiang mech</MechPylon.label>
-  <!-- EN: Sebuah node dalam jaringan komputasi mekanoid terdistribusi. -->
+  <!-- EN: A node in a distributed mechanoid computation network. -->
   <MechPylon.description>Sebuah node dalam jaringan komputasi mekanoid terdistribusi.</MechPylon.description>
-  <!-- EN: relai mekanisoid -->
+  <!-- EN: mechanoid relay -->
   <MechRelay.label>relai mekanisoid</MechRelay.label>
-  <!-- EN: Sebuah node yang mengoordinasikan sinyal di seluruh jaringan komunikasi mekanoid seluruh planet. Sinyal perintah berasal dari mechhive – pusat kecerdasan mekanoid. -->
+  <!-- EN: A node that coordinates signals across a planet-wide mechanoid communication network. The command signals originate at the mechhive - the center of mechanoid intelligence. -->
   <MechRelay.description>Sebuah node yang mengoordinasikan sinyal di seluruh jaringan komunikasi mekanoid seluruh planet. Sinyal perintah berasal dari mechhive – pusat kecerdasan mekanoid.</MechRelay.description>
-  <!-- EN: Retas atau hancurkan stabilisator relai untuk mendapatkan gravcore. -->
   <MechRelay.comps.CompMechRelay.activeInspectString>Retas atau hancurkan stabilisator relai untuk mendapatkan gravcore.</MechRelay.comps.CompMechRelay.activeInspectString>
-  <!-- EN: Relai rusak -->
   <MechRelay.comps.CompMechRelay.crashedLetterLabel>Relai rusak</MechRelay.comps.CompMechRelay.crashedLetterLabel>
-  <!-- EN: Relai mekanoid telah jatuh ke tanah. Hancurkan untuk mendapatkan gravcore.\n\nBerhati-hatilah, mekanoid musuh akan segera tiba sebagai respons terhadap relai yang offline. -->
   <MechRelay.comps.CompMechRelay.crashedLetterText>Relai mekanoid telah jatuh ke tanah. Hancurkan untuk mendapatkan gravcore.\n\nBerhati-hatilah, mekanoid musuh akan segera tiba sebagai respons terhadap relai yang offline.</MechRelay.comps.CompMechRelay.crashedLetterText>
-  <!-- EN: Destabilisasi -->
   <MechRelay.comps.CompMechRelay.destabilizationInspectString>Destabilisasi</MechRelay.comps.CompMechRelay.destabilizationInspectString>
-  <!-- EN: Relai mekanoid mulai tidak stabil. -->
   <MechRelay.comps.CompMechRelay.destabilizationMessage>Relai mekanoid mulai tidak stabil.</MechRelay.comps.CompMechRelay.destabilizationMessage>
-  <!-- EN: relai mekanoid rusak -->
+  <!-- EN: crashed mechanoid relay -->
   <MechRelay_Crashed.label>relai mekanoid rusak</MechRelay_Crashed.label>
-  <!-- EN: Sebuah node yang mengoordinasikan sinyal di seluruh jaringan komunikasi mekanoid seluruh planet. Sinyal perintah berasal dari mechhive – pusat kecerdasan mekanoid. -->
+  <!-- EN: A node that coordinates signals across a planet-wide mechanoid communication network. The command signals originate at the mechhive - the center of mechanoid intelligence. -->
   <MechRelay_Crashed.description>Sebuah node yang mengoordinasikan sinyal di seluruh jaringan komunikasi mekanoid seluruh planet. Sinyal perintah berasal dari mechhive – pusat kecerdasan mekanoid.</MechRelay_Crashed.description>
-  <!-- EN: berisi: Gravcore -->
   <MechRelay_Crashed.comps.CompInspectString.inspectString>berisi: Gravcore</MechRelay_Crashed.comps.CompInspectString.inspectString>
-  <!-- EN: penstabil relai -->
+  <!-- EN: relay stabilizer -->
   <MechStabilizer.label>penstabil relai</MechStabilizer.label>
-  <!-- EN: Proyektor pelindung yang melindungi relai mekanoid di dekatnya. Semua stabilisator harus diretas atau dihancurkan untuk menonaktifkan perisai. \n\nMenghancurkan stabilizer akan memicu respons defensif. Peretasan adalah pilihan yang lebih lambat namun lebih aman. -->
+  <!-- EN: A shield projecter that protects a nearby mechanoid relay. All stabilizers must be hacked or destroyed to deactivate the shield.\n\nDestroying a stabilizer will prompt a defensive response. Hacking is a slower but safer option. -->
   <MechStabilizer.description>Proyektor pelindung yang melindungi relai mekanoid di dekatnya. Semua stabilisator harus diretas atau dihancurkan untuk menonaktifkan perisai. \n\nMenghancurkan stabilizer akan memicu respons defensif. Peretasan adalah pilihan yang lebih lambat namun lebih aman.</MechStabilizer.description>
-  <!-- EN: Dinonaktifkan. -->
   <MechStabilizer.comps.CompHackable.hackedInspectString>Dinonaktifkan.</MechStabilizer.comps.CompHackable.hackedInspectString>
-  <!-- EN: {HACKER_labelShort} telah selesai meretas {SUBJECT_labelNoParenthesisDef}. -->
   <MechStabilizer.comps.CompHackable.hackedMessage>{HACKER_labelShort} telah selesai meretas {SUBJECT_labelNoParenthesisDef}.</MechStabilizer.comps.CompHackable.hackedMessage>
-  <!-- EN: Retas untuk menonaktifkan stabilizer. -->
   <MechStabilizer.comps.CompHackable.notHackedInspectString>Retas untuk menonaktifkan stabilizer.</MechStabilizer.comps.CompHackable.notHackedInspectString>
-  <!-- EN: tembok yang dibentengi -->
   <OrbitalAncientFortifiedWall.label>tembok yang dibentengi</OrbitalAncientFortifiedWall.label>
-  <!-- EN: Dinding yang sangat diperkuat terbuat dari polimer ultrateknologi. -->
   <OrbitalAncientFortifiedWall.description>Dinding yang sangat diperkuat terbuat dari polimer ultrateknologi.</OrbitalAncientFortifiedWall.description>
-  <!-- EN: antar-jemput penumpang -->
+  <!-- EN: passenger shuttle -->
   <PassengerShuttle.label>antar-jemput penumpang</PassengerShuttle.label>
-  <!-- EN: Pesawat ulang-alik bertenaga bahan bakar kimia yang dirancang untuk perjalanan jarak jauh. Ia mampu mencapai lokasi orbit. -->
+  <!-- EN: A chemfuel-powered shuttle designed for long-distance travel. It is capable of reaching orbital locations. -->
   <PassengerShuttle.description>Pesawat ulang-alik bertenaga bahan bakar kimia yang dirancang untuk perjalanan jarak jauh. Ia mampu mencapai lokasi orbit.</PassengerShuttle.description>
-  <!-- EN: {0} siap diluncurkan kembali. -->
   <PassengerShuttle.comps.CompLaunchable.cooldownEndedMessage>{0} siap diluncurkan kembali.</PassengerShuttle.comps.CompLaunchable.cooldownEndedMessage>
-  <!-- EN: bahan bakar kimia -->
   <PassengerShuttle.comps.CompRefuelable.fuelGizmoLabel>bahan bakar kimia</PassengerShuttle.comps.CompRefuelable.fuelGizmoLabel>
-  <!-- EN: bahan bakar kimia -->
   <PassengerShuttle.comps.CompRefuelable.fuelLabel>bahan bakar kimia</PassengerShuttle.comps.CompRefuelable.fuelLabel>
-  <!-- EN: pemindai survei -->
+  <!-- EN: surveying scanner -->
   <SurveyScanner.label>pemindai survei</SurveyScanner.label>
-  <!-- EN: Unit sensor pita lebar yang dapat mendeteksi dan memetakan berbagai fitur di area lokal. -->
+  <!-- EN: A wideband sensor unit that can detect and map various features in a local area. -->
   <SurveyScanner.description>Unit sensor pita lebar yang dapat mendeteksi dan memetakan berbagai fitur di area lokal.</SurveyScanner.description>
-  <!-- EN: memindai area lokal: {DURATION} -->
   <SurveyScanner.comps.CompCountdown.label>memindai area lokal: {DURATION}</SurveyScanner.comps.CompCountdown.label>
 </LanguageData>

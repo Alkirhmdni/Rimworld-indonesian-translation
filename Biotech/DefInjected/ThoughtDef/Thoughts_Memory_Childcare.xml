@@ -1,19 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <!-- EN: bayi menangis -->
   <CryingBaby.stages.baby_crying.label>bayi menangis</CryingBaby.stages.baby_crying.label>
-  <!-- EN: Tangisan melengking itu sangat mengganggu! -->
   <CryingBaby.stages.baby_crying.description>Tangisan melengking itu sangat mengganggu!</CryingBaby.stages.baby_crying.description>
-  <!-- EN: bayi terkikik -->
   <GigglingBaby.stages.baby_giggling.label>bayi terkikik</GigglingBaby.stages.baby_giggling.label>
-  <!-- EN: Mendengar bayi terkikik selalu membuatku tersenyum. -->
   <GigglingBaby.stages.baby_giggling.description>Mendengar bayi terkikik selalu membuatku tersenyum.</GigglingBaby.stages.baby_giggling.description>
-  <!-- EN: bayiku menangis -->
   <MyCryingBaby.stages.my_baby_is_crying.label>bayiku menangis</MyCryingBaby.stages.my_baby_is_crying.label>
-  <!-- EN: Bayiku menangis. Semoga tangisnya segera berhenti. -->
   <MyCryingBaby.stages.my_baby_is_crying.description>Bayiku menangis. Semoga tangisnya segera berhenti.</MyCryingBaby.stages.my_baby_is_crying.description>
-  <!-- EN: bayiku terkikik -->
   <MyGigglingBaby.stages.my_baby_giggling.label>bayiku terkikik</MyGigglingBaby.stages.my_baby_giggling.label>
-  <!-- EN: Bayiku paling lucu di seluruh antroposfer! -->
   <MyGigglingBaby.stages.my_baby_giggling.description>Bayiku paling lucu di seluruh antroposfer!</MyGigglingBaby.stages.my_baby_giggling.description>
 </LanguageData>

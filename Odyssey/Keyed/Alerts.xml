@@ -1,27 +1,27 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <!-- EN: Paparan vakum -->
+  <!-- EN: Vacuum exposure -->
   <AlertVacuumExposure>Paparan vakum</AlertVacuumExposure>
-  <!-- EN: Orang-orang dan hewan-hewan ini menderita akibat paparan ruang hampa udara:\n{0}\n\nBawa mereka ke area bertekanan sebelum mereka mati. -->
+  <!-- EN: These people and animals are suffering from exposure to the vacuum of space:\n{0}\n\nGet them to a pressurized area before they die. -->
   <AlertVacuumExposureDesc>Orang-orang dan hewan-hewan ini menderita akibat paparan ruang hampa udara:\n{0}\n\nBawa mereka ke area bertekanan sebelum mereka mati.</AlertVacuumExposureDesc>
-  <!-- EN: Ancaman mekanis -->
+  <!-- EN: Mechanoid threat -->
   <AlertMechanoidThreat>Ancaman mekanis</AlertMechanoidThreat>
-  <!-- EN: Sebuah mechhive sedang melakukan pemindaian untuk menentukan lokasi kamu. Ini akan mengirimkan serangan besar-besaran dari mekanoid musuh ketika ia menemukan kamu.\n\nLarilah dari peta sebelum mekanoid tiba! -->
+  <!-- EN: A mechhive is conducting scans to determine your location. It will send a massive raid of hostile mechanoids when it locates you.\n\nFlee the map before mechanoids arrive! -->
   <AlertMechanoidThreatDesc>Sebuah mechhive sedang melakukan pemindaian untuk menentukan lokasi kamu. Ini akan mengirimkan serangan besar-besaran dari mekanoid musuh ketika ia menemukan kamu.\n\nLarilah dari peta sebelum mekanoid tiba!</AlertMechanoidThreatDesc>
-  <!-- EN: Mekanoid masuk -->
+  <!-- EN: Incoming mechanoids -->
   <AlertMechanoidThreatCritical>Mekanoid masuk</AlertMechanoidThreatCritical>
-  <!-- EN: Sebuah mechhive telah menemukan lokasi kamu. Ini akan mengirimkan beberapa gelombang mekanoid yang bermusuhan. \n\nLari dari peta sebelum mekanoid tiba! -->
+  <!-- EN: A mechhive has discovered your location. It will send multiple waves of hostile mechanoids.\n\nFlee the map before mechanoids arrive! -->
   <AlertMechanoidThreatCriticalDesc>Sebuah mechhive telah menemukan lokasi kamu. Ini akan mengirimkan beberapa gelombang mekanoid yang bermusuhan. \n\nLari dari peta sebelum mekanoid tiba!</AlertMechanoidThreatCriticalDesc>
-  <!-- EN: Stabilisator tersisa -->
+  <!-- EN: Stabilizers remaining -->
   <StabilizersRemainingAlertLabel>Stabilisator tersisa</StabilizersRemainingAlertLabel>
-  <!-- EN: Inti cerebrex saat ini kebal. Temukan dan hancurkan stabilisatornya untuk mendapatkan akses ke intinya. -->
+  <!-- EN: The cerebrex core is currently invulnerable. Find and destroy its stabilizers to gain access to the core. -->
   <StabilizersRemainingAlertDescription>Inti cerebrex saat ini kebal. Temukan dan hancurkan stabilisatornya untuk mendapatkan akses ke intinya.</StabilizersRemainingAlertDescription>
-  <!-- EN: Stabilisator tersisa -->
+  <!-- EN: Stabilizers remaining -->
   <RelayStabilizersRemainingAlertLabel>Stabilisator tersisa</RelayStabilizersRemainingAlertLabel>
-  <!-- EN: Relai saat ini dilindungi oleh stabilisator terdekat. Hancurkan atau retas mereka untuk mengacaukannya. -->
+  <!-- EN: The relay is currently protected by nearby stabilizers. Destroy or hack them to destabilize it. -->
   <RelayStabilizersRemainingAlertDescription>Relai saat ini dilindungi oleh stabilisator terdekat. Hancurkan atau retas mereka untuk mengacaukannya.</RelayStabilizersRemainingAlertDescription>
-  <!-- EN: Lindungi pemindai -->
+  <!-- EN: Protect the scanner -->
   <SurveyScannerAlertLabel>Lindungi pemindai</SurveyScannerAlertLabel>
-  <!-- EN: Lindungi pemindai hingga operasi survei selesai. -->
+  <!-- EN: Protect the scanner until the surveying operation is complete. -->
   <SurveyScannerAlertDescription>Lindungi pemindai hingga operasi survei selesai.</SurveyScannerAlertDescription>
 </LanguageData>

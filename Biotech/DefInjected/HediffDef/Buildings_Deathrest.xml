@@ -1,21 +1,18 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <!-- EN: lonjakan glukosoid -->
+  <!-- EN: glucosoid rush -->
   <GlucosoidRush.label>lonjakan glukosoid</GlucosoidRush.label>
-  <!-- EN: Kecepatan gerak meningkat karena orang ini menggunakan pompa glukosoid saat menjalani deathrest. Efek ini bertahan hingga deathrest berikutnya. -->
+  <!-- EN: Move speed is increased because this person used a glucosoid pump while deathresting. This effect lasts until the next deathrest. -->
   <GlucosoidRush.description>Kecepatan gerak meningkat karena orang ini menggunakan pompa glukosoid saat menjalani deathrest. Efek ini bertahan hingga deathrest berikutnya.</GlucosoidRush.description>
-  <!-- EN: Bertahan hingga deathrest berikutnya. -->
   <GlucosoidRush.extraTooltip>Bertahan hingga deathrest berikutnya.</GlucosoidRush.extraTooltip>
-  <!-- EN: hemogen meningkat -->
+  <!-- EN: hemogen amplified -->
   <HemogenAmplified.label>hemogen meningkat</HemogenAmplified.label>
-  <!-- EN: Semua perolehan hemogen berlipat ganda karena orang ini menggunakan penguat hemogen saat menjalani deathrest. Efek ini bertahan hingga deathrest berikutnya. -->
+  <!-- EN: All hemogen gains are multiplied up because this person used a hemogen amplifier while deathresting. This effect lasts until the next deathrest. -->
   <HemogenAmplified.description>Semua perolehan hemogen berlipat ganda karena orang ini menggunakan penguat hemogen saat menjalani deathrest. Efek ini bertahan hingga deathrest berikutnya.</HemogenAmplified.description>
-  <!-- EN: Bertahan hingga deathrest berikutnya. -->
   <HemogenAmplified.extraTooltip>Bertahan hingga deathrest berikutnya.</HemogenAmplified.extraTooltip>
-  <!-- EN: lonjakan psikofluida -->
+  <!-- EN: psychofluid rush -->
   <PsychofluidRush.label>lonjakan psikofluida</PsychofluidRush.label>
-  <!-- EN: Kepekaan psikis meningkat karena orang ini menggunakan pompa psikofluida saat menjalani deathrest. Efek ini bertahan hingga deathrest berikutnya. -->
+  <!-- EN: Psychic sensitivity is enhanced because this person used a psychofluid pump while deathresting. This effect lasts until the next deathrest. -->
   <PsychofluidRush.description>Kepekaan psikis meningkat karena orang ini menggunakan pompa psikofluida saat menjalani deathrest. Efek ini bertahan hingga deathrest berikutnya.</PsychofluidRush.description>
-  <!-- EN: Bertahan hingga deathrest berikutnya. -->
   <PsychofluidRush.extraTooltip>Bertahan hingga deathrest berikutnya.</PsychofluidRush.extraTooltip>
 </LanguageData>
