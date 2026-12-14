@@ -25,7 +25,7 @@ import shutil
 import sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-DLCS = ["Core", "Royalty", "Biotech", "Odyssey"]
+DLCS = ["Core", "Royalty", "Ideology", "Biotech", "Anomaly", "Odyssey"]
 PACK_NAME = "RimWorld-Indonesian-Language-Pack"
 
 
