@@ -21,7 +21,7 @@
     <li>desc_sentence->Adegan tersebut tampaknya terjadi di luar angkasa.</li>
     <li>desc_sentence->Di bawah helm yang hancur ada mata tak bernyawa.</li>
     <li>desc_sentence->[Quantity_adjphrase] bintang bengkok mengelilingi gambar.</li>
-    <li>desc_sentence->[PAWN_nameDef] memakai vacsuit yang sobek.</li>
+    <li>desc_sentence->[PAWN_nameDef] memakai baju antariksa yang sobek.</li>
     <li>desc_sentence->Asteroid [Color] tampak besar di belakang gambar.</li>
     <li>desc_sentence->Di belakang gambar terdapat planet besar [Color].</li>
   -->
@@ -44,7 +44,7 @@
     <li>desc_sentence-&gt;Adegan tersebut tampaknya terjadi di luar angkasa.</li>
     <li>desc_sentence-&gt;Di bawah helm yang hancur ada mata tak bernyawa.</li>
     <li>desc_sentence-&gt;[Quantity_adjphrase] bintang bengkok mengelilingi gambar.</li>
-    <li>desc_sentence-&gt;[PAWN_nameDef] memakai vacsuit yang sobek.</li>
+    <li>desc_sentence-&gt;[PAWN_nameDef] memakai baju antariksa yang sobek.</li>
     <li>desc_sentence-&gt;Asteroid [Color] tampak besar di belakang gambar.</li>
     <li>desc_sentence-&gt;Di belakang gambar terdapat planet besar [Color].</li>
   </VacuumExposureRevealed.rulePack.rulesStrings>

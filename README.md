@@ -5,9 +5,9 @@
 ![Translation report](https://img.shields.io/badge/Translation%20Report-0%20error-brightgreen)
 ![Bahasa Indonesia](https://img.shields.io/badge/Bahasa-Indonesia-redwhite)
 
-Terjemahan Bahasa Indonesia lengkap untuk **RimWorld** — mencakup game inti (**Core**)
-dan tiga DLC (**Royalty**, **Biotech**, **Odyssey**) — disusun dalam struktur folder
-per-DLC mengikuti format repo lokalisasi resmi Ludeon.
+Terjemahan Bahasa Indonesia lengkap untuk game inti **RimWorld (Core)** dan DLC
+**Royalty**, **Biotech**, serta **Odyssey**, disusun dalam struktur folder per-DLC
+mengikuti format repo lokalisasi resmi Ludeon.
 
 ---
 
@@ -107,7 +107,7 @@ atau **manual** per folder DLC. Keduanya menghasilkan terjemahan yang sama persi
 > memasang terjemahan secara manual. Hasil terjemahannya sama persis dengan cara
 > manual — pasang **salah satu saja**, jangan keduanya sekaligus.
 
-1. Unduh `RimWorld-Indonesian-Language-Pack-FINAL-104.zip` dari halaman
+1. Unduh `RimWorld-Indonesian-Language-Pack-v1.7.1.zip` dari halaman
    [**Releases**](../../releases) repo ini.
 2. Ekstrak zip tersebut supaya kamu mendapatkan folder `RimWorld-Indonesian-Language-Pack/`.
 3. Salin folder itu ke folder **Mods** RimWorld kamu
@@ -172,6 +172,10 @@ Beli dan dukung pengembangnya di Steam: <https://store.steampowered.com/app/2941
 > **Disclaimer:** proyek penggemar tidak resmi. Repo ini **tidak berafiliasi dengan,
 > tidak didukung, dan tidak disetujui oleh Ludeon Studios**. *RimWorld* dan semua aset
 > terkait adalah milik Ludeon Studios.
+>
+> “Portions of the materials used to create this content/mod are trademarks and/or
+> copyrighted works of Ludeon Studios Inc. All rights reserved by Ludeon. This
+> content/mod is not official and is not endorsed by Ludeon.”
 
 ## Lisensi
 
@@ -186,3 +190,4 @@ cipta Ludeon Studios.
 | 14 Desember 2026 | Rilis awal terjemahan Bahasa Indonesia untuk Core, Royalty, Biotech, dan Odyssey |
 | 14 Desember 2026 | Verifikasi TranslationReport bersih total (0 error, 0 missing) dan poles kualitas menyeluruh, termasuk dukungan RimWorld 1.6/1.7 |
 | 14 Desember 2026 | Konversi ke struktur folder per-DLC dan publikasi di GitHub |
+| 14 Desember 2026 | Rilis v1.7.1: perbaikan istilah Odyssey dan dokumentasi cakupan |

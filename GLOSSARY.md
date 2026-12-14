@@ -201,6 +201,8 @@ Aturan:
 | gravlite | gravlite | Nama material; pertahankan (seperti *plasteel*) |
 | gravcore | gravcore | Komponen inti gravship; pertahankan |
 | vacstone | batu vakum | Bukan “batu vaksin” — *vac* = vakum |
+| vacsuit | baju antariksa | Pakaian pelindung untuk bertahan di ruang hampa |
+| vacsuit helmet | helm antariksa | Helm untuk bernapas di ruang hampa |
 | vacskin gland | kelenjar kulit vakum | Kelenjar pembentuk penghalang vakum pada kulit |
 | psilocap | psilocap | Jamur obat Odyssey; pertahankan |
 | heavy bridge | jembatan berat | Riset: `HeavyBridges` |
