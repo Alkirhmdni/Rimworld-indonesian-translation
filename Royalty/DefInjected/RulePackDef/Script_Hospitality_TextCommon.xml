@@ -72,14 +72,14 @@
     <li>workInfo(lodgersWillNotWork==true,priority=1)-&gt;\n\n[lodgersLabelSingOrPluralDef] tidak akan melakukan pekerjaan apa pun.</li>
     <li>commonDescEnding-&gt;[helpersParagraph]</li>
     <li>enemyGroupsParagraph-&gt;[threatDescriptionParagraph]</li>
-    <li>threatDescriptionParagraph(threatType==Raids,threatCount==1,threatSize==1)-&gt;akan ada (*Ancaman)serangan(/Ancaman) kira-kira sebesar ini:\n\n[threatExample]</li>
-    <li>threatDescriptionParagraph(threatType==Raids,threatCount==1,threatSize&gt;1)-&gt;akan ada (*Ancaman)serangan(/Ancaman) kekuatan [threatSize]x dan kira-kira sebesar ini:\n\n[threatExample]</li>
-    <li>threatDescriptionParagraph(threatType==Raids,threatCount&gt;1,threatSize==1)-&gt;akan ada (* Ancaman) penggerebekan [threatCount] (/ Ancaman) kira-kira sebesar ini: \n\n[threatExample]</li>
-    <li>threatDescriptionParagraph(threatType==Raids,threatCount&gt;1,threatSize&gt;1)-&gt;akan ada (*Ancaman)serangan [threatCount](/Ancaman) kekuatan [threatSize]x dan kira-kira sebesar ini:\n\n[threatExample]</li>
-    <li>threatDescriptionParagraph(threatType==MechClusters,threatCount==1,threatSize==1)-&gt;(*Ancaman)klaster mekanoid(/Ancaman) akan diterapkan di sekitar.</li>
-    <li>threatDescriptionParagraph(threatType==MechClusters,threatCount==2,threatSize==1)-&gt;(*Ancaman)dua klaster mekanoid(/Ancaman) akan diterapkan di dekatnya.</li>
-    <li>threatDescriptionParagraph(threatType==MechClusters,threatCount==1,threatSize&gt;1)-&gt;(*Ancaman)klaster mekanoid(/Ancaman) berukuran [threatSize]x akan diterapkan di dekatnya.</li>
-    <li>threatDescriptionParagraph(threatType==MechClusters,threatCount==2,threatSize&gt;1)-&gt;(*Ancaman)dua klaster mekanoid(/Ancaman) berukuran [threatSize]x akan diterapkan di dekatnya.</li>
+    <li>threatDescriptionParagraph(threatType==Raids,threatCount==1,threatSize==1)-&gt;akan ada (*Threat)serangan(/Threat) kira-kira sebesar ini:\n\n[threatExample]</li>
+    <li>threatDescriptionParagraph(threatType==Raids,threatCount==1,threatSize&gt;1)-&gt;akan ada (*Threat)serangan(/Threat) kekuatan [threatSize]x dan kira-kira sebesar ini:\n\n[threatExample]</li>
+    <li>threatDescriptionParagraph(threatType==Raids,threatCount&gt;1,threatSize==1)-&gt;akan ada (*Threat)[threatCount] serangan(/Threat) kira-kira sebesar ini:\n\n[threatExample]</li>
+    <li>threatDescriptionParagraph(threatType==Raids,threatCount&gt;1,threatSize&gt;1)-&gt;akan ada (*Threat)serangan [threatCount](/Threat) kekuatan [threatSize]x dan kira-kira sebesar ini:\n\n[threatExample]</li>
+    <li>threatDescriptionParagraph(threatType==MechClusters,threatCount==1,threatSize==1)-&gt;(*Threat)klaster mekanoid(/Threat) akan diterapkan di sekitar.</li>
+    <li>threatDescriptionParagraph(threatType==MechClusters,threatCount==2,threatSize==1)-&gt;(*Threat)dua klaster mekanoid(/Threat) akan diterapkan di dekatnya.</li>
+    <li>threatDescriptionParagraph(threatType==MechClusters,threatCount==1,threatSize&gt;1)-&gt;(*Threat)klaster mekanoid(/Threat) berukuran [threatSize]x akan diterapkan di dekatnya.</li>
+    <li>threatDescriptionParagraph(threatType==MechClusters,threatCount==2,threatSize&gt;1)-&gt;(*Threat)dua klaster mekanoid(/Threat) berukuran [threatSize]x akan diterapkan di dekatnya.</li>
     <li>threatsInfoMechClustersSingleHuman-&gt;[lodgers0_nameDef] baru-baru ini [mechViolation], dan telah ditargetkan oleh kawanan mekanoid yang mengorbit.</li>
     <li>threatsInfoMechClustersMultiPrisoners-&gt;Para tahanan baru-baru ini [mechViolation], dan telah menjadi sasaran gerombolan mekanoid yang mengorbit.</li>
     <li>threatsInfoMechRaidsSingleHuman-&gt;[lodgers0_nameDef] baru-baru ini [mechViolation], dan telah menjadi sasaran sarang mekanoid.</li>

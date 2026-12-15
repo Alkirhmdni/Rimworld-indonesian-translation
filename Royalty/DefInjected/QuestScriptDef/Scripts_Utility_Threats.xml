@@ -10,13 +10,13 @@
     <li>threatDescription->(*Threat)[hivesCount] insect hives(/Threat) will burrow up from underground.</li>
   -->
   <Util_Infestation.questDescriptionRules.rulesStrings>
-    <li>threatDescription-&gt;(*Ancaman)Sarang serangga [hivesCount](/Ancaman) akan bersembunyi dari bawah tanah.</li>
+    <li>threatDescription-&gt;(*Threat)Sarang serangga [hivesCount](/Threat) akan menggali naik dari bawah tanah.</li>
   </Util_Infestation.questDescriptionRules.rulesStrings>
   <!-- EN:
     <li>threatDescription->a pack of (*Threat)[animalCount] manhunting [animalKind_labelPlural](/Threat) will arrive.</li>
   -->
   <Util_ManhunterPack.questDescriptionRules.rulesStrings>
-    <li>threatDescription-&gt;paket (*Ancaman)[animalCount] perburuan [animalKind_labelPlural](/Ancaman) akan tiba.</li>
+    <li>threatDescription-&gt;sekawanan (*Threat)[animalCount] [animalKind_labelPlural] pemburu(/Threat) akan tiba.</li>
   </Util_ManhunterPack.questDescriptionRules.rulesStrings>
   <!-- EN:
     <li>threatDescription->a new site will appear nearby, where [allSitePartsDescriptions] This threat will remain until you go destroy it.</li>

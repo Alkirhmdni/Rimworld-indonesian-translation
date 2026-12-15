@@ -4,11 +4,11 @@
   <DefiniteArticle>itu</DefiniteArticle>
   <IndefiniteForm>sebuah {0}</IndefiniteForm>
   <DefiniteForm>{0} itu</DefiniteForm>
-  <Proits>milikku</Proits>
-  <Prohis>milikmu</Prohis>
+  <Proits>miliknya</Proits>
+  <Prohis>miliknya</Prohis>
   <Proher>miliknya</Proher>
-  <ProitsCap>Milikku</ProitsCap>
-  <ProhisCap>Milikmu</ProhisCap>
+  <ProitsCap>Miliknya</ProitsCap>
+  <ProhisCap>Miliknya</ProhisCap>
   <ProherCap>Miliknya</ProherCap>
   <ProitObj>itu</ProitObj>
   <ProhimObj>dia</ProhimObj>

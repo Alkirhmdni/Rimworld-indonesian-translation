@@ -1,6 +1,6 @@
 # Glosarium & Gaya Terjemahan — RimWorld Bahasa Indonesia
 
-Acuan tunggal istilah untuk Core, Royalty, Biotech, dan Odyssey dalam repo ini.
+Acuan tunggal istilah untuk Core, Royalty, Ideology, Biotech, Anomaly, dan Odyssey dalam repo ini.
 Kalau sebuah istilah belum ada di glosarium, tambahkan dulu ke tabel sebelum
 dipakai di banyak file. Entri di sini mencerminkan pemakaian nyata pada pack
 terjemahan yang lolos validasi statis `tools/validate.py` (14 Desember 2026).

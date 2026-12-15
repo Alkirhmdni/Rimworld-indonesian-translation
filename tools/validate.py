@@ -9,6 +9,7 @@ Pemeriksaan:
   4. Kurung kurawal { } seimbang dan token {..} tidak bersarang.
   5. Token [..] seimbang.
   6. Komentar <!-- EN: ... --> tidak memuat "--".
+  7. Tag markup (*Tag)...(/Tag) dan tag kaya <color>/<b>/<i>/<size> valid & seimbang.
 """
 
 from __future__ import annotations
@@ -23,6 +24,9 @@ SKIP_DIRS = {".git", ".github", "tools", "About", "build"}
 
 BRACE_TOKEN = re.compile(r"\{\{[^{}]*\}\}|\{[^{}]*\}")
 BRACKET_TOKEN = re.compile(r"\[[^\[\]]*\]")
+MARKUP_TAG = re.compile(r"\(([*/])([^)\n]*)\)")
+ALLOWED_MARKUP_TAGS = {"Threat", "Reward", "Name", "DateTime", "Gray", "SectionTitle"}
+RICH_TAGS = ("color", "b", "i", "size")
 
 
 def braces_ok(value: str) -> bool:
@@ -33,6 +37,38 @@ def braces_ok(value: str) -> bool:
 def brackets_ok(value: str) -> bool:
     rest = BRACKET_TOKEN.sub("", value)
     return "[" not in rest and "]" not in rest
+
+
+def check_markup_and_rich_tags(rel: str, tag: str, value: str) -> list[str]:
+    errors: list[str] = []
+    opens: list[str] = []
+    closes: list[str] = []
+
+    for kind, name in MARKUP_TAG.findall(value):
+        if name != name.strip() or name not in ALLOWED_MARKUP_TAGS:
+            errors.append(f"{rel}: tag markup tidak valid '({kind}{name})' pada <{tag}>")
+            continue
+        if kind == "*":
+            opens.append(name)
+        else:
+            closes.append(name)
+
+    if sorted(opens) != sorted(closes):
+        errors.append(
+            f"{rel}: tag markup (*Tag)/(/Tag) tidak seimbang pada <{tag}> "
+            f"(buka={opens}, tutup={closes})"
+        )
+
+    for rich_tag in RICH_TAGS:
+        open_count = len(re.findall(rf"<{rich_tag}(?:\s|=|>)", value))
+        close_count = len(re.findall(rf"</{rich_tag}>", value))
+        if open_count != close_count:
+            errors.append(
+                f"{rel}: tag <{rich_tag}> tidak seimbang pada <{tag}> "
+                f"(buka={open_count}, tutup={close_count})"
+            )
+
+    return errors
 
 
 def iter_xml(root: str):
@@ -79,6 +115,8 @@ def check_file(path: str) -> list[str]:
 
         if not brackets_ok(value):
             errors.append(f"{rel}: kurung siku/token [..] tidak valid pada <{element.tag}>")
+
+        errors.extend(check_markup_and_rich_tags(rel, element.tag, value))
 
     return errors
 

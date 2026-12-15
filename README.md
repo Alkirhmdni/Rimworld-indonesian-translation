@@ -83,10 +83,10 @@ Repo ini diverifikasi secara **statis** pada **15 Desember 2026**:
 
 | Pemeriksaan statis | Hasil |
 |---|---:|
-| File XML dapat di-parse | **1.188 / 1.188** |
+| File XML dapat di-parse *(1.187 DLC + `LanguageInfo.xml`)* | **1.188 / 1.188** |
 | Key duplikat dalam satu file | **0** |
 | Newline/tab literal di nilai | **0** |
-| Kurung kurawal `{ }` dan token `[ ]` tidak valid | **0** |
+| Kurung kurawal `{ }`, `[ ]`, tag `(*Tag)` & `<color>` tidak valid | **0** |
 | Komentar `<!-- EN: ... -->` bermasalah | **0** |
 
 Jalankan sendiri:
@@ -185,17 +185,19 @@ DLC. Pasang **salah satu saja**, jangan keduanya sekaligus.
    tutup dan restart game.
 5. Pilih **Bahasa Indonesia** di *Options > Language*.
 
-Pack mod berisi gabungan Core, Royalty, Biotech, dan Odyssey dalam satu paket,
+Pack mod berisi gabungan Core, Royalty, Ideology, Biotech, Anomaly, dan Odyssey dalam satu paket,
 dengan `supportedVersions` untuk RimWorld **1.6** dan **1.7**.
 
 ### B. Pasang manual per folder DLC
 
-Salin setiap folder DLC ke folder bahasa Indonesia pada instalasi game:
+Salin setiap folder DLC yang kamu miliki ke folder bahasa Indonesia pada instalasi game:
 
 ```text
 <folder game>/Data/Core/Languages/Indonesian/       ← isi folder Core/ di repo ini
 <folder game>/Data/Royalty/Languages/Indonesian/    ← isi folder Royalty/ di repo ini
+<folder game>/Data/Ideology/Languages/Indonesian/   ← isi folder Ideology/ di repo ini
 <folder game>/Data/Biotech/Languages/Indonesian/    ← isi folder Biotech/ di repo ini
+<folder game>/Data/Anomaly/Languages/Indonesian/    ← isi folder Anomaly/ di repo ini
 <folder game>/Data/Odyssey/Languages/Indonesian/    ← isi folder Odyssey/ di repo ini
 ```
 
@@ -209,7 +211,7 @@ lalu restart game.
 
 ## 📝 Catatan terjemahan
 
-Glosarium lengkap (Core, Royalty, Biotech, Odyssey), aturan gaya bahasa, dan
+Glosarium lengkap (Core, Royalty, Ideology, Biotech, Anomaly, Odyssey), aturan gaya bahasa, dan
 placeholder ada di [**GLOSSARY.md**](GLOSSARY.md).
 
 - Sapaan pemain memakai **“kamu”** (bukan “Anda”), sesuai glosarium proyek.
@@ -231,8 +233,8 @@ placeholder ada di [**GLOSSARY.md**](GLOSSARY.md).
 ## 🤝 Kontribusi
 
 1. Fork repo ini, lalu buat branch dari `main`.
-2. Kerjakan perubahan di folder DLC yang sesuai (`Core/`, `Royalty/`, `Biotech/`,
-   `Odyssey/`).
+2. Kerjakan perubahan di folder DLC yang sesuai (`Core/`, `Royalty/`, `Ideology/`,
+   `Biotech/`, `Anomaly/`, `Odyssey/`).
 3. Jaga placeholder tetap utuh, lalu jalankan `python3 tools/validate.py` sebelum commit.
 4. Uji di dalam game, lalu generate *Translation report* — pastikan tidak ada error baru.
 5. Kirim pull request dengan deskripsi singkat. PR kecil per kategori file lebih disukai.
@@ -286,6 +288,7 @@ lainnya, yang tetap menjadi hak cipta Ludeon Studios.
 | 14 Desember 2026 | Rilis v1.7.2: paket dibangun ulang dari repo yang sudah diperbaiki, plus CI validasi |
 | 15 Desember 2026 | Terjemahan Ideology selesai: seluruh Keyed dan DefInjected |
 | 15 Desember 2026 | Terjemahan Anomaly selesai: seluruh Keyed dan DefInjected termasuk Strings nama creepjoiner; pembaruan statistik, dokumentasi, dan paket rilis |
+| 15 Desember 2026 | Perbaikan hasil audit repo: pulihkan tag `(*Threat)`/`(/Threat)`, perbaiki kata ganti `Grammar.xml`, deduplikasi key `Keyed` saat build pack, perluas `validate.py`, sertakan `LICENSE`, serta sinkronisasi dokumentasi |
 
 ---
 
