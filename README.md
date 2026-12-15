@@ -4,7 +4,7 @@
 
 # RimWorld Bahasa Indonesia
 
-**Terjemahan Bahasa Indonesia untuk Core, Royalty, Biotech, dan Odyssey.**
+**Terjemahan Bahasa Indonesia untuk Core, Royalty, Biotech, Odyssey, Ideology, dan Anomaly.**
 
 <p>
   <img src="https://img.shields.io/badge/RimWorld-1.6%20%7C%201.7-blue?style=for-the-badge&logo=steam" alt="RimWorld 1.6 / 1.7">
@@ -33,7 +33,7 @@
 
 | | | |
 |:---:|:---:|:---:|
-| 🎮 **Core + 3 DLC**<br>Core, Royalty, Biotech, Odyssey | 📝 **24.000+ entri**<br>Label, deskripsi, UI, backstory, quest | ✅ **Validasi otomatis**<br>XML, placeholder, key duplikat |
+| 🎮 **Core + 5 DLC**<br>Royalty, Biotech, Odyssey, Ideology, Anomaly | 📝 **31.000+ entri**<br>Label, deskripsi, UI, backstory, quest | ✅ **Validasi otomatis**<br>XML, placeholder, key duplikat |
 | 🧩 **Glosarium konsisten**<br>Istilah sama lintas DLC | 🚀 **Siap pakai**<br>Mod pack atau pasang manual | 🔄 **CI aktif**<br>Setiap push dan PR diperiksa |
 
 ---
@@ -79,7 +79,7 @@ Halaman resmi permainan: <https://rimworldgame.com>
 
 ## ✅ Status dan validasi
 
-Repo ini diverifikasi secara **statis** pada **14 Desember 2026**:
+Repo ini diverifikasi secara **statis** pada **15 Desember 2026**:
 
 | Pemeriksaan statis | Hasil |
 |---|---:|
@@ -96,8 +96,7 @@ python3 tools/validate.py
 ```
 
 Workflow CI ada di `.github/workflows/validate.yml` dan berjalan otomatis pada
-setiap push ke `main` serta pull request. Template yang sama tersedia di
-`tools/validate.workflow.yml.example`.
+setiap push ke `main` serta pull request.
 
 > Laporan **Generate translation report** bawaan game tidak diklaim di sini karena
 > hasilnya bergantung pada versi game, DLC yang aktif, dan mod lain. Jalankan di
@@ -158,7 +157,7 @@ akan tampil Bahasa Inggris dari game bila DLC tersebut tidak kamu miliki.
 ├── Anomaly/         # DefInjected/  Keyed/  Strings/
 ├── About/           # About.xml  Preview.png (metadata mod)
 ├── assets/          # hero-id.jpg  rimworld.jpg  social-preview.jpg
-├── tools/           # validate.py  build_pack.py  validate.workflow.yml.example
+├── tools/           # validate.py  build_pack.py
 ├── .github/         # workflow validasi
 ├── LanguageInfo.xml
 ├── LangIcon.png
@@ -285,6 +284,8 @@ lainnya, yang tetap menjadi hak cipta Ludeon Studios.
 | 14 Desember 2026 | Rilis v1.7.1: perbaikan istilah Odyssey dan dokumentasi cakupan |
 | 14 Desember 2026 | Perbaikan hasil audit: backstory dan deskripsi Core terpotong, label BodyDef, istilah mekanoid/klaster/deathrest, key hilang, placeholder, newline literal, dan komentar sumber Inggris |
 | 14 Desember 2026 | Rilis v1.7.2: paket dibangun ulang dari repo yang sudah diperbaiki, plus CI validasi |
+| 15 Desember 2026 | Terjemahan Ideology selesai: seluruh Keyed dan DefInjected |
+| 15 Desember 2026 | Terjemahan Anomaly selesai: seluruh Keyed dan DefInjected termasuk Strings nama creepjoiner; pembaruan statistik, dokumentasi, dan paket rilis |
 
 ---
 
