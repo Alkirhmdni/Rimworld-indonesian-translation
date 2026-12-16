@@ -253,7 +253,7 @@ python3 tools/validate.py
 |---|---|
 | Pengembang & pemilik game | **Ludeon Studios** — <https://ludeon.com> |
 | Desainer RimWorld | Tynan Sylvester |
-| Penerjemah & pemelihara repo | **Alkirhmdni** — <https://github.com/Alkirhmdni> |
+| Penerjemah & pemelihara repo | **Alki Rahmadani** — <https://github.com/Alkirhmdni> |
 
 Repo lokalisasi resmi Ludeon di GitHub: <https://github.com/Ludeon>  
 Beli dan dukung pengembangnya di Steam: <https://store.steampowered.com/app/294100/RimWorld/>
