@@ -272,7 +272,7 @@
   <Wildness.label>tingkat keliaran</Wildness.label>
   <WorkSpeedGlobal.description>Pengali kecepatan karakter dalam melakukan semua jenis pekerjaan.</WorkSpeedGlobal.description>
   <WorkSpeedGlobal.label>kecepatan kerja global</WorkSpeedGlobal.label>
-  <WorkSpeedGlobal.parts.1.label>Tambahan dari mechanitor</WorkSpeedGlobal.parts.1.label>
+  <WorkSpeedGlobal.parts.2.label>Tambahan dari mechanitor</WorkSpeedGlobal.parts.2.label>
   <WorkToBuild.description>Dasar jumlah kerja yang diperlukan untuk membangun sebuah struktur, setelah semua bahan dikumpulkan. \n\nKerja yang diperlukan untuk mendekonstruksi struktur juga didasarkan pada ini.</WorkToBuild.description>
   <WorkToBuild.label>kerja untuk membangun</WorkToBuild.label>
   <WorkToMake.description>Jumlah pekerjaan dasar untuk membuat benda setelah semua bahan terkumpul.</WorkToMake.description>
