@@ -3,15 +3,15 @@
   <AlcoholHigh.description>Alkohol dalam aliran darah. Itu membuat orang bahagia, tapi mengurangi kapasitas.</AlcoholHigh.description>
   <AlcoholHigh.label>alkohol</AlcoholHigh.label>
   <AlcoholHigh.labelNoun>mabuk</AlcoholHigh.labelNoun>
-  <AlcoholHigh.stages.0.label>warm</AlcoholHigh.stages.0.label>
-  <AlcoholHigh.stages.1.label>tipsy</AlcoholHigh.stages.1.label>
-  <AlcoholHigh.stages.2.label>drunk</AlcoholHigh.stages.2.label>
-  <AlcoholHigh.stages.3.label>hammered</AlcoholHigh.stages.3.label>
-  <AlcoholHigh.stages.4.label>blackout</AlcoholHigh.stages.4.label>
-  <Alzheimers.stages.0.label>minor</Alzheimers.stages.0.label>
-  <Alzheimers.stages.1.label>minor</Alzheimers.stages.1.label>
-  <Alzheimers.stages.2.label>major</Alzheimers.stages.2.label>
-  <Alzheimers.stages.3.label>major</Alzheimers.stages.3.label>
+  <AlcoholHigh.stages.0.label>hangat</AlcoholHigh.stages.0.label>
+  <AlcoholHigh.stages.1.label>agak mabuk</AlcoholHigh.stages.1.label>
+  <AlcoholHigh.stages.2.label>mabuk</AlcoholHigh.stages.2.label>
+  <AlcoholHigh.stages.3.label>mabuk berat</AlcoholHigh.stages.3.label>
+  <AlcoholHigh.stages.4.label>pingsan</AlcoholHigh.stages.4.label>
+  <Alzheimers.stages.0.label>ringan</Alzheimers.stages.0.label>
+  <Alzheimers.stages.1.label>ringan</Alzheimers.stages.1.label>
+  <Alzheimers.stages.2.label>berat</Alzheimers.stages.2.label>
+  <Alzheimers.stages.3.label>berat</Alzheimers.stages.3.label>
   <AmbrosiaAddiction.description>Kecanduan kimia terhadap ambrosia. Paparan ambrosia dalam jangka panjang menyebabkan adaptasi neurologis pada tingkat sel, sehingga otak tidak lagi dapat berfungsi dengan baik tanpa obat ini.\n\nTanpa dosis ambrosia secara teratur, gejala putus zat akan mulai muncul. Namun, berhenti menggunakannya dalam waktu lama akan memaksa otak beradaptasi kembali ke kondisi normal dan mengatasi kecanduan.</AmbrosiaAddiction.description>
   <AmbrosiaAddiction.label>kecanduan ambrosia</AmbrosiaAddiction.label>
   <AmbrosiaAddiction.stages.1.label>putus zat</AmbrosiaAddiction.stages.1.label>
@@ -23,39 +23,39 @@
   <AmbrosiaTolerance.stages.1.label>berat</AmbrosiaTolerance.stages.1.label>
   <AmbrosiaTolerance.stages.2.label>ekstrem</AmbrosiaTolerance.stages.2.label>
   <BadBack.description>Degradasi pada tulang belakang dan otot sekitarnya. Hal ini membuatnya sulit untuk digerakkan dan ditekuk dengan mulus.</BadBack.description>
-  <BadBack.label>buruk back</BadBack.label>
+  <BadBack.label>punggung buruk</BadBack.label>
   <BadBack.labelNoun>punggung buruk</BadBack.labelNoun>
   <BeamWound.comps.1.instantlyPermanentLabel>cedera berkas permanen</BeamWound.comps.1.instantlyPermanentLabel>
-  <BionicArm.comps.0.tools.0.label>fist</BionicArm.comps.0.tools.0.label>
+  <BionicArm.comps.0.tools.0.label>tinju</BionicArm.comps.0.tools.0.label>
   <BionicEye.description>Mata bionik yang terpasang. Dengan penghubung saraf biogel, pra-pemroses sinyal internal, dan sensor spektrum luas, ini lebih baik daripada mata biologis dalam hampir semua cara. Sistem penyembuhan debu kisi memungkinkannya pulih dari kerusakan.</BionicEye.description>
-  <BionicEye.label>bionic mata</BionicEye.label>
+  <BionicEye.label>mata bionik</BionicEye.label>
   <BionicEye.labelNoun>mata bionik</BionicEye.labelNoun>
-  <BloodLoss.description>Pengurangan volume darah normal. Kehilangan darah dalam jumlah kecil mempunyai efek yang relatif ringan, tetapi ketika kehilangan darah menjadi parah, transportasi oksigen menjadi sangat terganggu dan korban kehilangan kemampuan untuk bergerak. Kehilangan darah yang ekstrim menyebabkan kematian.\n\nKehilangan darah secara alami pulih seiring waktu karena tubuh secara perlahan meregenerasi suplai darahnya.</BloodLoss.description>
-  <BloodLoss.label>darah loss</BloodLoss.label>
-  <BloodLoss.stages.0.label>minor</BloodLoss.stages.0.label>
-  <BloodLoss.stages.1.label>minor</BloodLoss.stages.1.label>
-  <BloodLoss.stages.2.label>moderate</BloodLoss.stages.2.label>
-  <BloodLoss.stages.3.label>severe</BloodLoss.stages.3.label>
-  <BloodLoss.stages.4.label>extreme</BloodLoss.stages.4.label>
+  <BloodLoss.description>Pengurangan volume darah normal. Kehilangan darah dalam jumlah kecil mempunyai efek yang relatif ringan, tetapi ketika kehilangan darah menjadi parah, transportasi oksigen menjadi sangat terganggu dan korban kehilangan kemampuan untuk bergerak. Kehilangan darah yang ekstrem menyebabkan kematian.\n\nKehilangan darah secara alami pulih seiring waktu karena tubuh secara perlahan meregenerasi suplai darahnya.</BloodLoss.description>
+  <BloodLoss.label>kehilangan darah</BloodLoss.label>
+  <BloodLoss.stages.0.label>ringan</BloodLoss.stages.0.label>
+  <BloodLoss.stages.1.label>ringan</BloodLoss.stages.1.label>
+  <BloodLoss.stages.2.label>sedang</BloodLoss.stages.2.label>
+  <BloodLoss.stages.3.label>berat</BloodLoss.stages.3.label>
+  <BloodLoss.stages.4.label>ekstrem</BloodLoss.stages.4.label>
   <Burn.comps.2.permanentLabel>bekas luka bakar</Burn.comps.2.permanentLabel>
-  <Burn.injuryProps.destroyedOutLabel>Burned out</Burn.injuryProps.destroyedOutLabel>
-  <Carcinoma.stages.5.label>extreme</Carcinoma.stages.5.label>
+  <Burn.injuryProps.destroyedOutLabel>Hangus</Burn.injuryProps.destroyedOutLabel>
+  <Carcinoma.stages.5.label>ekstrem</Carcinoma.stages.5.label>
   <CatatonicBreakdown.labelNoun>gangguan katatonik</CatatonicBreakdown.labelNoun>
-  <Crush.comps.2.permanentLabel>mangled scar</Crush.comps.2.permanentLabel>
+  <Crush.comps.2.permanentLabel>bekas luka remuk</Crush.comps.2.permanentLabel>
   <CryptosleepSickness.descriptionShort>Efek setelah penggunaan cryptosleep pod termasuk pusing, mual, dan muntah</CryptosleepSickness.descriptionShort>
   <DEV_Unburnable.description>Tidak dapat terbakar.</DEV_Unburnable.description>
   <DEV_Unburnable.label>antiapi</DEV_Unburnable.label>
   <DrugOverdose.comps.1.discoverLetterLabel>Overdose: {0}</DrugOverdose.comps.1.discoverLetterLabel>
   <DrugOverdose.comps.1.discoverLetterText>{0} overdosis!</DrugOverdose.comps.1.discoverLetterText>
-  <FibrousMechanites.stages.0.label>mild pain</FibrousMechanites.stages.0.label>
-  <FibrousMechanites.stages.1.label>intense pain</FibrousMechanites.stages.1.label>
+  <FibrousMechanites.stages.0.label>nyeri ringan</FibrousMechanites.stages.0.label>
+  <FibrousMechanites.stages.1.label>nyeri hebat</FibrousMechanites.stages.1.label>
   <FlakeHigh.description>Flake aktif di dalam aliran darah. Menimbulkan euforia yang melemahkan tubuh.</FlakeHigh.description>
   <FlakeHigh.label>mabuk flake</FlakeHigh.label>
   <FlakeHigh.labelNoun>efek mabuk flake</FlakeHigh.labelNoun>
   <Gunshot.comps.2.instantlyPermanentLabel>luka tembak permanen</Gunshot.comps.2.instantlyPermanentLabel>
   <GutWorms.description>Cacing parasit di usus. Mereka menyebabkan muntah. Mereka juga mengonsumsi makanan korban, yang meningkatkan rasa lapar.</GutWorms.description>
   <GutWorms.label>cacing usus</GutWorms.label>
-  <HeartArteryBlockage.stages.4.label>extreme</HeartArteryBlockage.stages.4.label>
+  <HeartArteryBlockage.stages.4.label>ekstrem</HeartArteryBlockage.stages.4.label>
   <LuciferiumAddiction.description>Mekanit luciferium di dalam tubuh. Kohesi mekanit luciferium akan hilang seiring waktu; hanya dosis luciferium baru yang diminum secara rutin dapat mencegah proses ini.\n\nTanpa luciferium, penguraian mekanit akan mencapai tahap kritis, menyebabkan korbannya menjadi gila dan meninggal.</LuciferiumAddiction.description>
   <LuciferiumAddiction.label>kebutuhan luciferium</LuciferiumAddiction.label>
   <LuciferiumAddiction.stages.1.label>tidak terpenuhi</LuciferiumAddiction.stages.1.label>
@@ -70,13 +70,13 @@
   <Malnutrition.stages.2.label>sedang</Malnutrition.stages.2.label>
   <Malnutrition.stages.3.label>parah</Malnutrition.stages.3.label>
   <Malnutrition.stages.4.label>ekstrem</Malnutrition.stages.4.label>
-  <Misc.comps.0.labelSolidTendedWell>kumpulan</Misc.comps.0.labelSolidTendedWell>
-  <Misc.comps.0.labelTendedWell>bandaged</Misc.comps.0.labelTendedWell>
-  <Misc.comps.0.labelTendedWellInner>sutured</Misc.comps.0.labelTendedWellInner>
-  <Misc.comps.1.permanentLabel>scar</Misc.comps.1.permanentLabel>
-  <Misc.injuryProps.destroyedLabel>Destroyed</Misc.injuryProps.destroyedLabel>
+  <Misc.comps.0.labelSolidTendedWell>dipasang</Misc.comps.0.labelSolidTendedWell>
+  <Misc.comps.0.labelTendedWell>dibalut</Misc.comps.0.labelTendedWell>
+  <Misc.comps.0.labelTendedWellInner>dijahit</Misc.comps.0.labelTendedWellInner>
+  <Misc.comps.1.permanentLabel>bekas luka</Misc.comps.1.permanentLabel>
+  <Misc.injuryProps.destroyedLabel>Hancur</Misc.injuryProps.destroyedLabel>
   <MissingBodyPart.description>Satu bagian tubuh hilang seluruhnya.</MissingBodyPart.description>
-  <MissingBodyPart.label>missing tubuh bagian</MissingBodyPart.label>
+  <MissingBodyPart.label>bagian tubuh hilang</MissingBodyPart.label>
   <MissingBodyPart.labelNoun>bagian tubuh yang hilang</MissingBodyPart.labelNoun>
   <MissingBodyPart.labelNounPretty>kehilangan {1}</MissingBodyPart.labelNounPretty>
   <OrganDecay.comps.0.messageText>{1} milik {PAWN_labelShort} dihancurkan oleh pembusukan organ.</OrganDecay.comps.0.messageText>
@@ -91,25 +91,25 @@
   <PsychiteTeaHigh.labelNoun>efek mabuk teh psikite</PsychiteTeaHigh.labelNoun>
   <ResurrectionPsychosis.comps.1.surgicalDetectionDesc>{PAWN_nameDef} menderita kasus terminal psikosis kebangkitan, kondisi yang disebabkan oleh dekoherensi mekanisme kebangkitan. Kondisi ini akan perlahan memburuk dan akhirnya menyebabkan kematian.</ResurrectionPsychosis.comps.1.surgicalDetectionDesc>
   <ResurrectionPsychosis.descriptionShort>Pola pikir kacau yang disebabkan oleh efek sisa kebangkitan. Psikosis kebangkitan bersifat progresif dan akhirnya menyebabkan psikosis total serta kematian.</ResurrectionPsychosis.descriptionShort>
-  <ResurrectionPsychosis.stages.0.label>early</ResurrectionPsychosis.stages.0.label>
-  <ResurrectionPsychosis.stages.1.label>early</ResurrectionPsychosis.stages.1.label>
-  <ResurrectionPsychosis.stages.2.label>moderate</ResurrectionPsychosis.stages.2.label>
-  <ResurrectionPsychosis.stages.3.label>advanced</ResurrectionPsychosis.stages.3.label>
-  <ResurrectionPsychosis.stages.4.label>severe</ResurrectionPsychosis.stages.4.label>
+  <ResurrectionPsychosis.stages.0.label>awal</ResurrectionPsychosis.stages.0.label>
+  <ResurrectionPsychosis.stages.1.label>awal</ResurrectionPsychosis.stages.1.label>
+  <ResurrectionPsychosis.stages.2.label>sedang</ResurrectionPsychosis.stages.2.label>
+  <ResurrectionPsychosis.stages.3.label>lanjut</ResurrectionPsychosis.stages.3.label>
+  <ResurrectionPsychosis.stages.4.label>berat</ResurrectionPsychosis.stages.4.label>
   <ResurrectionPsychosis.stages.5.label>total</ResurrectionPsychosis.stages.5.label>
-  <ResurrectionPsychosis.stages.6.label>catatonic</ResurrectionPsychosis.stages.6.label>
+  <ResurrectionPsychosis.stages.6.label>katatonik</ResurrectionPsychosis.stages.6.label>
   <Scaria.inspectString>Terinfeksi skaria.</Scaria.inspectString>
-  <Scaria.renderNodeProperties.0.debugLabel>Scaria sores</Scaria.renderNodeProperties.0.debugLabel>
-  <Scaria.renderNodeProperties.1.debugLabel>Scaria sores</Scaria.renderNodeProperties.1.debugLabel>
+  <Scaria.renderNodeProperties.0.debugLabel>luka skaria</Scaria.renderNodeProperties.0.debugLabel>
+  <Scaria.renderNodeProperties.1.debugLabel>luka skaria</Scaria.renderNodeProperties.1.debugLabel>
   <ScariaInfection.comps.3.letterLabel>Scaria: {PAWN_nameDef}</ScariaInfection.comps.3.letterLabel>
   <ScariaInfection.comps.3.letterText>{PAWN_nameDef} mengidap skaria akibat infeksi {PAWN_possessive}, membuat {PAWN_objective} mengamuk. Skaria dapat disembuhkan dengan operasi medis khusus, tetapi {PAWN_nameDef} harus ditumbangkan terlebih dahulu.</ScariaInfection.comps.3.letterText>
-  <SimpleProstheticArm.comps.0.tools.0.label>fist</SimpleProstheticArm.comps.0.tools.0.label>
+  <SimpleProstheticArm.comps.0.tools.0.label>tinju</SimpleProstheticArm.comps.0.tools.0.label>
   <SimpleProstheticLeg.description>Kaki palsu yang terpasang. Meskipun tidak memiliki antarmuka saraf, susunan sendi internalnya yang kompleks memungkinkannya meniru gerakan alami dengan cukup meyakinkan. Tetap saja, ini lebih rendah daripada kaki asli.</SimpleProstheticLeg.description>
-  <SimpleProstheticLeg.label>prosthetic kaki</SimpleProstheticLeg.label>
+  <SimpleProstheticLeg.label>kaki prostetik</SimpleProstheticLeg.label>
   <SimpleProstheticLeg.labelNoun>kaki prostetik</SimpleProstheticLeg.labelNoun>
-  <SleepingSickness.stages.4.label>extreme</SleepingSickness.stages.4.label>
+  <SleepingSickness.stages.4.label>ekstrem</SleepingSickness.stages.4.label>
   <ToxicBuildup.comps.1.surgicalDetectionDesc>{PAWN_nameDef} menunjukkan tanda-tanda penumpukan racun dengan cepat. Jauhkan {PAWN_objective} dari sumber racun.</ToxicBuildup.comps.1.surgicalDetectionDesc>
-  <ToxicBuildup.stages.5.label>extreme</ToxicBuildup.stages.5.label>
+  <ToxicBuildup.stages.5.label>ekstrem</ToxicBuildup.stages.5.label>
   <TraumaSavant.description>Kondisi luar biasa yang disebabkan oleh trauma pada otak. Saat mengalami cedera, otak mengembangkan kemampuan ekstrem di beberapa bidang, tetapi kehilangan kemampuan berbicara.</TraumaSavant.description>
   <TraumaSavant.label>savant trauma</TraumaSavant.label>
   <TraumaSavant.labelNoun>trauma</TraumaSavant.labelNoun>
@@ -125,8 +125,8 @@
   <WakeUpTolerance.stages.1.label>berat</WakeUpTolerance.stages.1.label>
   <WakeUpTolerance.stages.2.label>ekstrem</WakeUpTolerance.stages.2.label>
   <WoundInfection.labelNoun>suatu infeksi</WoundInfection.labelNoun>
-  <WoundInfection.stages.2.label>extreme</WoundInfection.stages.2.label>
-  <WoundInfection.stages.3.label>extreme</WoundInfection.stages.3.label>
+  <WoundInfection.stages.2.label>ekstrem</WoundInfection.stages.2.label>
+  <WoundInfection.stages.3.label>ekstrem</WoundInfection.stages.3.label>
   <ChemicalDamageModerate.description>Kerusakan kimia pada tingkat seluler.</ChemicalDamageModerate.description>
   <ChemicalDamageModerate.label>kerusakan kimia</ChemicalDamageModerate.label>
   <ChemicalDamageSevere.description>Kerusakan kimia pada tingkat seluler.</ChemicalDamageSevere.description>
@@ -161,7 +161,7 @@
   <WaterInEyes.label>air</WaterInEyes.label>
   <WaterInEyes.labelNoun>air</WaterInEyes.labelNoun>
   <Heatstroke.description>Gangguan umum pada fungsi tubuh yang disebabkan oleh paparan panas dan matahari secara berlebihan. Korban menjadi pusing, lemah, dan linglung. Pemulihan berlangsung cepat setelah berada di area sejuk, tetapi jika paparan panas berlanjut, sengatan panas makin parah hingga berakhir dengan kematian.</Heatstroke.description>
-  <Heatstroke.label>cola panas</Heatstroke.label>
+  <Heatstroke.label>sengatan panas</Heatstroke.label>
   <Heatstroke.stages.0.label>awal</Heatstroke.stages.0.label>
   <Heatstroke.stages.1.label>awal</Heatstroke.stages.1.label>
   <Heatstroke.stages.2.label>ringan</Heatstroke.stages.2.label>
@@ -169,13 +169,13 @@
   <Heatstroke.stages.4.label>ekstrem</Heatstroke.stages.4.label>
   <Hypothermia.description>Suhu inti tubuh yang berbahaya rendah. Jika tidak dihangatkan, hipotermia memburuk dan berakhir dengan kematian. Pemulihan berlangsung cepat setelah korban dihangatkan. Hindari hipotermia dengan memakai pakaian hangat di lingkungan dingin.</Hypothermia.description>
   <Hypothermia.label>hipotermia</Hypothermia.label>
-  <Hypothermia.stages.0.label>gigitan dingin</Hypothermia.stages.0.label>
-  <Hypothermia.stages.1.label>gigitan dingin</Hypothermia.stages.1.label>
+  <Hypothermia.stages.0.label>menggigil</Hypothermia.stages.0.label>
+  <Hypothermia.stages.1.label>menggigil</Hypothermia.stages.1.label>
   <Hypothermia.stages.2.label>ringan</Hypothermia.stages.2.label>
   <Hypothermia.stages.3.label>berat</Hypothermia.stages.3.label>
   <Hypothermia.stages.4.label>ekstrem</Hypothermia.stages.4.label>
   <HypothermicSlowdown.description>Keadaan biologis khusus yang digunakan beberapa makhluk untuk bertahan di dingin ekstrem. Alih-alih berusaha tetap hangat, kimia tubuh makhluk beradaptasi untuk mencegah pembekuan internal meskipun suhu sangat rendah. Fungsi tubuh melambat dan kapasitas menurun, tetapi dingin tidak menyebabkan kerusakan permanen. Beberapa ahli biologi menyebutnya bentuk hibernasi yang tetap sadar.</HypothermicSlowdown.description>
-  <HypothermicSlowdown.label>lambat hipotermik</HypothermicSlowdown.label>
+  <HypothermicSlowdown.label>perlambatan hipotermik</HypothermicSlowdown.label>
   <HypothermicSlowdown.stages.0.label>ringan</HypothermicSlowdown.stages.0.label>
   <HypothermicSlowdown.stages.1.label>ringan</HypothermicSlowdown.stages.1.label>
   <HypothermicSlowdown.stages.2.label>sedang</HypothermicSlowdown.stages.2.label>
@@ -193,40 +193,40 @@
   <Denture.description>Gigi palsu yang dipasang. Memungkinkan beberapa fungsionalitas dasar seperti makan dan berbicara.</Denture.description>
   <Denture.label>gigi palsu</Denture.label>
   <Denture.labelNoun>sepasang gigi palsu</Denture.labelNoun>
-  <ArchotechEye.labelNoun>sebuah mata archotech</ArchotechEye.labelNoun>
+  <ArchotechEye.labelNoun>sebuah mata arkotek</ArchotechEye.labelNoun>
   <ArchotechArm.comps.0.tools.0.label>pukulan</ArchotechArm.comps.0.tools.0.label>
-  <ArchotechArm.labelNoun>sebuah lengan archotech</ArchotechArm.labelNoun>
-  <ArchotechLeg.labelNoun>sebuah kaki archotech</ArchotechLeg.labelNoun>
+  <ArchotechArm.labelNoun>sebuah lengan arkotek</ArchotechArm.labelNoun>
+  <ArchotechLeg.labelNoun>sebuah kaki arkotek</ArchotechLeg.labelNoun>
   <GoJuiceHigh.description>Go-juice dalam aliran darah. Ini mengaktifkan kemampuan terkait pertarungan, dan segera meningkatkan fokus psikis.</GoJuiceHigh.description>
-  <GoJuiceHigh.label>terjun go-juice</GoJuiceHigh.label>
-  <GoJuiceHigh.labelNoun>ketergantungan go-juice</GoJuiceHigh.labelNoun>
+  <GoJuiceHigh.label>mabuk go-juice</GoJuiceHigh.label>
+  <GoJuiceHigh.labelNoun>efek mabuk go-juice</GoJuiceHigh.labelNoun>
   <GoJuiceAddiction.description>Kecanduan kimia terhadap go-juice. Kehadiran jangka panjang go-juice telah menyebabkan adaptasi neurologis di tingkat seluler, sehingga otak tidak lagi bisa berfungsi dengan baik tanpa obat.\n\nTanpa dosis go-juice secara teratur, gejala penarikan akan mulai. Namun, abstinensi yang diperpanjang akan memaksa otak untuk beradaptasi kembali ke keadaan normalnya, menyelesaikan kecanduan.</GoJuiceAddiction.description>
   <GoJuiceAddiction.label>kecanduan go-juice</GoJuiceAddiction.label>
   <GoJuiceAddiction.stages.1.label>penarikan</GoJuiceAddiction.stages.1.label>
   <GoJuiceTolerance.description>Toleransi bawaan terhadap go-juice. Semakin parah toleransi ini, semakin banyak go-juice yang dibutuhkan untuk mencapai efek yang sama.</GoJuiceTolerance.description>
   <GoJuiceTolerance.label>toleransi go-juice</GoJuiceTolerance.label>
-  <GoJuiceTolerance.stages.0.label>kecil</GoJuiceTolerance.stages.0.label>
-  <GoJuiceTolerance.stages.1.label>besar</GoJuiceTolerance.stages.1.label>
-  <GoJuiceTolerance.stages.2.label>mahal</GoJuiceTolerance.stages.2.label>
+  <GoJuiceTolerance.stages.0.label>ringan</GoJuiceTolerance.stages.0.label>
+  <GoJuiceTolerance.stages.1.label>berat</GoJuiceTolerance.stages.1.label>
+  <GoJuiceTolerance.stages.2.label>ekstrem</GoJuiceTolerance.stages.2.label>
   <YayoHigh.description>Yayo aktif dalam aliran darah. Menghasilkan kegembiraan intens.</YayoHigh.description>
-  <YayoHigh.label>terjun yayo</YayoHigh.label>
-  <YayoHigh.labelNoun>ketergantungan yayo</YayoHigh.labelNoun>
-  <PsychiteTolerance.description>Toleransi bawaan terhadap psychite. Semakin parah toleransi ini, semakin banyak obat berbasis psychite yang dibutuhkan.</PsychiteTolerance.description>
-  <PsychiteTolerance.label>toleransi psychite</PsychiteTolerance.label>
-  <PsychiteTolerance.stages.0.label>kecil</PsychiteTolerance.stages.0.label>
-  <PsychiteTolerance.stages.1.label>besar</PsychiteTolerance.stages.1.label>
-  <PsychiteTolerance.stages.2.label>mahal</PsychiteTolerance.stages.2.label>
-  <PsychiteAddiction.description>Kecanduan kimia terhadap psychite. Kehadiran jangka panjang psychite telah menyebabkan adaptasi neurologis di tingkat seluler, sehingga otak tidak lagi bisa berfungsi dengan baik tanpa obat.\n\nTanpa dosis psychite dari obat seperti flake atau yayo secara teratur, gejala penarikan akan mulai. Namun, abstinensi yang diperpanjang akan memaksa otak untuk beradaptasi kembali ke keadaan normalnya, menyelesaikan kecanduan.</PsychiteAddiction.description>
-  <PsychiteAddiction.label>kecanduan psychite</PsychiteAddiction.label>
+  <YayoHigh.label>mabuk yayo</YayoHigh.label>
+  <YayoHigh.labelNoun>efek mabuk yayo</YayoHigh.labelNoun>
+  <PsychiteTolerance.description>Toleransi bawaan terhadap psikite. Semakin parah toleransi ini, semakin banyak obat berbasis psikite yang dibutuhkan.</PsychiteTolerance.description>
+  <PsychiteTolerance.label>toleransi psikite</PsychiteTolerance.label>
+  <PsychiteTolerance.stages.0.label>ringan</PsychiteTolerance.stages.0.label>
+  <PsychiteTolerance.stages.1.label>berat</PsychiteTolerance.stages.1.label>
+  <PsychiteTolerance.stages.2.label>ekstrem</PsychiteTolerance.stages.2.label>
+  <PsychiteAddiction.description>Kecanduan kimia terhadap psikite. Kehadiran jangka panjang psikite telah menyebabkan adaptasi neurologis di tingkat seluler, sehingga otak tidak lagi bisa berfungsi dengan baik tanpa obat.\n\nTanpa dosis psikite dari obat seperti flake atau yayo secara teratur, gejala penarikan akan mulai. Namun, abstinensi yang diperpanjang akan memaksa otak untuk beradaptasi kembali ke keadaan normalnya, menyelesaikan kecanduan.</PsychiteAddiction.description>
+  <PsychiteAddiction.label>kecanduan psikite</PsychiteAddiction.label>
   <PsychiteAddiction.stages.1.label>penarikan</PsychiteAddiction.stages.1.label>
   <SmokeleafHigh.description>Kimia aktif smokeleaf dalam aliran darah. Menghasilkan perasaan fuzzy kesejahteraan yang lembut.</SmokeleafHigh.description>
-  <SmokeleafHigh.label>terjun smokeleaf</SmokeleafHigh.label>
-  <SmokeleafHigh.labelNoun>ketergantungan smokeleaf</SmokeleafHigh.labelNoun>
+  <SmokeleafHigh.label>mabuk smokeleaf</SmokeleafHigh.label>
+  <SmokeleafHigh.labelNoun>efek mabuk smokeleaf</SmokeleafHigh.labelNoun>
   <SmokeleafTolerance.description>Toleransi bawaan terhadap smokeleaf. Semakin parah toleransi ini, semakin banyak smokeleaf yang dibutuhkan.</SmokeleafTolerance.description>
   <SmokeleafTolerance.label>toleransi smokeleaf</SmokeleafTolerance.label>
-  <SmokeleafTolerance.stages.0.label>kecil</SmokeleafTolerance.stages.0.label>
-  <SmokeleafTolerance.stages.1.label>besar</SmokeleafTolerance.stages.1.label>
-  <SmokeleafTolerance.stages.2.label>mahal</SmokeleafTolerance.stages.2.label>
+  <SmokeleafTolerance.stages.0.label>ringan</SmokeleafTolerance.stages.0.label>
+  <SmokeleafTolerance.stages.1.label>berat</SmokeleafTolerance.stages.1.label>
+  <SmokeleafTolerance.stages.2.label>ekstrem</SmokeleafTolerance.stages.2.label>
   <SmokeleafAddiction.description>Kecanduan kimia terhadap smokeleaf. Penggunaan jangka panjang smokeleaf telah menyebabkan adaptasi neurologis pada otak.\n\nTanpa dosis smokeleaf secara teratur, gejala penarikan akan mulai. Namun, abstinensi yang diperpanjang akan memaksa otak untuk beradaptasi kembali ke keadaan normalnya.</SmokeleafAddiction.description>
   <SmokeleafAddiction.label>ketergantungan smokeleaf</SmokeleafAddiction.label>
   <SmokeleafAddiction.stages.1.label>penarikan</SmokeleafAddiction.stages.1.label>
@@ -235,21 +235,21 @@
   <Hangover.labelNoun>mabuk</Hangover.labelNoun>
   <Hangover.stages.0.label>ringan</Hangover.stages.0.label>
   <Hangover.stages.1.label>kuat</Hangover.stages.1.label>
-  <Hangover.stages.2.label>pounding</Hangover.stages.2.label>
-  <AlcoholTolerance.description>Toleransi bawaan terhadap alkohol. Semakin parah toleransi ini, semakin banyak alkohol yang dibutuhi.</AlcoholTolerance.description>
+  <Hangover.stages.2.label>berdenyut hebat</Hangover.stages.2.label>
+  <AlcoholTolerance.description>Toleransi bawaan terhadap alkohol. Semakin parah toleransi ini, semakin banyak alkohol yang dibutuhkan.</AlcoholTolerance.description>
   <AlcoholTolerance.label>toleransi alkohol</AlcoholTolerance.label>
-  <AlcoholTolerance.stages.0.label>kecil</AlcoholTolerance.stages.0.label>
-  <AlcoholTolerance.stages.1.label>besar</AlcoholTolerance.stages.1.label>
-  <AlcoholTolerance.stages.2.label>mahal</AlcoholTolerance.stages.2.label>
+  <AlcoholTolerance.stages.0.label>ringan</AlcoholTolerance.stages.0.label>
+  <AlcoholTolerance.stages.1.label>berat</AlcoholTolerance.stages.1.label>
+  <AlcoholTolerance.stages.2.label>ekstrem</AlcoholTolerance.stages.2.label>
   <AlcoholAddiction.description>Kecanduan kimia terhadap alkohol. Kehadiran jangka panjang alkohol telah menyebabkan adaptasi neurologis di tingkat seluler, sehingga otak tidak lagi bisa berfungsi dengan baik tanpa alkohol.\n\nTanpa minuman alkohol secara teratur, gejala penarikan akan mulai. Namun, abstinensi yang diperpanjang akan memaksa otak untuk beradaptasi kembali ke keadaan normalnya, menyelesaikan kecanduan.</AlcoholAddiction.description>
   <AlcoholAddiction.label>kecanduan alkohol</AlcoholAddiction.label>
   <AlcoholAddiction.stages.1.label>penarikan</AlcoholAddiction.stages.1.label>
-  <ArchotechEye.description>Mata archotech yang terpasang. Mata ini merasakan setiap jenis radiasi elektromagnetik, termasuk gelombang radio, inframerah, cahaya, sinar-x, dan sinar gamma. Ketajaman visualnya cukup presisi untuk membaca tulisan tangan dari jarak dua puluh meter. Mata ini dapat memancarkan berbagai panjang gelombang radiasi seperti lampu senter, dan memiliki AI subpersona internal yang membantu menonjolkan informasi visual yang berguna. Cara kerja internalnya adalah misteri bagi pikiran manusia.</ArchotechEye.description>
-  <ArchotechEye.label>mata archotech</ArchotechEye.label>
-  <ArchotechArm.description>Lengan archotech yang terpasang. Cukup kuat untuk meremukkan cabang kayu keras yang tebal di tangannya, dan cukup presisi untuk menulis soneta di atas sebutir beras. Terlihat dan terasa seperti daging alami, tetapi lebih sulit dirusak daripada plasteel. Bahkan jika rusak, lengan ini memperbaiki dirinya sendiri seiring waktu. Cara kerja internalnya adalah misteri bagi semua pikiran manusia.</ArchotechArm.description>
-  <ArchotechArm.label>lengan archotech</ArchotechArm.label>
-  <ArchotechLeg.description>Kaki archotech yang terpasang. Terlihat dan terasa seperti daging alami, tetapi sepasang kaki ini dapat menggerakkan penggunanya secepat mobil yang layak, dan lebih sulit dirusak daripada plasteel. Bahkan jika rusak, kaki ini memperbaiki dirinya sendiri seiring waktu. Cara kerja internalnya adalah misteri bagi semua pikiran manusia.</ArchotechLeg.description>
-  <ArchotechLeg.label>kaki archotech</ArchotechLeg.label>
+  <ArchotechEye.description>Mata arkotek yang terpasang. Mata ini merasakan setiap jenis radiasi elektromagnetik, termasuk gelombang radio, inframerah, cahaya, sinar-x, dan sinar gamma. Ketajaman visualnya cukup presisi untuk membaca tulisan tangan dari jarak dua puluh meter. Mata ini dapat memancarkan berbagai panjang gelombang radiasi seperti lampu senter, dan memiliki AI subpersona internal yang membantu menonjolkan informasi visual yang berguna. Cara kerja internalnya adalah misteri bagi pikiran manusia.</ArchotechEye.description>
+  <ArchotechEye.label>mata arkotek</ArchotechEye.label>
+  <ArchotechArm.description>Lengan arkotek yang terpasang. Cukup kuat untuk meremukkan cabang kayu keras yang tebal di tangannya, dan cukup presisi untuk menulis soneta di atas sebutir beras. Terlihat dan terasa seperti daging alami, tetapi lebih sulit dirusak daripada plasteel. Bahkan jika rusak, lengan ini memperbaiki dirinya sendiri seiring waktu. Cara kerja internalnya adalah misteri bagi semua pikiran manusia.</ArchotechArm.description>
+  <ArchotechArm.label>lengan arkotek</ArchotechArm.label>
+  <ArchotechLeg.description>Kaki arkotek yang terpasang. Terlihat dan terasa seperti daging alami, tetapi sepasang kaki ini dapat menggerakkan penggunanya secepat mobil yang layak, dan lebih sulit dirusak daripada plasteel. Bahkan jika rusak, kaki ini memperbaiki dirinya sendiri seiring waktu. Cara kerja internalnya adalah misteri bagi semua pikiran manusia.</ArchotechLeg.description>
+  <ArchotechLeg.label>kaki arkotek</ArchotechLeg.label>
   <AcidBurn.label>luka asam</AcidBurn.label>
   <AcidBurn.labelNoun>luka asam</AcidBurn.labelNoun>
   <AcidBurn.description>Luka bakar akibat asam.</AcidBurn.description>

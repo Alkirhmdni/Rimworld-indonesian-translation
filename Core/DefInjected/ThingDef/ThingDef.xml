@@ -181,8 +181,8 @@
   <Autodoor.description>Membatasi ruangan. Dengan daya, orang dapat melewati pintu ini tanpa melambat.</Autodoor.description>
   <Autodoor.label>pintu otomatis</Autodoor.label>
   <Bear_Grizzly.description>Mamalia omnivora besar yang beradaptasi dengan iklim dingin. Lemak dan bulu beruang yang tebal membuat mereka tetap hangat di musim dingin. \n\nMeskipun makanan mereka biasanya terdiri dari ikan, beri, madu, dan daging pemulung, grizzly mampu menggunakan kekuatan besar dan cakarnya yang mematikan untuk membunuh mangsa hidup. Mereka sangat cepat menghadapi makhluk yang lamban seperti itu.</Bear_Grizzly.description>
-  <Bear_Grizzly.label>grizzly beruang</Bear_Grizzly.label>
-  <Bear_Grizzly.race.meatLabel>beruang meat</Bear_Grizzly.race.meatLabel>
+  <Bear_Grizzly.label>beruang grizzly</Bear_Grizzly.label>
+  <Bear_Grizzly.race.meatLabel>daging beruang</Bear_Grizzly.race.meatLabel>
   <Bear_Grizzly.tools.0.label>left claw</Bear_Grizzly.tools.0.label>
   <Bear_Grizzly.tools.0.labelNoLocation>claw</Bear_Grizzly.tools.0.labelNoLocation>
   <Bear_Grizzly.tools.1.label>benar claw</Bear_Grizzly.tools.1.label>
@@ -210,7 +210,7 @@
   <BiofuelRefinery.description>Memurnikan bahan biologis seperti kayu atau bagian tanaman menjadi bahan bakar kimia.</BiofuelRefinery.description>
   <BiofuelRefinery.label>kilang bahan bakar hayati</BiofuelRefinery.label>
   <BionicEye.description>Mata buatan yang canggih. Dengan penghubung saraf biogel, pra-pemroses sinyal internal, dan sensor spektrum luas, ini lebih baik daripada mata biologis dalam hampir semua cara. Sistem penyembuhan debu kisi memungkinkannya pulih dari kerusakan.</BionicEye.description>
-  <BionicEye.label>bionic mata</BionicEye.label>
+  <BionicEye.label>mata bionik</BionicEye.label>
   <Bison.description>Mamalia besar pemakan tumbuhan yang hidup di alam liar sabana. Bison jinak cukup tenang, tetapi saat mengamuk mereka cepat dan berbahaya.</Bison.description>
   <Bison.label>bison</Bison.label>
   <Bison.tools.0.label>kepala</Bison.tools.0.label>
@@ -286,7 +286,7 @@
   <Caribou.tools.3.label>kepala</Caribou.tools.3.label>
   <Cassowary.description>Burung besar yang tidak bisa terbang dengan bulu berwarna cerah. Meski tampak cantik, tendangannya ganas. Burung ini dikenal mudah menyerang jika terluka akibat kekerasan atau berhadapan dengan pawang hewan yang tidak cakap.</Cassowary.description>
   <Cassowary.label>kasuari</Cassowary.label>
-  <Cassowary.race.meatLabel>bird meat</Cassowary.race.meatLabel>
+  <Cassowary.race.meatLabel>daging burung</Cassowary.race.meatLabel>
   <Cassowary.tools.0.label>cakar</Cassowary.tools.0.label>
   <Cassowary.tools.1.label>paruh</Cassowary.tools.1.label>
   <Cassowary.tools.2.label>kepala</Cassowary.tools.2.label>
@@ -314,7 +314,7 @@
   <ChunkSlagSteel.label>bongkahan terak baja</ChunkSlagSteel.label>
   <Cobra.description>Ular pemangsa berukuran besar. Kobra dapat sangat agresif jika diprovokasi, dan gigitannya menyuntikkan bisa beracun ke tubuh korbannya.</Cobra.description>
   <Cobra.label>kobra</Cobra.label>
-  <Cobra.race.meatLabel>cobra meat</Cobra.race.meatLabel>
+  <Cobra.race.meatLabel>daging kobra</Cobra.race.meatLabel>
   <Cobra.tools.0.label>taring berbisa</Cobra.tools.0.label>
   <Cobra.tools.1.label>kepala</Cobra.tools.1.label>
   <CollapsedRocks.description>Bebatuan yang runtuh, dikemas rapat, cukup untuk menopang atap.</CollapsedRocks.description>
@@ -394,7 +394,7 @@
   <DrugLab.label>laboratorium obat</DrugLab.label>
   <EggBox.description>Kotak berlapis bahan lembut untuk menyimpan telur. Hewan bertelur akan bertelur di dalamnya jika memungkinkan. Pengangkut barang hanya mengambil telur saat kotak penuh agar menghemat waktu. Kotak ini juga melindungi telur dari kerusakan di luar ruangan, tetapi tidak melindunginya dari perubahan suhu.</EggBox.description>
   <EggBox.label>kotak telur</EggBox.label>
-  <ElectricCrematorium.description>Krematorium batu berukuran besar yang menguapkan jenazah dengan suhu sangat tinggi.</ElectricCrematorium.description>
+  <ElectricCrematorium.description>Krematorium batu berukuran besar yang menguapkan mayat dengan suhu sangat tinggi.</ElectricCrematorium.description>
   <ElectricCrematorium.label>krematorium listrik</ElectricCrematorium.label>
   <ElectricSmelter.description>Mengekstrak logam yang dapat digunakan dari bongkah terak dan barang campuran logam lainnya. Mengonsumsi banyak listrik.</ElectricSmelter.description>
   <ElectricSmelter.label>pelebur listrik</ElectricSmelter.label>
@@ -465,7 +465,7 @@
   <Goat.description>Kambing secara alami ingin tahu tentang dunia dan termasuk hewan jinak paling ramah yang dibiakkan manusia.</Goat.description>
   <Goat.label>kambing</Goat.label>
   <Goat.tools.1.label>kepala</Goat.tools.1.label>
-  <Grave.description>Tempat peristirahatan terakhir yang layak. Kolonis akan mengunjungi makam yang berisi jenazah untuk memperoleh kesenangan dari meditasi.</Grave.description>
+  <Grave.description>Tempat peristirahatan terakhir yang layak. Kolonis akan mengunjungi makam yang berisi mayat untuk memperoleh kesenangan dari meditasi.</Grave.description>
   <Grave.label>makam</Grave.label>
   <GroundPenetratingScanner.description>Unit sensor yang digunakan peneliti untuk mencari sumber daya yang terkubur. Peluang menemukannya bergantung pada kemampuan penelitian operator. Alat ini mengonsumsi banyak listrik. Setelah menemukan sumber daya, gunakan bor dalam untuk mengekstraknya. Tidak berfungsi di bawah atap.</GroundPenetratingScanner.description>
   <GroundPenetratingScanner.label>pemindai penembus tanah</GroundPenetratingScanner.label>
@@ -651,12 +651,12 @@
   <MechSerumResurrector.comps.1.useLabel>Gunakan {0_label}</MechSerumResurrector.comps.1.useLabel>
   <MechSerumResurrector.description>Dosis super mekanit sekali pakai yang dirancang untuk menghidupkan kembali orang mati. Setelah diberikan kepada jasad, mekanit memperbaiki jaringan yang rusak dan memulai kembali fungsi tubuh. Sayangnya, orang yang hidup kembali terkadang mengalami kerusakan otak, kebutaan, atau psikosis progresif. Hasilnya lebih baik jika mekanit diberikan kepada jasad yang masih segar. Jika jasad diawetkan, orang itu bahkan dapat dihidupkan kembali lama setelah kematiannya.\n\nOrang yang hidup kembali juga mengalami amnesia retrograd terbatas dan melupakan sebagian ingatan serta interaksi sosial yang baru terjadi.</MechSerumResurrector.description>
   <MechSerumResurrector.label>serum mekanit penghidup kembali</MechSerumResurrector.label>
-  <Mech_CentipedeBlaster.description>Mekanik tempur berat yang meluncur dengan puluhan kaki kecil. Karapas dan daya tembaknya yang tebal membuat mereka sangat efektif melawan pemain bertahan statis yang berkumpul. Mereka agak rentan terhadap taktik tabrak lari ponsel.</Mech_CentipedeBlaster.description>
-  <Mech_CentipedeBlaster.label>kelabang blaster</Mech_CentipedeBlaster.label>
+  <Mech_CentipedeBlaster.description>Mekanoid tempur berat yang meluncur dengan puluhan kaki kecil. Karapas tebal dan daya tembaknya membuat mereka sangat efektif melawan pembela statis yang berkelompok. Mereka agak rentan terhadap taktik tembak-lari yang gesit.</Mech_CentipedeBlaster.description>
+  <Mech_CentipedeBlaster.label>centipede blaster</Mech_CentipedeBlaster.label>
   <Mech_CentipedeBlaster.tools.0.label>kepala</Mech_CentipedeBlaster.tools.0.label>
-  <Mech_Lancer.tools.0.labelNoLocation>fist</Mech_Lancer.tools.0.labelNoLocation>
-  <Mech_Lancer.tools.1.label>benar fist</Mech_Lancer.tools.1.label>
-  <Mech_Lancer.tools.1.labelNoLocation>fist</Mech_Lancer.tools.1.labelNoLocation>
+  <Mech_Lancer.tools.0.labelNoLocation>kepalan</Mech_Lancer.tools.0.labelNoLocation>
+  <Mech_Lancer.tools.1.label>kepalan kanan</Mech_Lancer.tools.1.label>
+  <Mech_Lancer.tools.1.labelNoLocation>kepalan</Mech_Lancer.tools.1.labelNoLocation>
   <Mech_Lancer.tools.2.label>kepala</Mech_Lancer.tools.2.label>
   <MedicineHerbal.description>Sebungkus ramuan herbal yang diekstrak dari tanaman healroot. Ini kurang kuat dibandingkan obat-obatan industri, tetapi lebih baik daripada tidak sama sekali.</MedicineHerbal.description>
   <MedicineHerbal.label>herbal obat</MedicineHerbal.label>
@@ -670,7 +670,7 @@
   <Megascarab.tools.1.label>kepala</Megascarab.tools.1.label>
   <Megaspider.description>Meski namanya begitu, megaspider sebenarnya bukan laba-laba. Makhluk ini adalah serangga raksasa hasil rekayasa genetika, sebesar beruang kecil. Dirancang untuk pekerjaan berat dan pertempuran, zirah kitinnya yang tebal membuatnya sulit dibunuh, sedangkan bilah pengoyak panjangnya mematikan dalam pertarungan jarak dekat. Namun, makhluk ini cukup lamban di medan terbuka.</Megaspider.description>
   <Megaspider.label>megaspider</Megaspider.label>
-  <Megaspider.race.meatLabel>serangga meat</Megaspider.race.meatLabel>
+  <Megaspider.race.meatLabel>daging serangga</Megaspider.race.meatLabel>
   <Megaspider.tools.0.label>cakar kepala</Megaspider.tools.0.label>
   <Megaspider.tools.1.label>kepala</Megaspider.tools.1.label>
   <MeleeWeapon_BreachAxe.description>Bilah gabungan dan kepala perkakas yang terpasang pada gagang kokoh. Senjata ini sedikit kurang efektif daripada senjata lain melawan manusia, tetapi sangat unggul untuk merobohkan tembok, pintu, dan bangunan lain berkat kepala perkakasnya.</MeleeWeapon_BreachAxe.description>
@@ -771,7 +771,7 @@
   <Penoxycyline.label>penoksisiklin</Penoxycyline.label>
   <Pig.description>Babi merupakan salah satu hewan pertama yang didomestikasi oleh manusia. Mereka adalah sumber daging yang efisien, dan mudah diberi makan karena mereka bisa memakan hampir semua hal.</Pig.description>
   <Pig.label>babi</Pig.label>
-  <Pig.race.meatLabel>pork</Pig.race.meatLabel>
+  <Pig.race.meatLabel>daging babi</Pig.race.meatLabel>
   <Pig.tools.1.label>kepala</Pig.tools.1.label>
   <Pila.description>Pila adalah lembing untuk dilempar. Melemparkannya membutuhkan waktu lama, tetapi satu lemparan dapat menimbulkan kerusakan besar. Senjata ini mewakili seikat pila yang dapat dilempar berulang kali. Bentuk tunggal pila adalah pilum.</Pila.description>
   <Pila.label>pila</Pila.label>
@@ -866,7 +866,7 @@
   <Rhinoceros.tools.3.label>kepala</Rhinoceros.tools.3.label>
   <RoyalBed.description>Ranjang mewah bertatahkan emas yang cocok untuk kaum bangsawan. Sangat nyaman dan indah, ranjang ini adalah karya seni tersendiri. Muat untuk dua orang.</RoyalBed.description>
   <RoyalBed.label>ranjang kerajaan</RoyalBed.label>
-  <Sarcophagus.description>Wadah pemakaman berhias untuk jenazah yang dihormati.</Sarcophagus.description>
+  <Sarcophagus.description>Wadah pemakaman berhias untuk mayat yang dihormati.</Sarcophagus.description>
   <Sarcophagus.label>sarkofagus</Sarcophagus.label>
   <Schematic.description>Buku yang menjelaskan teknologi dan cara menggunakannya. Membaca skema dapat membantu membuka teknologi baru.</Schematic.description>
   <Schematic.label>skema</Schematic.label>
@@ -883,9 +883,9 @@
   <Sheep.tools.1.labelNoLocation>hoof</Sheep.tools.1.labelNoLocation>
   <Sheep.tools.2.label>benar hoof</Sheep.tools.2.label>
   <Sheep.tools.2.labelNoLocation>hoof</Sheep.tools.2.labelNoLocation>
-  <Shelf.description>Rak bertingkat tiga yang mampu menampung barang tiga kali lebih banyak daripada lantai kosong. Barang yang disimpan di dalamnya tidak akan rusak dan tidak memengaruhi keindahan sekitarnya.\\n\\nKarena ruang rak terbatas, rak tidak dapat menampung bongkah, bangunan, tanaman, atau jenazah besar.</Shelf.description>
+  <Shelf.description>Rak bertingkat tiga yang mampu menampung barang tiga kali lebih banyak daripada lantai kosong. Barang yang disimpan di dalamnya tidak akan rusak dan tidak memengaruhi keindahan sekitarnya.\\n\\nKarena ruang rak terbatas, rak tidak dapat menampung bongkah, bangunan, tanaman, atau mayat besar.</Shelf.description>
   <Shelf.label>rak penyimpanan</Shelf.label>
-  <ShelfSmall.description>Rak kecil bertingkat tiga yang mampu menampung barang tiga kali lebih banyak daripada lantai kosong. Barang yang disimpan di dalamnya tidak akan rusak dan tidak memengaruhi keindahan sekitarnya.\\n\\nKarena ruang rak terbatas, rak tidak dapat menampung bongkah, bangunan, tanaman, atau jenazah besar.</ShelfSmall.description>
+  <ShelfSmall.description>Rak kecil bertingkat tiga yang mampu menampung barang tiga kali lebih banyak daripada lantai kosong. Barang yang disimpan di dalamnya tidak akan rusak dan tidak memengaruhi keindahan sekitarnya.\\n\\nKarena ruang rak terbatas, rak tidak dapat menampung bongkah, bangunan, tanaman, atau mayat besar.</ShelfSmall.description>
   <ShelfSmall.label>rak penyimpanan kecil</ShelfSmall.label>
   <Shell_HighExplosive.description>Sebuah cangkang berisi bahan peledak tinggi. Dapat ditembakkan dari mortir atau dipasang sebagai jebakan. Meledak saat rusak.</Shell_HighExplosive.description>
   <Shell_HighExplosive.label>peluru ledak tinggi</Shell_HighExplosive.label>
@@ -914,7 +914,7 @@
   <Silver.description>Logam ini banyak digunakan sebagai mata uang komoditas. Bisa juga digunakan untuk membuat dekorasi.</Silver.description>
   <Silver.label>perak</Silver.label>
   <SimpleProstheticLeg.description>Sebuah kaki palsu. Meskipun tidak memiliki antarmuka saraf, susunan sendi internalnya yang kompleks memungkinkannya meniru gerakan alami dengan cukup meyakinkan. Tetap saja, ini lebih rendah daripada kaki asli.</SimpleProstheticLeg.description>
-  <SimpleProstheticLeg.label>prosthetic kaki</SimpleProstheticLeg.label>
+  <SimpleProstheticLeg.label>kaki prostetik</SimpleProstheticLeg.label>
   <SimpleResearchBench.description>Meja sederhana dengan alat tulis dan alat ukur sederhana. Para peneliti bekerja di sini untuk menemukan hal-hal baru.</SimpleResearchBench.description>
   <SimpleResearchBench.label>meja penelitian sederhana</SimpleResearchBench.label>
   <SleepingSpot.description>Menetapkan lokasi di tanah tempat orang harus tidur. Tidak nyaman.</SleepingSpot.description>
@@ -1078,8 +1078,8 @@
   <WildBoar.tools.0.label>tusk</WildBoar.tools.0.label>
   <WildBoar.tools.2.label>kepala</WildBoar.tools.2.label>
   <Wolf_Timber.description>Predator tangguh yang sudah lama ditakuti oleh banyak budaya kuno Bumi. Sebagai pemburu kelompok, serigala memiliki kehidupan sosial yang kompleks dan sangat cerdas.</Wolf_Timber.description>
-  <Wolf_Timber.label>timber serigala</Wolf_Timber.label>
-  <Wolf_Timber.race.meatLabel>serigala meat</Wolf_Timber.race.meatLabel>
+  <Wolf_Timber.label>serigala kayu</Wolf_Timber.label>
+  <Wolf_Timber.race.meatLabel>daging serigala</Wolf_Timber.race.meatLabel>
   <Wolf_Timber.tools.0.label>left claw</Wolf_Timber.tools.0.label>
   <Wolf_Timber.tools.0.labelNoLocation>claw</Wolf_Timber.tools.0.labelNoLocation>
   <Wolf_Timber.tools.1.label>benar claw</Wolf_Timber.tools.1.label>
@@ -1170,8 +1170,8 @@
   <ChessTable.label>meja catur</ChessTable.label>
   <PokerTable.description>Meja yang dirancang untuk bermain kartu judi seperti poker. Cara yang bagus untuk menguji keterampilan strategi dan sedikit keberuntungan.\n\nBangunan ini membutuhkan kursi atau tamku di samping untuk digunakan.</PokerTable.description>
   <PokerTable.label>meja poker</PokerTable.label>
-  <BilliardsTable.description>Meja terbatas permukaan lembut untuk bermain berbagai jenis permainan biljard. Melatih kemampuan menembak.</BilliardsTable.description>
-  <BilliardsTable.label>meja biljard</BilliardsTable.label>
+  <BilliardsTable.description>Meja berpermukaan lembut untuk bermain berbagai jenis permainan biliar. Melatih kemampuan menembak.</BilliardsTable.description>
+  <BilliardsTable.label>meja biliar</BilliardsTable.label>
   <TubeTelevision.description>Layar tabung katoda untuk menampilkan gambar bergerak dengan suara. Bahkan di dunia pinggiran, masih ada.</TubeTelevision.description>
   <TubeTelevision.label>televisi tabung</TubeTelevision.label>
   <FlatscreenTelevision.description>Televisi layar datar canggih dengan gambar jernih dan warna kaya. Menerima transmisi dari.</FlatscreenTelevision.description>
@@ -1287,8 +1287,8 @@
   <Hay.label>jerami</Hay.label>
   <RawHops.description>Chops mentah. Agen pengawet dan pemanis yang diperlukan untuk membuat bir.</RawHops.description>
   <RawHops.label>chops</RawHops.label>
-  <PsychoidLeaves.description>Daun cut tanaman psychoid mentah. Dapat diolah menjadi berbagai bentuk narkoba stimulan psikite.</PsychoidLeaves.description>
-  <PsychoidLeaves.label>daun psychoid</PsychoidLeaves.label>
+  <PsychoidLeaves.description>Daun cut tanaman psikoid mentah. Dapat diolah menjadi berbagai bentuk narkoba stimulan psikite.</PsychoidLeaves.description>
+  <PsychoidLeaves.label>daun psikoid</PsychoidLeaves.label>
   <Heart.description>Jantung biologis manusia. Memompa darah di seluruh tubuh.</Heart.description>
   <Heart.label>jantung</Heart.label>
   <Lung.description>Paru-paru biologis manusia. Pasangan ini membentuk inti sistem pernapasan manusia.</Lung.description>
@@ -1316,7 +1316,7 @@
   <Plant_Smokeleaf.description>Tanaman berdaun yang ditanam untuk efek psikologis dari bahan kimia di daunnya. Daun smokeleaf dapat diolah menjadi joint di tempat meracik. Smokeleaf membuat penggunanya merasa rileks, tetapi mengurangi motivasi dan dapat menyebabkan ketergantungan.</Plant_Smokeleaf.description>
   <Plant_Smokeleaf.label>tanaman smokeleaf</Plant_Smokeleaf.label>
   <Plant_Psychoid.description>Tanaman berdaun yang menghasilkan senyawa kimia psikit. Awalnya berkembang sebagai mekanisme pertahanan untuk mengusir hewan pemakan tumbuhan dengan membuat mereka terlalu terangsang dan sakit; obat psikit dapat diekstrak dan diolah menjadi berbagai bentuk untuk penggunaan rekreasional. Tanaman ini menyebabkan ketergantungan.</Plant_Psychoid.description>
-  <Plant_Psychoid.label>tanaman psychite</Plant_Psychoid.label>
+  <Plant_Psychoid.label>tanaman psikite</Plant_Psychoid.label>
   <Plant_TreeCocoa.description>Pohon tropis yang menghasilkan cokelat, dimodifikasi genetik untuk memaniskan produknya sendiri, dan bertahan.</Plant_TreeCocoa.description>
   <Plant_TreeCocoa.label>pohon cokelat</Plant_TreeCocoa.label>
   <Alpaca.description>Ungulata berukuran sedang yang erat kaitannya dengan llama; alpaka biasanya diternakkan untuk wolnya yang luar biasa lembut dan menghangatkan. Alpaka juga telah digunakan sebagai hewan pengangkut sejak membawa kargo di jalur pegunungan terjal Amerika Selatan kuno.</Alpaca.description>
@@ -1338,7 +1338,7 @@
   <GoJuice.description>Obat peningkat performa sintetis yang dikembangkan untuk marine angkasa pada masa awal perjalanan antar planet.\n\nKimiawan militer yang menciptakannya tidak pernah dapat menghilangkan kecandukannya. Beberapa melihat ini sebagai kelemahan; yang lain melihatnya sebagai manfaat.</GoJuice.description>
   <GoJuice.ingestible.ingestCommandString>Suntik {0}</GoJuice.ingestible.ingestCommandString>
   <GoJuice.ingestible.ingestReportString>Menyuntik {0}.</GoJuice.ingestible.ingestReportString>
-  <Yayo.description>Sediaan bubuk halus yang disempurnakan dari obat psychite. Ketika dihirup, menghasilkan kegembiraan yang cepat, secara dramatis mengurangi kebutuhan pengguna akan istirahat, dan menekan rasa sakit. Seperti semua bentuk psychite, ini membuat kecanduan, meskipun tidak sebagaimana flake yang lebih kasar.\n\nKarena biaya tinggi dan penampilan yang disempurnakan, banyak budaya mengaitkan yayo dengan kekayaan yang mengecewakan. Baik di ruang takhta atau dewan direksi, banyak skema kebijakan yang otak-ngeri telah dikembangkan selama pesta mabuk yayo.</Yayo.description>
+  <Yayo.description>Sediaan bubuk halus yang disempurnakan dari obat psikite. Ketika dihirup, menghasilkan kegembiraan yang cepat, secara dramatis mengurangi kebutuhan pengguna akan istirahat, dan menekan rasa sakit. Seperti semua bentuk psikite, ini membuat kecanduan, meskipun tidak sebagaimana flake yang lebih kasar.\n\nKarena biaya tinggi dan penampilan yang disempurnakan, banyak budaya mengaitkan yayo dengan kekayaan yang mengecewakan. Baik di ruang takhta atau dewan direksi, banyak skema kebijakan yang otak-ngeri telah dikembangkan selama pesta mabuk yayo.</Yayo.description>
   <Yayo.ingestible.ingestCommandString>Seret {0}</Yayo.ingestible.ingestCommandString>
   <Yayo.ingestible.ingestReportString>Menyere {0}.</Yayo.ingestible.ingestReportString>
   <Yayo.label>yayo</Yayo.label>
@@ -1423,11 +1423,11 @@
   <GlowPod.label>pod cahaya</GlowPod.label>
   <RaisedRocks.description>Dinding rapuh yang terbuat dari reruntuhan. Akan runtuh seiring waktu.</RaisedRocks.description>
   <RaisedRocks.label>batu yang diangkat</RaisedRocks.label>
-  <CocoonMegaspider.description>Kokon stasi yang berisi megaspider.\n\nKetika kondisi tidak layak huni, serangga kadang-kadang membentuk kokon stasi dan menggali ke bawah tanah. Kokon ini menjaga serangga aman dari api, suhu ekstrim, dan ancaman lainnya selama tahun-tahun.\n\nPolutan dapat merangsang kokon dan menyebabkan mereka muncul kembali, dan polutan yang kuat dapat menarik kokon dari jarak jauh.\n\nKokon tidak melakukan apa-apa jika tidak diacau. Jika kokon diacau atau dihancurkan, serangga di dalamnya akan terbangun dan menyerang, memicu kokon terdekat dalam proses.</CocoonMegaspider.description>
+  <CocoonMegaspider.description>Kokon stasi yang berisi megaspider.\n\nKetika kondisi tidak layak huni, serangga kadang-kadang membentuk kokon stasi dan menggali ke bawah tanah. Kokon ini menjaga serangga aman dari api, suhu ekstrem, dan ancaman lainnya selama tahun-tahun.\n\nPolutan dapat merangsang kokon dan menyebabkan mereka muncul kembali, dan polutan yang kuat dapat menarik kokon dari jarak jauh.\n\nKokon tidak melakukan apa-apa jika tidak diacau. Jika kokon diacau atau dihancurkan, serangga di dalamnya akan terbangun dan menyerang, memicu kokon terdekat dalam proses.</CocoonMegaspider.description>
   <CocoonMegaspider.label>kokon megaspider</CocoonMegaspider.label>
-  <CocoonMegascarab.description>Kokon stasi yang berisi megascarab.\n\nKetika kondisi tidak layak huni, serangga kadang-kadang membentuk kokon stasi dan menggali ke bawah tanah. Kokon ini menjaga serangga aman dari api, suhu ekstrim, dan ancaman lainnya selama tahun-tahun.\n\nPolutan dapat merangsang kokon dan menyebabkan mereka muncul kembali, dan polutan yang kuat dapat menarik kokon dari jarak jauh.\n\nKokon tidak melakukan apa-apa jika tidak diacau. Jika kokon diacau atau dihancurkan, serangga di dalamnya akan terbangun dan menyerang, memicu kokon terdekat dalam proses.</CocoonMegascarab.description>
+  <CocoonMegascarab.description>Kokon stasi yang berisi megascarab.\n\nKetika kondisi tidak layak huni, serangga kadang-kadang membentuk kokon stasi dan menggali ke bawah tanah. Kokon ini menjaga serangga aman dari api, suhu ekstrem, dan ancaman lainnya selama tahun-tahun.\n\nPolutan dapat merangsang kokon dan menyebabkan mereka muncul kembali, dan polutan yang kuat dapat menarik kokon dari jarak jauh.\n\nKokon tidak melakukan apa-apa jika tidak diacau. Jika kokon diacau atau dihancurkan, serangga di dalamnya akan terbangun dan menyerang, memicu kokon terdekat dalam proses.</CocoonMegascarab.description>
   <CocoonMegascarab.label>kokon megascarab</CocoonMegascarab.label>
-  <CocoonSpelopede.description>Kokon stasi yang berisi spelopede.\n\nKetika kondisi tidak layak huni, serangga kadang-kadang membentuk kokon stasi dan menggali ke bawah tanah. Kokon ini menjaga serangga aman dari api, suhu ekstrim, dan ancaman lainnya selama tahun-tahun.\n\nPolutan dapat merangsang kokon dan menyebabkan mereka muncul kembali, dan polutan yang kuat dapat menarik kokon dari jarak jauh.\n\nKokon tidak melakukan apa-apa jika tidak diacau. Jika kokon diacau atau dihancurkan, serangga di dalamnya akan terbangun dan menyerang, memicu kokon terdekat dalam proses.</CocoonSpelopede.description>
+  <CocoonSpelopede.description>Kokon stasi yang berisi spelopede.\n\nKetika kondisi tidak layak huni, serangga kadang-kadang membentuk kokon stasi dan menggali ke bawah tanah. Kokon ini menjaga serangga aman dari api, suhu ekstrem, dan ancaman lainnya selama tahun-tahun.\n\nPolutan dapat merangsang kokon dan menyebabkan mereka muncul kembali, dan polutan yang kuat dapat menarik kokon dari jarak jauh.\n\nKokon tidak melakukan apa-apa jika tidak diacau. Jika kokon diacau atau dihancurkan, serangga di dalamnya akan terbangun dan menyerang, memicu kokon terdekat dalam proses.</CocoonSpelopede.description>
   <CocoonSpelopede.label>kokon spelopede</CocoonSpelopede.label>
   <GoJuice.label>go-juice</GoJuice.label>
   <Alpaca.label>alpaca</Alpaca.label>
@@ -1492,12 +1492,12 @@
   <WoolMuffalo.label>wol muffalo</WoolMuffalo.label>
   <WoolBison.description>Wol bison yang tebal dan kasar. Sangat hangat.</WoolBison.description>
   <WoolBison.label>wol bison</WoolBison.label>
-  <ArchotechEye.label>mata archotech</ArchotechEye.label>
-  <ArchotechEye.description>Mata buatan yang dibangun oleh archotech. Mata ini merasakan setiap jenis radiasi elektromagnetik, termasuk gelombang radio, inframerah, cahaya, sinar-x, dan sinar gamma. Ketajaman visualnya cukup presisi untuk membaca tulisan tangan dari jarak dua puluh meter. Mata ini dapat memancarkan berbagai panjang gelombang radiasi seperti lampu senter, dan memiliki AI subpersona internal yang membantu menonjolkan informasi visual yang berguna. Cara kerja internalnya adalah misteri bagi pikiran manusia.</ArchotechEye.description>
-  <ArchotechArm.label>lengan archotech</ArchotechArm.label>
-  <ArchotechArm.description>Lengan buatan yang dibangun oleh archotech. Cukup kuat untuk meremukkan cabang kayu keras yang tebal di tangannya, dan cukup presisi untuk menulis soneta di atas sebutir beras. Terlihat dan terasa seperti daging alami, tetapi lebih sulit dirusak daripada plasteel. Bahkan jika rusak, lengan ini memperbaiki dirinya sendiri seiring waktu. Cara kerja internalnya adalah misteri bagi semua pikiran manusia.</ArchotechArm.description>
-  <ArchotechLeg.label>kaki archotech</ArchotechLeg.label>
-  <ArchotechLeg.description>Kaki buatan yang dibangun oleh archotech. Terlihat dan terasa seperti daging alami, tetapi sepasang kaki ini dapat menggerakkan penggunanya secepat mobil yang layak, dan lebih sulit dirusak daripada plasteel. Bahkan jika rusak, kaki ini memperbaiki dirinya sendiri seiring waktu. Cara kerja internalnya adalah misteri bagi semua pikiran manusia.</ArchotechLeg.description>
+  <ArchotechEye.label>mata arkotek</ArchotechEye.label>
+  <ArchotechEye.description>Mata buatan yang dibangun oleh arkotek. Mata ini merasakan setiap jenis radiasi elektromagnetik, termasuk gelombang radio, inframerah, cahaya, sinar-x, dan sinar gamma. Ketajaman visualnya cukup presisi untuk membaca tulisan tangan dari jarak dua puluh meter. Mata ini dapat memancarkan berbagai panjang gelombang radiasi seperti lampu senter, dan memiliki AI subpersona internal yang membantu menonjolkan informasi visual yang berguna. Cara kerja internalnya adalah misteri bagi pikiran manusia.</ArchotechEye.description>
+  <ArchotechArm.label>lengan arkotek</ArchotechArm.label>
+  <ArchotechArm.description>Lengan buatan yang dibangun oleh arkotek. Cukup kuat untuk meremukkan cabang kayu keras yang tebal di tangannya, dan cukup presisi untuk menulis soneta di atas sebutir beras. Terlihat dan terasa seperti daging alami, tetapi lebih sulit dirusak daripada plasteel. Bahkan jika rusak, lengan ini memperbaiki dirinya sendiri seiring waktu. Cara kerja internalnya adalah misteri bagi semua pikiran manusia.</ArchotechArm.description>
+  <ArchotechLeg.label>kaki arkotek</ArchotechLeg.label>
+  <ArchotechLeg.description>Kaki buatan yang dibangun oleh arkotek. Terlihat dan terasa seperti daging alami, tetapi sepasang kaki ini dapat menggerakkan penggunanya secepat mobil yang layak, dan lebih sulit dirusak daripada plasteel. Bahkan jika rusak, kaki ini memperbaiki dirinya sendiri seiring waktu. Cara kerja internalnya adalah misteri bagi semua pikiran manusia.</ArchotechLeg.description>
   <BionicArm.label>lengan bionik</BionicArm.label>
   <BionicArm.description>Lengan buatan canggih. Servo mini yang senyap memberikan kekuatan besar, sementara sambungan saraf biogel memberikan kendali yang sangat halus. Sistem penyembuhan debu kisi memungkinkannya pulih dari kerusakan. Dalam hampir segala hal, ini lebih baik daripada lengan biologis.</BionicArm.description>
   <BionicEar.label>telinga bionik</BionicEar.label>
@@ -1786,9 +1786,9 @@
   <Rat.tools.1.label>cakar kanan</Rat.tools.1.label>
   <Rat.tools.1.labelNoLocation>cakar</Rat.tools.1.labelNoLocation>
   <Rat.tools.3.label>kepala</Rat.tools.3.label>
-  <Mech_CentipedeBurner.label>centipede pembakar</Mech_CentipedeBurner.label>
+  <Mech_CentipedeBurner.label>centipede burner</Mech_CentipedeBurner.label>
   <Mech_CentipedeBurner.description>Mekanoid tempur berat yang meluncur di puluhan kaki kecil. Karapas tebal dan daya tembaknya membuat mereka sangat efektif melawan pembela statis yang berkelompok. Mereka agak rentan terhadap taktik tembak-lari yang mobile.</Mech_CentipedeBurner.description>
-  <Mech_CentipedeGunner.label>centipede penembak</Mech_CentipedeGunner.label>
+  <Mech_CentipedeGunner.label>centipede gunner</Mech_CentipedeGunner.label>
   <Mech_CentipedeGunner.description>Mekanoid tempur berat yang meluncur di puluhan kaki kecil. Karapas tebal dan daya tembaknya membuat mereka sangat efektif melawan pembela statis yang berkelompok. Mereka agak rentan terhadap taktik tembak-lari yang mobile.</Mech_CentipedeGunner.description>
   <Mech_Lancer.label>lancer</Mech_Lancer.label>
   <Mech_Lancer.description>Mekanoid tempur seukuran manusia yang cepat, dibangun untuk pertempuran jarak menengah dan jauh. Tubuh mereka ringan, membuat mereka target yang rentan pada jarak dekat - terutama dalam pertempuran jarak dekat.</Mech_Lancer.description>
@@ -1796,8 +1796,8 @@
   <Mech_Pikeman.description>Mekanoid tempur berkaki banyak yang canggung, dikhususkan sebagai platform senjata jarak jauh. Meskipun efektif dari kejauhan, ia lemah dalam pertarungan jarak dekat dan pertempuran jarak dekat.\n\nVeteran perang mekanoid tahu bahwa sering kali, tempat teraman di sekitar pikeman adalah menyentuhnya.</Mech_Pikeman.description>
   <Mech_Scyther.label>scyther</Mech_Scyther.label>
   <Mech_Scyther.description>Mekanoid tempur seukuran manusia yang cepat dan kurus, mengkhususkan diri dalam pendekatan cepat dan pertempuran jarak dekat. Tubuh mereka dipenuhi ujung dan bilah, tetapi mereka kebanyakan menggunakan dua bilah lengan untuk memotong anggota tubuh atau membelah perut korban hidup-hidup.</Mech_Scyther.description>
-  <Mech_Termite.label>rayap</Mech_Termite.label>
-  <Mech_Termite.description>Mekanoid berukuran sedang. Rayap mengkhususkan diri dalam menggali, mengebor, dan menerobos struktur pertahanan. Penjaga harus memutuskan apakah akan mencoba melenyapkan rayap sebelum dapat menggali menembus pertahanan mereka, atau menyerangnya saat muncul.</Mech_Termite.description>
+  <Mech_Termite.label>termite</Mech_Termite.label>
+  <Mech_Termite.description>Mekanoid berukuran sedang. Termite mengkhususkan diri dalam menggali, mengebor, dan menerobos struktur pertahanan. Penjaga harus memutuskan apakah akan mencoba melenyapkan Termite sebelum dapat menggali menembus pertahanan mereka, atau menyerangnya saat muncul.</Mech_Termite.description>
   <Mech_CentipedeBurner.tools.0.label>kepala</Mech_CentipedeBurner.tools.0.label>
   <Mech_CentipedeGunner.tools.0.label>kepala</Mech_CentipedeGunner.tools.0.label>
   <Mech_Termite.tools.0.label>kepala</Mech_Termite.tools.0.label>

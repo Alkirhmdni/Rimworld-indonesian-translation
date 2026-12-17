@@ -29,8 +29,8 @@
   <RoomSize.label>ukuran ruangan</RoomSize.label>
   <Chemical_GoJuice.description>Karena kecanduan go-juice, orang ini perlu secara teratur mengonsumsi obat untuk menghindari gejala penarikan.</Chemical_GoJuice.description>
   <Chemical_GoJuice.label>go-juice</Chemical_GoJuice.label>
-  <Chemical_Psychite.description>Karena kecanduan psychite, orang ini perlu secara teratur mengonsumsi obat untuk menghindari gejala penarikan.</Chemical_Psychite.description>
-  <Chemical_Psychite.label>psychite</Chemical_Psychite.label>
+  <Chemical_Psychite.description>Karena kecanduan psikite, orang ini perlu secara teratur mengonsumsi obat untuk menghindari gejala penarikan.</Chemical_Psychite.description>
+  <Chemical_Psychite.label>psikite</Chemical_Psychite.label>
   <Chemical_Smokeleaf.description>Karena ketergantungan smokeleaf, orang ini perlu secara teratur mengonsumsi obat untuk menghindari gejala penarikan.</Chemical_Smokeleaf.description>
   <Chemical_Smokeleaf.label>smokeleaf</Chemical_Smokeleaf.label>
 </LanguageData>

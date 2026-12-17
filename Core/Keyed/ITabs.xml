@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <TabBills>Tagihan</TabBills>
+  <TabBills>Pesanan</TabBills>
   <TabGrowing>Menanam</TabGrowing>
   <TabCharacter>Biografi</TabCharacter>
   <TabTraining>Pelatihan</TabTraining>
@@ -28,13 +28,13 @@
   <TabBookContents>Detail</TabBookContents>
   <TabStudyNotesContents>Pelajari</TabStudyNotesContents>
   <TabWindTurbineAutoCut>Potong otomatis</TabWindTurbineAutoCut>
-  <AddBill>Tambah tagihan</AddBill>
-  <RecipeRequiresSkills>Resep {0} membutuhkan keterampilan berikut. Tidak ada kolonis yang memiliki keterampilan ini, jadi tak seorang pun akan mengerjakan tagihan ini.</RecipeRequiresSkills>
+  <AddBill>Tambah pesanan</AddBill>
+  <RecipeRequiresSkills>Resep {0} membutuhkan keterampilan berikut. Tidak ada kolonis yang memiliki keterampilan ini, jadi tak seorang pun akan mengerjakan pesanan ini.</RecipeRequiresSkills>
   <MinimumSkill>Keterampilan min.</MinimumSkill>
   <SuspendedCaps>DITANGGUHKAN</SuspendedCaps>
   <BoundWorkerIs>Pekerja: {1_labelShort}</BoundWorkerIs>
   <PlantVerb>Tanam</PlantVerb>
-  <ClipboardBillNotAvailableHere>Tagihan yang disalin tidak dapat ditempel di sini</ClipboardBillNotAvailableHere>
+  <ClipboardBillNotAvailableHere>Pesanan yang disalin tidak dapat ditempel di sini</ClipboardBillNotAvailableHere>
   <ReorderBillUpTip>Pindahkan ke atas</ReorderBillUpTip>
   <ReorderBillDownTip>Pindahkan ke bawah</ReorderBillDownTip>
   <DeleteBillTip>Hapus</DeleteBillTip>

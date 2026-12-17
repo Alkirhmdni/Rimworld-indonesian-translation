@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
   <Firefighter.description>Memadamkan api di koloni.</Firefighter.description>
-  <Firefighter.gerundLabel>firefighting</Firefighter.gerundLabel>
+  <Firefighter.gerundLabel>memadamkan api</Firefighter.gerundLabel>
   <Firefighter.labelShort>padamkan api</Firefighter.labelShort>
-  <Firefighter.pawnLabel>Firefighter</Firefighter.pawnLabel>
-  <Firefighter.verb>Extinguish</Firefighter.verb>
+  <Firefighter.pawnLabel>Pemadam api</Firefighter.pawnLabel>
+  <Firefighter.verb>Padamkan</Firefighter.verb>
   <Art.description>Membuat karya seni indah dari bahan mentah.</Art.description>
   <Art.gerundLabel>seni</Art.gerundLabel>
   <Art.labelShort>seni</Art.labelShort>
@@ -20,7 +20,7 @@
   <Cleaning.labelShort>bersihkan</Cleaning.labelShort>
   <Cleaning.pawnLabel>Pembersih</Cleaning.pawnLabel>
   <Cleaning.verb>Bersihkan</Cleaning.verb>
-  <Construction.description>Membangun hal-hal yang telah kamu tandai, dan memperbaiki bangunan yang rusak.</Construction.description>
+  <Construction.description>Membangun apa yang telah kamu tandai, dan memperbaiki bangunan yang rusak atau tidak berfungsi.</Construction.description>
   <Construction.gerundLabel>membangun</Construction.gerundLabel>
   <Construction.labelShort>bangun</Construction.labelShort>
   <Construction.pawnLabel>Pembangun</Construction.pawnLabel>
@@ -30,7 +30,7 @@
   <Cooking.labelShort>masak</Cooking.labelShort>
   <Cooking.pawnLabel>Koki</Cooking.pawnLabel>
   <Cooking.verb>Masak</Cooking.verb>
-  <Crafting.description>Melakukan pekerjaan umum berketerampilan rendah di stasiun kerja. Termasuk memotong batu, melebur, dan lain-lain.</Crafting.description>
+  <Crafting.description>Melakukan pekerjaan umum yang tidak membutuhkan keahlian tinggi di stasiun kerja. Termasuk memotong batu, melebur, dan lain-lain.</Crafting.description>
   <Crafting.gerundLabel>membuat barang</Crafting.gerundLabel>
   <Crafting.labelShort>buat barang</Crafting.labelShort>
   <Crafting.pawnLabel>Perajin</Crafting.pawnLabel>
@@ -45,7 +45,7 @@
   <Growing.labelShort>tanam</Growing.labelShort>
   <Growing.pawnLabel>Petani</Growing.pawnLabel>
   <Growing.verb>Tanam</Growing.verb>
-  <Handling.description>Menjinakkan, melatih, memanen sumber daya dari, dan menyembelih hewan.</Handling.description>
+  <Handling.description>Menjinakkan, melatih, memanen sumber daya dari hewan, dan menyembelihnya.</Handling.description>
   <Handling.gerundLabel>menangani hewan</Handling.gerundLabel>
   <Handling.labelShort>tangani hewan</Handling.labelShort>
   <Handling.pawnLabel>Penangani</Handling.pawnLabel>
@@ -75,7 +75,7 @@
   <PatientBedRest.labelShort>istirahat</PatientBedRest.labelShort>
   <PatientBedRest.pawnLabel>Orang yang beristirahat</PatientBedRest.pawnLabel>
   <PatientBedRest.verb>Menjadi pasien</PatientBedRest.verb>
-  <PlantCutting.description>Memotong atau memanen tanaman sesuai tanda.</PlantCutting.description>
+  <PlantCutting.description>Memotong atau memanen tanaman yang sudah ditandai.</PlantCutting.description>
   <PlantCutting.gerundLabel>memotong tanaman</PlantCutting.gerundLabel>
   <PlantCutting.labelShort>potong tanaman</PlantCutting.labelShort>
   <PlantCutting.pawnLabel>Pemotong tanaman</PlantCutting.pawnLabel>

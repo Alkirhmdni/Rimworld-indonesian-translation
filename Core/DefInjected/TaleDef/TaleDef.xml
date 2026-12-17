@@ -578,7 +578,7 @@
     <li>desc_sentence-&gt;[KILLER_nameDef] tampil penuh kemenangan.</li>
   </Downed.rulePack.rulesStrings>
   <Drunk.rulePack.rulesStrings>
-    <li>tale_noun-&gt;Kemabukan ekstrim [PAWN_nameDef]</li>
+    <li>tale_noun-&gt;Kemabukan ekstrem [PAWN_nameDef]</li>
     <li>tale_noun-&gt;[PAWN_nameDef] menjadi sangat mabuk</li>
     <li>image-&gt;[PAWN_nameFull] terhuyung-huyung di sekitar [circumstance_group] yang mabuk</li>
     <li>image-&gt;[PAWN_nameFull] memiringkan kepala [PAWN_possessive] ke belakang dan menenggak minuman keras [circumstance_group]</li>
@@ -1004,8 +1004,8 @@
     <li>desc_sentence-&gt;[KILLER_nameDef] tampil penuh kemenangan.</li>
   </KilledCapacity.rulePack.rulesStrings>
   <KilledLongRange.rulePack.rulesStrings>
-    <li>tale_noun-&gt;[KILLER_nameDef] [wound_name_present] [VICTIM_nameDef] pada jarak ekstrim</li>
-    <li>tale_noun-&gt;[KILLER_nameDef] [wound_name_present] [VICTIM_nameDef] pada jarak ekstrim dengan [WEAPON_label]</li>
+    <li>tale_noun-&gt;[KILLER_nameDef] [wound_name_present] [VICTIM_nameDef] pada jarak ekstrem</li>
+    <li>tale_noun-&gt;[KILLER_nameDef] [wound_name_present] [VICTIM_nameDef] pada jarak ekstrem dengan [WEAPON_label]</li>
     <li>tale_noun-&gt;[wound_name_present] jarak jauh dari [VICTIM_nameDef] oleh [KILLER_nameDef]</li>
     <li>tale_noun-&gt;[wound_name_present] jarak jauh dari [VICTIM_nameDef] oleh [KILLER_nameDef] dengan [WEAPON_label]</li>
     <li>image-&gt;[KILLER_nameFull] membidik [VICTIM_nameFull] [with_weapon_optional]</li>

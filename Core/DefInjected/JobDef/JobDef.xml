@@ -130,7 +130,7 @@
   <Deconstruct.reportString>membongkar TargetA.</Deconstruct.reportString>
   <DeconstructForBlueprint.reportString>membongkar TargetA.</DeconstructForBlueprint.reportString>
   <DeliverFood.reportString>memberi makan TargetA kepada TargetB.</DeliverFood.reportString>
-  <DoBill.reportString>mengerjakan tagihan di TargetA.</DoBill.reportString>
+  <DoBill.reportString>mengerjakan pesanan di TargetA.</DoBill.reportString>
   <EscortPrisonerToBed.reportString>mengawal tahanan TargetA.</EscortPrisonerToBed.reportString>
   <ExtractSkull.reportString>mengambil tengkorak dari TargetA.</ExtractSkull.reportString>
   <ExtractTree.reportString>mengekstrak TargetA.</ExtractTree.reportString>

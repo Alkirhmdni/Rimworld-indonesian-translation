@@ -148,8 +148,8 @@
   <PenoxycylineProduction.description>Produksi penoxycyline, obat pencegah penyakit yang memblokir wabah, malaria, dan lainnya sebelum dimulai.</PenoxycylineProduction.description>
   <PlateArmor.label>armor lempeng</PlateArmor.label>
   <PlateArmor.description>Tempa setelan armor lempeng dari logam atau kayu. Armor berat ini terasa memperlambat gerakan, tetapi melindungi dengan sangat efektif.</PlateArmor.description>
-  <PsychiteRefining.label>pemurnian psychite</PsychiteRefining.label>
-  <PsychiteRefining.description>Murnikan daun psychoid menjadi flake dan yayo, bentuk berbeda dari obat psychite yang memabukkan.</PsychiteRefining.description>
+  <PsychiteRefining.label>pemurnian psikite</PsychiteRefining.label>
+  <PsychiteRefining.description>Murnikan daun psikoid menjadi flake dan yayo, bentuk berbeda dari obat psikite yang memabukkan.</PsychiteRefining.description>
   <RecurveBow.label>busur recurve</RecurveBow.label>
   <RecurveBow.description>Bangun busur recurve, senjata jarak jauh yang efektif dan murah.</RecurveBow.description>
   <Smithing.label>pandai besi</Smithing.label>
@@ -164,7 +164,7 @@
     <li>subject-&gt;fabrikasi komponen tingkat lanjut</li>
     <li>subject_story-&gt;memperdagangkan komponen-komponen canggih kepada para rimworlder yang putus asa</li>
     <li>subject_story-&gt;mempelajari rahasia pembuatan komponen canggih dan mati tanpa mengungkapkannya</li>
-    <li>subject_story-&gt;menolak keras biaya ekstrim untuk membuat komponen canggih dan memilih gaya hidup yang lebih sederhana</li>
+    <li>subject_story-&gt;menolak keras biaya ekstrem untuk membuat komponen canggih dan memilih gaya hidup yang lebih sederhana</li>
     <li>subject_gerund-&gt;membuat komponen canggih</li>
   </AdvancedFabrication.generalRules.rulesStrings>
   <AirConditioning.generalRules.rulesStrings>

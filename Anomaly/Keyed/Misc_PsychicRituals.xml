@@ -31,7 +31,7 @@
   <!-- EN: Caused by psychic ritual -->
   <CausedByPsychicRitual>Disebabkan ritual psikis</CausedByPsychicRitual>
   <!-- EN: Cooldown -->
-  <PsychicRitualCooldownLabel>Cooldown</PsychicRitualCooldownLabel>
+  <PsychicRitualCooldownLabel>Jeda</PsychicRitualCooldownLabel>
   <!-- EN: Psychic ritual area obstructed. -->
   <PsychicRitualSpotObstructed>Area ritual psikis terhalang.</PsychicRitualSpotObstructed>
   <!-- EN: psychic ritual on cooldown. It will be available in {0}. -->

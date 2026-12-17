@@ -112,9 +112,9 @@
     <li>subject_gerund-&gt;mengemudikan angkutan</li>
   </Shuttles.generalRules.rulesStrings>
   <StandardGravtech.label>teknologi gravitasi standar</StandardGravtech.label>
-  <StandardGravtech.description>Bangun bagian gravitasi yang rumit.</StandardGravtech.description>
-  <StandardGravtech.discoveredLetterText>kamu sekarang memiliki teknologi untuk membuat pendorong besar. Ini memerlukan blok vacstone yang dapat diperoleh dari asteroid yang mengorbit.\n\nkamu dapat melakukan perjalanan ke lokasi orbit menggunakan transport pod, pesawat ulang-alik, atau gravship. Pastikan untuk melengkapi kolonis kamu dengan pakaian vakum atau baju besi canggih lainnya untuk bertahan hidup di luar angkasa.</StandardGravtech.discoveredLetterText>
-  <StandardGravtech.discoveredLetterTitle>Tentang: Mendapatkan vacstone</StandardGravtech.discoveredLetterTitle>
+  <StandardGravtech.description>Bangun bagian gravship yang rumit.</StandardGravtech.description>
+  <StandardGravtech.discoveredLetterText>kamu sekarang memiliki teknologi untuk membuat pendorong besar. Ini memerlukan blok batu vakum yang dapat diperoleh dari asteroid yang mengorbit.\n\nkamu dapat melakukan perjalanan ke lokasi orbit menggunakan transport pod, pesawat ulang-alik, atau gravship. Pastikan untuk melengkapi kolonis kamu dengan pakaian vakum atau baju besi canggih lainnya untuk bertahan hidup di luar angkasa.</StandardGravtech.discoveredLetterText>
+  <StandardGravtech.discoveredLetterTitle>Tentang: Mendapatkan batu vakum</StandardGravtech.discoveredLetterTitle>
   <!-- EN:
     <li>subject->gravtech</li>
     <li>subject_story->meneliti komponen gravitasi yang kompleks</li>

@@ -69,9 +69,9 @@
   <!-- EN: {PAWN_labelShort} currently holds the role of {ROLE_label} and will be unhappy to lose it. -->
   <ChooseRoleConfirmAssignHasOtherRole>{PAWN_labelShort} saat ini memegang peran {ROLE_label} dan akan tidak senang kehilangannya.</ChooseRoleConfirmAssignHasOtherRole>
   <!-- EN: There can be only one leader. This will dismiss {PAWN_labelShort} from their {OTHERROLE_labelDef} role, which will make {PAWN_objective} upset. -->
-  <ChooseRoleConfirmAssignReplaceLeader>Hanya boleh ada satu pemimpin. Ini akan memberhentikan {PAWN_labelShort} dari peran {OTHERROLE_labelDef}-nya, yang akan membuatnya kesal.</ChooseRoleConfirmAssignReplaceLeader>
+  <ChooseRoleConfirmAssignReplaceLeader>Hanya boleh ada satu pemimpin. Ini akan memberhentikan {PAWN_labelShort} dari peran {OTHERROLE_labelDef}, yang akan membuat {PAWN_objective} kesal.</ChooseRoleConfirmAssignReplaceLeader>
   <!-- EN: You're about to dismiss {PAWN_labelShort} from the role of {ROLE_labelIndef}. This will upset {PAWN_objective}. -->
-  <ChooseRoleConfirmUnassign>Kamu akan memberhentikan {PAWN_labelShort} dari peran {ROLE_labelIndef}. Ini akan membuatnya kesal.</ChooseRoleConfirmUnassign>
+  <ChooseRoleConfirmUnassign>Kamu akan memberhentikan {PAWN_labelShort} dari peran {ROLE_labelIndef}. Ini akan membuat {PAWN_objective} kesal.</ChooseRoleConfirmUnassign>
   <!-- EN: {PAWN_labelShort} will gain the following abilities -->
   <ChooseRoleListAbilities>{PAWN_labelShort} akan mendapatkan kemampuan berikut</ChooseRoleListAbilities>
   <!-- EN: The {ROLE_label} role requires the following apparel -->
@@ -107,7 +107,7 @@
   <!-- EN: {PAWN_labelShort} is {ROLE_labelDef} -->
   <AbilityIdeoConvertBreakdownRole>{PAWN_labelShort} adalah {ROLE_labelDef}</AbilityIdeoConvertBreakdownRole>
   <!-- EN: Trait {TRAIT} -->
-  <AbilityIdeoConvertBreakdownTrait>Trait {TRAIT}</AbilityIdeoConvertBreakdownTrait>
+  <AbilityIdeoConvertBreakdownTrait>Sifat {TRAIT}</AbilityIdeoConvertBreakdownTrait>
   <!-- EN: Precept {PRECEPT} -->
   <AbilityIdeoConvertBreakdownPercept>Precept {PRECEPT}</AbilityIdeoConvertBreakdownPercept>
   <!-- EN: {RELICCOUNT} installed relics on map -->
@@ -283,7 +283,7 @@
   <!-- EN: Existing follower -->
   <ExistingFollowerOfPlayerIdeoligion>Penganut yang ada</ExistingFollowerOfPlayerIdeoligion>
   <!-- EN: You are abandoning a site that contains archotech structures which you have not yet fully studied.\n\nYou will be able to resettle here later, but your colony will be wiped away. -->
-  <AbandonArchotechStructuresWarningDialog>Kamu meninggalkan situs yang berisi struktur archotech yang belum sepenuhnya kamu pelajari.\n\nKamu akan dapat menetap di sini lagi nanti, tetapi kolonimu akan terhapus.</AbandonArchotechStructuresWarningDialog>
+  <AbandonArchotechStructuresWarningDialog>Kamu meninggalkan situs yang berisi struktur arkotek yang belum sepenuhnya kamu pelajari.\n\nKamu akan dapat menetap di sini lagi nanti, tetapi kolonimu akan terhapus.</AbandonArchotechStructuresWarningDialog>
   <!-- EN: {0} quantity that can be brought to the new colony.\n\nThe maximum allowed quantity is: {1} -->
   <ItemQuantityTooltip>Jumlah {0} yang dapat dibawa ke koloni baru.\n\nJumlah maksimum yang diizinkan adalah: {1}</ItemQuantityTooltip>
   <!-- EN: Your colony was sold. Its purchasers are ready for you to choose where to land next. -->

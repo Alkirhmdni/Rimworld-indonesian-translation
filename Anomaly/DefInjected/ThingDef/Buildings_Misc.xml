@@ -3,7 +3,7 @@
   <!-- EN: atmospheric heater -->
   <AtmosphericHeater.label>pemanas atmosfer</AtmosphericHeater.label>
   <!-- EN: A thermal projection device powered by scavenged shards of dark archotechnology. The device burns bioferrite to agitate gas molecules in the atmosphere, raising the local outdoor temperature. The building itself also produces huge amounts of waste heat. -->
-  <AtmosphericHeater.description>Perangkat proyeksi termal bertenaga pecahan arkhotechnologi gelap hasil pencarian. Perangkat membakar bioferrit untuk mengaduk molekul gas di atmosfer, menaikkan suhu luar ruangan lokal. Bangunan itu sendiri juga menghasilkan panas limbah dalam jumlah besar.</AtmosphericHeater.description>
+  <AtmosphericHeater.description>Perangkat proyeksi termal bertenaga pecahan arkoteknologi gelap hasil pencarian. Perangkat membakar bioferrit untuk mengaduk molekul gas di atmosfer, menaikkan suhu luar ruangan lokal. Bangunan itu sendiri juga menghasilkan panas limbah dalam jumlah besar.</AtmosphericHeater.description>
   <!-- EN: Target outdoor temperature -->
   <AtmosphericHeater.comps.Comp_AtmosphericHeater.inspectString>Suhu luar target</AtmosphericHeater.comps.Comp_AtmosphericHeater.inspectString>
   <!-- EN: tactical turret bullet -->
@@ -73,7 +73,7 @@
   <!-- EN: frenzy inducer -->
   <FrenzyInducer.label>penginduksi kegilaan</FrenzyInducer.label>
   <!-- EN: A scavenged archotech shard mounted in an electrical stimulation frame. The device creates a frenzied psychic vibration in the local area which stimulates everyone nearby to move and work faster. However, any mental breaks they have are guaranteed to be violent. -->
-  <FrenzyInducer.description>Pecahan archotech hasil pencarian dipasang dalam rangka stimulasi elektrik. Perangkat menciptakan getaran psikis gembira di area lokal yang merangsang semua orang di dekatnya untuk bergerak dan bekerja lebih cepat. Namun, gangguan mental apa pun yang mereka alami dijamin bersifat kejam.</FrenzyInducer.description>
+  <FrenzyInducer.description>Pecahan arkotek hasil pencarian dipasang dalam rangka stimulasi elektrik. Perangkat menciptakan getaran psikis gembira di area lokal yang merangsang semua orang di dekatnya untuk bergerak dan bekerja lebih cepat. Namun, gangguan mental apa pun yang mereka alami dijamin bersifat kejam.</FrenzyInducer.description>
   <!-- EN: gray box -->
   <GrayBox.label>kotak kelabu</GrayBox.label>
   <!-- EN: A strange gray container. It is featureless and the surfaces are smooth. The material is not metal, concrete, or any other identifiable material. -->
@@ -133,7 +133,7 @@
   <!-- EN: noctolith -->
   <Noctolith.label>noctolith</Noctolith.label>
   <!-- EN: A twisted pillar of jagged blade-like structures made of dark, oily metal. It pulses with energy, powered by dark archotechnology at its core.\n\nIf you destroy the pillar, you can recover a shard of dark archotech. -->
-  <Noctolith.description>Pilar bengkok struktur mirip bilah bergerigi terbuat dari logam gelap berminyak. Ia berdenyut dengan energi, ditenagai arkhotechnologi gelap di intinya.\n\nJika kamu menghancurkan pilar, kamu dapat memperoleh kembali pecahan archotech gelap.</Noctolith.description>
+  <Noctolith.description>Pilar bengkok struktur mirip bilah bergerigi terbuat dari logam gelap berminyak. Ia berdenyut dengan energi, ditenagai arkoteknologi gelap di intinya.\n\nJika kamu menghancurkan pilar, kamu dapat memperoleh kembali pecahan arkotek gelap.</Noctolith.description>
   <!-- EN: Contains: Unknown\nDestroy noctoliths to end the unnatural darkness. -->
   <Noctolith.comps.CompInspectString.inspectString>Berisi: Tidak diketahui\nHancurkan noctolith untuk mengakhiri kegelapan gaib.</Noctolith.comps.CompInspectString.inspectString>
   <!-- EN: pit burrow -->
@@ -183,11 +183,11 @@
   <!-- EN: shard inhibitor -->
   <ShardInhibitor.label>inhibitor pecahan</ShardInhibitor.label>
   <!-- EN: A shard of dark archotechnology that resonates with psychic energy, increasing the containment strength of any holding platform or spot within its radius.\n\nThe effect does not stack. -->
-  <ShardInhibitor.description>Pecahan arkhotechnologi gelap yang beresonansi dengan energi psikis, meningkatkan kekuatan penahanan platform penahan atau spot mana pun dalam radiusnya.\n\nEfek ini tidak menumpuk.</ShardInhibitor.description>
+  <ShardInhibitor.description>Pecahan arkoteknologi gelap yang beresonansi dengan energi psikis, meningkatkan kekuatan penahanan platform penahan atau spot mana pun dalam radiusnya.\n\nEfek ini tidak menumpuk.</ShardInhibitor.description>
   <!-- EN: sleep suppressor -->
   <SleepSuppressor.label>penekan tidur</SleepSuppressor.label>
   <!-- EN: A scavenged archotech shard mounted in an electrical control frame. The device creates a psychic pulsation in the local area which alters the brain chemistry of those nearby, halting the buildup of fatigue toxins and removing the need for sleep. However, it also irritates anyone nearby. -->
-  <SleepSuppressor.description>Pecahan archotech hasil pencarian dipasang dalam rangka kontrol elektrik. Perangkat menciptakan denyutan psikis di area lokal yang mengubah kimia otak orang-orang di dekatnya, menghentikan penumpukan toksin kelelahan dan menghilangkan kebutuhan tidur. Namun, ia juga mengganggu siapa pun di dekatnya.</SleepSuppressor.description>
+  <SleepSuppressor.description>Pecahan arkotek hasil pencarian dipasang dalam rangka kontrol elektrik. Perangkat menciptakan denyutan psikis di area lokal yang mengubah kimia otak orang-orang di dekatnya, menghentikan penumpukan toksin kelelahan dan menghilangkan kebutuhan tidur. Namun, ia juga mengganggu siapa pun di dekatnya.</SleepSuppressor.description>
   <!-- EN: stone cube sculpture -->
   <StoneCubeSculpture.label>patung kubus batu</StoneCubeSculpture.label>
   <!-- EN: A hastily constructed sculpture resembling a cube. -->

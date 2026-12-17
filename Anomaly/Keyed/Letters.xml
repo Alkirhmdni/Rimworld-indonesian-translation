@@ -135,7 +135,7 @@
   <!-- EN: {PAWN_nameDef} has reappeared. {PAWN_pronoun} is weary from {PAWN_possessive} efforts, but otherwise healthy.\n\nBy closing the channel to the void, {PAWN_nameDef} has stopped any more unnatural phenomena from entering our world. Hostile entities in the area have all fallen to the ground, lifeless.\n\nTales of {PAWN_possessive} heroism are sure to spread far and wide. -->
   <DisruptedLinkText>{PAWN_nameDef} telah muncul kembali. {PAWN_pronoun} lelah dari upaya {PAWN_possessive}, tetapi selain itu sehat.\n\nDengan menutup saluran ke kehampaan, {PAWN_nameDef} telah menghentikan fenomena tak alami lainnya memasuki dunia kita. Entitas bermusuhan di area semuanya telah jatuh ke tanah, tak bernyawa.\n\nKisah kepahlawanan {PAWN_possessive} pasti akan menyebar jauh dan luas.</DisruptedLinkText>
   <!-- EN: fleshcrafting -->
-  <RewardFleshcraftingAbility>fleshcrafting</RewardFleshcraftingAbility>
+  <RewardFleshcraftingAbility>pembentukan daging</RewardFleshcraftingAbility>
   <!-- EN: slaughter -->
   <RewardSlaughterAbility>pembantaian</RewardSlaughterAbility>
   <!-- EN: shambler control -->

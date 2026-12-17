@@ -47,7 +47,7 @@
     <li>subject_gerund-&gt;membuat mekanoid standar</li>
   </StandardMechtech.generalRules.rulesStrings>
   <UltraMechtech.label>teknologi mek ultra</UltraMechtech.label>
-  <UltraMechtech.description>Teknologi canggih yang dibutuhkan mekanitor untuk membuat dan mengendalikan mekanoid tingkat ultra, termasuk mek besar dan perlengkapan mekanitor tingkat ultra.\n\nKamu bisa mendapatkan chip struktur nano dengan menggunakan mekanitor untuk memanggil ancaman apokriton.</UltraMechtech.description>
+  <UltraMechtech.description>Teknologi canggih yang dibutuhkan mekanitor untuk membuat dan mengendalikan mekanoid tingkat ultra, termasuk mek besar dan perlengkapan mekanitor tingkat ultra.\n\nKamu bisa mendapatkan chip struktur nano dengan menggunakan mekanitor untuk memanggil ancaman apocriton.</UltraMechtech.description>
   <!-- EN:
     <li>subject->mekanoid tingkat ultra</li>
     <li>subject_story->menemukan apokriton yang mati daya di reruntuhan dunia mati</li>
@@ -58,9 +58,9 @@
   -->
   <UltraMechtech.generalRules.rulesStrings>
     <li>subject-&gt;mekanoid tingkat ultra</li>
-    <li>subject_story-&gt;menemukan apokriton yang mati daya di reruntuhan dunia mati</li>
-    <li>subject_story-&gt;mengamati apokriton membangkitkan mek dari jarak aman</li>
-    <li>subject_story-&gt;menyelami kebencian psikis mendalam yang dirasakan para apokriton terhadap umat manusia</li>
+    <li>subject_story-&gt;menemukan apocriton yang mati daya di reruntuhan dunia mati</li>
+    <li>subject_story-&gt;mengamati apocriton membangkitkan mek dari jarak aman</li>
+    <li>subject_story-&gt;menyelami kebencian psikis mendalam yang dirasakan para apocriton terhadap umat manusia</li>
     <li>subject_story-&gt;menemukan catatan kenaikan derajat di samping archonexus yang tak aktif</li>
     <li>subject_gerund-&gt;membuat mekanoid tingkat ultra</li>
   </UltraMechtech.generalRules.rulesStrings>

@@ -17,7 +17,7 @@
   <No>Tidak</No>
   <NoSubject>Tidak ada {0}</NoSubject>
   <New>baru</New>
-  <Gender>Gender</Gender>
+  <Gender>Jenis kelamin</Gender>
   <Sex>Jenis kelamin</Sex>
   <min>min</min>
   <max>maks</max>
@@ -50,7 +50,7 @@
   <maxDays>maks (hari)</maxDays>
   <Processing>Memproses</Processing>
   <Inspect>Periksa</Inspect>
-  <Edit>Edit</Edit>
+  <Edit>Ubah</Edit>
   <MeatLabel>Daging {0}</MeatLabel>
   <MeatDesc>Daging mentah hasil pemotongan. Bisa dimasak menjadi hidangan atau dimakan mentah.</MeatDesc>
   <MeatInsectDesc>Daging mentah hasil pemotongan. Jika terpaksa, bisa dimasak menjadi hidangan atau bahkan dimakan mentah. Sangat tidak menggugah selera.</MeatInsectDesc>

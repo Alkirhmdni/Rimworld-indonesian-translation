@@ -16,7 +16,7 @@
   <CleanFilth.label>bersihkan kotoran</CleanFilth.label>
   <CleanFilth.verb>membersihkan</CleanFilth.verb>
   <ConstructDeliverResourcesToBlueprints.gerund>mengerjakan</ConstructDeliverResourcesToBlueprints.gerund>
-  <ConstructDeliverResourcesToBlueprints.label>antarkan bahan ke rancangan</ConstructDeliverResourcesToBlueprints.label>
+  <ConstructDeliverResourcesToBlueprints.label>antarkan bahan ke cetak biru</ConstructDeliverResourcesToBlueprints.label>
   <ConstructDeliverResourcesToBlueprints.verb>mengerjakan</ConstructDeliverResourcesToBlueprints.verb>
   <ConstructDeliverResourcesToFrames.gerund>mengerjakan</ConstructDeliverResourcesToFrames.gerund>
   <ConstructDeliverResourcesToFrames.label>antarkan bahan ke rangka</ConstructDeliverResourcesToFrames.label>
@@ -43,13 +43,13 @@
   <Deconstruct.label>bongkar bangunan</Deconstruct.label>
   <Deconstruct.verb>membongkar</Deconstruct.verb>
   <DeconstructForBlueprint.gerund>membongkar</DeconstructForBlueprint.gerund>
-  <DeconstructForBlueprint.label>bongkar bangunan untuk rancangan</DeconstructForBlueprint.label>
+  <DeconstructForBlueprint.label>bongkar bangunan untuk cetak biru</DeconstructForBlueprint.label>
   <DeconstructForBlueprint.verb>membongkar</DeconstructForBlueprint.verb>
   <DeliverFoodToPrisoner.gerund>mengantarkan makanan untuk</DeliverFoodToPrisoner.gerund>
   <DeliverFoodToPrisoner.label>antarkan makanan untuk tahanan</DeliverFoodToPrisoner.label>
   <DeliverFoodToPrisoner.verb>mengantarkan makanan untuk</DeliverFoodToPrisoner.verb>
   <DeliverResourcesToBlueprints.gerund>mengantarkan ke</DeliverResourcesToBlueprints.gerund>
-  <DeliverResourcesToBlueprints.label>antarkan bahan ke rancangan</DeliverResourcesToBlueprints.label>
+  <DeliverResourcesToBlueprints.label>antarkan bahan ke cetak biru</DeliverResourcesToBlueprints.label>
   <DeliverResourcesToBlueprints.verb>mengantarkan ke</DeliverResourcesToBlueprints.verb>
   <DeliverResourcesToFrames.gerund>mengantarkan ke</DeliverResourcesToFrames.gerund>
   <DeliverResourcesToFrames.label>antarkan bahan ke rangka</DeliverResourcesToFrames.label>
@@ -187,7 +187,7 @@
   <HandlingFeedPatientAnimals.label>beri makan hewan</HandlingFeedPatientAnimals.label>
   <HandlingFeedPatientAnimals.verb>memberi makan</HandlingFeedPatientAnimals.verb>
   <HaulCorpses.gerund>mengangkut</HaulCorpses.gerund>
-  <HaulCorpses.label>angkut jenazah</HaulCorpses.label>
+  <HaulCorpses.label>angkut mayat</HaulCorpses.label>
   <HaulCorpses.verb>mengangkut</HaulCorpses.verb>
   <HaulGeneral.gerund>mengangkut</HaulGeneral.gerund>
   <HaulGeneral.label>angkut barang umum</HaulGeneral.label>
@@ -280,7 +280,7 @@
   <Slaughter.label>sembelih hewan</Slaughter.label>
   <Slaughter.verb>menyembelih</Slaughter.verb>
   <Strip.gerund>melepaskan pakaian</Strip.gerund>
-  <Strip.label>lepaskan pakaian dari jenazah</Strip.label>
+  <Strip.label>lepaskan pakaian dari mayat</Strip.label>
   <Strip.verb>melepaskan pakaian</Strip.verb>
   <StudyArchotechStructures.gerund>mempelajari</StudyArchotechStructures.gerund>
   <StudyArchotechStructures.label>pelajari struktur arkotek</StudyArchotechStructures.label>
@@ -306,9 +306,9 @@
   <Train.gerund>melatih</Train.gerund>
   <Train.label>latih hewan</Train.label>
   <Train.verb>melatih</Train.verb>
-  <Uninstall.gerund>mencopot</Uninstall.gerund>
-  <Uninstall.label>copot bangunan</Uninstall.label>
-  <Uninstall.verb>mencopot</Uninstall.verb>
+  <Uninstall.gerund>melepas</Uninstall.gerund>
+  <Uninstall.label>lepas bangunan</Uninstall.label>
+  <Uninstall.verb>melepas</Uninstall.verb>
   <UnloadCarriers.gerund>mengosongkan</UnloadCarriers.gerund>
   <UnloadCarriers.label>kosongkan alat pengangkut</UnloadCarriers.label>
   <UnloadCarriers.verb>mengosongkan</UnloadCarriers.verb>

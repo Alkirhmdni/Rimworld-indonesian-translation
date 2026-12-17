@@ -52,7 +52,7 @@
   <NeedAName>Masukkan nama.</NeedAName>
   <LoadingLongEvent>Memuat</LoadingLongEvent>
   <SavingLongEvent>Menyimpan</SavingLongEvent>
-  <PermadeathModeSaveSuffix>(Permadeath)</PermadeathModeSaveSuffix>
+  <PermadeathModeSaveSuffix>(Kematian permanen)</PermadeathModeSaveSuffix>
   <SaveIsFromDifferentGameVersion>Versi yang dijalankan adalah {0}, sedangkan data simpanan berasal dari {1}, versi yang sepenuhnya berbeda.\n\nMemuat data ini kemungkinan tidak akan berhasil.</SaveIsFromDifferentGameVersion>
   <SaveIsFromDifferentGameBuild>Versi yang dijalankan adalah {0}, sedangkan data simpanan berasal dari {1}, build yang berbeda.\n\nData ini seharusnya tetap dapat dimuat.</SaveIsFromDifferentGameBuild>
   <SaveIsFromThisGameBuild>Data simpanan dibuat dengan versi game ini dan seharusnya berfungsi tanpa masalah.</SaveIsFromThisGameBuild>
@@ -632,8 +632,8 @@
   <Hue>rona</Hue>
   <Saturation>saturasi</Saturation>
   <ColorValue>kecerahan</ColorValue>
-  <Darklight>darklight</Darklight>
-  <NotDarklight>bukan darklight</NotDarklight>
+  <Darklight>cahaya gelap</Darklight>
+  <NotDarklight>bukan cahaya gelap</NotDarklight>
   <CurrentColor>warna saat ini</CurrentColor>
   <OldColor>warna lama</OldColor>
   <CommandCopyColorLabel>Salin warna</CommandCopyColorLabel>
@@ -645,8 +645,8 @@
   <ColorPastedSuccessfully>Warna diperbarui dari papan klip.</ColorPastedSuccessfully>
   <ToggleDarklightOff>Ubah ke cahaya normal</ToggleDarklightOff>
   <ToggleDarklightOffDesc>Ubah warna cahaya ke warna normalnya.</ToggleDarklightOffDesc>
-  <ToggleDarklightOn>Ubah ke darklight</ToggleDarklightOn>
-  <ToggleDarklightOnDesc>Ubah warna cahaya ke darklight.</ToggleDarklightOnDesc>
+  <ToggleDarklightOn>Ubah ke cahaya gelap</ToggleDarklightOn>
+  <ToggleDarklightOnDesc>Ubah warna cahaya ke cahaya gelap.</ToggleDarklightOnDesc>
   <ColorTemperatureTooltip>Pilih warna dengan mengatur suhu warna. Catatan: Ini hanya memengaruhi warna visual, bukan keluaran panas.</ColorTemperatureTooltip>
   <CannotShootPawnIsPsychicallyDeaf>{0_labelShort} tuli secara psikis.</CannotShootPawnIsPsychicallyDeaf>
   <SearchTheMap>Cari di peta saat ini.</SearchTheMap>

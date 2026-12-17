@@ -44,14 +44,14 @@
   <!-- EN: large thruster -->
   <LargeThruster.label>pendorong besar</LargeThruster.label>
   <!-- EN: An advanced chemfuel thruster with a heat-resistant vacstone liner. It greatly increases the range of a gravship. Thrusters require an unobstructed area free of large buildings and gravship substructure.\n\nRequires vacstone blocks, which can be obtained from orbital asteroids.\n\nA gravship can support up to six large thrusters. -->
-  <LargeThruster.description>Pendorong bahan bakar kimia canggih dengan lapisan vacstone tahan panas. Ini sangat meningkatkan jangkauan gravitasi. Pendorong memerlukan area yang tidak terhalang, bebas dari bangunan besar dan substruktur kapal gravitasi. \n\nMembutuhkan blok batu vakum, yang dapat diperoleh dari asteroid orbital. \n\nA kapal gravitasi dapat mendukung hingga enam pendorong besar.</LargeThruster.description>
+  <LargeThruster.description>Pendorong bahan bakar kimia canggih dengan lapisan batu vakum tahan panas. Ini sangat meningkatkan jangkauan gravship. Pendorong memerlukan area yang tidak terhalang, bebas dari bangunan besar dan substruktur gravship. \n\nMembutuhkan blok batu vakum, yang dapat diperoleh dari asteroid orbital. \n\nSebuah gravship dapat mendukung hingga enam pendorong besar.</LargeThruster.description>
   <MinifiedGravEngine.label>hal yang diperkecil</MinifiedGravEngine.label>
   <!-- EN: pilot console -->
-  <PilotConsole.label>konsol percontohan</PilotConsole.label>
+  <PilotConsole.label>konsol pilot</PilotConsole.label>
   <!-- EN: An interface that allows launching and piloting a gravship. It draws power directly from the grav engine. -->
   <PilotConsole.description>Antarmuka yang memungkinkan peluncuran dan uji coba gravship. Ini mengambil tenaga langsung dari mesin grav.</PilotConsole.description>
   <!-- EN: pilot subpersona core -->
-  <PilotSubpersonaCore.label>inti subpersona percontohan</PilotSubpersonaCore.label>
+  <PilotSubpersonaCore.label>inti subpersona pilot</PilotSubpersonaCore.label>
   <!-- EN: A low-grade subpersona specialized in gravship flight. It reduces the chance of an accident when flying a gravship, though it can't fully account for human error.\n\nA gravship can support up to two pilot subpersona cores. -->
   <PilotSubpersonaCore.description>Subpersona tingkat rendah yang berspesialisasi dalam penerbangan gravitasi. Ini mengurangi kemungkinan kecelakaan saat menerbangkan kapal gravitasi, meskipun tidak dapat sepenuhnya memperhitungkan kesalahan manusia. Gravship \n\nA dapat mendukung hingga dua inti subpersona pilot.</PilotSubpersonaCore.description>
   <!-- EN: mechanoid ship chunk -->

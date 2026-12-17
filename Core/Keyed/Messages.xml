@@ -24,7 +24,7 @@
   <MessageNeedBeaconToTradeWithShip>Kamu memerlukan suar dagang orbit bertenaga untuk berdagang dengan kapal.</MessageNeedBeaconToTradeWithShip>
   <MessageNeedRoyalTitleToCallWithShip>Orang yang menelepon harus memiliki gelar {0_label} atau lebih tinggi.</MessageNeedRoyalTitleToCallWithShip>
   <MessageConditionCauserDespawned>{0} telah dihancurkan.</MessageConditionCauserDespawned>
-  <MessageBillComplete>Tagihan selesai: {0}.</MessageBillComplete>
+  <MessageBillComplete>Pesanan selesai: {0}.</MessageBillComplete>
   <MessageFullyHealed>{1_label} telah sembuh sepenuhnya.</MessageFullyHealed>
   <MessagePrisonerIsEscaping>Tahanan {1_labelShort} sedang melarikan diri.</MessagePrisonerIsEscaping>
   <MessageOutOfNearbyShellsFor>{PAWN_labelShort} tidak menemukan amunisi {GUN_label} terdekat yang belum dipesan.</MessageOutOfNearbyShellsFor>

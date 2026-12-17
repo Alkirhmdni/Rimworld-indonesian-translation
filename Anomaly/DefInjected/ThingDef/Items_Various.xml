@@ -37,7 +37,7 @@
   <!-- EN: Golden cube study complete -->
   <GoldenCube.comps.CompStudyUnlocks.studyNotes.1.label>Studi kubus emas selesai</GoldenCube.comps.CompStudyUnlocks.studyNotes.1.label>
   <!-- EN: {PAWN_nameDef}'s investigation of the golden cube has revealed that it can be deactivated using an archotech shard. Doing so will destroy the cube, breaking its psychic hold over your colonists.\n\nHowever, the psychic whiplash from the cube's destruction will send any cube-interested people into a berserk rage. Those in caravans will abandon your colony entirely.\n\nSelect the golden cube to deactivate it. -->
-  <GoldenCube.comps.CompStudyUnlocks.studyNotes.1.text>Investigasi {PAWN_nameDef} tentang kubus emas mengungkapkan bahwa ia dapat dinonaktifkan menggunakan pecahan archotech. Melakukannya akan menghancurkan kubus, memutus pegangan psikisnya atas pemukimmu.\n\nNamun, cambuk psikis dari kehancuran kubus akan mengirim orang-orang tertarik kubus ke amukan mengamuk. Mereka dalam karavan akan meninggalkan kolonimu sepenuhnya.\n\nPilih kubus emas untuk menonaktifkannya.</GoldenCube.comps.CompStudyUnlocks.studyNotes.1.text>
+  <GoldenCube.comps.CompStudyUnlocks.studyNotes.1.text>Investigasi {PAWN_nameDef} tentang kubus emas mengungkapkan bahwa ia dapat dinonaktifkan menggunakan pecahan arkotek. Melakukannya akan menghancurkan kubus, memutus pegangan psikisnya atas pemukimmu.\n\nNamun, cambuk psikis dari kehancuran kubus akan mengirim orang-orang tertarik kubus ke amukan mengamuk. Mereka dalam karavan akan meninggalkan kolonimu sepenuhnya.\n\nPilih kubus emas untuk menonaktifkannya.</GoldenCube.comps.CompStudyUnlocks.studyNotes.1.text>
   <!-- EN: Destroy the golden cube, breaking its psychic hold. This will cause any cube-interested people to enter a temporary berserk rage. If they're in a caravan, they will be permanently lost.\n\nRequires 1 shard. -->
   <GoldenCube.comps.CompGoldenCube.activateDescString>Hancurkan kubus emas, putus pegangan psikisnya. Hal ini akan menyebabkan orang-orang tertarik kubus masuk ke amukan mengamuk sementara. Jika dalam karavan, mereka akan hilang permanen.\n\nMemerlukan 1 pecahan.</GoldenCube.comps.CompGoldenCube.activateDescString>
   <!-- EN: Deactivate golden cube -->
@@ -119,11 +119,11 @@
   <!-- EN: Revenant reformed -->
   <RevenantSpine.comps.CompHoldingPlatformTarget.capturedLetterLabel>Revenant terbentuk kembali</RevenantSpine.comps.CompHoldingPlatformTarget.capturedLetterLabel>
   <!-- EN: After {PAWN_nameDef} chained the revenant spine to a holding platform, the revenant re-emerged.\n\nWhen killed, a revenant's body dissolves, leaving behind only its archotechnological spine. This cage of slick iron waits for a chance to grow a new body. -->
-  <RevenantSpine.comps.CompHoldingPlatformTarget.capturedLetterText>Setelah {PAWN_nameDef} merantai tulang belakang revenant ke platform penahan, revenant muncul kembali.\n\nKetika dibunuh, tubuh revenant larut, hanya menyisakan tulang belakang arkhotechnologikalnya. Sangkar besi licin ini menunggu kesempatan menumbuhkan tubuh baru.</RevenantSpine.comps.CompHoldingPlatformTarget.capturedLetterText>
+  <RevenantSpine.comps.CompHoldingPlatformTarget.capturedLetterText>Setelah {PAWN_nameDef} merantai tulang belakang revenant ke platform penahan, revenant muncul kembali.\n\nKetika dibunuh, tubuh revenant larut, hanya menyisakan tulang belakang arkoteknologisnya. Sangkar besi licin ini menunggu kesempatan menumbuhkan tubuh baru.</RevenantSpine.comps.CompHoldingPlatformTarget.capturedLetterText>
   <!-- EN: Smash {0_label} -->
   <RevenantSpine.comps.CompUsable.useLabel>Hancurkan {0_label}</RevenantSpine.comps.CompUsable.useLabel>
   <!-- EN: {PAWN_nameDef} smashed the revenant spine. It dissolved to reveal a shard of dark archotechnology. -->
-  <RevenantSpine.comps.CompUsable.useMessage>{PAWN_nameDef} menghancurkan tulang belakang revenant. Ia larut mengungkapkan pecahan arkhotechnologi gelap.</RevenantSpine.comps.CompUsable.useMessage>
+  <RevenantSpine.comps.CompUsable.useMessage>{PAWN_nameDef} menghancurkan tulang belakang revenant. Ia larut mengungkapkan pecahan arkoteknologi gelap.</RevenantSpine.comps.CompUsable.useMessage>
   <!-- EN: Smash the revenant spine to prevent it reforming into a new revenant. -->
   <RevenantSpine.comps.CompRevenantSpine.activateDescString>Hancurkan tulang belakang revenant untuk mencegahnya terbentuk kembali menjadi revenant baru.</RevenantSpine.comps.CompRevenantSpine.activateDescString>
   <!-- EN: Smash... -->
@@ -135,5 +135,5 @@
   <!-- EN: shard -->
   <Shard.label>pecahan</Shard.label>
   <!-- EN: A scavenged fragment of dark archotechnology. Originally created by a hyperintelligent archotech mind, this shard is packed with technology beyond human comprehension. It is capable of manipulating psychic flows, inducing archotech influences and more esoteric outcomes. While it is useless by itself, it can be built into devices that harness its power to produce exotic effects. -->
-  <Shard.description>Fragmen arkhotechnologi gelap hasil pencarian. Awalnya diciptakan oleh pikiran archotech super cerdas, pecahan ini dikemas dengan teknologi di luar pemahaman manusia. Ia mampu memanipulasi aliran psikis, menginduksi pengaruh archotech dan hasil lebih esoteris. Meskipun tidak berguna dengan sendirinya, ia dapat dibangun ke dalam perangkat yang memanfaatkan kekuatannya untuk menghasilkan efek eksotik.</Shard.description>
+  <Shard.description>Fragmen arkoteknologi gelap hasil pencarian. Awalnya diciptakan oleh pikiran arkotek super cerdas, pecahan ini dikemas dengan teknologi di luar pemahaman manusia. Ia mampu memanipulasi aliran psikis, menginduksi pengaruh arkotek dan hasil lebih esoteris. Meskipun tidak berguna dengan sendirinya, ia dapat dibangun ke dalam perangkat yang memanfaatkan kekuatannya untuk menghasilkan efek eksotik.</Shard.description>
 </LanguageData>

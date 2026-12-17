@@ -94,8 +94,8 @@
   <WorkTab.label>Pengaturan kerja</WorkTab.label>
   <AnimalsDontAttackDoors.helpText>Hewan yang mengamuk akan menyerang pintu jika melihat salah satu kolonis kamu melewatinya. Mereka juga akan menyerang turret yang tidak aktif.</AnimalsDontAttackDoors.helpText>
   <AnimalsDontAttackDoors.label>Hewan akan menyerang pintu</AnimalsDontAttackDoors.label>
-  <BillsTab.helpText>Agar kolonis bekerja di meja, pilih meja itu dan buka tab Tagihan. Di sini kamu dapat menentukan hidangan apa yang dimasak, barang apa yang dibuat, dan makhluk apa yang disembelih.</BillsTab.helpText>
-  <BillsTab.label>Tab tagihan</BillsTab.label>
+  <BillsTab.helpText>Agar kolonis bekerja di meja, pilih meja itu dan buka tab Pesanan. Di sini kamu dapat menentukan hidangan apa yang dimasak, barang apa yang dibuat, dan makhluk apa yang disembelih.</BillsTab.helpText>
+  <BillsTab.label>Tab pesanan</BillsTab.label>
   <Books.helpText>Kolonis membaca buku untuk rekreasi, memperoleh keterampilan, membuka penelitian, dan banyak lagi. Kamu dapat melihat efek buku tertentu dengan memilihnya dan membuka tab 'Detail'.\n\nUntuk memilih apa yang akan dibaca kolonis, buka tab TUGASKAN dan atur KEBIJAKAN MEMBACA.\n\nSimpan buku di rak buku untuk secara pasif meningkatkan pekerjaan intelektual dan membaca yang dilakukan di sekitarnya, serta meningkatkan keindahan rak buku. Rak buku secara pasif meningkatkan kecepatan penelitian, XP yang diperoleh dari membaca, dan rekreasi yang diperoleh dari membaca di ruangan yang sama.</Books.helpText>
   <Books.label>buku</Books.label>
   <BuildOrbitalTradeBeacon.helpText>Untuk mengirim barang atau perak ke pedagang orbital, kamu harus membangun SUAR DAGANG ORBITAL dan menempatkan tempat penyimpanan barang di dekatnya.</BuildOrbitalTradeBeacon.helpText>

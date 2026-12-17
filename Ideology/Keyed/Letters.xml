@@ -47,7 +47,7 @@
   <!-- EN: Role became inactive due to low {0} count. -->
   <LetterRoleLostReasonLowBelieversDesc>Peran menjadi tidak aktif karena jumlah {0} rendah.</LetterRoleLostReasonLowBelieversDesc>
   <!-- EN: {PAWN_labelShort} has lost {PAWN_possessive} position as {ROLE_labelDef} because {PAWN_pronoun} abandoned the {OLDIDEO_name}. -->
-  <LetterRoleLostLetterIdeoChangedPostfix>{PAWN_labelShort} telah kehilangan posisinya sebagai {ROLE_labelDef} karena {PAWN_pronoun} meninggalkan {OLDIDEO_name}.</LetterRoleLostLetterIdeoChangedPostfix>
+  <LetterRoleLostLetterIdeoChangedPostfix>{PAWN_labelShort} telah kehilangan posisi {PAWN_possessive} sebagai {ROLE_labelDef} karena {PAWN_pronoun} meninggalkan {OLDIDEO_name}.</LetterRoleLostLetterIdeoChangedPostfix>
   <!-- EN: {0} skipped -->
   <LetterObligationRoleInactive>{0} dilewati</LetterObligationRoleInactive>
   <!-- EN: {0} is the date of the {1}, but since {ROLE_labelDef} role is inactive, the {2}s will skip the {1}. -->
@@ -67,7 +67,7 @@
   <!-- EN: Bond(s) removed -->
   <LetterBondRemoved>Ikatan dihapus</LetterBondRemoved>
   <!-- EN: {PAWN_nameDef} has converted to {IDEO}. Since {IDEO} disapproves of bonding with animals, {PAWN_pronoun} has renounced {PAWN_possessive} bonds with the following animals:\n\n{BONDS} -->
-  <LetterBondRemovedDesc>{PAWN_nameDef} telah berkonversi ke {IDEO}. Karena {IDEO} tidak menyetujui ikatan dengan hewan, {PAWN_pronoun} telah melepaskan ikatannya dengan hewan-hewan berikut:\n\n{BONDS}</LetterBondRemovedDesc>
+  <LetterBondRemovedDesc>{PAWN_nameDef} telah berkonversi ke {IDEO}. Karena {IDEO} tidak menyetujui ikatan dengan hewan, {PAWN_pronoun} telah melepaskan ikatan {PAWN_possessive} dengan hewan-hewan berikut:\n\n{BONDS}</LetterBondRemovedDesc>
   <!-- EN: Enslaved -->
   <LetterLabelEnslavementSuccess>Diperbudak</LetterLabelEnslavementSuccess>
   <!-- EN: {0_nameDef} successfully enslaved {1_nameDef}. -->
@@ -83,13 +83,13 @@
   <!-- EN: The following believers have charitable beliefs -->
   <PawnsHaveCharitableBeliefs>Penganut berikut berkeyakinan amal</PawnsHaveCharitableBeliefs>
   <!-- EN: {PAWN_pronoun} decided that {PAWN_possessive} belief in {OLDIDEO_name} no longer made any sense.\n\n{PAWN_pronoun} now believes in {NEWIDEO_name}. -->
-  <LetterIdeoChangeConverted>{PAWN_pronoun} memutuskan bahwa keyakinannya kepada {OLDIDEO_name} tidak lagi masuk akal.\n\n{PAWN_pronoun} kini percaya kepada {NEWIDEO_name}.</LetterIdeoChangeConverted>
+  <LetterIdeoChangeConverted>{PAWN_pronoun} memutuskan bahwa keyakinan {PAWN_possessive} kepada {OLDIDEO_name} tidak lagi masuk akal.\n\n{PAWN_pronoun} kini percaya kepada {NEWIDEO_name}.</LetterIdeoChangeConverted>
   <!-- EN: {PAWN_nameDef}'s certainty with {PAWN_possessive} belief in {OLDIDEO_name} has been reduced to {NEWCERTAINTY}. -->
-  <LetterIdeoChangeNotConverted>Keyakinan {PAWN_nameDef} terhadap {OLDIDEO_name} telah berkurang menjadi {NEWCERTAINTY}.</LetterIdeoChangeNotConverted>
+  <LetterIdeoChangeNotConverted>Kepastian {PAWN_nameDef} terhadap keyakinan {PAWN_possessive} pada {OLDIDEO_name} telah berkurang menjadi {NEWCERTAINTY}.</LetterIdeoChangeNotConverted>
   <!-- EN: To come to terms with {PAWN_possessive} beliefs, {PAWN_nameDef} is now hiding in {PAWN_possessive} room. -->
-  <LetterIdeoChangedWanderOwnRoom>Untuk menerima keyakinannya, {PAWN_nameDef} kini bersembunyi di kamar {PAWN_possessive}.</LetterIdeoChangedWanderOwnRoom>
+  <LetterIdeoChangedWanderOwnRoom>Untuk menerima keyakinan {PAWN_possessive}, {PAWN_nameDef} kini bersembunyi di kamar {PAWN_possessive}.</LetterIdeoChangedWanderOwnRoom>
   <!-- EN: {PAWN_nameDef} is now wandering in shock while grappling with {PAWN_possessive} beliefs. -->
-  <LetterIdeoChangedSadWander>{PAWN_nameDef} kini mengembara dalam keterkejutan selagi bergulat dengan keyakinannya.</LetterIdeoChangedSadWander>
+  <LetterIdeoChangedSadWander>{PAWN_nameDef} kini mengembara dalam keterkejutan selagi bergulat dengan keyakinan {PAWN_possessive}.</LetterIdeoChangedSadWander>
   <!-- EN: Divorce -->
   <LetterIdeoChangedDivorce>Perceraian</LetterIdeoChangedDivorce>
   <!-- EN: {PAWN_nameDef}'s new beliefs forbid {PAWN_possessive} current number of spouses.\n\n{PAWN_nameDef} has decided to divorce these people:\n{1} -->
@@ -101,7 +101,7 @@
   <!-- EN: Look change desired -->
   <LetterWantLookChange>Perubahan penampilan diinginkan</LetterWantLookChange>
   <!-- EN: {PAWN_nameDef} wishes to change {PAWN_possessive} look, as it no longer matches what {PAWN_pronoun} believes.\n\n{PAWN_pronoun} will automatically use an available styling station and choose a look. If you want to customize {PAWN_possessive} look, select {PAWN_objective} and right-click the styling station. -->
-  <LetterWantLookChangeDesc>{PAWN_nameDef} ingin mengubah penampilan {PAWN_possessive}, karena tidak lagi sesuai dengan keyakinannya.\n\n{PAWN_pronoun} akan otomatis menggunakan stasiun penataan yang tersedia dan memilih penampilan. Bila kamu ingin menyesuaikan penampilan {PAWN_possessive}, pilih {PAWN_objective} dan klik kanan stasiun penataan.</LetterWantLookChangeDesc>
+  <LetterWantLookChangeDesc>{PAWN_nameDef} ingin mengubah penampilan {PAWN_possessive}, karena tidak lagi sesuai dengan apa yang {PAWN_pronoun} yakini.\n\n{PAWN_pronoun} akan otomatis menggunakan stasiun penataan yang tersedia dan memilih penampilan. Bila kamu ingin menyesuaikan penampilan {PAWN_possessive}, pilih {PAWN_objective} dan klik kanan stasiun penataan.</LetterWantLookChangeDesc>
   <!-- EN: Spacedrone incoming -->
   <LetterLabelSpacedroneIncoming>Spacedrone masuk</LetterLabelSpacedroneIncoming>
   <!-- EN: A spacedrone is landing nearby. -->
@@ -153,9 +153,9 @@
   <!-- EN: You have completed your study of the {0_labelShort}.\n\nYou can't say that you understand it in any complete way, but you have detected patterns in its behavior and the way it seems to express information.\n\nWith this knowledge, you will be able to interpret the next piece of the archonexus map. -->
   <LetterTextArchonexusStructureResearched>Kamu telah menyelesaikan studimu tentang {0_labelShort}.\n\nKamu tidak bisa bilang benar-benar memahaminya secara utuh, tetapi kamu telah mendeteksi pola dalam perilakunya dan cara ia tampaknya mengekspresikan informasi.\n\nDengan pengetahuan ini, kamu akan dapat menafsirkan potongan peta archonexus berikutnya.</LetterTextArchonexusStructureResearched>
   <!-- EN: Archotech structures abandoned -->
-  <LetterLabelArchotechStructuresAbandoned>Struktur archotech ditinggalkan</LetterLabelArchotechStructuresAbandoned>
+  <LetterLabelArchotechStructuresAbandoned>Struktur arkotek ditinggalkan</LetterLabelArchotechStructuresAbandoned>
   <!-- EN: You have abandoned the archotech structures at {0_definite}.\n\nDistant observers say they saw a great flash emanating from this location not long after you left. -->
-  <LetterTextArchotechStructuresAbandoned>Kamu telah meninggalkan struktur archotech di {0_definite}.\n\nPengamat jauh mengatakan mereka melihat kilatan besar memancar dari lokasi ini tak lama setelah kamu pergi.</LetterTextArchotechStructuresAbandoned>
+  <LetterTextArchotechStructuresAbandoned>Kamu telah meninggalkan struktur arkotek di {0_definite}.\n\nPengamat jauh mengatakan mereka melihat kilatan besar memancar dari lokasi ini tak lama setelah kamu pergi.</LetterTextArchotechStructuresAbandoned>
   <!-- EN: Reform ideoligion -->
   <LetterLabelReformIdeo>Reformasi ideologi</LetterLabelReformIdeo>
   <!-- EN: You have enough development points to reform {0}!\n\nReforming allows you to do one of the following:\n\n- Add a meme\n- Remove a meme\n- Change structure\n- Change style\n\nYou can also make unlimited changes to precepts, deities, narrative text, and other symbols.\n\nTo reform the ideoligion, open it in the ideoligions tab. -->

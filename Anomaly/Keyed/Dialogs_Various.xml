@@ -3,7 +3,7 @@
   <!-- EN: {0} max mental break chance -->
   <MaxMentalBreakChance>peluang gangguan mental maks {0}</MaxMentalBreakChance>
   <!-- EN: Tomes -->
-  <TomePolicy>Tomes</TomePolicy>
+  <TomePolicy>Kitab</TomePolicy>
   <!-- EN: Entities -->
   <EntitiesSection>Entitas</EntitiesSection>
   <!-- EN: Undiscovered -->

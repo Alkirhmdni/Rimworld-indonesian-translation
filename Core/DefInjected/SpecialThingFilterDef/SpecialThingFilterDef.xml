@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
   <AllowCorpsesColonist.description>Biarkan matinya tubuh kolonis.</AllowCorpsesColonist.description>
-  <AllowCorpsesColonist.label>izinkan jenazah kolonis</AllowCorpsesColonist.label>
+  <AllowCorpsesColonist.label>izinkan mayat kolonis</AllowCorpsesColonist.label>
   <AllowAdultOnlyApparel.label>izinkan pakaian khusus dewasa</AllowAdultOnlyApparel.label>
   <AllowAdultOnlyApparel.description>Izinkan pakaian yang hanya dapat dikenakan oleh orang dewasa.</AllowAdultOnlyApparel.description>
   <AllowBiocodedApparel.label>izinkan pakaian terbiokode</AllowBiocodedApparel.label>

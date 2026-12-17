@@ -107,7 +107,7 @@
   <!-- EN: Not enough dye. -->
   <NotEnoughDye>Pewarna tidak cukup.</NotEnoughDye>
   <!-- EN: {PAWN_nameDef} is unwilling to recolor {PAWN_possessive} {APPAREL_labelShort}. -->
-  <ApparelLockedCannotRecolor>{PAWN_nameDef} tidak mau mewarnai ulang {APPAREL_labelShort} miliknya.</ApparelLockedCannotRecolor>
+  <ApparelLockedCannotRecolor>{PAWN_nameDef} tidak mau mewarnai ulang {APPAREL_labelShort} {PAWN_possessive}.</ApparelLockedCannotRecolor>
   <!-- EN: The colonist will recolor the apparel when dye becomes available. -->
   <NotEnoughDyeWillRecolorApparel>Kolonis akan mewarnai ulang pakaian bila pewarna tersedia.</NotEnoughDyeWillRecolorApparel>
   <!-- EN: The colonist will recolor their hair when dye becomes available. -->

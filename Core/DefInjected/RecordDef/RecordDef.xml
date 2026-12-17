@@ -78,8 +78,8 @@
   <ThingsInstalled.description>Jumlah benda yang telah saya pasang.</ThingsInstalled.description>
   <ThingsRepaired.label>benda diperbaiki</ThingsRepaired.label>
   <ThingsRepaired.description>Jumlah benda yang telah saya perbaiki.</ThingsRepaired.description>
-  <ThingsUninstalled.label>benda dicopot</ThingsUninstalled.label>
-  <ThingsUninstalled.description>Jumlah benda yang telah saya copot.</ThingsUninstalled.description>
+  <ThingsUninstalled.label>benda dilepas</ThingsUninstalled.label>
+  <ThingsUninstalled.description>Jumlah benda yang telah saya lepas.</ThingsUninstalled.description>
   <TimesInMentalState.label>kali dalam kondisi mental</TimesInMentalState.label>
   <TimesInMentalState.description>Berapa kali saya mengalami gangguan mental.</TimesInMentalState.description>
   <TimesOnFire.label>kali terbakar</TimesOnFire.label>

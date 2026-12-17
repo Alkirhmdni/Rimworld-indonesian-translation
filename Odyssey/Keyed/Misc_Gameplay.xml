@@ -69,7 +69,7 @@
   <!-- EN: Confirm landing zone to continue -->
   <ConfirmLandingToContinue>Konfirmasikan zona pendaratan untuk melanjutkan</ConfirmLandingToContinue>
   <!-- EN: a valid pilot console -->
-  <RitualTargetPilotConsole>konsol percontohan yang valid</RitualTargetPilotConsole>
+  <RitualTargetPilotConsole>konsol pilot yang valid</RitualTargetPilotConsole>
   <!-- EN: Based on the gravship's launch, there was a {0_percentage} chance of a negative outcome. -->
   <GravshipOutcomeChanceLetterExtra>Berdasarkan peluncuran gravship, terdapat kemungkinan hasil negatif {0_percentage}.</GravshipOutcomeChanceLetterExtra>
   <!-- EN: The following thrusters were affected -->
@@ -77,7 +77,7 @@
   <!-- EN: No path to gravship -->
   <NoPathToGravship>Tidak ada jalan menuju gravitasi</NoPathToGravship>
   <!-- EN: No path to pilot console -->
-  <NoPathToPilotConsole>Tidak ada jalur ke konsol percontohan</NoPathToPilotConsole>
+  <NoPathToPilotConsole>Tidak ada jalur ke konsol pilot</NoPathToPilotConsole>
   <!-- EN: Pilot console is not accessible from gravship -->
   <PilotConsoleInaccessible>Konsol pilot tidak dapat diakses dari gravship</PilotConsoleInaccessible>
   <!-- EN: Launch date -->
@@ -143,7 +143,7 @@
   <!-- EN: Dying from vacuum exposure -->
   <DyingBecauseExposedToVacuum>Mati karena paparan vakum</DyingBecauseExposedToVacuum>
   <!-- EN: Vacstone with traces of {RESOURCE_label} -->
-  <TracesOfPreciousResource>Vacstone dengan jejak {RESOURCE_label}</TracesOfPreciousResource>
+  <TracesOfPreciousResource>Batu vakum dengan jejak {RESOURCE_label}</TracesOfPreciousResource>
   <!-- EN: Requires signal jammer -->
   <TransportPodDestinationRequiresSignalJammer>Memerlukan pengacau sinyal</TransportPodDestinationRequiresSignalJammer>
   <!-- EN: cannot function in vacuum. -->

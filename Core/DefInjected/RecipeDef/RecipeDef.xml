@@ -100,15 +100,15 @@
   <InstallDenture.description>Pasang gigi palsu.</InstallDenture.description>
   <InstallDenture.jobString>Memasang gigi palsu.</InstallDenture.jobString>
   <InstallDenture.label>pasang gigi palsu</InstallDenture.label>
-  <InstallArchotechEye.description>Pasang mata archotech.</InstallArchotechEye.description>
-  <InstallArchotechEye.jobString>Memasang mata archotech.</InstallArchotechEye.jobString>
-  <InstallArchotechEye.label>pasang mata archotech</InstallArchotechEye.label>
-  <InstallArchotechArm.description>Pasang lengan archotech.</InstallArchotechArm.description>
-  <InstallArchotechArm.jobString>Memasang lengan archotech.</InstallArchotechArm.jobString>
-  <InstallArchotechArm.label>pasang lengan archotech</InstallArchotechArm.label>
-  <InstallArchotechLeg.description>Pasang kaki archotech.</InstallArchotechLeg.description>
-  <InstallArchotechLeg.jobString>Memasang kaki archotech.</InstallArchotechLeg.jobString>
-  <InstallArchotechLeg.label>pasang kaki archotech</InstallArchotechLeg.label>
+  <InstallArchotechEye.description>Pasang mata arkotek.</InstallArchotechEye.description>
+  <InstallArchotechEye.jobString>Memasang mata arkotek.</InstallArchotechEye.jobString>
+  <InstallArchotechEye.label>pasang mata arkotek</InstallArchotechEye.label>
+  <InstallArchotechArm.description>Pasang lengan arkotek.</InstallArchotechArm.description>
+  <InstallArchotechArm.jobString>Memasang lengan arkotek.</InstallArchotechArm.jobString>
+  <InstallArchotechArm.label>pasang lengan arkotek</InstallArchotechArm.label>
+  <InstallArchotechLeg.description>Pasang kaki arkotek.</InstallArchotechLeg.description>
+  <InstallArchotechLeg.jobString>Memasang kaki arkotek.</InstallArchotechLeg.jobString>
+  <InstallArchotechLeg.label>pasang kaki arkotek</InstallArchotechLeg.label>
   <InstallBionicArm.description>Pasang lengan bionik.</InstallBionicArm.description>
   <InstallBionicArm.jobString>Memasang lengan bionik.</InstallBionicArm.jobString>
   <InstallBionicArm.label>pasang lengan bionik</InstallBionicArm.label>

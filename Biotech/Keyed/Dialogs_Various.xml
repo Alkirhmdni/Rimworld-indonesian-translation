@@ -69,7 +69,7 @@
   <!-- EN: Warning: {PAWN_nameDef}'s genes are currently regrowing. If {PAWN_pronoun} implants {PAWN_possessive} xenogerm before {PAWN_possessive} genes are fully regrown, it will kill {PAWN_objective}.\n\nAre you sure you wish to continue? -->
   <WarningPawnWillDieFromReimplanting>Peringatan: gen {PAWN_nameDef} sedang tumbuh kembali. Jika {PAWN_pronoun} menanamkan xenogerm {PAWN_possessive} sebelum gen {PAWN_possessive} tumbuh sepenuhnya, hal ini akan membunuh {PAWN_objective}.\n\nApakah kamu yakin ingin melanjutkan?</WarningPawnWillDieFromReimplanting>
   <!-- EN: Not enough archite capsules. -->
-  <NotEnoughArchites>Kapsul arkit tidak cukup.</NotEnoughArchites>
+  <NotEnoughArchites>Kapsul arkite tidak cukup.</NotEnoughArchites>
   <!-- EN: Xenogenes are genes derived from an implanted xenogerm. If the xenogerm is removed or replaced, the xenogenes go with it. Since xenogenes are not part of the organism's own germline DNA, they are not passed to children. -->
   <XenogenesDesc>Xenogen adalah gen yang berasal dari xenogerm yang ditanamkan. Jika xenogerm dilepas atau diganti, xenogen ikut hilang. Karena xenogen bukan bagian dari DNA garis keturunan organisme itu sendiri, xenogen tidak diwariskan kepada anak-anak.</XenogenesDesc>
   <!-- EN: Germline genes are naturally-inherited genes which are in every cell in an organism's body and don't require any external support. They are passed from parent to child. -->
@@ -95,9 +95,9 @@
   <!-- EN: How long it would take for an average worker to combine the selected genes into a xenogerm. Recombination time increases with the total complexity of the genes in the xenogerm. -->
   <RecombineDurationDesc>Berapa lama yang dibutuhkan pekerja rata-rata untuk menggabungkan gen yang dipilih menjadi xenogerm. Waktu rekombinasi meningkat seiring total kompleksitas gen dalam xenogerm.</RecombineDurationDesc>
   <!-- EN: You must research {0_label} before you can assemble a xenogerm that requires archite capsules. -->
-  <MustResearchProject>Kamu harus meneliti {0_label} sebelum dapat merakit xenogerm yang memerlukan kapsul arkit.</MustResearchProject>
+  <MustResearchProject>Kamu harus meneliti {0_label} sebelum dapat merakit xenogerm yang memerlukan kapsul arkite.</MustResearchProject>
   <!-- EN: Assembling xenogerms with archite genes requires {0_label} research. -->
-  <AssemblingRequiresResearch>Merakit xenogerm dengan gen arkit memerlukan penelitian {0_label}.</AssemblingRequiresResearch>
+  <AssemblingRequiresResearch>Merakit xenogerm dengan gen arkite memerlukan penelitian {0_label}.</AssemblingRequiresResearch>
   <!-- EN: You are currently combining a {XENOGERMNAME} xenogerm. If you start combining a new xenogerm, it will cancel your current xenogerm.\n\nAre you sure you want to continue? -->
   <ConfirmStartNewXenogerm>Kamu sedang menggabungkan xenogerm {XENOGERMNAME}. Jika kamu mulai menggabungkan xenogerm baru, xenogerm saat ini akan dibatalkan.\n\nApakah kamu yakin ingin melanjutkan?</ConfirmStartNewXenogerm>
   <!-- EN: Select at least one gene to randomize a name for this xenotype. -->
@@ -127,7 +127,7 @@
   <!-- EN: Xenotype editor -->
   <XenotypeEditor>Editor xenotipe</XenotypeEditor>
   <!-- EN: Any (non-archite) -->
-  <AnyNonArchite>Apa saja (non-arkit)</AnyNonArchite>
+  <AnyNonArchite>Apa saja (non-arkite)</AnyNonArchite>
   <!-- EN: Selected genes -->
   <SelectedGenes>Gen terpilih</SelectedGenes>
   <!-- EN: custom -->
@@ -155,11 +155,11 @@
   <!-- EN: Ignore restrictions -->
   <IgnoreRestrictions>Abaikan batasan</IgnoreRestrictions>
   <!-- EN: Created xenotypes have no biostat limits. Genes requiring archite capsules can be added. -->
-  <IgnoreRestrictionsDesc>Xenotipe yang dibuat tidak memiliki batas biostat. Gen yang memerlukan kapsul arkit dapat ditambahkan.</IgnoreRestrictionsDesc>
+  <IgnoreRestrictionsDesc>Xenotipe yang dibuat tidak memiliki batas biostat. Gen yang memerlukan kapsul arkite dapat ditambahkan.</IgnoreRestrictionsDesc>
   <!-- EN: This xenotype breaks normal gameplay limits -->
   <XenotypeBreaksLimits>Xenotipe ini melampaui batas permainan normal</XenotypeBreaksLimits>
   <!-- EN: It contains archite genes and is inheritable, but archite genes are usually never inheritable. -->
-  <XenotypeBreaksLimits_Archites>Xenotipe ini mengandung gen arkit dan dapat diwariskan, padahal gen arkit biasanya tidak pernah dapat diwariskan.</XenotypeBreaksLimits_Archites>
+  <XenotypeBreaksLimits_Archites>Xenotipe ini mengandung gen arkite dan dapat diwariskan, padahal gen arkite biasanya tidak pernah dapat diwariskan.</XenotypeBreaksLimits_Archites>
   <!-- EN: {STAT} is {VALUE}, which exceeds the normal limit of {MAX}. -->
   <XenotypeBreaksLimits_Exceeds>{STAT} adalah {VALUE}, melebihi batas normal {MAX}.</XenotypeBreaksLimits_Exceeds>
   <!-- EN: {STAT} is {VALUE}, which is below the normal limit of {MIN}. -->
@@ -167,7 +167,7 @@
   <!-- EN: Save anyway? -->
   <SaveAnyway>Tetap simpan?</SaveAnyway>
   <!-- EN: Ignoring restrictions allows you to create impossible gene combinations by exceeding biostat limits. It also gives you access to powerful archite genes, which can make the game very easy.\n\nAre you sure you want to ignore restrictions? -->
-  <IgnoreRestrictionsConfirmation>Mengabaikan batasan memungkinkanmu membuat kombinasi gen yang mustahil dengan melampaui batas biostat. Ini juga memberimu akses ke gen arkit yang kuat, yang dapat membuat permainan menjadi sangat mudah.\n\nApakah kamu yakin ingin mengabaikan batasan?</IgnoreRestrictionsConfirmation>
+  <IgnoreRestrictionsConfirmation>Mengabaikan batasan memungkinkanmu membuat kombinasi gen yang mustahil dengan melampaui batas biostat. Ini juga memberimu akses ke gen arkite yang kuat, yang dapat membuat permainan menjadi sangat mudah.\n\nApakah kamu yakin ingin mengabaikan batasan?</IgnoreRestrictionsConfirmation>
   <!-- EN: Colonists will always be within this developmental stage's age range when generated. -->
   <DevelopmentalAgeSelectionDesc>Kolonis akan selalu berada dalam rentang usia tahap perkembangan ini saat dihasilkan.</DevelopmentalAgeSelectionDesc>
   <!-- EN: Colonists will always carry the genes defined by this xenotype. -->

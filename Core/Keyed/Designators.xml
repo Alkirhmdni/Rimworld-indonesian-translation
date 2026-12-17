@@ -2,8 +2,8 @@
 <LanguageData>
   <DesignatorCancel>Batalkan</DesignatorCancel>
   <DesignatorCancelDesc>Batalkan penandaan bangunan, penambangan, pengangkutan, pemanenan, dan semua penandaan lainnya.</DesignatorCancelDesc>
-  <DesignatorCutPlants>Tebang tanaman</DesignatorCutPlants>
-  <DesignatorCutPlantsDesc>Tandai tanaman untuk ditebang dan dihancurkan. Tanaman akan dicabut seluruhnya, dan semua makanan atau sumber daya yang dihasilkan akan dipanen.</DesignatorCutPlantsDesc>
+  <DesignatorCutPlants>Potong tanaman</DesignatorCutPlants>
+  <DesignatorCutPlantsDesc>Tandai tanaman untuk dipotong dan dimusnahkan. Tanaman akan dicabut seluruhnya, dan semua makanan atau sumber daya yang dihasilkan akan dipanen.</DesignatorCutPlantsDesc>
   <DesignatorDeconstruct>Bongkar</DesignatorDeconstruct>
   <DesignatorDeconstructDesc>Bongkar ini untuk mendapatkan kembali sebagian sumber dayanya.</DesignatorDeconstructDesc>
   <DesignatorDeconstructConduit>Bongkar saluran listrik</DesignatorDeconstructConduit>

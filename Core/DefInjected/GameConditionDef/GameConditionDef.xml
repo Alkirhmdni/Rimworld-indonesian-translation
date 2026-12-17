@@ -34,11 +34,11 @@
   <HeatWave.letterText>Gelombang panas yang tidak biasa telah dimulai.\n\nGelombang panas dapat menyebabkan sengatan panas yang mematikan. Tetap sejuk dengan membangun pendingin pasif atau listrik, atau dengan pergi jauh ke bawah tanah di mana batuan secara alami sejuk.</HeatWave.letterText>
   <Planetkiller.description>Senjata pembunuh planet antarbintang mendekati planet ini. Senjata ini akan menghancurkan planet seperti peluru senapan menghantam telur, memusnahkan semua kehidupan.</Planetkiller.description>
   <Planetkiller.label>pembunuh planet</Planetkiller.label>
-  <PsychicDrone.description>Archotech jauh memancarkan sinyal psikis melalui penguat orbital, mendorong orang menuju kegilaan.</PsychicDrone.description>
+  <PsychicDrone.description>Arkotek jauh memancarkan sinyal psikis melalui penguat orbital, mendorong orang menuju kegilaan.</PsychicDrone.description>
   <PsychicDrone.endMessage>Drone psikis akan berakhir.</PsychicDrone.endMessage>
   <PsychicDrone.label>drone psikis</PsychicDrone.label>
   <PsychicDrone.letterText>Setiap kolonis {0} merasakan gelombang kecemasan dan kemarahan!\n\nSemacam mesin kebencian yang jauh sedang bergerak. Ia memancarkan drone psikis ke lokasi ini melalui penguat orbital, yang disetel hanya untuk memengaruhi {0}. Selama beberapa hari, suasana hati sebagian orang akan jauh lebih buruk.\n\nTingkat drone adalah {1}.</PsychicDrone.letterText>
-  <PsychicSoothe.description>Archotech jauh memancarkan sinyal psikis melalui penguat orbital, menenangkan orang dan menstabilkan pikiran mereka.</PsychicSoothe.description>
+  <PsychicSoothe.description>Arkotek jauh memancarkan sinyal psikis melalui penguat orbital, menenangkan orang dan menstabilkan pikiran mereka.</PsychicSoothe.description>
   <PsychicSoothe.endMessage>Penenteraman psikis akan berakhir.</PsychicSoothe.endMessage>
   <PsychicSoothe.label>penenteraman psikis</PsychicSoothe.label>
   <PsychicSoothe.letterText>Setiap kolonis {0} tersenyum penuh kepuasan!\n\nSemacam mesin kebahagiaan yang jauh sedang bergerak. Ia memancarkan drone psikis ke lokasi ini melalui penguat orbital, yang disetel hanya untuk memengaruhi {0}. Selama beberapa hari, suasana hati sebagian orang akan jauh lebih baik.</PsychicSoothe.letterText>

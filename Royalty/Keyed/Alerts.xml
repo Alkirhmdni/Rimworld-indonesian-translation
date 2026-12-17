@@ -27,9 +27,9 @@
   <!-- EN: A throne is not usable because of how it is set up: -->
   <ThroneroomInvalidConfigurationDesc>Sebuah takhta tidak dapat digunakan karena cara pemasangannya:</ThroneroomInvalidConfigurationDesc>
   <!-- EN: Monument missing blueprints -->
-  <MonumentMarkerMissingBlueprints>Monumen kekurangan gambar kerja</MonumentMarkerMissingBlueprints>
+  <MonumentMarkerMissingBlueprints>Monumen kekurangan cetak biru</MonumentMarkerMissingBlueprints>
   <!-- EN: The monument won't be completed because blueprints have not been placed for all its parts.\n\nSelect the monument marker and click "Place blueprints", or place the blueprints manually. -->
-  <MonumentMarkerMissingBlueprintsDesc>Monumen tidak akan selesai karena gambar kerja belum ditempatkan untuk semua bagiannya.\n\nPilih penanda monumen lalu klik "Tempatkan gambar kerja", atau tempatkan gambar kerja secara manual.</MonumentMarkerMissingBlueprintsDesc>
+  <MonumentMarkerMissingBlueprintsDesc>Monumen tidak akan selesai karena cetak biru belum ditempatkan untuk semua bagiannya.\n\nPilih penanda monumen lalu klik "Tempatkan cetak biru", atau tempatkan cetak biru secara manual.</MonumentMarkerMissingBlueprintsDesc>
   <!-- EN: Beacon unusable -->
   <ShipLandingBeaconUnusable>Beacon tidak dapat digunakan</ShipLandingBeaconUnusable>
   <!-- EN: A ship landing beacon is powered but can't be used. To be usable, four of these must be placed on the corners of a square at least 9 tiles wide, and the entire square area must be clear of obstructions including buildings, people, and animals. -->
