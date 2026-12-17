@@ -6,7 +6,7 @@
   <Electricity.label>listrik</Electricity.label>
   <Fabrication.discoveredLetterText>kamu sekarang memiliki teknologi untuk membangun bangku fabrikasi - tetapi hal ini juga memerlukan beberapa komponen canggih untuk memulai. kamu dapat mengumpulkan komponen tingkat lanjut dengan beberapa cara:\n\n -semua permukiman pendatang menjual komponen tingkat lanjut. Kirim karavan untuk membeli beberapa.\n -beberapa pedagang yang berkunjung menjual komponen canggih. Undang atau tunggu mereka.\n -beberapa misi dihargai dengan komponen lanjutan.</Fabrication.discoveredLetterText>
   <Fabrication.discoveredLetterTitle>Tentang: Mendapatkan komponen tingkat lanjut</Fabrication.discoveredLetterTitle>
-  <MicroelectronicsBasics.description>Bekerja dengan mikroelektronika kompleks. Ini membuka bangku penelitian teknologi tinggi dan konsol komunikasi.</MicroelectronicsBasics.description>
+  <MicroelectronicsBasics.description>Bekerja dengan mikroelektronika kompleks. Ini membuka meja penelitian teknologi tinggi dan konsol komunikasi.</MicroelectronicsBasics.description>
   <MicroelectronicsBasics.label>mikroelektronika</MicroelectronicsBasics.label>
   <MultiAnalyzer.description>Membangun multi-analisis yang meningkatkan kecepatan penelitian dan memungkinkan proyek penelitian tingkat lebih tinggi.</MultiAnalyzer.description>
   <MultiAnalyzer.label>multi-analisistor</MultiAnalyzer.label>

@@ -5,7 +5,7 @@
   <LowerPriority>prioritas lebih rendah</LowerPriority>
   <RelevantSkills>Keterampilan terkait: {0}\nRata-rata keterampilan terkait: {1}</RelevantSkills>
   <ClickToJumpTo>Klik untuk menuju:</ClickToJumpTo>
-  <CannotDoThisWork>{1_labelShort} tidak dapat melakukan pekerjaan jenis ini.</CannotDoThisWork>
+  <CannotDoThisWork>{1_labelShort} tidak bisa mengerjakan jenis pekerjaan ini.</CannotDoThisWork>
   <NoneBrackets>(tidak ada)</NoneBrackets>
   <IncapableOfWorkTypeBecauseOfCapacities>Kolonis ini tidak dapat melakukan pekerjaan jenis ini karena kondisi kesehatannya.</IncapableOfWorkTypeBecauseOfCapacities>
   <EmergencyWorkMarker>D</EmergencyWorkMarker>

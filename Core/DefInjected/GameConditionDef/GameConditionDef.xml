@@ -3,7 +3,7 @@
   <PsychicDrone.descriptionFuture>drone psikis [psychicDroneLevel] akan mendengung di area sekitar [map_definite] untuk [gameConditionDuration_duration], mendorong semua orang dari gender [psychicDroneGender] menuju kegilaan</PsychicDrone.descriptionFuture>
   <PsychicDroner.description>Drone psikis yang disesuaikan dengan gender {0} membuat {0} gila.</PsychicDroner.description>
   <PsychicDroner.label>pemancar drone psikis</PsychicDroner.label>
-  <PsychicDroner.letterText>Mesin droner psikis telah mulai mempengaruhi wilayah ini.</PsychicDroner.letterText>
+  <PsychicDroner.letterText>Mesin droner psikis telah mulai memengaruhi wilayah ini.</PsychicDroner.letterText>
   <SolarFlare.description>Suar matahari sedang meledakkan planet ini. Interferensi elektromagnetik akan menghalangi sebagian besar perangkat listrik untuk berfungsi.</SolarFlare.description>
   <SolarFlare.endMessage>Suar matahari telah berakhir.</SolarFlare.endMessage>
   <SolarFlare.label>flare matahari</SolarFlare.label>

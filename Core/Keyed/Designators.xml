@@ -54,9 +54,9 @@
   <DesignatorAreaSnowClearClear>Hapus area pembersihan salju</DesignatorAreaSnowClearClear>
   <DesignatorAreaSnowClearClearDesc>Hapus area pembersihan salju. Kolonis tidak akan lagi berusaha menjaga area ini tetap bebas salju.</DesignatorAreaSnowClearClearDesc>
   <DesignatorExpandAreaAllowed>Perluas area yang diizinkan</DesignatorExpandAreaAllowed>
-  <DesignatorExpandAreaAllowedDesc>Perluas area yang diizinkan.\n\nArea yang diizinkan adalah area khusus yang dapat ditetapkan kepada kolonis. Kolonis tidak akan menerima pekerjaan atau memenuhi kebutuhan di luar area yang diizinkan.</DesignatorExpandAreaAllowedDesc>
+  <DesignatorExpandAreaAllowedDesc>Perluas area yang diizinkan.\n\nArea yang diizinkan adalah area tertentu yang bisa kamu tetapkan kepada kolonis. Kolonis tidak akan menerima pekerjaan atau memenuhi kebutuhan di luar area yang diizinkan.</DesignatorExpandAreaAllowedDesc>
   <DesignatorClearAreaAllowed>Hapus area yang diizinkan</DesignatorClearAreaAllowed>
-  <DesignatorClearAreaAllowedDesc>Hapus petak dari area yang diizinkan.\n\nArea yang diizinkan adalah area khusus yang dapat ditetapkan kepada kolonis. Kolonis tidak akan menerima pekerjaan atau memenuhi kebutuhan di luar area yang diizinkan.</DesignatorClearAreaAllowedDesc>
+  <DesignatorClearAreaAllowedDesc>Hapus petak dari area yang diizinkan.\n\nArea yang diizinkan adalah area tertentu yang bisa kamu tetapkan kepada kolonis. Kolonis tidak akan menerima pekerjaan atau memenuhi kebutuhan di luar area yang diizinkan.</DesignatorClearAreaAllowedDesc>
   <ManageAreas>Kelola area...</ManageAreas>
   <ManageAutoSlaughter>Kelola penyembelihan otomatis...</ManageAutoSlaughter>
   <DesignatorGrowingZoneDesc>Buat zona tempat kolonis akan menanam jenis tanaman tertentu.</DesignatorGrowingZoneDesc>

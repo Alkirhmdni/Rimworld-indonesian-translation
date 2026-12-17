@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
   <GameplayTips.DismissLetters>kamu dapat mengabaikan surat dan pesan dengan mengklik kanannya.</GameplayTips.DismissLetters>
-  <GameplayTips.QueueOrders>kamu dapat menahan tombol shift untuk mengantri pesanan pada koloni kamu.</GameplayTips.QueueOrders>
+  <GameplayTips.QueueOrders>kamu dapat menahan tombol shift untuk mengantre pesanan pada koloni kamu.</GameplayTips.QueueOrders>
   <GameplayTips.ReorderColonistbar>kamu dapat mengklik kanan dan menyeret untuk menyusun ulang koloni di bilah koloni.</GameplayTips.ReorderColonistbar>
   <GameplayTips.SelectPrevNextColonist>kamu dapat memilih kolonis sebelumnya atau berikutnya dengan , dan . kunci.</GameplayTips.SelectPrevNextColonist>
   <GameplayTips.SettingPainting>Banyak menu yang memungkinkan kamu mengklik dan menyeret pengaturan untuk 'melukiskannya' pada banyak entri. Ini bahkan berlaku untuk hal-hal seperti pakaian atau pembatasan makanan.</GameplayTips.SettingPainting>
@@ -44,7 +44,7 @@
   <GameplayTips.CarefulConstructionOnBridges>Berhati-hatilah dengan apa yang kamu bangun di jembatan. Jembatan mudah runtuh akibat ledakan, dan bangunan kamu akan ikut terbawa ledakan.</GameplayTips.CarefulConstructionOnBridges>
   <GameplayTips.CleanRooms>Ruangan yang bersih meningkatkan kecepatan penelitian, meningkatkan hasil medis, dan mengurangi keracunan makanan. Ubin yang steril membuat ruangan ekstra bersih.</GameplayTips.CleanRooms>
   <GameplayTips.ColonyOneStructure>Membangun seluruh koloni kamu dalam satu bangunan akan menghemat sumber daya, tetapi juga mempersulit pemadaman kebakaran.</GameplayTips.ColonyOneStructure>
-  <GameplayTips.TerrainMovementSpeed>Medan mempengaruhi kecepatan pergerakan. Bangun lantai untuk membantu kolonis kamu bergerak lebih cepat.</GameplayTips.TerrainMovementSpeed>
+  <GameplayTips.TerrainMovementSpeed>Medan memengaruhi kecepatan pergerakan. Bangun lantai untuk membantu kolonis kamu bergerak lebih cepat.</GameplayTips.TerrainMovementSpeed>
   <GameplayTips.TerrainCleanliness>Medan yang berbeda memiliki tingkat kebersihan yang berbeda pula. Ubin pada dasarnya bersih; kotoran pada dasarnya kotor.</GameplayTips.TerrainCleanliness>
   <GameplayTips.TerrainCleanSpeed>Beberapa jenis lantai lebih cepat dibersihkan dibandingkan jenis lantai lainnya. Membersihkan karpet membutuhkan waktu lebih lama dibandingkan ubin logam.</GameplayTips.TerrainCleanSpeed>
   <GameplayTips.PrisonersAsGifts>kamu bisa memberikan tahanan sebagai hadiah. Mengembalikan tahanan ke faksi mereka sendiri akan sangat dihargai.</GameplayTips.PrisonersAsGifts>
@@ -77,11 +77,11 @@
   <GameplayTips.AnimalFilth>Beberapa hewan menghasilkan banyak kotoran. Simpan gajah dan ternak kamu di luar.</GameplayTips.AnimalFilth>
   <GameplayTips.PredatorsAndFences>Predator tidak akan memburu hewan yang berada di balik pagar atau barikade.</GameplayTips.PredatorsAndFences>
   <GameplayTips.NeverGameOver>Ini tidak pernah berakhir. Jika semua orang mati atau hilang, kamu dapat membuat pengembara baru untuk mengambil alih sisa-sisa koloni kamu.</GameplayTips.NeverGameOver>
-  <GameplayTips.StoreBooksInBookcases>Simpan buku di rak buku. Hal ini meningkatkan keindahan ruangan, mempercepat bangku penelitian di dekatnya, dan meningkatkan XP serta rekreasi yang diperoleh dari membaca.</GameplayTips.StoreBooksInBookcases>
+  <GameplayTips.StoreBooksInBookcases>Simpan buku di rak buku. Hal ini meningkatkan keindahan ruangan, mempercepat meja penelitian di dekatnya, dan meningkatkan XP serta rekreasi yang diperoleh dari membaca.</GameplayTips.StoreBooksInBookcases>
   <GameplayTips.TakeToShelves>Ingin barang yang baru dibuat dibawa ke rak tertentu? Setelah rak diberi nama atau dihubungkan dengan rak lainnya, rak tersebut akan muncul sebagai tujuan pengangkutan di jendela “Detail...” tagihan.</GameplayTips.TakeToShelves>
   <GameplayTips.ChangeUnits>kamu dapat mengubah ke jam 12 jam, atau mengubah suhu Celcius ke Fahrenheit, di menu opsi.</GameplayTips.ChangeUnits>
   <GameplayTips.TargetColonistBar>Saat menargetkan kolonis dengan kemampuan atau item, kamu juga dapat menargetkan potret mereka di bilah kolonis atas.</GameplayTips.TargetColonistBar>
-  <GameplayTips.WorkTableRoomRole>Beberapa bangunan akan lebih efisien jika berada di ruangan khusus. Meja kerja di ruangannya sendiri dijadikan bengkel. Bangku penelitian di ruangan sendiri dijadikan laboratorium.</GameplayTips.WorkTableRoomRole>
+  <GameplayTips.WorkTableRoomRole>Beberapa bangunan akan lebih efisien jika berada di ruangan khusus. Meja kerja di ruangannya sendiri dijadikan bengkel. Meja penelitian di ruangannya sendiri dijadikan laboratorium.</GameplayTips.WorkTableRoomRole>
   <GameplayTips.RenamingBills>kamu dapat mengganti nama tagihan di dialog detail tagihan.</GameplayTips.RenamingBills>
   <GameplayTips.FriendlyFire>Friendly fire tidak bisa terjadi jika penembak berada dekat dengan sekutunya. kamu dapat dengan aman menempatkan kolonis jarak dekat di depan kolonis yang memegang senjata.</GameplayTips.FriendlyFire>
   <GameplayTips.RightClickGizmos>Klik kanan pada tombol tertentu di menu pesanan untuk opsi tambahan. Misalnya, kamu dapat melarang semua item di peta atau membatalkan semua tugas berburu.</GameplayTips.RightClickGizmos>

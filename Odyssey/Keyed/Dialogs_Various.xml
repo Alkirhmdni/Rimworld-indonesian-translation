@@ -29,7 +29,7 @@
   <!-- EN: Force visitors to leave -->
   <GravshipForceVisitorsToLeaveLabel>Memaksa pengunjung untuk pergi</GravshipForceVisitorsToLeaveLabel>
   <!-- EN: Wait for all visitors to leave the gravship before launching. This won’t affect enemies, prisoners, or downed visitors. -->
-  <GravshipForceVisitorsToLeaveTooltip>Tunggu hingga semua pengunjung meninggalkan gravship sebelum diluncurkan. Ini tidak akan mempengaruhi musuh, tahanan, atau pengunjung yang terjatuh.</GravshipForceVisitorsToLeaveTooltip>
+  <GravshipForceVisitorsToLeaveTooltip>Tunggu hingga semua pengunjung meninggalkan gravship sebelum diluncurkan. Ini tidak akan memengaruhi musuh, tahanan, atau pengunjung yang terjatuh.</GravshipForceVisitorsToLeaveTooltip>
   <!-- EN: Board colony animals -->
   <GravshipBoardColonyAnimalsLabel>Hewan koloni papan</GravshipBoardColonyAnimalsLabel>
   <!-- EN: Order all colony animals to board the gravship. The gravship won’t launch until they are aboard. -->

@@ -109,4 +109,6 @@
   <EnteredMegahiveText>{PAWN_nameDef} telah tiba di kedalaman sarang serangga bawah tanah yang besar. Udara dipenuhi bau kotoran serangga.</EnteredMegahiveText>
   <!-- EN: The gravcore signal is coming from somewhere behind the burrow walls. Attack the burrow walls to explore further. -->
   <EnteredMegahiveGravcoreExtra>Sinyal gravcore datang dari suatu tempat di balik dinding liang. Serang dinding liang untuk menjelajah lebih jauh.</EnteredMegahiveGravcoreExtra>
+  <!-- EN: View quest -->
+  <ViewQuest>Lihat misi</ViewQuest>
 </LanguageData>

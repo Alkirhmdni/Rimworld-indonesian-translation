@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <ClickToJumpToProblem>Klik untuk menuju masalah</ClickToJumpToProblem>
+  <ClickToJumpToProblem>Klik untuk langsung menuju masalah</ClickToJumpToProblem>
   <BreakRiskMinor>Risiko gangguan mental ringan</BreakRiskMinor>
   <BreakRiskMajor>Risiko gangguan mental berat</BreakRiskMajor>
   <BreakRiskExtreme>Risiko gangguan mental ekstrem</BreakRiskExtreme>
@@ -60,7 +60,7 @@
   <ShieldUserHasRangedWeapon>Pengguna perisai membawa senjata jarak jauh</ShieldUserHasRangedWeapon>
   <ShieldUserHasRangedWeaponDesc>Salah satu kolonis mengenakan sabuk perisai dan membawa senjata jarak jauh. Ia tidak akan bisa menembakkan senjatanya menembus perisai (kecuali ke sasaran yang sudah bersentuhan dengannya).</ShieldUserHasRangedWeaponDesc>
   <NeedResearchProject>Proyek penelitian dibutuhkan</NeedResearchProject>
-  <NeedResearchProjectDesc>Kamu memiliki peralatan untuk melakukan penelitian, tetapi belum memilih proyek.\n\n(Klik untuk membuka menu penelitian.)</NeedResearchProjectDesc>
+  <NeedResearchProjectDesc>Kamu sudah memiliki peralatan penelitian, tetapi belum memilih proyek.\n\n(Klik untuk membuka menu penelitian.)</NeedResearchProjectDesc>
   <ColonistIdle>1 kolonis menganggur</ColonistIdle>
   <ColonistsIdle>{0} kolonis menganggur</ColonistsIdle>
   <ColonistsIdleDesc>Kolonis ini berkeliaran tanpa melakukan pekerjaan:\n{0}\n\nSebaiknya carikan pekerjaan yang berguna untuk mereka.</ColonistsIdleDesc>
@@ -97,7 +97,7 @@
   <AlertHeatstroke>Sengatan panas</AlertHeatstroke>
   <AlertHeatstrokeDesc>Orang-orang ini mengalami sengatan panas:\n{0}\n\nPindahkan mereka ke tempat yang lebih sejuk. Kamu dapat mendinginkan ruangan dengan pendingin pasif atau pendingin listrik. Area jauh di bawah tanah juga sejuk secara alami jika dipisahkan dari luar dengan pintu.</AlertHeatstrokeDesc>
   <QuestPartMoodBelowThreshold>Tamu tidak senang</QuestPartMoodBelowThreshold>
-  <QuestPartMoodBelowThresholdDesc>Misi {0} mengharuskanmu menjaga suasana hati orang ini tetap baik. Namun, suasana hatinya sedang buruk. Lakukan sesuatu untuk membuatnya merasa lebih baik:\n{1}</QuestPartMoodBelowThresholdDesc>
+  <QuestPartMoodBelowThresholdDesc>Misi {0} mengharuskanmu menjaga suasana hati orang ini tetap baik. Namun, suasana hatinya sedang tidak baik. Lakukan sesuatu untuk membuatnya merasa lebih baik:\n{1}</QuestPartMoodBelowThresholdDesc>
   <QuestPartShuttleLeaveDelay>Pesawat ulang-alik berangkat dalam {0}</QuestPartShuttleLeaveDelay>
   <QuestPartShuttleLeaveDelayDesc>Pesawat ulang-alik akan berangkat dalam {1}. Misi {0} mengharuskanmu menaikkan orang atau barang berikut ke pesawat sebelum berangkat:\n{2}</QuestPartShuttleLeaveDelayDesc>
   <QuestPartShuttleLeaveDelayDescHidden>Pesawat ulang-alik akan berangkat dalam {0}.</QuestPartShuttleLeaveDelayDescHidden>
@@ -121,7 +121,7 @@
   <AlertAnimalPenNotEnclosed>Kandang tidak tertutup</AlertAnimalPenNotEnclosed>
   <AlertAnimalPenNotEnclosedDesc>Penanda kandang hewan tidak berada di area tertutup.\n\nTutup kandang dengan pagar, barikade, gerbang, tembok, atau pintu agar hewan tidak berkeliaran keluar.\n\nJika semua penanda kandangmu berada di area terbuka, pawang tetap dapat menuntun hewan yang berkeliaran kembali ke rumah, tetapi ini harus dilakukan lagi dari waktu ke waktu saat hewan kembali pergi.</AlertAnimalPenNotEnclosedDesc>
   <AlertPredatorInAnimalPen>{ANIMAL_labelShort} berada di kandang hewan</AlertPredatorInAnimalPen>
-  <AlertPredatorInAnimalPenDesc>{ANIMAL_labelShort} pemangsa telah masuk ke kandang hewan.\n\nIa mungkin akan memburu hewanmu.\n\nKamu bisa membunuhnya atau menunggu dan berharap ia pergi.</AlertPredatorInAnimalPenDesc>
+  <AlertPredatorInAnimalPenDesc>{ANIMAL_labelShort} pemangsa masuk ke kandang hewan.\n\nIa mungkin memburu hewanmu.\n\nKamu bisa membunuhnya atau menunggu dan berharap ia pergi.</AlertPredatorInAnimalPenDesc>
   <AlertAnimalIsRoaming>Hewan berkeliaran pergi</AlertAnimalIsRoaming>
   <AlertAnimalIsRoamingDesc>Beberapa hewan jinakmu suka berkeliaran dan mulai pergi. Jika mencapai tepi peta, mereka akhirnya akan meninggalkan area.\n\nJika kamu memiliki kandang tertutup, pawang hewan dapat membawa mereka kembali. Hewan di dalam kandang tidak akan berkeliaran.\n\nHewan berikut sedang berkeliaran:\n{0}</AlertAnimalIsRoamingDesc>
   <AlertPennedAnimalHungry>Hewan di kandang kelaparan</AlertPennedAnimalHungry>

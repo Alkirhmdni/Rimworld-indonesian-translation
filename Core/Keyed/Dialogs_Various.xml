@@ -16,9 +16,9 @@
   <GameUpdatedToNewVersionInitial>RimWorld telah diperbarui dari versi {0} ke versi {1}.</GameUpdatedToNewVersionInitial>
   <GameUpdatedToNewVersionSavesIncompatible>Hal ini dapat menyebabkan penyimpanan dan mod dari versi lama tidak lagi berfungsi.</GameUpdatedToNewVersionSavesIncompatible>
   <GameUpdatedToNewVersionSavesCompatible>Penyimpanan dari versi lama seharusnya tetap kompatibel, tetapi beberapa mod mungkin tidak berfungsi.</GameUpdatedToNewVersionSavesCompatible>
-  <GameUpdatedToNewVersionNonSteam>Karena ini salinan tanpa DRM, kamu dapat memasang game dua kali di folder berbeda agar bisa memainkan versi lama dan baru.</GameUpdatedToNewVersionNonSteam>
-  <GameUpdatedToNewVersionSteam>Jika ingin melanjutkan dengan versi lama, kamu dapat memilihnya melalui fitur "Betas" Steam.\n\n  1. Di pustaka Steam, klik kanan RimWorld.\n  2. Klik Properties.\n  3. Buka tab Betas.\n  4. Pilih versi yang diinginkan dari menu tarik-turun.</GameUpdatedToNewVersionSteam>
-  <GameUpdatedToNewVersionSteamController>Jika ingin melanjutkan dengan versi lama, kamu dapat memilihnya melalui fitur "Betas" Steam.</GameUpdatedToNewVersionSteamController>
+  <GameUpdatedToNewVersionNonSteam>Karena ini salinan tanpa DRM, kamu bisa memasang game dua kali di folder berbeda agar bisa memainkan versi lama dan baru.</GameUpdatedToNewVersionNonSteam>
+  <GameUpdatedToNewVersionSteam>Jika ingin melanjutkan dengan versi lama, kamu bisa memilihnya melalui fitur "Betas" Steam.\n\n  1. Di pustaka Steam, klik kanan RimWorld.\n  2. Klik Properties.\n  3. Buka tab Betas.\n  4. Pilih versi yang diinginkan dari menu tarik-turun.</GameUpdatedToNewVersionSteam>
+  <GameUpdatedToNewVersionSteamController>Jika ingin melanjutkan dengan versi lama, kamu bisa memilihnya melalui fitur "Betas" Steam.</GameUpdatedToNewVersionSteamController>
   <RecoveredFromErrorsDialogTitle>Pemulihan dari kesalahan mod yang tidak kompatibel atau rusak</RecoveredFromErrorsDialogTitle>
   <RecoveredFromErrorsText>Sepertinya beberapa mod aktif menyebabkan kesalahan.\n\nMod tersebut saling tidak kompatibel, dibuat untuk versi RimWorld yang berbeda, atau rusak.\n\nSemua mod telah dinonaktifkan dan dapat diaktifkan kembali melalui dialog mod.</RecoveredFromErrorsText>
   <ErrorWhileLoadingAssetsTitle>Kesalahan saat memuat aset</ErrorWhileLoadingAssetsTitle>

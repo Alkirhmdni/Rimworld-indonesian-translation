@@ -735,7 +735,7 @@
   <AlreadyLearned>Sudah dipelajari</AlreadyLearned>
   <Filter>Filter</Filter>
   <CompassTip>Menunjukkan arah utara. Klik untuk memutar kamera agar kutub utara berada di atas.</CompassTip>
-  <RoutePlannerButtonTip>Klik untuk masuk ke mode perencanaan, tempat kamu dapat merencanakan perjalanan dan menghitung jarak antar titik jalan.</RoutePlannerButtonTip>
+  <RoutePlannerButtonTip>Klik untuk masuk ke mode perencanaan, tempat kamu bisa merencanakan perjalanan dan menghitung jarak antartitik jalan.</RoutePlannerButtonTip>
   <RoutePlannerAddTwoOrMoreWaypoints>Tambahkan setidaknya dua titik jalan.</RoutePlannerAddTwoOrMoreWaypoints>
   <RoutePlannerAddOneOrMoreWaypoints>Tambahkan satu atau lebih titik jalan.</RoutePlannerAddOneOrMoreWaypoints>
   <RoutePlannerEstTimeToFinalDest>Total waktu rute: {0}</RoutePlannerEstTimeToFinalDest>

@@ -690,4 +690,6 @@
   <Xenogerm>Xenogerm</Xenogerm>
   <Deathrest>deathrest</Deathrest>
   <DisabledOption>{0} ({1})</DisabledOption>
+  <!-- EN: Finishes in -->
+  <FinishesIn>Selesai dalam</FinishesIn>
 </LanguageData>
